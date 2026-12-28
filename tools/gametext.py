@@ -6,6 +6,7 @@ import re
 
 import layout
 import marker
+import reserve
 from widths import RESOURCE
 
 RUBY = re.compile(r"\[([^\[\]/]+)/([^\[\]]+)\]")
@@ -68,7 +69,7 @@ def compose(entry, en):
     group, raw = marker.group(entry), entry["jp"]
     if not en:
         en = automatic(view(entry)["jp"])
-    text = "\n".join(layout.rows(group, en))
+    text = "\n".join(layout.rows(group, en, **reserve.options(entry["id"], group)))
     if group == "tip_media":
         made = text.split("\n")
         text = "\n".join([layout.INSET + row for row in made[:layout.INSET_ROWS]] + made[layout.INSET_ROWS:])

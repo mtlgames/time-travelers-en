@@ -867,7 +867,7 @@
    "ptr": null,
    "form": "literal",
    "jp": "2002[年/ねん]%d[月/がつ]%d[日/にち]　　　%sでの[会話/かいわ]",
-   "en": "%d/%d/2002 -- Call %s",
+   "en": "%d/%d/2002 %s",
    "max": null,
    "box": "phone_ui",
    "status": "done",

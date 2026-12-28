@@ -29,6 +29,8 @@
 - `references/translation.md` A codex review can write its report and never exit, and one that dies leaves an empty file: give each agent a time limit, and accept a report only if it holds its Assessment heading. An agent count is not a report count.
 - `references/translation.md` Reviewers that see one line with 2 neighbours "fix" deliberate name swaps (まこと / みこと). Compare twin files before taking such a finding.
 - `references/translation.md` The story pass still found a wrong grammatical subject in a two-man gag after a clean batch review: a silent subject needs the whole scene.
+- `references/pipeline.md` §Checks: break rows with each variable at its widest value (from the code that substitutes it), not at the width of "%s".
+- `scripts/jp_left.py` On a PSP disc with Lua and .qte source, a byte scan reports thousands of comment runs: scan string literals, string pools and live pointers, and clear a C string's old tail in the build.
 - `references/platform-psp.md` PMF text burned into frames: re-encode only the closed groups of pictures that hold it and refill the old packets, so the file keeps its size and layout. Seeking with ffmpeg `-ss` in a PMF gives broken frames: decode from the start.
 - `references/platform-psp.md` An erase box must end when the Japanese has faded: a few frames too long cuts into the picture that follows. Compare the first frames after every cue with the original.
 - `references/graphics.md` PIL's `getbbox()` on RGBA ignores colour under zero alpha: use `getbbox(alpha_only=False)` to compare textures.

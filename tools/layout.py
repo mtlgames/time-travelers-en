@@ -24,8 +24,9 @@ ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "en
 # Boxes our build makes wider than the game's (docs/boxes.tsv measures the original):
 # outline_chapter: menu_outline.lua gives every label its own x, so a longer one starts further left (its longest starts at 180).
 # tip_category: gfx/listmenus.tsv moves the opening bracket, menu_tip.lua's centre moves with it. staffroll: 480 px screen, centred.
-# phone_dialog: the phone's full-width message window. The other phone_ui rows sit in narrow headers.
-WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460, "phone_dialog": 330}
+WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460}
+VARIABLE = re.compile(r"%[sd]")
+SLOT = 0xE000  # a variable while its row is being broken: one private-use character per field
 # The build (menu_staffroll.lua) scales a staff-roll row wider than 460 px down to 460, at most to STAFF_MIN of its size.
 STAFF_MIN = 0.8
 PAGE = {"phone_mail": 5, "phone_diary": 5, "phone_tips": 5}  # more rows go to another page
@@ -52,20 +53,37 @@ def face(group):
     return tables()["staff" if group == "staffroll" else "phone" if group.startswith("phone_") else "normal"]
 
 
-def pixels(line, group):
+def pixels(line, group, reserve=()):
+    """reserve: the pixels of each variable's widest value, for the characters mark() put in their place."""
     font = face(group)
     space = font[" "]
     icons = sum((int(n) + 3) // 4 for n in BLANK.findall(line))
     # A character outside the font is reported by the encoding check. Count it as a full cell here.
-    return icons * space + sum(font.get(c, 17) for c in CODE.sub("", line))
+    return icons * space + sum(reserve[ord(c) - SLOT] if 0 <= ord(c) - SLOT < len(reserve) else font.get(c, 17)
+                               for c in CODE.sub("", line))
 
 
-def fill(words, group, limit):
+def mark(text, reserve):
+    """(text with one SLOT character per variable, the variables) when widths are reserved for them."""
+    found = VARIABLE.findall(text) if reserve else []
+    if len(found) > len(reserve):
+        raise ValueError(f"{len(found)} variables, {len(reserve)} reserved widths: {text!r}")
+    number = iter(range(len(found)))
+    return VARIABLE.sub(lambda m: chr(SLOT + next(number)), text) if found else text, found
+
+
+def unmark(row, found):
+    for i, variable in enumerate(found):
+        row = row.replace(chr(SLOT + i), variable)
+    return row
+
+
+def fill(words, group, limit, reserve=()):
     """Greedy rows. limit(row number) gives each row's width."""
     rows = [""]
     for word in words:
         joined = f"{rows[-1]} {word}" if rows[-1] else word
-        if rows[-1] and pixels(joined, group) > limit(len(rows) - 1):
+        if rows[-1] and pixels(joined, group, reserve) > limit(len(rows) - 1):
             rows.append(word)
         else:
             rows[-1] = joined
@@ -88,34 +106,42 @@ def room(group, i=0):
     return limits().get(group, 368)
 
 
-def rows(group, text):
-    """The rows the player sees, breaks included."""
+def rows(group, text, reserve=(), one_line=None):
+    """The rows the player sees, breaks included. reserve: see pixels(); one_line: the game never breaks this one."""
+    if one_line:
+        return tidy(text).split("\n")
+    text, found = mark(text, reserve)
     top = room(group, 9)
     out = []
     for paragraph in tidy(text).split("\n"):
         words, done = units(paragraph), len(out)
-        made = fill(words, group, lambda i: room(group, done + i))
+        made = fill(words, group, lambda i: room(group, done + i), reserve)
         if group == "tip_media":
             out += made
             continue
         if len(made) > 1 and (group in CENTRED or len(CODE.sub("", made[-1])) < 8):
             for narrow in range(top // 3, top, 4):  # the narrowest block with as many rows: no orphaned last word
-                even = fill(words, group, lambda i: narrow)
-                if len(even) == len(made) and max(pixels(r, group) for r in even) <= top:
+                even = fill(words, group, lambda i: narrow, reserve)
+                if len(even) == len(made) and max(pixels(r, group, reserve) for r in even) <= top:
                     made = even
                     break
         out += made
-    return out
+    return [unmark(row, found) for row in out]
 
 
-def problems(group, text):
-    made = rows(group, text)
+def problems(group, text, reserve=(), one_line=None):
+    """What does not fit, with every variable at its widest value."""
+    if (n := len(VARIABLE.findall(text))) != len(reserve):
+        return [f"{n} variables, {len(reserve)} reserved widths: add the row to tools/reserve.py"]
+    made = rows(group, text, reserve, one_line)
     bad = []
-    if group in ROWS and len(made) > ROWS[group]:
-        bad.append(f"{len(made)} rows, the box holds {ROWS[group]} (about {capacity(group)} characters)")
+    most = 1 if one_line else ROWS.get(group)
+    if most and len(made) > most:
+        bad.append(f"{len(made)} rows, the box holds {most} (about {capacity(group)} characters)")
     for i, row in enumerate(made):
-        if (n := pixels(row, group)) > room(group, i):
-            bad.append(f"row {i + 1} is {n} px, the limit is {room(group, i)}: {row!r}")
+        limit = one_line or room(group, i)
+        if (n := pixels(mark(row, reserve)[0], group, reserve)) > limit:
+            bad.append(f"row {i + 1} is {n} px, the limit is {limit}: {row!r}")
     return bad
 
 

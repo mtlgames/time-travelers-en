@@ -33,6 +33,12 @@ def phone_dates(data):
     return sub(data, rb"s2=zanEnToEm\(y\);", rb"s2=y;", 2, name)
 
 
+def birthday(data):
+    """"I see, I see. %s." gets month/day: the Japanese day suffix would add a second full stop."""
+    return sub(data, rb'v2=""\.\.v3\.\.cTextCmnBaseMonth\.\.v4\.\.cTextCmnBaseDay;',
+               rb'v2=""..v3..cTextCmnBaseMonth..v4;', 1, "zan_flowb.lua")
+
+
 def outline(data, names):
     """Route names end where the Japanese ones did (370 px; the script's x is in a 400 px wide space)."""
     calls = re.compile(rb"(text_hen01 = env:Text_CreateSet\(string\.char\([0-9a-fx,]+\), )(\d+)")
@@ -75,7 +81,7 @@ def staffroll(data, rows):
     return data
 
 
-def eboot(data):
+def eboot(data, log=None):
     """A spoken line without a Japanese end mark gets "。" appended (compare loop at 0x8916928): every line now takes
     the path of a match. The word is a branch, so no relocation touches it."""
     at = 0xA0 + 0x891692C - 0x8804000          # first segment at file offset 0xA0, loaded at 0x8804000
@@ -84,16 +90,20 @@ def eboot(data):
         raise ValueError(f"EBOOT: {word:#010x} where the end-mark compare should be")
     out = bytearray(data)
     struct.pack_into("<I", out, at, 0x1000001E)   # b +30
+    if log is not None:
+        log.append((at, data[at:at + 4], bytes(out[at:at + 4]), "patches.eboot"))
     return bytes(out)
 
 
-def code(changes, read, english):
-    """Add the patched files to changes. read(path): the file as built so far. english: {id: English}."""
-    changes["EBOOT.ELF"] = eboot(changes.get("EBOOT.ELF") or read("EBOOT.ELF"))
+def code(changes, read, english, log=None):
+    """Add the patched files to changes. read(path): the file as built so far. english: {id: English}.
+    log: the EBOOT writes are added to it (offset, original bytes, new bytes, writer)."""
+    changes["EBOOT.ELF"] = eboot(changes.get("EBOOT.ELF") or read("EBOOT.ELF"), log)
     names = [en for key, en in english.items()
              if key.startswith("menu_outline.lua:") and int(key.split(":")[1], 16) < 0x1500]
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
     for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
+                        (PHONE + "zan_flowb.lua", birthday),
                         (MENU + "menu_outline.lua", lambda d: outline(d, names)),
                         (MENU + "menu_tip.lua", tip_category),
                         (MENU + "menu_staffroll.lua", lambda d: staffroll(d, roll))):

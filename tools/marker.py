@@ -19,6 +19,8 @@ ROOT = Path("work/extract")
 ISO = Path("build/time_travelers_marker.iso")
 CONTROL = re.compile(r'<[^>]*>|\\n|\n|%[-.\d]*[sd]|\$')
 CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+# The messages TT Phone passes to dialog:init (zan_flows.lua, zan_flowb.lua): its full-width two-row window.
+PHONE_DIALOG = {f"zan_define.lua:{at}" for at in ("000c05", "000c4f", "001ec5", "001f59", "00273b", "003027")}
 
 
 def tag(i):
@@ -26,8 +28,11 @@ def tag(i):
 
 
 def group(e):
+    """The box a row is drawn in: the one resolver for the marker build, the lint and the insertion."""
     if e["status"] == "data":
         return None
+    if e["id"] in PHONE_DIALOG:
+        return "phone_dialog"
     jp = e["jp"]
     if e["box"] == "menu":
         if re.fullmatch("[０-９－ ]+|－－:－－|．%s", jp):

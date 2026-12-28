@@ -36,10 +36,12 @@ def test_shared_text():
     assert len(result) % 16 == 0
 
 
-def test_direct_preserves_neighbors():
+def test_direct_clears_its_tail_and_preserves_neighbors():
     data = b"abc\0rest"
-    e = {"size": 3, "offset": 0, "form": "nul", "max": 3, "status": "todo"}
-    assert insert.direct(data, [(e, b"x")]) == b"x\0c\0rest"
+    e = {"id": "a", "size": 3, "offset": 0, "form": "nul", "max": 3, "status": "todo"}
+    log = []
+    assert insert.direct(data, [(e, b"x")], log) == b"x\0\0\0rest"
+    assert log == [(0, b"abc\0", b"x\0\0\0", "a")]
     assert insert.direct(data, [(dict(e, status="data"), b"x")]) == data
 
 

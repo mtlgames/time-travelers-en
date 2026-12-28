@@ -30,6 +30,7 @@ tip_media	px	356	work/marker/tour/tips_end/00.png	Scroll x=62 to 426, right of i
 phone_call	px	248	work/marker/tour/pcred/02.png	Subtitles centred near x=240, 3 stored rows. Enable text in phone settings
 phone_response	px	244	work/marker/tour/pcred/01.png	1 row per button x=118 to 362
 phone_ui	px	200	work/marker/tour/mail2/02.png	Prompt above replies. Also scrolling header to right of x=244, dates at diary2/02
+phone_dialog	px	330	work/marker/tour/net2/01.png	TT Phone message window (dialog:init), full-width band, 2 rows centred x=240. Widest original row is 21 kanji
 phone_mail_title	px	240	work/marker/tour/mail2/00.png	1 row x=122 to envelope at 384, allow icon
 phone_mail	px	244	work/marker/tour/mail2/01.png	5 stored rows x=121 to 376, step 31. Icons consume BLANK width
 phone_mail_reply	px	320	work/marker/tour/mail2/02.png	1 row per response centred at 240, step 38

@@ -1,0 +1,348 @@
+# file	string (JSON)	why it stays (tools/jp_scan.py)
+C01Q_2100.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+C01Q_2100.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+C02.pck	"C02A_1210:のイベントシーンです。"	developer slate of an empty cue
+C02Q_3000.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+C02Q_3000.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+C02Q_3010.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+C02Q_3010.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+C02Q_3020.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+C02Q_3020.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+EBOOT.ELF@2c0448	"烙"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2c4f90	"成\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2c4f94	"悽\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2c4fac	"莅\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2c86c6	"漓"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2caa5c	"リップシンク指定されたリソースが見つかりません\n"	lip-sync diagnostic of the developers, not a player message
+EBOOT.ELF@2caa8c	"リップシンク指定されたモデルが見つかりません\n"	lip-sync diagnostic of the developers, not a player message
+EBOOT.ELF@2caabc	"指定されたモデルにリップシンクに必要なベースモーションが見つかりません\n"	lip-sync diagnostic of the developers, not a player message
+EBOOT.ELF@2cb9fe	"砲"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e0a3e	"漾"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e0a42	"狢"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e116a	"漾"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e1172	"狢"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e26a0	"忖"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e2936	"狒"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e2b3e	"狒忖"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e2fbe	"狒"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e4eb8	"忖"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e59ae	"狠"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e59be	"漓"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2e59c6	"狠"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2eba9c	"苹"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efa50	"忍\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efa58	"廡\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efa8c	"忍\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efb74	"荊\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efb94	"荊\n"	data bytes that happen to decode as kanji, not a string
+EBOOT.ELF@2efbf0	"閘\n"	data bytes that happen to decode as kanji, not a string
+H02Q_3120.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H02Q_3120.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+H02Q_3330.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H02Q_3330.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+H03Q_1130.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H03Q_1130.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+H03Q_1140.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H03Q_1140.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+H03Q_1170.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H03Q_1170.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+H04Q_0010.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+H04Q_0010.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+I05.pck	"I05A_3030:のイベントシーンです。"	developer slate of an empty cue
+P01Q_1000a.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_1000a.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P01Q_1003.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_1003.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P01Q_1006a.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_1006a.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P01Q_3110a.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_3110a.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P01Q_3140.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_3140.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P01Q_3150.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P01Q_3150.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P02Q_0210.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P02Q_0210.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P02Q_0220.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P02Q_0220.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P02Q_0230.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P02Q_0230.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P03Q_3020.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P03Q_3020.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P03Q_3040.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P03Q_3040.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P03Q_3090.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P03Q_3090.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P04Q_0010.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P04Q_0010.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P04Q_0020a.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P04Q_0020a.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P04Q_0030a.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P04Q_0030a.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+P04Q_3000.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+P04Q_3000.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R02Q_3200.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R02Q_3200.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R03Q_2120.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R03Q_2120.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R03Q_2140.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R03Q_2140.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R03Q_2150.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R03Q_2150.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R03Q_2160.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R03Q_2160.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R03Q_2170.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R03Q_2170.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R05Q_1100.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R05Q_1100.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R05Q_3010.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R05Q_3010.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R05Q_3020.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R05Q_3020.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R05Q_3030.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R05Q_3030.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+R05Q_3040.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+R05Q_3040.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+S03Q_3000.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+S03Q_3000.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+S03Q_3030.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+S03Q_3030.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+S03Q_3060.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+S03Q_3060.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+S03Q_3090.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+S04Q_1000.qte	"（ＱＴＥ失敗）"	m_result label of the QTE script, not drawn
+S04Q_1000.qte	"（ＱＴＥ成功）"	m_result label of the QTE script, not drawn
+camera.lua	"カメラ参照点: %f, %f, %f"	Print() log line, not drawn
+camera.lua	"カメラ座標　: %f, %f, %f"	Print() log line, not drawn
+diary.bin	"0月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月11日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月12日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月13日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月14日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月15日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月16日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月17日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月18日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月19日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月1日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月20日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月21日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月22日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月23日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月24日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月25日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月26日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月27日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月28日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月29日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月2日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月30日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月31日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月32日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月33日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月34日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月35日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月36日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月37日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月38日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月39日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月3日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月40日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月41日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月42日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月43日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月44日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月45日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月46日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月47日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月48日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月49日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月50日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月51日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月52日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月53日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月54日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月55日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月56日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月57日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月58日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月59日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月5日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月60日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月61日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月6日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月7日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月8日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"0月9日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"10月14日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"10月22日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"10月2日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"10月8日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"11月14日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"11月1日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"11月21日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"11月29日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"11月8日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月17日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月20日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月24日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月25日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月28日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月30日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月3日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"12月9日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月12日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月15日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月1日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月20日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月24日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月29日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月2日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月5日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"1月7日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月11日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月14日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月17日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月22日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月24日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月27日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月5日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"2月6日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月11日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月17日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月23日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月27日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"3月8日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月15日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月16日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月19日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月1日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月27日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月28日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月29日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"4月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月13日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月17日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月20日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月25日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月3日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"5月5日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月10日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月14日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月18日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月24日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月3日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"6月9日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月11日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月13日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月19日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月28日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"7月7日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月12日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月15日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月19日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月23日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月27日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月2日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月31日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"8月8日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月12日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月15日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月19日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月22日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月23日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月2日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月4日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+diary.bin	"9月6日の日記"	stored diary title, never drawn: the list and header are built from the date (docs/re/marker.md)
+menu_charasel_00.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_00.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_00.lua	"１４時"	Print() log line, not drawn
+menu_charasel_00.lua	"１５時"	Print() log line, not drawn
+menu_charasel_00.lua	"１６時"	Print() log line, not drawn
+menu_charasel_00.lua	"１７時"	Print() log line, not drawn
+menu_charasel_00.lua	"１８時"	Print() log line, not drawn
+menu_charasel_00.lua	"１９時"	Print() log line, not drawn
+menu_charasel_00.lua	"５人組"	Print() log line, not drawn
+menu_charasel_02.lua	"プレイヤー取得"	Print() log line, not drawn
+menu_charasel_02.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_02.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_03.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_04.lua	"ルサンチ、雛、新道・有理、神谷"	Print() log line, not drawn
+menu_charasel_04.lua	"強制有理"	Print() log line, not drawn
+menu_charasel_04.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_05.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_05.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_06.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_06.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_07.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_07.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_08.lua	"強制新道"	Print() log line, not drawn
+menu_charasel_08.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_09.lua	"強制新道"	Print() log line, not drawn
+menu_charasel_09.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_10.lua	"強制新道"	Print() log line, not drawn
+menu_charasel_10.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_11.lua	"強制雛"	Print() log line, not drawn
+menu_charasel_11.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_12.lua	"強制雛"	Print() log line, not drawn
+menu_charasel_12.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_12.lua	"１４時"	Print() log line, not drawn
+menu_charasel_12.lua	"１５時"	Print() log line, not drawn
+menu_charasel_12.lua	"１６時"	Print() log line, not drawn
+menu_charasel_12.lua	"１７時"	Print() log line, not drawn
+menu_charasel_12.lua	"１８時"	Print() log line, not drawn
+menu_charasel_12.lua	"１９時"	Print() log line, not drawn
+menu_charasel_13.lua	"強制雛"	Print() log line, not drawn
+menu_charasel_13.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_14.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_15.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_16.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_17.lua	"強制有理"	Print() log line, not drawn
+menu_charasel_17.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_17.lua	"３人組"	Print() log line, not drawn
+menu_charasel_18.lua	"強制ルサンチ"	Print() log line, not drawn
+menu_charasel_18.lua	"立ち"	motion name passed to Chr_SetMotion, not drawn
+menu_charasel_18.lua	"４人組"	Print() log line, not drawn
+menu_sample.lua	"サンプル画面"	developer sample screen; no script loads it
+menu_staffroll.lua	"STAFF ROLL終了"	Print() log line, not drawn
+menu_staffroll.lua	"THE ENDムービー"	Print() log line, not drawn
+menu_staffroll.lua	"ムービー再生待ち"	Print() log line, not drawn
+menu_tipslist2.lua	"キャラ"	Print() log line, not drawn
+menu_tipslist2.lua	"全て"	Print() log line, not drawn
+menu_tipslist2.lua	"新規"	Print() log line, not drawn
+menu_tipslist2.lua	"流行"	Print() log line, not drawn
+menu_tipslist2.lua	"社会"	Print() log line, not drawn
+menu_tipslist2.lua	"科学"	Print() log line, not drawn
+menu_tipslist2.lua	"裏話"	Print() log line, not drawn
+menu_tipslist2.lua	"豆知識"	Print() log line, not drawn
+menu_tipslist4.lua	"TIPの項目数"	Print() log line, not drawn
+menu_title.lua	"ＴＩＭＥＳＴＯＰを全部見た"	Print() log line, not drawn
+menu_title.lua	"ＴＩＭＥＳＴＯＰを全部見ていない"	Print() log line, not drawn
+menu_title.lua	"ＴＩＰＳをまだ全部集めていない"	Print() log line, not drawn
+menu_title.lua	"ＴＩＰＳを全部集めている"	Print() log line, not drawn
+menu_title.lua	"ＴＴフォンをクリアした"	Print() log line, not drawn
+menu_title.lua	"ＴＴフォンをクリアしていない"	Print() log line, not drawn
+telop.lua	"あんたバカ閉じる"	Print() log line, not drawn
+zan_flowb.lua	"Tips全件表示=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"カメラ番号=%d\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"ジャンプフロー=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"フロー番号:"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"ボタン入力待機=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"メール全件表示=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"会話番号=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"信頼度=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"受信メール[X]=%d\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"日記全件表示=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"時間帯=%s\\n"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"状態値:"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"現在位置:"	TT Phone debug screen, off in the retail scripts
+zan_flowb.lua	"電話に出る=%s\\n"	TT Phone debug screen, off in the retail scripts

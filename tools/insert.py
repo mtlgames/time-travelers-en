@@ -138,7 +138,9 @@ def pages(data, kind, rows):
     return bytes(out)
 
 
-def direct(data, rows):
+def direct(data, rows, log=None):
+    """Writes in place. A C string's old tail is cleared: no Japanese stays behind the new NUL.
+    log: each write is added as (offset, original bytes, new bytes, id)."""
     out = bytearray(data)
     for entry, raw in sorted(rows, key=lambda r: -r[0]["offset"]):
         if entry["status"] == "data":
@@ -151,11 +153,14 @@ def direct(data, rows):
         if entry["form"] in ("char", "literal"):
             out[at:at + entry["size"]] = raw
         else:
-            out[at:at + len(raw) + 1] = raw + b"\0"
+            new = (raw + b"\0").ljust(data.index(0, at) + 1 - at, b"\0")
+            out[at:at + len(new)] = new
+            if log is not None:
+                log.append((at, data[at:at + len(new)], new, entry["id"]))
     return bytes(out)
 
 
-def rewrite(path, data, rows):
+def rewrite(path, data, rows, log=None):
     """Rewalk every pointer table and verify every edited reference, including aliases."""
     file = Path(path)
     if file.suffix == ".pck":
@@ -175,7 +180,7 @@ def rewrite(path, data, rows):
         out = direct(data, rows)
         spans = pools.chart(out)
     else:
-        return direct(data, rows)
+        return direct(data, rows, log if file.name == "EBOOT.ELF" else None)
     expected = [(e["ptr"], r) for e, r in rows]
     actual = [(s.ptr, out[s.offset:s.offset + s.size]) for s in spans]
     if file.suffix == ".pck":

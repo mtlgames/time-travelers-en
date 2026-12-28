@@ -1,0 +1,48 @@
+# Every code line the build changes (text aside): file, then -original and +built (tools/disc_check.py pin).
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x5b,0x8c,0x59,0x8e,0x96,0x95,0xd2,0x2f,0x82,0xaf,0x82,0xa2,0x82,0xb6,0x82,0xd6,0x82,0xf1,0x5d), 260, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x44,0x65,0x74,0x65,0x63,0x74,0x69,0x76,0x65), 240, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x83,0x4c,0x83,0x83,0x83,0x58,0x83,0x5e,0x81,0x5b,0x5b,0x95,0xd2,0x2f,0x82,0xd6,0x82,0xf1,0x5d), 223, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x4e,0x65,0x77,0x73,0x63,0x61,0x73,0x74,0x65,0x72), 227, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x83,0x8b,0x83,0x54,0x83,0x93,0x83,0x60,0x5b,0x95,0xd2,0x2f,0x82,0xd6,0x82,0xf1,0x5d), 232, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x52,0x65,0x73,0x73,0x65,0x6e,0x74,0x69), 248, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x5b,0x8d,0xbc,0x8b,0x5c,0x8e,0x74,0x95,0xd2,0x2f,0x82,0xb3,0x82,0xac,0x82,0xb5,0x82,0xd6,0x82,0xf1,0x5d), 246, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x43,0x6f,0x6e,0x20,0x41,0x72,0x74,0x69,0x73,0x74), 238, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x5b,0x8d,0x82,0x8d,0x5a,0x90,0xb6,0x95,0xd2,0x2f,0x82,0xb1,0x82,0xa4,0x82,0xb1,0x82,0xa4,0x82,0xb9,0x82,0xa2,0x82,0xd6,0x82,0xf1,0x5d), 244, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x53,0x74,0x75,0x64,0x65,0x6e,0x74), 254, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x83,0x5e,0x83,0x43,0x83,0x80,0x83,0x67,0x83,0x89,0x83,0x78,0x83,0x89,0x81,0x5b,0x5b,0x95,0xd2,0x2f,0x82,0xd6,0x82,0xf1,0x5d), 180, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA)
+mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x54,0x69,0x6d,0x65,0x20,0x54,0x72,0x61,0x76,0x65,0x6c,0x65,0x72), 211, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA)
+mem/psp/script/lua/menu/menu_staffroll.lua	+local	fit={["Chie Nakaizumi, Reina Oki, Yasuaki Sato, Daisuke Fukuda"]=0.983,["Eijiro Nakagawa, Koichi Nonoshita, Akira Okumura, Maiko Hoshino"]=0.857,["Hiromi Miya, Koichi Watanuki, Yasunobu Maeda, Yusuke Ueki"]=0.933,["Kazuo Watanabe, Amiko Watabe, Sachie Onuma, Saori Oka"]=0.960,["Otohiko Fujita, Jo Kishigami, Hitoshi Imai, Kazuko Nomiyama"]=0.937,["Takuya Komiyama, Tamaki Ide, Masanori Koshio, Norihiko Katsumata"]=0.823,["Tsuyoshi Aoki, Yuka Keicho, Takahiro Miyamoto, Hironori Kondo"]=0.883,};
+mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 0.07*zm,0.07*zm, 1.0 );
+mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 0.07*zm*(fit[str] or 1), 0.07*zm*(fit[str] or 1), 1.0 );
+mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 0.1*zm, 0.1*zm,  1.0 );
+mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 0.1*zm*(fit[str] or 1), 0.1*zm*(fit[str] or 1),  1.0 );
+mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 0.75, 0.75 );
+mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 0.75*(fit[str] or 1), 0.75*(fit[str] or 1) );
+mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 1.0, 1.0 );
+mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 1.0*(fit[str] or 1), 1.0*(fit[str] or 1) );
+mem/psp/script/lua/menu/menu_tip.lua	-text_category01:Pos_SetVal(314.0);
+mem/psp/script/lua/menu/menu_tip.lua	+text_category01:Pos_SetVal(310.0);
+mem/psp/script/lua/menu/menu_tip.lua	-text_category01:Pos_SetVal(314.0);
+mem/psp/script/lua/menu/menu_tip.lua	+text_category01:Pos_SetVal(310.0);
+sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string=this.string..cTextEventMkt..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string2=this.string2..cTextEventMkt..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string=this.string..cTextEventMkt.." "..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string2=this.string2..cTextEventMkt.." "..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string=this.string..cTextEventMkt..this.area.view.."で"..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string2=this.string2..cTextEventMkt..this.area.view.."で"..cEvent[stat].stat;
+sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string=this.string..cTextEventMkt.." "..string.sub(cEvent[stat].stat,1,-2).." "..this.area.view..".";
+sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string2=this.string2..cTextEventMkt.." "..string.sub(cEvent[stat].stat,1,-2).." "..this.area.view..".";
+sep/TTP/psp/script/lua/phone/zan_flowb.lua	-v2=""..v3..cTextCmnBaseMonth..v4..cTextCmnBaseDay;
+sep/TTP/psp/script/lua/phone/zan_flowb.lua	+v2=""..v3..cTextCmnBaseMonth..v4;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-s2=zanEnToEm(y);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+s2=y;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-s2=zanEnToEm(y);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+s2=y;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-t2=zanEnToEm(y);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t2=y;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-s2=zanEnToEm(y).."[年/ねん]"..zanEnToEm(mo).."[月/がつ]"..zanEnToEm(d) .."[日/にち]。";
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+s2=mo.."/"..d.."/"..y..".";
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-t2=zanEnToEm(y);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t2=y;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	-s2=zanEnToEm(y).."[年/ねん]"..zanEnToEm(mo).."[月/がつ]"..zanEnToEm(d) .."[日/にち]。";
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+s2=mo.."/"..d.."/"..y..".";
