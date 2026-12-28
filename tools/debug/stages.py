@@ -71,11 +71,11 @@ STAGES = {
     # the phone's debug keys: Square + Circle opens the dress-up screen, Triangle + Circle the last scene and its credits
     "dress": ("phone", "10 square;6 square+circle;10 square;300 -"),
     "phone_roll": ("phone", "10 triangle;6 triangle+circle;10 triangle;13700 -"),
-    "roll": ("M07B_4100", "3*{6 circle;300 -};40*{6 circle;150 -}"),
+    "roll": ("M07B_4100", "3*{6 circle;300 -};24*{6 circle;150 -}"),
     "time_lock": ("C05A_2080e", "25*{6 circle;174 -};100 -"),  # just before the notice with guide 29 opens
     "guide": ("-","!event P02A_0000;4*{6 circle;300 -};36 -;6 circle;900 -;3*{6 circle;300 -};6 start;200 -;4*{6 down;20 -}"),
 }
-LOCKS = {name: threading.Lock() for name in STAGES}
+LOCKS, FOLDER = {name: threading.Lock() for name in STAGES}, threading.Lock()
 
 
 SHOWN = {"!tips": (0x1CD, 447)}  # play data: a "times shown" byte per TIP, from TIP 0; then one per help page (+0x3CC)
@@ -118,11 +118,12 @@ def reload(game, state):
 
 def folder(iso):
     place = OUT / film.stamp(iso)
-    if not place.exists():
-        if OUT.exists():
-            for old in OUT.glob(f"{iso.stem}_[0-9]*"):  # older builds of this same disc
-                shutil.rmtree(old)
-        place.mkdir(parents=True)
+    with FOLDER:
+        if not place.exists():
+            if OUT.exists():
+                for old in OUT.glob(f"{iso.stem}_[0-9]*"):  # older builds of this same disc
+                    shutil.rmtree(old, ignore_errors=True)  # an open file stays for the next time
+            place.mkdir(parents=True)
     return place
 
 

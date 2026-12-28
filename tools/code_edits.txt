@@ -80,6 +80,10 @@ sep/TTP/psp/script/lua/phone/zan_base.lua	-this.helpObj=this.env:Text_Create(thi
 sep/TTP/psp/script/lua/phone/zan_base.lua	+this.helpObj=this.env:Text_Create(this.helpName,128,TT1_RES_FNT_NRM,TT1_LAYER_FIX,zanCreateScreen(TT1_SCREEN_B),zanPfVar(TT1_2DO_PRIO_TOP,TT1_2DO_PRIO_BTM,TT1_2DO_PRIO_BTM,0x00));
 sep/TTP/psp/script/lua/phone/zan_base.lua	-this.help2Obj=this.env:Text_Create(this.help2Name,64,TT1_RES_FNT_NRM,TT1_LAYER_FIX,zanCreateScreen(TT1_SCREEN_B),zanPfVar(TT1_2DO_PRIO_TOP,TT1_2DO_PRIO_BTM,TT1_2DO_PRIO_BTM,0x00));
 sep/TTP/psp/script/lua/phone/zan_base.lua	+this.help2Obj=this.env:Text_Create(this.help2Name,128,TT1_RES_FNT_NRM,TT1_LAYER_FIX,zanCreateScreen(TT1_SCREEN_B),zanPfVar(TT1_2DO_PRIO_TOP,TT1_2DO_PRIO_BTM,TT1_2DO_PRIO_BTM,0x00));
+sep/TTP/psp/script/lua/phone/zan_base.lua	-this.textShow=false;
+sep/TTP/psp/script/lua/phone/zan_base.lua	+this.textShow=true;
+sep/TTP/psp/script/lua/phone/zan_base.lua	-this.textShow=false;
+sep/TTP/psp/script/lua/phone/zan_base.lua	+this.textShow=true;
 sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string=this.string..cTextEventMkt..cEvent[stat].stat;
 sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string2=this.string2..cTextEventMkt..cEvent[stat].stat;
 sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string=this.string..cTextEventMkt.." "..cEvent[stat].stat;
@@ -106,3 +110,42 @@ sep/TTP/psp/script/lua/phone/zan_flows.lua	-t2=zanEnToEm(y);
 sep/TTP/psp/script/lua/phone/zan_flows.lua	+t2=y;
 sep/TTP/psp/script/lua/phone/zan_flows.lua	-s2=zanEnToEm(y).."[年/ねん]"..zanEnToEm(mo).."[月/がつ]"..zanEnToEm(d) .."[日/にち]。";
 sep/TTP/psp/script/lua/phone/zan_flows.lua	+s2=mo.."/"..d.."/"..y..".";
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub=nil;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.subNo=nil;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.subText={"You finally called me.","Hmm, so this is what it's like where you\nare. I see, I see. Not quite what I expected.","Heh, and this is what you look like. That\npart's pretty much how I pictured it.","I've wanted to thank you all this time, but\nI had no way to reach you from my side.","So I've been waiting for\nyou to call me here like this.","Let me introduce myself properly. I'm Mikoto Kai,\na first-year physics student at Teito University.","Right now I'm at my lab in\nOkinawa. It's nice to meet you.","...Though I guess it doesn't really feel\nlike a first meeting to you, does it?","I'm sorry about Makoto-san.\nI know I hurt you.","But thanks to your choice, this world is still the\nway it was. Thank you so much. I'm truly grateful.","You know, I shouldn't be the one to say it, but I\nthink I'm a pretty brilliant scientist for my age.","Sure, I got some of my talent from Dad, but I also\nworked many times harder than most people.","So I'd gotten a bit full of myself. Part of me\nthought I could get through life all on my own.","But I was wrong. It wasn't like that at all. On my\nown, I couldn't have held the world together.","You made that choice even though it\nhurt, and that put the last piece in place.","That's right. The world we have\nnow is the result of what you chose.","The world really is connected in ways\nwe can't see, beyond time and place.","So everything that happens in this\nworld has something to do with me.","I think I need to take it all personally.","And it's thanks to you that I can\nthink that way now. Thank you.","Thanks to you, I know what my research\nneeds from here on, and what really matters.","Honestly, I could never\nthank you enough.","So, it may not be much in return,\nbut leave the future to me.","I'll make it a future you can all look forward\nto without fear. That's how I'll thank you.","And that's all I wanted to\nsay. Well then, see you later.","Hm? Why the surprised look? \"See you\nlater\" isn't a strange thing to say, is it?","We can meet again, after all.\nI mean, I'm in the year 2049.","That's not so far off that we could never\nmeet. Though you might be pretty old by then.","Let's see... If you came all the\nway to Okinawa to visit me...","Oh!","Ah, that's on my end.","Someone's here.","Hm?","What if...","...it's you?"};
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+if(this.sub==nil)then
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub={};
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+local at={{-1,0},{1,0},{0,-1},{0,1},{0,0}};
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+for i=1,5 do
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+local prio,light=TT1_2DO_PRIO_WIN_B,0;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+if(i==5)then
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+prio,light=TT1_2DO_PRIO_WIN_F,1;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+local t=this.env:Text_Create(CzanAR.cName.."Sub"..i,112,TT1_RES_FNT_NRM,TT1_LAYER_NOW,TT1_SCREEN_A,prio);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t:Msg_SpaceSet(1,1,-1);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t:Msg_SetCenterX(true);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t:Color_SetRGB(light,light,light);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t:Pos_SetVal(200+at[i][1],196+at[i][2]);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+t:SetEnableDraw(false);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub[i]=t;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+if(this.sub~=nil)then
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+for i=1,5 do
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.env:Text_Destroy(CzanAR.cName.."Sub"..i);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub=nil;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+if(this.subNo~=nil)then
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+for i=1,5 do
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub[i]:Msg_SetString(this.env,this.subText[this.subNo]);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub[i]:SetEnableDraw(vStatus:isTextShow());
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.subNo=nil;
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+if(this.motF>=7228)then
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+for i=1,5 do
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.sub[i]:SetEnableDraw(false);
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+end
+sep/TTP/psp/script/lua/phone/zan_flows.lua	+this.subNo=this.lipSyncIndex;

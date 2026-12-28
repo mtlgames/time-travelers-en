@@ -2,6 +2,7 @@
 
     python -X utf8 tools/movie.py draw [MOVIE..]           re-encode the movies (kept in work/mov/cache by content)
     python -X utf8 tools/movie.py sheet MOVIE OUT.png [STEP]   original above English, every STEP-th changed frame
+    python -X utf8 tools/movie.py lines MOVIE [OUT.png]    the Japanese subtitles found in a movie, and their cues
     python -X utf8 tools/movie.py check                    every movie builds and keeps its layout, size and frames
 
 gfx/movies.tsv has 6 columns: movie, first frame, last frame (inclusive), box x,y,w,h, style, text. "@name" rows define
@@ -10,7 +11,10 @@ styles. "=ID ID" as text takes the approved script lines (game codes dropped). S
   erase=fill:RRGGBB the area is painted flat
   erase=rows        each row of the area runs evenly from what is left of it to what is right of it
   erase=box         the whole area is inpainted
-  erase=ink         white subtitle letters with a dark rim that stand still for 6 frames are inpainted (bottom strip)
+  erase=ink         the burned-in subtitles below the top of area are found by themselves (burned.py) and inpainted for
+                    as long as they show, whatever the frames of the cues; `movie.py lines MOVIE` lists them. One that no
+                    cue answers fails the check: it needs a cue, or a row with style erase=none and text - when it is a
+                    bit of the picture
   erase=hat:T       bright strokes that stand T above their surroundings are inpainted
   erase=still:T     the same, but only strokes that are there all through the cue (the picture moves behind them)
   erase=plate:N     the area comes from frame N of the same shot
@@ -35,9 +39,11 @@ import cv2
 import numpy as np
 from PIL import Image
 
+import burned
 import gfx
 import pmf
 import tilt
+from burned import grown
 
 ROOT = Path(__file__).resolve().parents[1]
 CUES = ROOT / "gfx/movies.tsv"
@@ -46,8 +52,7 @@ DISC = ROOT / "work/extract/iso/PSP_GAME/USRDIR/TT1_PSP.CPK"
 EXTRA = {"erase", "area", "in", "out", "blur", "grow", "linger"}
 FPS = 30000 / 1001
 CPS, CPS_MAX, SECONDS = 15, 17.5, 1.0     # reading speed aimed at and allowed, shortest subtitle
-STILL = 6                       # frames a subtitle letter stands still at least
-RIM = np.ones((5, 5), np.uint8)
+AROUND = 45                     # frames before the first and after the last subtitle that are searched too
 JOBS = 5
 
 
@@ -142,31 +147,9 @@ def cues():
 
 # ---- finding the Japanese
 
-def letters(picture):
-    """White strokes with a dark rim (bool)."""
-    low, high = picture.min(2), picture.max(2)
-    white = (low > 200).astype(np.uint8)
-    thin = white & (1 - cv2.morphologyEx(white, cv2.MORPH_OPEN, RIM))
-    return (thin & cv2.dilate((high < 90).astype(np.uint8), RIM)).astype(bool)
-
-
-def grown(mask, by):
-    return cv2.dilate(mask.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * by + 1, 2 * by + 1))).astype(bool)
-
-
 def hat(picture, level):
     grey = cv2.cvtColor(picture, cv2.COLOR_RGB2GRAY)
     return grown(cv2.morphologyEx(grey, cv2.MORPH_TOPHAT, np.ones((9, 9), np.uint8)) > level, 2)
-
-
-def ruby(picture, still):
-    """The still letters with their small kana: bright strokes right above a row of letters."""
-    above = np.zeros_like(still)
-    for k in range(6, 20, 2):
-        above[:-k] |= still[k:]
-    grey = cv2.cvtColor(picture, cv2.COLOR_RGB2GRAY)
-    small = cv2.morphologyEx(grey, cv2.MORPH_TOPHAT, np.ones((5, 5), np.uint8)) > 45
-    return grown(still, 3) | grown(small & grown(above, 2), 2)
 
 
 # ---- drawing
@@ -199,7 +182,8 @@ class Movie:
             self.gops.append((a, b, at, at + n))
             at += n
         self.frames = at
-        self.ink = {}
+        self.top, self.lines, self.lost = 0, [], []     # find(): the strip with the Japanese subtitles, those the cues
+        #                                                 answer and those no cue answers
 
     def raw(self, k):
         a, b, first, last = self.gops[k]
@@ -212,17 +196,37 @@ class Movie:
         k = next(k for k, g in enumerate(self.gops) if g[2] <= n < g[3])
         return pmf.rgb(self.raw(k)[n - self.gops[k][2]])
 
-    def touched(self, margin=0):
-        """Groups with a cue in them."""
-        return [k for k, (_, _, a, b) in enumerate(self.gops) if any(f - margin < b and e + margin >= a for f, e, *_ in self.rows)]
+    def touched(self):
+        """Groups with a cue or a Japanese subtitle in them."""
+        spans = [r[:2] for r in self.rows if r[4] or r[3].get("erase") != "none" or "words" in r[3]]
+        spans += [(line.first, line.last) for line in self.lines]
+        return [k for k, (_, _, a, b) in enumerate(self.gops) if any(f < b and e >= a for f, e in spans)]
+
+    def find(self, pool):
+        """The Japanese subtitles from the first ink cue to the last, those between the cues too."""
+        ink = [row for row in self.rows if row[3].get("erase") == "ink"]
+        if not ink:
+            return
+        self.top = min(gfx.numbers(s["area"])[1] for *_, s, _ in ink)
+        first, last = min(r[0] for r in ink) - AROUND, max(r[1] for r in ink) + AROUND
+
+        def read(k):
+            strips = [pmf.rgb(f)[self.top:] for f in self.raw(k)]
+            return (np.array([np.packbits(burned.letters(s)) for s in strips]),
+                    np.array([cv2.cvtColor(np.ascontiguousarray(s), cv2.COLOR_RGB2GRAY) for s in strips]))
+        groups = [k for k, (_, _, a, b) in enumerate(self.gops) if a <= last and b > first]
+        bits, grey = zip(*pool.map(read, groups))
+        found = burned.Finder(self.top, np.concatenate(bits), np.concatenate(grey)).lines(self.gops[groups[0]][2])
+        self.lines = [line for line in found if (self.cue(line) or [0, 0, 0, {}])[3].get("erase") == "ink"]
+        self.lost = [line for line in found if not self.cue(line)]
+
+    def cue(self, line):
+        """The cue that is there for most of a Japanese line."""
+        return next((r for r in self.rows if min(line.last, r[1]) - max(line.first, r[0]) >= (line.last - line.first) / 2), None)
 
     def prepare(self, pool):
-        """The letters that stand still, and the reference frames of the other cues."""
-        if any(s.get("erase") == "ink" for *_, s, _ in self.rows):
-            def read(k):
-                return {self.gops[k][2] + i: np.packbits(letters(pmf.rgb(f))) for i, f in enumerate(self.raw(k))}
-            for part in pool.map(read, self.touched(STILL)):
-                self.ink.update(part)
+        """The Japanese subtitles, and the reference frames of the other cues."""
+        self.find(pool)
         need = set()
         for first, last, _, s, _ in self.rows:
             kind, _, value = s.get("erase", "ink").partition(":")
@@ -246,16 +250,6 @@ class Movie:
         """The nearest frame of the cue at full strength."""
         return min(max(n, first + int(s.get("in", 0))), last - int(s.get("out", 0)))
 
-    def standing(self, n):
-        """Letters of frame n that stand still for STILL frames around it."""
-        out, empty = np.zeros(self.w * self.h // 8, np.uint8), np.zeros(self.w * self.h // 8, np.uint8)
-        for start in range(n - STILL + 1, n + 1):
-            run = self.ink.get(start, empty)
-            for k in range(1, STILL):
-                run = run & self.ink.get(start + k, empty)
-            out = out | run
-        return np.unpackbits(out).reshape(self.h, self.w).astype(bool)
-
     @staticmethod
     def swap(new, cut, made, clean, full):
         """Take the Japanese out and put the English in at the strength the Japanese has here, column by column: it stays
@@ -275,11 +269,17 @@ class Movie:
         """(picture with English, changed pixels) or None."""
         new, changed = picture.copy(), np.zeros((self.h, self.w), bool)
         live = [row for row in self.rows if row[0] <= n <= row[1]]
+        japanese = [line.at(n) for line in self.lines if line.first <= n <= line.last]
+        if japanese:
+            y0 = self.top - 8
+            inside = np.vstack([np.zeros((8, self.w), bool), np.any(japanese, 0)])
+            new[y0:] = cv2.inpaint(new[y0:], inside.astype(np.uint8), 3, cv2.INPAINT_TELEA)
+            changed[y0:] |= inside
         for first, last, box, s, _ in live:
             kind, _, value = s.get("erase", "ink").partition(":")
             x, y, w, h = gfx.numbers(s["area"]) if "area" in s else box
             cut = np.s_[y:y + h, x:x + w]
-            if kind in ("none", "swap"):
+            if kind in ("none", "swap", "ink"):
                 continue
             if kind == "fill":
                 new[cut] = gfx.colour(value)[:3]
@@ -298,8 +298,6 @@ class Movie:
                 continue
             if kind == "box":
                 mask = np.ones((self.h, self.w), bool)
-            elif kind == "ink":
-                mask = ruby(picture, self.standing(n))
             elif kind == "still":
                 mask = self.masks[first, last]
             else:
@@ -368,7 +366,7 @@ def maker(name, rows):
 
 
 def convert(name, rows, pool):
-    code = b"".join((ROOT / "tools" / f).read_bytes() for f in ("movie.py", "pmf.py", "gfx.py"))
+    code = b"".join((ROOT / "tools" / f).read_bytes() for f in ("movie.py", "burned.py", "pmf.py", "gfx.py"))
     if name in tilt.NAMES:
         code += (ROOT / "tools/tilt.py").read_bytes() + tilt.MOVES.read_bytes()
     key = hashlib.sha1(source(name) + repr(rows).encode() + code).hexdigest()
@@ -417,6 +415,28 @@ def sheet(name, out, step=15):
     print(out, picture.shape, len(want), "frames")
 
 
+def lines(name, out=None):
+    """List the Japanese subtitles found in a movie; OUT.png shows each with its mask in red."""
+    movie = Movie(name, cues()[name])
+    with ThreadPoolExecutor(JOBS) as pool:
+        movie.find(pool)
+        found = movie.lost + movie.lines
+        for line in found:
+            text = "NO CUE" if line in movie.lost else repr(movie.cue(line)[4][:50])
+            print(line.first, line.last, int(line.mask.sum()), len(line.moved), text, sep="\t")
+        if out:
+            def tile(line):
+                strip = movie.frame((line.first + line.last) // 2)[movie.top:].copy()
+                seen = strip.copy()
+                seen[line.mask] = (255, 0, 0)
+                cv2.putText(strip, f"{line.first}-{line.last}", (3, 14), 0, 0.45, (255, 255, 0), 1, cv2.LINE_AA)
+                return np.vstack([strip, seen])
+            tiles = list(pool.map(tile, found))
+            tiles += [np.zeros_like(tiles[0])] * (-len(tiles) % 4)
+            cv2.imwrite(out, np.vstack([np.hstack(tiles[i:i + 4]) for i in range(0, len(tiles), 4)])[..., ::-1])
+    return bool(movie.lost)
+
+
 def misfits(todo):
     """Rows whose text doesn't fit its box or whose box or frames are wrong. Renders no movie."""
     bad = []
@@ -445,6 +465,9 @@ def check():
             m.data, m.packs = data, pmf.packs(data)
             with ThreadPoolExecutor(JOBS) as pool:
                 list(pool.map(m.raw, m.touched()))      # raises when a frame is missing
+                old = Movie(name, todo[name])
+                old.find(pool)
+            bad += [f"{name}: the Japanese subtitle at frames {x.first}-{x.last} has no cue" for x in old.lost]
     print("\n".join(bad + [f"movies: {len(todo)}, {len(bad)} problems"]))
     return bool(bad)
 
@@ -454,6 +477,8 @@ def main(args):
         edits(args[1:] or None)
     elif args[:1] == ["sheet"]:
         sheet(args[1], args[2], *(int(a) for a in args[3:]))
+    elif args[:1] == ["lines"]:
+        return lines(*args[1:3])
     elif args == ["check"]:
         return check()
     else:

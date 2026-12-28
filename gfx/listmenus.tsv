@@ -59,7 +59,7 @@ mem/psp/menu/tiplistmenu.xa	002	14,242,318,18	@tipdesc	You have no TIPS in this 
 # Time Stop list: header, counter, route names (right-aligned, black)
 mem/psp/menu/timestoplistmenu.xa	000	286,340,178,23	@head	Time Stop List
 mem/psp/menu/timestoplistmenu.xa	000	345,364,60,22	clear=alpha	-
-mem/psp/menu/timestoplistmenu.xa	000	346,372,60,16	font=sans-b size=12 min=11 fill=a0a0a0 align=l clear=alpha	Cleared
+mem/psp/menu/timestoplistmenu.xa	000	346,372,60,16	font=cond-b size=12 min=11 fill=a0a0a0 align=l clear=alpha	Cleared
 @route	-	-	font=sans-b size=13 min=11 fill=000000 align=r clear=alpha	-
 mem/psp/menu/timestoplistmenu.xa	000	9,368,86,24	clear=alpha	-
 mem/psp/menu/timestoplistmenu.xa	000	9,375,85,16	@route	Ressenti

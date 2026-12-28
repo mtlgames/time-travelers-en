@@ -323,6 +323,23 @@ slant(P, (78, 230), 100, 13, -18, 'font=cond-b size=10 min=7 fill=201808', 'Cure
 erase(P, (86, 242), (141, 233), 7, lambda c: (c[..., 2] > c[..., 1] + 25) & (c[..., 0] < 190), 2)
 slant(P, (114, 238), 54, 13, -9, 'font=cond-b size=9 min=6 fill=7030a0', 'Tax-Saving...')
 
+# ---- TIP233: the wrapper of an Umee-bo
+P = tip('1990')
+logo = lambda c: ((c[..., 0] > 180) & (c[..., 1] > c[..., 2] + 45)) | (c.max(-1) < 95) | (c.min(-1) > 165)
+erase(P, (121, 135), (172, 107), 16, logo, 2)
+erase(P, (134, 145), (185, 128), 15, logo, 2)
+erase(P, (151, 171), (201, 147), 14, logo, 2)
+wrapper = bar(P, (114, 159), (208, 122), 37)
+letters = MASKS.pop(P) & wrapper
+colours = pixels(P)  # the logo reaches the edges of the wrapper: only its red may flow in, not the paper around it
+red = (colours[..., 0] > 140) & (colours[..., 1] < colours[..., 0] - 70) & (colours[..., 2] < colours[..., 1] + 30)
+emit(P, letters, diffuse(colours, ~(red & wrapper & ~letters)))
+slant(P, (159, 139), 84, 40, -22, 'font=sans-x size=30 min=20 fill=f8b848:f09020 stroke=2:201410 glow=2:ffffff', 'Umee')
+erase(P, (117, 174), (149, 174), 12, lambda c: c[..., 2] > c[..., 0] + 40, 2)
+slant(P, (133, 174), 34, 24, -22, 'font=sans-x size=20 min=12 fill=1868b0 stroke=1:101820', 'Bo')
+erase(P, (84, 148), (102, 189), 6, lambda c: (c[..., 0] > 190) & (c[..., 1] < 215) & (c[..., 2] < 215) & (c[..., 1] < c[..., 2] + 40), 1)
+slant(P, (93, 169), 42, 12, 67, 'font=cond-b size=11 min=7 fill=e03028', 'Mentai')
+
 # ---- TIP305: annihilation
 P = tip('2930')
 for erased, rect, style, text in (((6, 55, 54, 21), (6, 53, 66, 22), 'align=l', 'Particle'),

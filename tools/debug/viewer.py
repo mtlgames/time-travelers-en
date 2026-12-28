@@ -52,6 +52,17 @@ def entries():
     return out
 
 
+def accepted(rows):
+    """Ids whose problem is settled: the game never draws the string (docs/text_unshown.tsv: id, reason), or its shot was
+    looked at and is fine (docs/shots_judged.tsv: id, the English in that shot, what it shows). New English, new look."""
+    def table(name):
+        text = (warp.ROOT / "docs" / name).read_text(encoding="utf-8")
+        return [line.split("\t") for line in text.splitlines() if line and not line.startswith("#")]
+    english = {e["id"]: e["en"].replace("\n", "\\n") for _, e in rows}
+    return ({i for i, reason in table("text_unshown.tsv") if reason}
+            | {i for i, en, seen in table("shots_judged.tsv") if seen and english.get(i) == en})
+
+
 def write_strings(path, rows):
     path.write_text("".join(f"{e['id']}\t{n:x}\n" for n, e in rows), encoding="utf-8")
 
@@ -248,8 +259,11 @@ def main():
             todo_keys[e["id"]] = key
     total, lock = todo.qsize(), threading.Lock()
     print(f"{total} lines to show", flush=True)
+    fine = accepted(rows)
     if a.check:
-        return bool(total or any(note for i, (_, note) in done.items() if i in {e["id"] for _, e in lines}))
+        noted = [e["id"] for _, e in lines if done.get(e["id"], [None, ""])[1] and e["id"] not in fine]
+        print(f"{len(noted)} have a problem", *noted[:20], sep="\n")
+        return bool(total or noted)
     states = make_states(a.iso, a.out)
 
     def work(number):
@@ -288,7 +302,7 @@ def main():
     numbers = {e["id"]: n for n, e in rows}
     shown = [i for i, (key, _) in done.items() if key and i in numbers]
     (a.out / "log.txt").write_text("".join(f"TEXT {numbers[i]:x}\n" for i in shown), encoding="utf-8")
-    bad = sorted((i, note) for i, (_, note) in done.items() if note and i in numbers)
+    bad = sorted((i, note) for i, (_, note) in done.items() if note and i in numbers and i not in fine)
     (a.out / "problems.tsv").write_text("".join(f"{i}\t{note}\n" for i, note in bad), encoding="utf-8")
     print(f"{len(shown)} lines shown, {len(bad)} to look at ({a.out / 'problems.tsv'})")
     return bool(bad)

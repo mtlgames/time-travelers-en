@@ -30,7 +30,8 @@ TOURS = {
     "title": ("-", ["10 -", DOWN, DOWN, DOWN, "6 up;40 -"]),
     # save slot, confirm, saved, a slot with data, the guide question; the prologue movie; then on into A01A_0030, whose
     # monitors show nothing when it is warped to
-    "new_game": ("-", ["6 circle;240 -", "6 circle;60 -"] + ["60 x 5", "6 circle;30 -", "60 x 2", "6 circle;60 -"] + ["240 x 150"]
+    "new_game": ("-", ["6 circle;240 -", "6 circle;60 -", "6 circle;60 -", "60 x 5", "6 circle;60 -", "60 x 3", "6 circle;60 -"]
+                 + ["240 x 150"]
                  + ["6 circle;114 -"] * 90),
     "title_again": ("quit", ["10 -", "6 right;60 -", "6 left;60 -", "6 up;60 -", "6 circle;900 -", "10 -", DOWN, DOWN, "6 up;40 -",
                              "6 up;40 -", "6 circle;300 -", "6 circle;300 -", "6 circle;300 -"]),
@@ -71,8 +72,10 @@ TOURS = {
 LOGS = {"kamiya": "C02A_1000", "fushimi": "H02A_0010", "mikoto": "P02A_0000", "ressenti": "R02A_0000", "shindo": "S02A_0010",
         "last": "M07A_0000", "fukase": "I02A_0010"}
 for name, event in STORIES.items():
-    TOURS[f"menu_{name}"] = (f"!{event}", [MENU] + [DOWN] * 5)
-    TOURS[f"recap_{name}"] = (f"!{event}", [START + ";6 left;300 -", "6 left;60 -", "6 left;60 -", "6 ltrigger;60 -",
+    if name != "fukase":  # an interlude: no menu
+        TOURS[f"menu_{name}"] = (f"!{event}", [MENU] + [DOWN] * 5)
+for name in ("kamiya", "mikoto", "last"):  # in these scenes Left opens it at once; boxview.py shows the text of all
+    TOURS[f"recap_{name}"] = (f"!{STORIES[name]}", [START + ";6 left;300 -", "6 left;60 -", "6 left;60 -", "6 ltrigger;60 -",
                                             "6 rtrigger;60 -", "6 up;60 -", "6 down;60 -"])
 for name, event in LOGS.items():
     TOURS[f"log_{name}"] = (f"!{event}", [START + ";20*{6 circle;114 -};6 up;200 -"] + ["3*{6 up;40 -}"] * 5

@@ -29,7 +29,7 @@ run it again. The build takes `gfx.edits()` and `movie.edits()`: both return {pa
 | flashes | `i02a_0000_c3, 0010_c2, 0020_c4, 0030_c3, 0040_c2`, `c03a_3000_c5`, `h03a_0110_c6` | オマエハ何ヲ失ッタ？, 仕事, 時間, 自由, 希望, 未来 |
 | comments | `c05a_*` (7), `r05a_3010_c*` (4), and the effect screens `ef_M07A_5000_c00300.xc`, `ef_A01A_0030_c05100.xc` (overlays) | vertical viewer comments with ASCII art, in-world monitors |
 | storyart | `C01A_1122_c2/c5`, `h03a_1120_c5`, `m07a_6000_c5-c15`, `r03a_2510`, `r03b_0400_c8` | newspaper, sale banner, web page, photo collage, award captions |
-| tipart | `mem/psp/tip/tip0310, 0410, 0640, 0650, 1010, 1190, 1240, 1310, 1760, 2060, 2930, 3000` | diagram labels, magazine pages, goods lettering |
+| tipart | `mem/psp/tip/tip0310, 0410, 0640, 0650, 1010, 1190, 1240, 1310, 1760, 1990, 2060, 2930, 3000` | diagram labels, magazine pages, goods lettering, a snack wrapper |
 | phoneui | `sep/TTP/psp/ttp/menu/*.xa` | labels, buttons, descriptions |
 | phonescreens | `ttp/call/sp_d0x/mail01-09a.xa` (11), `sp_m0x/op_window*.xc`, `telephone.xa`, `telop01/02.xa` | farewell mail, dialogs, web page, letter text |
 
@@ -54,9 +54,12 @@ a script fix re-renders the movie. All were looked at frame by frame in sheets.
 | `yokoku_chapter02-07.pmf` | next-chapter preview lettering (75 slanted cards in 02-06, 6 lines in 07) |
 | `tip0410, tip0640, tip2930.pmf` | diagram labels |
 
-The other 75 movies show no Japanese in the two frames sampled from each (checked at 45% and 85%): `continue`,
-`endless`, `happyendless`, `timelock`, `timetravel` cards are already English. A full-length sample of the BadEnd
-movies was not taken, and nobody listened to them for speech without subtitles: do both in phase 8.
+`tools/burned.py` finds the burned-in subtitles of the prologue letter by letter: they are typed, and a second row pushes
+the first up over about four frames, so a clean picture has to be taken per letter and per frame. `movie.py lines MOVIE`
+lists what it found, and `movie.py check` fails when a Japanese line has no cue (that is how "くっ!" turned up).
+
+The other movies hold no Japanese: phase 8 went through all 87 in full-length sheets. `continue`, `endless`,
+`happyendless`, `timelock`, `timetravel` cards are already English. `M07A_5070` gets the game's own subtitles.
 
 ## Kept as is
 

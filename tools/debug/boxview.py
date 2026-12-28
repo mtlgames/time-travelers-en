@@ -127,6 +127,8 @@ BOXES = {
     "tutorial": Box("guide", "6 circle;300 -", [16], (0, 60, 480, 200)),
     "tutorial_notice": Box("time_lock", "200 -", [0, 1, 2], (0, 70, 480, 202), 1, notice),
     "outline": Box("outline", "20 -", [0], (0, 0, 480, 272), rest=True),
+    "outline_chapter": Box("page", "6 left;300 -", [0], (240, 0, 480, 40)),
+    "outline_hour": Box("page", "6 left;300 -", [1], (240, 0, 480, 40)),
     "tip_filter": Box("tips_all", "6 cross;300 -;6 circle;300 -", list(range(8)), (0, 0, 480, 272), 9, named),
     "tip_category": Box("tips_all", "6 circle;200 -;6 circle;200 -", [6], (0, 0, 480, 60)),
     "dialog_option": Box("menu", "5*{6 down;20 -};6 circle;300 -", [1, 2], (0, 80, 480, 192), 2),
@@ -134,8 +136,9 @@ BOXES = {
     # the screens of these are seen in the tours; here every string of the phone's program is read once, on one row
     "phone_ui": Box("phone", "10 square;6 square+circle;10 square;300 -", [10], (150, 226, 480, 256), rest=True),
 }
-# credits: stage, frames between two shots, shots. Which rows were drawn is told by their text.
-ROLLS = {"staffroll": ("roll", 90, 110), "phone_credits": ("phone_roll", 240, 60)}
+# credits: stage, frames between two shots, shots, shots with a press of circle before them (the staff roll starts beside
+# a scene that still waits for the player). Which rows were drawn is told by their text.
+ROLLS = {"staffroll": ("roll", 90, 140, 30), "phone_credits": ("phone_roll", 240, 60, 0)}
 
 
 def stem(key):
@@ -235,7 +238,7 @@ class Viewer:
 
 def roll(group, rows, iso, out):
     """Film a credit roll. Returns {id: ""} for the rows the game drew, {id: "not drawn"} for the others."""
-    stage, step, count = ROLLS[group]
+    stage, step, count, presses = ROLLS[group]
     game = film.preview.resume(iso, out / f"run_{group}", stages.path(stage, iso))
     folder = out / "shots" / group
     folder.mkdir(parents=True, exist_ok=True)
@@ -245,14 +248,14 @@ def roll(group, rows, iso, out):
     try:
         tap = textlog.Tap(game)
         for i in range(count):
-            game.play(f"{step} -")
+            game.play(f"6 circle;{step - 6} -" if i < presses else f"{step} -")
             with Image.open(game.run.shot("final.png")) as shot:
                 if shot.convert("L").getextrema()[1] > 60:
                     shot.convert("RGB").save(folder / f"{group}_{i:03}.png")
         said = {raw.decode("cp932", "replace").replace("\\n", "\n").strip() for _, raw in tap.seen}
     finally:
         game.run.close()
-    return {e["id"]: "" if gametext.compose(e, e["en"]).replace("\\n", "\n").strip() in said else "not drawn"
+    return {e["id"]: "" if gametext.compose(e, e["en"] or e["jp"]).replace("\\n", "\n").strip() in said else "not drawn"
             for _, e in rows if marker.group(e) == group}
 
 
@@ -320,8 +323,9 @@ def main():
             drawn = roll(group, rows, a.iso, a.out)
             done.update({name: [key, drawn[i]] for name, i in ids.items()})
     done = {name: result for name, result in done.items() if name in current}
+    fine = viewer.accepted(rows)
     if a.check:
-        noted = [name for name, (_, note) in done.items() if note]
+        noted = [name for name, (_, note) in done.items() if note and not fine.issuperset(current[name])]
         print(f"{old} shots or rolls are missing or old, {len(noted)} have a problem", *noted[:20], sep="\n")
         return bool(old or noted)
     lock = threading.Lock()
@@ -363,9 +367,9 @@ def main():
     for name, note in twins(a.out / "shots", {name: texts[name] for name in done if name in texts}).items():
         done[name] = [done[name][0], f"{done[name][1]}; {note}".strip("; ")]
     numbers = {e["id"]: n for n, e in rows}
-    shown = {i for name, (key, note) in done.items() if key and not note for i in current[name]}
+    shown = {i for name, (key, note) in done.items() if key for i in current[name] if not note or i in fine}
     (a.out / "log.txt").write_text("".join(f"TEXT {numbers[i]:x}\n" for i in sorted(shown)), encoding="utf-8")
-    bad = sorted((name, note) for name, (_, note) in done.items() if note)
+    bad = sorted((name, note) for name, (_, note) in done.items() if note and not fine.issuperset(current[name]))
     (a.out / "problems.tsv").write_text("".join(f"{name}\t{note}\n" for name, note in bad), encoding="utf-8")
     print(f"{len(shown)} strings shown, {len(bad)} shots to look at ({a.out / 'problems.tsv'})")
     return bool(bad)

@@ -21,7 +21,10 @@ Sheet kinds, by the start of the id:
 - `scene...`, and ids that start with an event name (`C01A_0020_000`): whole screens of a played scene, one a second, in
   time order. These scenes hold lettering that was redrawn in English: TV captions and banners, job titles, magazine
   pages, phone and computer screens, signs, slogans. Read each piece of it on the frame where it shows best.
-- `gfx...`: screens with lettering drawn as graphics.
+- `log_...`: the Text Log over a scene: orange rows beside a scroll bar, an orange bar on the chosen row, chapter titles
+  in 【】, spoken lines in 「」. A long line goes on in the next row; a new entry starts a new row.
+- `tips...`: entries of the encyclopedia; `TIP..._zoom` is the picture of the entry before it, enlarged.
+- Other names (`title`, `options`, `menu_...`, `phone_...`, `new_game`): one menu screen or film, step by step.
 
 Look at every tile. An `issue` is any of:
 - Japanese still visible (kana, kanji, full-width letters), except the exceptions below;

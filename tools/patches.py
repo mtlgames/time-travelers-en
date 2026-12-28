@@ -3,6 +3,7 @@
 Each patch names how many places it must hit, so a wrong or already patched input fails the build."""
 import re
 import struct
+from pathlib import Path
 
 import layout
 import logwrap
@@ -52,6 +53,69 @@ def subtitles(data):
     """TT Phone calls: the script asks for 0 px between letters, but the engine keeps that for the first row only; the rows
     that scroll in have its default of 1 px. English needs the 1 px everywhere ("You mean it" ran together)."""
     return sub(data, rb"this\.msg:Msg_SpaceSet\(0,0,0\);", rb"this.msg:Msg_SpaceSet(1,0,0);", 1, "zan_flowb.lua")
+
+
+def phone_subtitles(data):
+    """A new TT Phone has its subtitles off; the calls are in Japanese, so they start on (Custom still turns them off)."""
+    return sub(data, rb"this\.textShow=false;", rb"this.textShow=true;", 2, "zan_base.lua")
+
+
+FAREWELL = Path(__file__).resolve().parents[1] / "script/farewell.tsv"
+
+
+FAREWELL_WIDTH = 430   # px: one row, or two of even length
+
+
+def farewell_lines():
+    """[(clip, seconds, rows of English)] of the last scene, in the order of its clips."""
+    out = []
+    for line in FAREWELL.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            continue
+        clip, seconds, _, english = line.split("\t")
+        for width in range(min(FAREWELL_WIDTH, max(layout.pixels(english, "phone_call") // 2, 1)), FAREWELL_WIDTH + 1):
+            rows = layout.fill(english.split(), "phone_call", lambda i: width)
+            if len(rows) <= (1 if layout.pixels(english, "phone_call") <= FAREWELL_WIDTH * 0.7 else 2):
+                break
+        else:
+            raise ValueError(f"farewell.tsv: {clip} does not fit: {rows}")
+        out.append((clip, float(seconds), rows))
+    return out
+
+
+def farewell(data):
+    """The last scene of the phone is voiced but has no text in the original: subtitles, set when a clip starts. Four
+    black copies make the dark edge. The game's own edge (Msg_GradationSet, in the subtitles of a call) draws a picture
+    of each string, and this scene has no memory left for it: the edge is missing from line 2 and line 3 hangs."""
+    name, said = "zan_flows.lua", farewell_lines()
+    if len(said) != 35:
+        raise ValueError(f"farewell.tsv: {len(said)} lines for 35 clips")
+
+    def text(rows):
+        return '"' + r"\n".join(r.replace("\\", "\\\\").replace('"', '\\"') for r in rows) + '"'
+    table = "{" + ",".join(text(rows) for _, _, rows in said) + "}"
+
+    def put(at, new):       # new goes in front of the line(s) at
+        nonlocal data
+        data = sub(data, re.escape(at), lambda m: new.encode("ascii") + b"\r\n" + m[0], 1, name)
+    put(b"this.voiceFrame={184,", f"this.sub=nil;\r\nthis.subNo=nil;\r\nthis.subText={table};")
+    put(b"if(this.text==nil)then\r\nthis.text=this.env:Text_Create(this.textName,64,",
+        "if(this.sub==nil)then\r\nthis.sub={};\r\nlocal at={{-1,0},{1,0},{0,-1},{0,1},{0,0}};\r\n"
+        "for i=1,5 do\r\nlocal prio,light=TT1_2DO_PRIO_WIN_B,0;\r\n"
+        "if(i==5)then\r\nprio,light=TT1_2DO_PRIO_WIN_F,1;\r\nend\r\n"
+        'local t=this.env:Text_Create(CzanAR.cName.."Sub"..i,112,TT1_RES_FNT_NRM,TT1_LAYER_NOW,TT1_SCREEN_A,prio);\r\n'
+        "t:Msg_SpaceSet(1,1,-1);\r\nt:Msg_SetCenterX(true);\r\nt:Color_SetRGB(light,light,light);\r\n"
+        "t:Pos_SetVal(200+at[i][1],196+at[i][2]);\r\nt:SetEnableDraw(false);\r\nthis.sub[i]=t;\r\nend\r\nend")
+    put(b"if(this.text~=nil)then\r\nthis.env:Text_Destroy(this.textName);",
+        'if(this.sub~=nil)then\r\nfor i=1,5 do\r\nthis.env:Text_Destroy(CzanAR.cName.."Sub"..i);\r\nend\r\n'
+        "this.sub=nil;\r\nend")
+    put(b"ret,ch=this.env:STR_Open(TT1_SND_STR_EVT,name,0,true,this.lipSyncCh);", "this.subNo=this.lipSyncIndex;")
+    put(b"if(lxpConfig_GetPlatform()==LXP_PLATFORM_PSP)then\r\nif(this.motF >=7228)then",
+        "if(this.subNo~=nil)then\r\nfor i=1,5 do\r\n"
+        "this.sub[i]:Msg_SetString(this.env,this.subText[this.subNo]);\r\n"
+        "this.sub[i]:SetEnableDraw(vStatus:isTextShow());\r\nend\r\nthis.subNo=nil;\r\nend\r\n"
+        "if(this.motF>=7228)then\r\nfor i=1,5 do\r\nthis.sub[i]:SetEnableDraw(false);\r\nend\r\nend")
+    return data
 
 
 def outline(data, names):
@@ -146,6 +210,11 @@ EBOOT_WORDS = [
     # (P02A_0140:0 filmed on both discs, tools/debug/film.py).
     (0x891F190, 0x3C0442C8, 0x3C044216, "the typing speed of the message window"),
     (0x8890038, 0x3C0442C8, 0x3C044216, "the typing speed of Lua captions"),
+    # The Text Log joins the rows of a spoken line but keeps those of narration ("**" in front), which are wider than the
+    # log: three copies of the code branch past the call of the join; now they branch to it.
+    (0x89148BC, 0x10000010, 0x1000000B, "narration in the log (count)"),
+    (0x891D554, 0x10000010, 0x1000000B, "narration in the log (new line)"),
+    (0x8926AB0, 0x10000010, 0x1000000B, "narration in the log (list)"),
 ]
 
 
@@ -171,9 +240,9 @@ def code(changes, read, english, log=None):
              if key.startswith("menu_outline.lua:") and int(key.split(":")[1], 16) < 0x1500]
     folders = [en for key, en in english.items() if key.startswith("menu_tipslist2.lua:") and en]
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
-    for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
+    for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", lambda d: farewell(phone_dates(d))),
                         (PHONE + "zan_flowb.lua", lambda d: tickers(subtitles(birthday(d)), rb"txt\[i0\]", 1, "zan_flowb.lua")),
-                        (PHONE + "zan_base.lua", lambda d: tickers(d, rb"helpObj|help2Obj", 2, "zan_base.lua")),
+                        (PHONE + "zan_base.lua", lambda d: tickers(phone_subtitles(d), rb"helpObj|help2Obj", 2, "zan_base.lua")),
                         (MENU + "menu_outline.lua", lambda d: recap(d, names)),
                         (MENU + "menu_tipslist2.lua", lambda d: filters(d, folders)),
                         (MENU + "menu_tutorial.lua", guide),

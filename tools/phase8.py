@@ -6,8 +6,9 @@
 
 PARTS: lines (every story line), boxes (every other string in its own box), tips (every entry), art (scenes with redrawn
 pictures), menus, scenes (tools/debug/scenes.tsv from a cold boot). Logs: work/qa/tour_<part>.log.
-After `sheets`: qa_gate.py todo writes the chunks, vqa.py has them reviewed (docs/visual-qa-brief.md), verdicts go to
-work/qa/verdicts.
+`sheets` writes work/qa/chunks_<manifest>/*.txt, the sheets without a verdict. Have them reviewed one by one:
+    python -X utf8 tools/skill.py vqa.py codex work/qa/chunks_*/*.txt --verdicts work/qa/verdicts --batch 1 --jobs 8
+Look at every "issue" yourself; fix it, or write a later line `id<TAB>ok<TAB>reason` to work/qa/verdicts/judged.tsv.
 
 The gate: the disc boots; the string viewers have shown every string as it is now, without a problem; centred text is in
 the middle of its box; every sheet of the disc as it is now has an "ok" or "fixed" verdict; every string was drawn by the
@@ -56,7 +57,7 @@ def sheets():
     contact.sheets(QA / "scenes", QA / "scenes/sheets", "scenes", None, cols=4, rows=5, zoom=1)
     for name, folder in SHEETS.items():
         failed |= skill("qa_gate.py", "init", f"work/qa/{name}.manifest.tsv", folder, "--glob", "*.png", "--build", ISO)
-        skill("qa_gate.py", "todo", f"work/qa/{name}.manifest.tsv", "work/qa/verdicts", "--size", "1",
+        skill("qa_gate.py", "todo", f"work/qa/{name}.manifest.tsv", "work/qa/verdicts", "--size", "12",
               "--out-dir", f"work/qa/chunks_{name}")
     return failed
 

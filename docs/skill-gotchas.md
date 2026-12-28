@@ -42,3 +42,20 @@
 - `references/platform-psp.md` A breakpoint on the engine's set-text function gives an exact log of every string drawn, and lets a tool replace the string or its spacing in RAM: layout ideas can be tried without a build.
 - `references/emulator-qa.md` PPSSPP log-only breakpoints count hits but send nothing over the WebSocket: stop and resume instead.
 - `references/pipeline.md` Parallel numpy workers fail with MemoryError when other agents fill the commit limit: set `OPENBLAS_NUM_THREADS=1`.
+- `references/emulator-qa.md` §Debug tool: a text log (backlog) wraps its lines with its own rules, in our game only at Japanese characters, and English ran off the screen unseen until late in phase 8. Open it in the first engine spike.
+- `references/emulator-qa.md` §Text coverage: "the string was set" does not prove it was visible. Compare the shot with the same box holding an empty string, and fail two different strings that give the same picture.
+- `references/emulator-qa.md` §Visual QA: sheet density decides what a reviewer finds: 24 boxes at 1.5 times the size found 7 of 7 planted faults, 42 at game size missed two.
+- `references/graphics.md` Two copies of one texture in different archives: the later redraw silently overwrote the first until the check compared them.
+- `references/graphics.md` An animated caption can run off the screen although its texture is right: look at it in motion.
+- `references/graphics.md` §Survey: textures of 3D props and maps hold readable story text too (letters, boards, a phone's display): list every different texture in sheets and play the scenes that use them.
+- `references/platform-psp.md` A PRX lists every absolute word in its relocation table: a word with no entry can be rewritten freely, a word with one can't. Room for new code: a longer block of the same function written shorter, or code an earlier patch jumps over. Capstone needs CS_MODE_MIPS32, not R2, to show `ins`.
+- `references/platform-psp.md` Poke a code word in RAM over the debugger before building: PPSSPP picks it up at once, so a one-word fix is proven in a minute.
+- `scripts/hooks/guard_bash.py` rejects the whole command when a heredoc holds an escape and a write, also for throwaway files.
+- `references/pipeline.md` Key a viewer's "already shot" memory on font, text and the program's bytes, not on the image's date: a rebuild for the gate must not make every shot old.
+- `references/graphics.md` §Video: burned-in subtitles can be typed letter by letter and scroll when they wrap; one clean plate per line leaves ghosts. Track each letter (`tools/burned.py`).
+- `references/emulator-qa.md` §Text coverage: a voiced scene with no text at all is invisible to every text check. Compare the voice clips in the sound bank with the scenes that carry text.
+- `references/translation.md` §Voiced FMV: local Whisper large-v3 wrote down 35 clean game voice clips well enough to translate; have the review agent judge the Japanese by sense.
+- `references/platform-psp.md` An extra text object may break the heap of a scene much later: play the scene to its end, not only its first line. The soft edge of this engine's text draws a picture per string: one more in a full scene hung it at the third line.
+- `references/emulator-qa.md` A full disk leaves zero-byte shots that a "done" list still counts: look for tiny PNGs after a tour, and check free space before a build.
+- `scripts/vqa.py` with codex starts every MCP server of the codex settings per call: 12 jobs took all 20 threads and stopped the emulators. Put a `codex` wrapper with `-c mcp_servers.NAME.enabled=false` first on PATH.
+- `references/graphics.md` §Survey: zoomed pictures of a glossary (TIPS) need their own look; a snack wrapper with the brand in Japanese was missed until the review of phase 8.

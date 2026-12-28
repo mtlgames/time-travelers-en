@@ -77,6 +77,10 @@ and +12. The readers reconcile the pointer sets with every NUL-delimited string.
   Page lists hold u32 pointers. Mail also has reply lists at +12 with 8-byte entries.
   Counts are 149 diary titles and 355 pages, 177 mail subjects, 251 pages and 392 replies,
   60 tip titles and 152 pages. Keep the dollar separator in phone tip titles.
+- The last scene (class `CzanAR` in `zan_flows.lua`: voices `sp_m03_*`, one after another by frame number) has no text.
+  `patches.farewell` adds text objects and `script/farewell.tsv` has the lines. The game's own dark edge
+  (`Msg_GradationSet`) hangs this scene at the third line, so black copies stand behind the letters. Voice groups with no text file: `sp_m02` reads the mails of `sp_d0x.stb` (redrawn pictures);
+  `sp_a20`, `sp_a21`, `sp_x02` are played by nothing on the disc.
 
 ## Lua, QTE and executable
 
@@ -95,6 +99,18 @@ and +12. The readers reconcile the pointer sets with every NUL-delimited string.
   identifiers in `.stb`, material labels and noise in textures or motion data. No script found in
   the lipsync packs. Graphics, movie subtitles, hidden code-built text and runtime visibility are
   outside this byte check. See `graphics.md` and use the marker tour to look for missed text.
+
+## Text Log (Up during a scene)
+
+- An entry keeps the row breaks of the message box. Three copies of the same code turn them into log text (`0x089148A8`
+  counts, `0x0891D53C` adds a line, `0x08926A98` fills the list): spoken lines (with 「) go through the join `0x08914C54`,
+  which dropped the break without a space; narration (＊＊) did not go through it at all.
+- `0x089A82FC` places the characters of every text object. It breaks a row that is too long only at a two-byte character.
+  Object `+0x9E8` is the width, `+0x9EA` the height; the log is the only object of 346 x 272.
+- `tools/logwrap.py` and two of the words lists in `tools/patches.py` change this: the join writes a space, narration is
+  joined as well, and at each space the log checks whether the next word still fits. Row counts come from the same pass,
+  so scrolling follows. Seen on `R02A_0000`, `S02A_0010`, `P02A_0000`, `H02A_0010`.
+- On a black picture the log of `H02A_0000` shows an empty bar: the original disc does the same.
 
 ## Open
 

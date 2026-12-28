@@ -1,10 +1,13 @@
 # The only bytes of the program (decrypted EBOOT.BIN) the English build may change: inclusive hex ranges.
 # Text slots are the original string and its NUL. Add a range here when a patch is added.
 08c0d8-08c0db	constant of patches.eboot (typing speed, Lua captions)
+11095c-11095f	branch of patches.eboot (narration in the log, count)
 110d48-110d4b	branch of logwrap.py (the log joins two rows)
 1129cc-1129cf	branch of patches.eboot (end-mark compare)
 1129d4-1129e7	code of logwrap.py (a space where the log joins two rows)
 11b230-11b233	constant of patches.eboot (typing speed, message window)
+1195f4-1195f7	branch of patches.eboot (narration in the log, new line)
+122b50-122b53	branch of patches.eboot (narration in the log, list)
 1a577c-1a577f	branch of logwrap.py (the log wraps at spaces)
 1a57a4-1a5927	code of logwrap.py (the flags of a character, shorter; the log wraps at spaces)
 2bfe3c-2bfea9	text slot EBOOT.ELF:2bfe3c (system)

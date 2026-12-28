@@ -2,7 +2,7 @@
 
     python -X utf8 tools/debug/tips.py [--iso PATH] [--out work/qa/tips] [--ids 63,100-120] [--jobs 3]
 
-OUT/shots/TIP<nnn>.png is named by the number the game draws; OUT/strings.txt has every string drawn, for textcover."""
+OUT/shots/TIP<nnn>.png is named by the number the game draws, TIP<nnn>_zoom.png is its picture, enlarged with Triangle; OUT/strings.txt has every string drawn, for textcover."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import re
@@ -47,6 +47,8 @@ def no_body(raw):
 def walk(iso, state, out, ids, swap=None):
     run = out / f"run_{ids[0]:03}"
     game = film.preview.resume(iso, run, state)
+    rows = (warp.ROOT / "tools/tip_pictures.tsv").read_text(encoding="utf-8").splitlines()
+    pictures = {int(row[3:6]) for row in rows if row.startswith("TIP")}
     drawn = []
     try:
         for _ in range((ids[0] - 1) // 5):
@@ -66,6 +68,10 @@ def walk(iso, state, out, ids, swap=None):
             drawn += strings
             if n in ids:
                 shutil.copy(game.run.shot(f"{n}.png"), out / f"shots/TIP{n:03}.png")
+                if n in pictures and swap is None:
+                    game.play("6 triangle;200 -")
+                    shutil.copy(game.run.shot(f"{n}.png"), out / f"shots/TIP{n:03}_zoom.png")
+                    game.play("6 cross;100 -")
     finally:
         game.run.close()
         shutil.rmtree(run, ignore_errors=True)

@@ -16,7 +16,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Review:   `python -X utf8 tools/review.py batches|story|verdicts` (codex; its docstring has the steps after a text change), `tools/findings.py` to judge
 - Graphics: `python -X utf8 tools/gfx.py check|draw` (`gfx/*.tsv`); movies: `tools/movie.py check|sheet` (`gfx/movies.tsv`, `gfx/previews.tsv` via `tools/tilt.py`)
 - Try art:  `python -X utf8 tools/gfx_disc.py --movies` -> build/time_travelers_gfx.iso (original text, English graphics)
-- Phase 6:  `python -X utf8 tools/phase6.py` (all of the above in one gate)
+- QA:       `python -X utf8 tools/phase8.py tour [PART]` films the built disc, `phase8.py sheets` lists what to review, `phase8.py` is the gate
+- Phase 6:  `python -X utf8 tools/phase6.py` (script, review, graphics and movies in one gate)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 

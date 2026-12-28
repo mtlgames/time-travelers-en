@@ -95,10 +95,11 @@ avant_title	9744	9774	20,220,440,44	@sub	=A01A_0030i:2
 avant_title	9925	9991	20,220,440,44	@sub	=A01A_0030i:3
 avant_title	10052	10091	20,220,440,44	@sub	=A01A_0030i:4
 avant_title	10177	10251	20,220,440,44	@sub	=A01A_0030j:0 A01A_0030j:1
-avant_title	10478	10604	20,220,440,44	@sub	=A01A_0030j:2
+avant_title	10412	10604	20,220,440,44	@sub	=A01A_0030j:2
 avant_title	10605	10636	20,220,440,44	@sub	=A01A_0030j:3
 avant_title	10637	10658	20,220,440,44	@sub	=A01A_0030j:4
 avant_title	10853	10887	20,220,440,44	@sub	=A01A_0030k:0
+avant_title	10899	10985	20,220,440,44	@sub	=A01A_0030k:1
 avant_title	11238	11270	20,220,440,44	@sub	=A01A_0030k:2
 avant_title	11410	11439	20,220,440,44	@sub	=A01A_0030l:0
 avant_title	11548	11607	20,220,440,44	@sub	=A01A_0030l:1
@@ -111,6 +112,9 @@ avant_title	12564	12615	20,220,440,44	@sub	=A01A_0030m:2
 avant_title	12643	12680	20,220,440,44	@sub	=A01A_0030m:3
 avant_title	12853	12872	20,220,440,44	@sub	=A01A_0030m:4
 avant_title	12914	13008	20,220,440,44	@sub	=A01A_0030m:5
+# bits of the picture that look like letters
+avant_title	4236	4256	0,196,480,76	erase=none	-
+avant_title	7993	8055	0,196,480,76	erase=none	-
 # ---- its end cards
 @end	-	-	-	font=sans-m size=17 min=16 fill=d2d2d2 align=c erase=fill:000000 area=180,40,120,180	-
 @later	-	-	-	font=sans-b size=24 min=22 fill=f4f4f4 shadow=1,1:40404090 align=c valign=m	-
