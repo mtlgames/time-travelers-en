@@ -1,0 +1,86 @@
+"""Between a bank row (raw game string) and what a translator sees: view() on the way out, compose() on the way back."""
+import functools
+import json
+from pathlib import Path
+import re
+
+import layout
+import marker
+from widths import RESOURCE
+
+RUBY = re.compile(r"\[([^\[\]/]+)/([^\[\]]+)\]")
+SPEAKERS = Path(__file__).with_name("speakers.json")  # Japanese speaker label: English
+SPEECH = re.compile(r"([^「]{1,40})「([\s\S]*)」\s*")
+NUMBERED = re.compile("(Ｎｏ．[０-９]+(?:－[０-９]+)?)[　 ]")
+WIDE = {i + 0xFEE0: i for i in [*range(48, 58), *range(65, 91), *range(97, 123)]}
+NARROW = {i + 0xFEE0: i for i in range(33, 127)} | {0x3000: " ", ord("…"): "...", ord("。"): ".", ord("、"): ",",
+                                                   ord("～"): "~", ord("－"): "-"}
+KATAKANA = re.compile("[ァ-ヺ]")
+# Typing slips in two original codes. The rebuilt strings use the form the engine reads everywhere else.
+CODE_FIXES = {"<W10]>": "<W10>", "<wv60>": "<WV60>"}
+
+
+def reading(m):
+    """Ruby is dropped unless the reading says something else than the word (現実 read as リアル)."""
+    base, ruby = m[1], m[2]
+    said = KATAKANA.search(ruby) and re.search("[一-鿿]", base) and not re.search("[Ａ-Ｚａ-ｚA-Za-z]", base)
+    return f"{base}({ruby})" if said else base
+
+
+def join(m):
+    """A stored line break is only layout, unless a sentence or a list row ends there."""
+    before, after = m[1], m[2]
+    return before + (" / " if before in "。！？…」』】" or after == "・" else "") + after
+
+
+def view(entry):
+    """{speaker, jp, form}: the Japanese without ruby, layout breaks, speaker and record prefixes."""
+    text, group = entry["jp"], marker.group(entry)
+    for bad, good in CODE_FIXES.items():
+        text = text.replace(bad, good)
+    text = RESOURCE.sub("", RUBY.sub(reading, text)).replace("\\\\n", "\n").replace("\\n", "\n").strip("\n　 ")
+    speaker, form = "", group
+    if group == "event" and (m := SPEECH.fullmatch(text)):
+        speaker, text = m[1], m[2]
+        form = "speech"
+    elif group == "narration":
+        form = "thought" if not text.startswith("＊＊") else "narration"
+        text = text.lstrip("＊")
+    elif m := NUMBERED.match(text):
+        text = text[m.end():]
+    text = text.replace("\n<B>", "<B>")
+    text = re.sub(r"([^\s])[　 ]*\n[　 ]*(?=(\S))", lambda m: join(m)[:-1], text)
+    return {"speaker": speaker, "jp": re.sub(r"\s*\n\s*", " / ", text).translate(WIDE), "form": form}
+
+
+@functools.cache
+def speakers():
+    return json.loads(SPEAKERS.read_text(encoding="utf-8"))
+
+
+def automatic(jp):
+    """English for a row without Japanese words (？？？, ……, TIME LOCK): the same text in ASCII."""
+    return jp.translate(NARROW)
+
+
+def compose(entry, en):
+    """The string to insert: rows broken to the box, with the speaker, number or picture code of the original."""
+    group, raw = marker.group(entry), entry["jp"]
+    if not en:
+        en = automatic(view(entry)["jp"])
+    text = "\n".join(layout.rows(group, en))
+    if group == "tip_media":
+        made = text.split("\n")
+        text = "\n".join([layout.INSET + row for row in made[:layout.INSET_ROWS]] + made[layout.INSET_ROWS:])
+        text = RESOURCE.match(raw)[0] + text
+    elif group == "narration":
+        text = re.match("＊+", raw)[0] + text
+    elif group == "event" and (m := SPEECH.fullmatch(RUBY.sub(r"\1", raw).replace("\\n", "\n"))):
+        text = f"{speakers()[m[1]]}「{text}」"
+    elif m := NUMBERED.match(raw):
+        text = m[1].translate(NARROW).replace("No.", "No. ") + "　" + text
+    text = text.replace("é", "②")  # the game draws é with this code
+    file = entry["id"].split(":")[0]
+    if file == "EBOOT.ELF" or file.endswith((".bin", ".scn")) and not file.endswith(".cfg.bin"):
+        return text  # C strings hold real line breaks
+    return text.replace("\n", "\\\\n" if entry["form"] == "char" else "\\n")
