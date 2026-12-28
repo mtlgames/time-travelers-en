@@ -3,7 +3,7 @@
     python -X utf8 tools/debug/contact.py SHOTS_DIR OUT_DIR NAME [--cols 2] [--rows 12] [--zoom 1.5] [--order FILE]
 
 Sheets are OUT_DIR/NAME_<nnn>.png. --order: a file of tile names (png stems), one per line; default: name order. A sheet
-whose pixels did not change is left alone, so its verdict stays valid (qa_gate.py goes by the hash)."""
+whose pixels did not change keeps its verdict (qa_gate.py goes by the hash); its new date says which build it shows."""
 import argparse
 import io
 from pathlib import Path
@@ -37,8 +37,7 @@ def sheets(shots, out, name, order=None, cols=2, rows=12, zoom=1.5):
         path = out / f"{name}_{start // (cols * rows):03}.png"
         data = io.BytesIO()
         sheet.save(data, "PNG")
-        if not path.exists() or path.read_bytes() != data.getvalue():
-            path.write_bytes(data.getvalue())
+        path.write_bytes(data.getvalue())
         made.append(path)
     for old in out.glob(f"{name}_[0-9][0-9][0-9].png"):
         if old not in made:

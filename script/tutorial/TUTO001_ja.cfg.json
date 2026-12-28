@@ -22,7 +22,7 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[性格/せいかく]も[目的/もくてき]も[違/ちが]う[主人公/しゅじんこう]たちが、[何者/なにもの]かが[数時間/すうじかん][後/ご]に[起/お]こす、ある[事件/じけん]から[東京/とうきょう]を[救/すく]うため[様々/さまざま]な[行動/こうどう]をします。<I>\\n",
-   "en": "Their personalities and goals differ, but they all act to save Tokyo from an incident someone is plotting just hours from now.<I>",
+   "en": "Their personalities and goals differ, but they all act to save Tokyo from an incident someone will cause in a few hours.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

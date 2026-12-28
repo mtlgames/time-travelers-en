@@ -53,6 +53,8 @@ def group(e):
         return "tip_media"
     if e["box"] == "chart" and "BadEnd" in e["notes"]:
         return "stop_list"
+    if e["id"].startswith(("TUTO029", "TUTO030")):
+        return "tutorial_notice"  # menu_tutorial.lua draws these two in a notice window, without the portrait
     if e["box"] == "event" and jp.startswith("＊"):
         return "narration"
     return e["box"]
@@ -72,7 +74,7 @@ def marker(e, i, trim=0):
         return "＊＊" + label + "  " + chars[start:end].translate(LITERAL) + "      "
     letters = {"event": 36, "narration": 44, "choice": 26, "hint": 38, "phone_call": 30,
                "phone_response": 18, "phone_mail": 26, "phone_diary": 26, "phone_tips": 26,
-               "help": 30, "help_list": 32, "tip": 40, "tip_media": 18, "tutorial": 30, "outline": 32, "chart": 14,
+               "help": 30, "help_list": 32, "tip": 40, "tip_media": 18, "tutorial": 30, "tutorial_notice": 40, "outline": 32, "chart": 14,
                "tip_title": 17, "qte": 12, "staffroll": 16}.get(kind, 10)
     resource = RESOURCE.match(jp)
     prefix = resource[0] if resource else ""

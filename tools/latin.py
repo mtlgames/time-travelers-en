@@ -1,17 +1,34 @@
 """FNTP01 proportional Latin repertoire for Level-5 XPCK fonts."""
+from pathlib import Path
 import struct
+
+from PIL import Image, ImageDraw, ImageFont
 
 from level5 import decompress, xpck
 
-# Five-bit rows for punctuation absent from both normal faces. Drawn here at 2x.
-PUNCT = {
-    "$": [4, 15, 20, 14, 5, 30, 4], "&": [12, 18, 20, 8, 21, 18, 13],
-    "'": [2, 2, 4], "+": [0, 4, 4, 31, 4, 4], ",": [0, 0, 0, 0, 0, 2, 2, 4],
-    ";": [0, 2, 2, 0, 0, 2, 2, 4], "@": [14, 17, 23, 21, 23, 16, 14],
-    "^": [4, 10, 17], chr(96): [4, 2], "{": [3, 4, 4, 8, 4, 4, 3],
-    "|": [4] * 7, "}": [24, 4, 4, 2, 4, 4, 24], "~": [0, 0, 0, 9, 22],
-}
 ASCII = range(32, 127)
+FIRA, BASELINE = Path(__file__).resolve().parents[1] / "fonts/FiraSans-Medium.ttf", 16
+
+
+def drawn(c):
+    """A glyph no face of the game has, from Fira Sans at the size of the normal face, in its 16 shades."""
+    font = ImageFont.truetype(str(FIRA), 17)
+    cell = Image.new("L", (32, 32))
+    ImageDraw.Draw(cell).text((4, BASELINE), c, font=font, fill=255, anchor="ls")
+    x0, y0, x1, y1 = cell.getbbox()
+    pixels = cell.load()
+    return 0, y0, x1 - x0 + 1, [bytes(pixels[x, y] >> 4 for x in range(x0, x1)) for y in range(y0, y1)]
+
+
+def composed(glyphs):
+    """The apostrophe is one stroke of the quotation mark, the semicolon a colon's upper dot over a comma."""
+    _, top, _, rows = glyphs[ord('"')]
+    glyphs[ord("'")] = 1, top, 5, [row[:2] for row in rows]
+    _, top, _, colon = glyphs[ord(":")]
+    _, low, _, comma = glyphs[ord(",")]
+    wide = len(comma[0])
+    rows = [row.ljust(wide, b"\0")[:wide] for row in colon[:3]] + [bytes(wide)] * (low - top - 3) + comma
+    glyphs[ord(";")] = 0, top, 5, rows
 
 
 def raw(data):
@@ -45,24 +62,17 @@ def samples(page, x, y, w, h):
 
 def donor(root):
     glyphs = {}
-    for face in ("nrm_main", "nrm_sub"):
-        files = dict(xpck((root / f"umd/psp/fnt/{face}.xf").read_bytes()))
+    for face in ("umd/psp/fnt/nrm_main", "umd/psp/fnt/nrm_sub", "mem/psp/fnt/staffroll"):
+        files = dict(xpck((root / f"{face}.xf").read_bytes()))
         sizes, main, _ = tables(files["FNT.bin"])
-        pages = [unpack_page(files[f"{i:03}.xi"]) for i in range(2)]
+        pages = [unpack_page(files[name]) for name in sorted(files) if name.endswith(".xi")]
         for c in ASCII:
             if c in main and c not in glyphs:
                 a, x, y = main[c]
                 left, top, w, h = struct.unpack("<bbBB", sizes[a & 1023])
                 glyphs[c] = left, top, a >> 10, list(samples(pages[x & 15], x >> 4, y >> 2, w, h))
-    for c in ASCII:
-        if c in glyphs:
-            continue
-        pattern = PUNCT[chr(c)]
-        used = [i for i in range(5) if any(v >> i & 1 for v in pattern)]
-        rows = [bytes(15 if v >> k & 1 else 0 for k in range(max(used), min(used)-1, -1)
-                      for _ in range(2)) for v in pattern for _ in range(2)]
-        glyphs[c] = 0, 4, len(rows[0]) + 1, rows
-    return glyphs
+    composed(glyphs)
+    return glyphs | {c: drawn(chr(c)) for c in ASCII if c not in glyphs}
 
 
 def extend_page(d, rows):
@@ -94,10 +104,13 @@ def repack(data, parts):
     return bytes(out)
 
 
-def complete(data, glyphs):
+def complete(data, glyphs, resize=False):
+    """resize: the few Latin glyphs the face has are made for its larger Japanese; take the normal size for all."""
     files = dict(xpck(data))
     font = files["FNT.bin"]
     sizes, main, ruby = tables(font)
+    if resize:
+        main = {c: glyph for c, glyph in main.items() if c not in ASCII}
     page = font[8] - 1
     name = f"{page:03}.xi"
     y0 = len(unpack_page(files[name])[0]) // 16
@@ -143,5 +156,5 @@ def complete(data, glyphs):
 
 def fonts(root):
     glyphs = donor(root)
-    return {p.relative_to(root).as_posix(): complete(p.read_bytes(), glyphs)
+    return {p.relative_to(root).as_posix(): complete(p.read_bytes(), glyphs, p.stem.startswith("telop"))
             for p in root.glob("*/psp/fnt/*.xf") if p.stem != "dbg"}

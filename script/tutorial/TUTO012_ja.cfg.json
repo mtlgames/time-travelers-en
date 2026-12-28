@@ -9,7 +9,7 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[正解/せいかい]です。あなたのおかげで[蔵元/くらもと]さんは\\n[刑事/けいじ]さんを[轢/ひ]かずに[済/す]みました。これで[気/き]\\nを[取/と]り[直/なお]し[取材/しゅざい]に[行/い]けます。<I>",
-   "en": "That's right! Thanks to you, Kuramoto-san didn't hit the detective. Now I can pull myself together and go cover my story.<I>",
+   "en": "Correct! Thanks to you, Kuramoto-san didn't hit the detective. Now I can collect myself and go cover my story.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

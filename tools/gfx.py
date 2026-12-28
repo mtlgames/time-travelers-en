@@ -388,8 +388,9 @@ def check(names):
     for group, (new, old, quads, problems, rects) in every(names):
         bad += problems
         for (path, image), digest in old.items():
-            if owner.setdefault(digest, group) != group:
-                bad.append(f"{group}: {path} {image} is also drawn by {owner[digest]}")
+            first = owner.setdefault(digest, (group, new[path, image]))
+            if first != (group, new[path, image]):
+                bad.append(f"{group}: {path} {image} is a copy of a texture {first[0]} draws differently")
         print(f"{group}: {len(new)} textures, {rects} rects, {sum(map(len, quads.values()))} quads, "
               f"{len(problems)} problems")
     for line in bad:
@@ -451,7 +452,8 @@ def drawn(names):
             raise ValueError("\n".join(problems))
         for key, data in textures.items():
             for other, member in where[old[key]]:
-                new.setdefault(other, {})[member] = data
+                if new.setdefault(other, {}).setdefault(member, data) != data:
+                    raise ValueError(f"{other} {member}: two rows draw copies of this texture differently, one is {key}")
         for path, changes in quads.items():
             moved.setdefault(path, {}).update(changes)
     out = {}

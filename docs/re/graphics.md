@@ -33,6 +33,10 @@ run it again. The build takes `gfx.edits()` and `movie.edits()`: both return {pa
 | phoneui | `sep/TTP/psp/ttp/menu/*.xa` | labels, buttons, descriptions |
 | phonescreens | `ttp/call/sp_d0x/mail01-09a.xa` (11), `sp_m0x/op_window*.xc`, `telephone.xa`, `telop01/02.xa` | farewell mail, dialogs, web page, letter text |
 
+Two rows may not draw copies of one texture differently: the later one silently overwrote the English date card until
+`gfx.py check` learned to fail on it. The black banners with an orange edge (QTE commands) and the vertical viewer
+comments look as in the original.
+
 No Japanese in `icon.xa`, `c05a_3000_c5`, `c05a_3010_c1` and `h03a_1120_c5_2`, which the first survey listed.
 
 ## Video (`umd` CPK `psp/mov/*.pmf`, H.264 + ATRAC3+)
@@ -58,9 +62,12 @@ movies was not taken, and nobody listened to them for speech without subtitles: 
 
 - Logo (`TIME TRAVELERS` with katakana under it: title, icons, PIC1, `charatitle_*`, `mode_timetravelers.xc`): it is
   the official logo (D5).
-- Scenery on 3D models and maps (`ttp/bg/*` signs and posters, `tip/*.xc` model skins): world art. Model and map
-  textures under `sep/*/psp/{model,map}` were **not** surveyed; in phase 8, redraw any that a close-up makes readable
-  story text.
+- Scenery on 3D models and maps (`ttp/bg/*` signs and posters, `tip/*.xc` model skins): world art. Phase 8 surveyed the
+  model and map textures under `sep/*/psp/{model,map}` (`tools/debug/props.py` lists them per event, 82 sheets): what a
+  close-up makes readable is redrawn in `gfx/props.tsv` (boards, slips, a banner, a letter, a watch, a caller's name).
+  The rest stays: street, shop and parking signs, blurred or unreadable small print, name badges, the crayon box, the
+  front of the résumé (only its blank back is filmed), the "る" emblem on Ressenti☆Man's helmet and belt, the "非" on
+  Koimura's shirt.
 - The red warning monitors inside `avant_title`: the picture already says SITUATION: OUT OF CONTROL.
 - Illegible fine print: newspaper and magazine columns, back covers (tip0310, tip1310, tip2060), blurred riddle backgrounds.
 - English-only art (opening credits, LOCK/UNLOCK, COUNT DOWN, THE END, fault screens).

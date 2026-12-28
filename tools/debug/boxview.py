@@ -19,7 +19,7 @@ import struct
 import sys
 import threading
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 sys.path.append(str(Path(__file__).resolve().parent))
 import film  # noqa: E402
@@ -74,9 +74,27 @@ def call_times(texts):
     return [("_a", f"8 -;!fast;{ends[1]} -"), ("", f"{ends[2] - ends[1] + 6} -")]
 
 
+def named(texts):
+    """The folders of the TIPS list; the first string is their "???"."""
+    return texts[1:]
+
+
+def notice_rows(texts):
+    return texts[0].split("\n")
+
+
+def chart_notice(texts):
+    """Puts the chart in its warning state (measure.py "!notice"); one row: with the game's own one-row message."""
+    one = "" if "\n" in texts[0] else "!poke 8aedfdc=8ad097c;"
+    return [("", one + "!poke 893d340=1021;" + "".join(f"!poke {0x8ad19f8 + 4 * i:x}=893d338;" for i in range(7)) + "100 -")]
+
+
 class Box:
-    def __init__(self, stage, route, hits, area=(0, 0, 480, 272), per=1, fill=whole):
+    """rest: every string set after the last hit is the last hit again (a screen that sets its text each frame)."""
+
+    def __init__(self, stage, route, hits, area=(0, 0, 480, 272), per=1, fill=whole, rest=False):
         self.stage, self.route, self.hits, self.area, self.per, self.fill = stage, route, hits, area, per, fill
+        self.rest = rest
 
     def steps(self, texts):
         return self.route(texts) if callable(self.route) else [("", self.route)]
@@ -85,13 +103,13 @@ class Box:
 # group: stage, route, which of the strings set on the way (0 = first), crop, strings per shot, how they are handed out
 BOXES = {
     "phone_call": Box("call", call_times, [0, 1, 2, 3], (80, 204, 400, 272), 1, call),
-    "phone_response": Box("call_choice", "120 -", [0, 1], (100, 40, 380, 236), 2),
+    "phone_response": Box("call_choice", "220 -", [0, 1], (100, 40, 380, 236), 2),
     "phone_mail_title": Box("mail_list", "6 right;50 -", [0, 1, 2, 3], (80, 46, 420, 246), 4),
     "phone_mail": Box("mail_list", "6 circle;80 -", [0], (90, 40, 390, 250)),
     "phone_mail_reply": Box("mail", "6 circle;90 -", [3, 4], (0, 56, 480, 216), 2),
     "phone_diary": Box("diary_list", "6 circle;80 -", [0], (46, 36, 480, 246)),
     "phone_tips_title": Box("net_list", "6 right;50 -", [0, 1, 2, 3, 4], (50, 40, 430, 246), 5, title),
-    "phone_tips": Box("net_page", "6 right;80 -", [0], (50, 30, 450, 250)),
+    "phone_tips": Box("net_page", "6 right;80 -", [2],(50, 30, 450, 250)),
     "phone_dialog": Box("net_list", "6 circle;60 -", [7], (0, 100, 480, 172)),
     "chapter": Box("card", "260 -", [3], (0, 60, 480, 172)),
     "chart": Box("card", "260 -", [2], (0, 60, 480, 172)),
@@ -107,7 +125,17 @@ BOXES = {
     "help_title": Box("help_row", "6 circle;200 -", [0], (0, 0, 480, 60)),
     "help": Box("help_row", "6 circle;200 -", [1], (60, 30, 440, 230)),
     "tutorial": Box("guide", "6 circle;300 -", [16], (0, 60, 480, 200)),
+    "tutorial_notice": Box("time_lock", "200 -", [0, 1, 2], (0, 70, 480, 202), 1, notice),
+    "outline": Box("outline", "20 -", [0], (0, 0, 480, 272), rest=True),
+    "tip_filter": Box("tips_all", "6 cross;300 -;6 circle;300 -", list(range(8)), (0, 0, 480, 272), 9, named),
+    "tip_category": Box("tips_all", "6 circle;200 -;6 circle;200 -", [6], (0, 0, 480, 60)),
+    "dialog_option": Box("menu", "5*{6 down;20 -};6 circle;300 -", [1, 2], (0, 80, 480, 192), 2),
+    "navigation": Box("chart", chart_notice, [0, 1], (0, 80, 480, 192), 1, notice_rows),
+    # the screens of these are seen in the tours; here every string of the phone's program is read once, on one row
+    "phone_ui": Box("phone", "10 square;6 square+circle;10 square;300 -", [10], (150, 226, 480, 256), rest=True),
 }
+# credits: stage, frames between two shots, shots. Which rows were drawn is told by their text.
+ROLLS = {"staffroll": ("roll", 90, 110), "phone_credits": ("phone_roll", 240, 60)}
 
 
 def stem(key):
@@ -116,20 +144,29 @@ def stem(key):
 
 def pieces(entry):
     """The strings the build makes of an entry: [(suffix, text)]."""
-    text = gametext.compose(entry, entry["en"]).replace("\\n", "\n")
+    text = gametext.compose(entry, entry["en"]).replace("\\\\n", "\n").replace("\\n", "\n")  # Lua source has two
     if marker.group(entry) not in layout.PAGE:
         return [("", text)]
     pages = translate.paged(text)
     return [(f"_p{i}" if len(pages) > 1 else "", page) for i, page in enumerate(pages, 1)]
 
 
+def box_of(group, texts):
+    """A notice of one or two rows opens a lower window than the options' notice of three."""
+    short = group in ("menu", "system") and texts[0].count("\n") < 2
+    return BOXES["navigation" if short else group]
+
+
 def jobs(group, rows):
     """[(name of the shot, [(id, text)])]"""
     box = BOXES[group]
-    parts = [(e["id"], suffix, text) for _, e in rows if marker.group(e) == group for suffix, text in pieces(e)]
+    parts = [(e["id"], suffix, text) for _, e in rows if marker.group(e) == group for suffix, text in pieces(e)
+             if not e["id"].startswith("Tuto_List")]  # menu_tutorial.lua only counts that file (docs/text_unshown.tsv)
     out = []
     for at in range(0, len(parts), box.per):
         chunk = parts[at:at + box.per]
+        if at:
+            chunk += parts[:box.per - len(chunk)]  # no empty row at the end of the last list
         out.append((stem(chunk[0][0]) + chunk[0][1], [(key, text) for key, _, text in chunk]))
     return out
 
@@ -138,15 +175,29 @@ class Viewer:
     """One emulator that shows any of the boxes."""
 
     def __init__(self, iso, out):
-        self.iso, self.out, self.game = iso, out, None
+        self.iso, self.out, self.game, self.empty = iso, out, None, {}
 
     def show(self, box, texts):
+        """(shots, what is wrong). A shot has to differ from the same box with empty strings: a string can be set long
+        before its box opens, or after the shot."""
+        shots, note = self.shoot(box, texts)
+        for suffix, shot in shots:
+            if (box, suffix) not in self.empty:
+                self.empty.update({(box, name): blank for name, blank in self.shoot(box, texts, blank=True)[0]})
+            change = ImageChops.difference(shot, self.empty[box, suffix]).convert("L").point(lambda v: 255 * (v > 60))
+            if change.histogram()[255] < 12:
+                note += f"; not visible{suffix}"
+        return shots, note.strip("; ")
+
+    def shoot(self, box, texts, blank=False):
         state = stages.path(box.stage, self.iso)
         if self.game is None:
             self.game = film.preview.resume(self.iso, self.out, state)
             self.tap = textlog.Tap(self.game, self.swap)
         self.fill = dict(zip(box.hits, box.fill([t.replace("%s", "28").replace("%d", "28") for t in texts])))
-        self.count, self.drawn = 0, set()
+        if blank:
+            self.fill = dict.fromkeys(self.fill, "")
+        self.count, self.drawn, self.last = 0, set(), box.hits[-1] if box.rest else None
         stages.reload(self.game, state)
         self.tap.seen.clear()
         self.tap.cut.clear()
@@ -166,6 +217,8 @@ class Viewer:
 
     def swap(self, raw):
         hit, self.count = self.count, self.count + 1
+        if self.last is not None:
+            hit = min(hit, self.last)
         if hit in self.fill:
             self.drawn.add(hit)
             return self.fill[hit].encode("cp932")
@@ -180,13 +233,53 @@ class Viewer:
         self.game = None
 
 
+def roll(group, rows, iso, out):
+    """Film a credit roll. Returns {id: ""} for the rows the game drew, {id: "not drawn"} for the others."""
+    stage, step, count = ROLLS[group]
+    game = film.preview.resume(iso, out / f"run_{group}", stages.path(stage, iso))
+    folder = out / "shots" / group
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.png"):
+        old.unlink()
+    said = set()
+    try:
+        tap = textlog.Tap(game)
+        for i in range(count):
+            game.play(f"{step} -")
+            with Image.open(game.run.shot("final.png")) as shot:
+                if shot.convert("L").getextrema()[1] > 60:
+                    shot.convert("RGB").save(folder / f"{group}_{i:03}.png")
+        said = {raw.decode("cp932", "replace").replace("\\n", "\n").strip() for _, raw in tap.seen}
+    finally:
+        game.run.close()
+    return {e["id"]: "" if gametext.compose(e, e["en"]).replace("\\n", "\n").strip() in said else "not drawn"
+            for _, e in rows if marker.group(e) == group}
+
+
+def twins(folder, texts):
+    """{name: what is wrong} for shots of different strings that are the same picture: the box shows another string.
+    texts: {"group/name": the strings of the shot}"""
+    first, bad = {}, {}
+    for name, said in texts.items():
+        shots = [folder / f"{name}{suffix}.png" for suffix in ("_a", "")]
+        picture = b"".join(hashlib.sha256(p.read_bytes()).digest() for p in shots if p.exists())
+        if not picture:
+            continue
+        other = first.setdefault((name.split("/")[0], picture), name)
+        if texts[other] != said:
+            bad[name] = f"same picture as {other}"
+    return bad
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("groups", nargs="*", metavar="GROUP", help=", ".join(BOXES))
+    ap.add_argument("groups", nargs="*", metavar="GROUP", help=", ".join([*BOXES, *ROLLS]))
+    ap.add_argument("--again", action="store_true", help="shoot these groups again: a patch changed their screen")
     ap.add_argument("--iso", type=Path, default=warp.ROOT / "build/time_travelers_en.iso")
     ap.add_argument("--out", type=Path, default=warp.ROOT / "work/qa/boxes")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--limit", type=int, default=0, help="shots per group")
+    ap.add_argument("--check", action="store_true", help="only tell whether every string was shot as it is now, without a problem")
     a = ap.parse_args()
     a.iso, a.out = a.iso.resolve(), a.out.resolve()
     a.out.mkdir(parents=True, exist_ok=True)
@@ -194,16 +287,17 @@ def main():
     viewer.write_strings(a.out / "strings.tsv", rows)
     memory = a.out / "done.json"
     done = json.loads(memory.read_text(encoding="utf-8")) if memory.exists() else {}
-    font = hashlib.sha256((warp.ROOT / "tools/advances.json").read_bytes()).hexdigest()
-    todo, current = queue.Queue(), {}
+    font = viewer.font_key()
+    todo, current, texts = queue.Queue(), {}, {}
     for group in BOXES:
-        box = BOXES[group]
         for name, parts in jobs(group, rows):
+            box = box_of(group, [t for _, t in parts])
             key = hashlib.sha256(repr((font, box.stage, stages.STAGES[box.stage], box.steps([t for _, t in parts]),
                                       box.hits, box.area, parts))
                                  .encode()).hexdigest()[:16]
             current[f"{group}/{name}"] = [i for i, _ in parts]
-            if group in (a.groups or BOXES) and done.get(f"{group}/{name}", [None])[0] != key:
+            texts[f"{group}/{name}"] = box.fill([t for _, t in parts])
+            if group in (a.groups or BOXES) and (a.again or done.get(f"{group}/{name}", [None])[0] != key):
                 todo.put((group, name, parts, key, 0))
     if a.limit:
         kept, seen = [], {}
@@ -213,7 +307,23 @@ def main():
             kept += [job] if seen[job[0]] <= a.limit else []
         for job in kept:
             todo.put(job)
+    old = todo.qsize()
+    for group in ROLLS:
+        key = hashlib.sha256(repr((font, ROLLS[group], [e["en"] for _, e in rows if marker.group(e) == group])).encode())
+        key = key.hexdigest()[:16]
+        ids = {f"{group}/{e['id']}": e["id"] for _, e in rows if marker.group(e) == group}
+        current.update({name: [i] for name, i in ids.items()})
+        if group in (a.groups or ROLLS) and (a.again or any(done.get(name, [None])[0] != key for name in ids)):
+            old += 1
+            if a.check:
+                continue
+            drawn = roll(group, rows, a.iso, a.out)
+            done.update({name: [key, drawn[i]] for name, i in ids.items()})
     done = {name: result for name, result in done.items() if name in current}
+    if a.check:
+        noted = [name for name, (_, note) in done.items() if note]
+        print(f"{old} shots or rolls are missing or old, {len(noted)} have a problem", *noted[:20], sep="\n")
+        return bool(old or noted)
     lock = threading.Lock()
     print(f"{todo.qsize()} shots to make", flush=True)
 
@@ -224,7 +334,7 @@ def main():
                 group, name, parts, key, tries = todo.get_nowait()
             except queue.Empty:
                 break
-            box = BOXES[group]
+            box = box_of(group, [t for _, t in parts])
             view.box_hits = box.hits
             folder = a.out / "shots" / group
             try:
@@ -250,6 +360,8 @@ def main():
         for job in [pool.submit(work, i) for i in range(a.jobs)]:
             job.result()
     memory.write_text(json.dumps(done), encoding="utf-8")
+    for name, note in twins(a.out / "shots", {name: texts[name] for name in done if name in texts}).items():
+        done[name] = [done[name][0], f"{done[name][1]}; {note}".strip("; ")]
     numbers = {e["id"]: n for n, e in rows}
     shown = {i for name, (key, note) in done.items() if key and not note for i in current[name]}
     (a.out / "log.txt").write_text("".join(f"TEXT {numbers[i]:x}\n" for i in sorted(shown)), encoding="utf-8")

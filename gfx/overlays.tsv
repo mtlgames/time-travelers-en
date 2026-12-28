@@ -1,7 +1,7 @@
 # Button help line (navi): grey labels with a soft edge; the dimmed copies are fainter
 @nav	-	-	font=sans-s size=12 min=10 fill=808080 stroke=1:75757550 align=l	-
 @navd	-	-	@nav fill=80808066 stroke=1:78787820	-
-mem/psp/menu/navi.xa	000	5,28,53,15	@nav	Cursor
+mem/psp/menu/navi.xa	000	5,28,53,15	@nav align=r pad=1	Cursor
 mem/psp/menu/navi.xa	000	60,21,27,22	@nav	-
 mem/psp/menu/navi.xa	000	60,28,27,15	@nav	Move
 mem/psp/menu/navi.xa	000	90,21,33,22	@nav	-
@@ -63,7 +63,7 @@ mem/psp/menu/navi.xa	000	108,184,68,24	@navd	-
 mem/psp/menu/navi.xa	000	108,192,68,15	@navd	Move Camera
 mem/psp/menu/navi.xa	000	181,185,63,21	@navd	-
 mem/psp/menu/navi.xa	000	181,191,63,15	@navd	Settings
-mem/psp/menu/navi.xa	000	5,220,53,15	@navd	Cursor
+mem/psp/menu/navi.xa	000	5,220,53,15	@navd align=r pad=1	Cursor
 mem/psp/menu/navi.xa	000	60,213,27,22	@navd	-
 mem/psp/menu/navi.xa	000	60,220,27,15	@navd	Move
 mem/psp/menu/navi.xa	000	90,213,33,22	@navd	-
@@ -89,9 +89,9 @@ mem/psp/menu/qte_rhythm.xa	000	35,352,34,34	@note	ha
 # TIME STOP / TIME LOCK stay; only the Japanese after them changes
 @lift	-	-	font=sans-bi size=35 min=26 fill=ffffff align=l valign=b	-
 mem/psp/menu/goodchoice_untimelock.xa	000	298,63,103,44	@lift	-
-mem/psp/menu/goodchoice_untimelock.xa	000	304,63,97,42	@lift	lifted!
+mem/psp/menu/goodchoice_untimelock.xa	000	304,63,97,42	@lift	LIFTED!
 mem/psp/menu/goodchoice_untimelock.xa	000	300,136,101,43	@lift	-
-mem/psp/menu/goodchoice_untimelock.xa	000	305,136,96,42	@lift	lifted!
+mem/psp/menu/goodchoice_untimelock.xa	000	305,136,96,42	@lift	LIFTED!
 # notices and headings over the game
 @msg	-	-	font=sans-s size=22 min=17 fill=ffffff shadow=2,2:000000a0 stroke=1:00000050	-
 @head	-	-	font=sans-bi size=17 min=13 fill=ffffff shadow=1,1:000000a0 align=l	-

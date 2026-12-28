@@ -67,7 +67,13 @@ STAGES = {
                             "6 circle;300 -;400 -"),
     "help_row": ("help_list", "6 down;40 -"),
     "menu_help": ("menu", "4*{6 down;20 -}"),
-    "guide": ("-", "!event P02A_0000;4*{6 circle;300 -};36 -;6 circle;900 -;3*{6 circle;300 -};6 start;200 -;4*{6 down;20 -}"),
+    "chart": ("page", "!chart;6 start;200 -;6 circle;900 -"),
+    # the phone's debug keys: Square + Circle opens the dress-up screen, Triangle + Circle the last scene and its credits
+    "dress": ("phone", "10 square;6 square+circle;10 square;300 -"),
+    "phone_roll": ("phone", "10 triangle;6 triangle+circle;10 triangle;13700 -"),
+    "roll": ("M07B_4100", "3*{6 circle;300 -};40*{6 circle;150 -}"),
+    "time_lock": ("C05A_2080e", "25*{6 circle;174 -};100 -"),  # just before the notice with guide 29 opens
+    "guide": ("-","!event P02A_0000;4*{6 circle;300 -};36 -;6 circle;900 -;3*{6 circle;300 -};6 start;200 -;4*{6 down;20 -}"),
 }
 LOCKS = {name: threading.Lock() for name in STAGES}
 
@@ -162,8 +168,11 @@ def main():
                 tap.seen.clear()
                 play(game, route)
                 print(f"== {i}: {route}")
-                for frame, raw in tap.seen:
-                    print(frame, raw.decode("cp932", "replace")[:150])
+                first = {}
+                for hit, (frame, raw) in enumerate(tap.seen):
+                    first.setdefault(raw, []).append((hit, frame))
+                for raw, at in first.items():  # number of the first hit, its frame, how often, text
+                    print(f"{at[0][0]:4} {at[0][1]:5} x{len(at):<4}", raw.decode("cp932", "replace")[:150].replace("\n", "|"))
                 shots.append(OUT / f"log_{i:02}.png")
                 shutil.copy(game.run.shot("final.png"), shots[-1])
         finally:

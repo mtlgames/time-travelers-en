@@ -15,7 +15,7 @@ mem/psp/menu/title_new.xa	001	72,118,124,20	@dim	Continue
 mem/psp/menu/title_new.xa	001	72,146,124,20	@on	New Game
 mem/psp/menu/title_new.xa	001	72,174,124,20	@on	Continue
 mem/psp/menu/title_new.xa	001	72,206,124,20	@button	Continue
-mem/psp/menu/title_new.xa	001	72,234,124,20	@button	Install Data
+mem/psp/menu/title_new.xa	001	72,234,124,20	@button	Data Install
 mem/psp/menu/title_new.xa	001	72,266,124,20	@dim	Continue
-mem/psp/menu/title_new.xa	001	72,294,124,20	@dim	Install Data
-mem/psp/menu/title_new.xa	001	72,325,124,20	@on	Install Data
+mem/psp/menu/title_new.xa	001	72,294,124,20	@dim	Data Install
+mem/psp/menu/title_new.xa	001	72,325,124,20	@on	Data Install

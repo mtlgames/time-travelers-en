@@ -22,6 +22,7 @@ help_list	px	344	work/marker/tour/help2/00.png	1 line x=88 to 440 after index
 help_title	px	232	work/marker/tour/help2/01.png	1 line in header after diamond, x=182
 help	px	324	work/marker/tour/help2/01.png	5 stored lines, x=92 to 420, step 27, keep icon advances
 tutorial	px	290	work/marker/tour/tutorial_yes/01.png	Portrait guide x=142 to 460 above Cancel, reserve 28 for cursor, use stored pages. Original 3 rows, step 26. Our build: 4 rows, step 20 (patches.guide)
+tutorial_notice	px	400	work/marker/tour/timelock/01.png	Guides 29 and 30: the notice window, 112 px high, 3 rows 32 px apart, each centred on the 480 px screen. The cursor follows the last row
 tip_filter	px	182	work/marker/tour/tips_end/03.png	One line per tile, inner width of 204 less margins
 tip_title	px	232	work/marker/tour/tips_end/00.png	1 row x=94 to 333, also in list x=122 to 445
 tip_category	px	52	work/marker/tour/tips_end/00.png	1 row between arrows x=354 to 407 before No.

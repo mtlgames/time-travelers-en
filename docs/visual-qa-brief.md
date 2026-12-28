@@ -13,7 +13,14 @@ Sheet kinds, by the start of the id:
   three rows has two tiles: `ID_a` (rows 1-2) and `ID` (rows 2-3). The tile is only the text area, so the picture behind
   it is always the same scene and never matches what is said.
 - `phone...`: TT Phone screens (calls, answers, mail, diary, tips). `tips...`, `help...`, `chart...`: list and entry pages.
-- `scene...`: whole screens of a played scene, in time order.
+- Sheets in a folder of their own (`outline/`, `choice/`, `help/`, ...): a string viewer puts each text of the game into one
+  sample screen of its kind. So the header, the picture, the entry number and the speaker around it never change and need
+  not match the text ("Detective 14:00" above every recap, "Crossing No. 001" beside every category); lists and choices
+  pair texts that never meet in the game; `28` stands for a number the game fills in. Judge the lettering and how the
+  text sits in its box. A tile without any text is an issue.
+- `scene...`, and ids that start with an event name (`C01A_0020_000`): whole screens of a played scene, one a second, in
+  time order. These scenes hold lettering that was redrawn in English: TV captions and banners, job titles, magazine
+  pages, phone and computer screens, signs, slogans. Read each piece of it on the frame where it shows best.
 - `gfx...`: screens with lettering drawn as graphics.
 
 Look at every tile. An `issue` is any of:
@@ -36,6 +43,9 @@ Never an issue in this game:
 - short last rows; a one-word last row;
 - text still typing or fading in `scene` sheets; a scene mid-cut; motion blur; dithering in the 3D picture;
 - the logo TIME TRAVELERS with katakana under it, and shop signs, posters and papers inside the 3D scenery (D9);
+- the kana emblem on the hero's helmet and belt, the character on Koimura's shirt, name badges, unreadable small print;
+- viewer comments that run down the screen letter by letter; black command banners with an orange edge;
+- the French word SOLDES on the sale leaflet;
 - the PSP's own system dialogs (save, load, keyboard) following the console's language;
 - anything the original's sheet shows in the same way.
 

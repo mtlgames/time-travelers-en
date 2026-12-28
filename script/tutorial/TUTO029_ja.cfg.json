@@ -35,7 +35,7 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[最初/さいしょ]に[物語/ものがたり]を[進/すす]めるタイムトラベラーを[選/えら]びましょう。\\n[方向/ほうこう]キーの[左右/さゆう]で[選択/せんたく]。<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]してください。<I>",
-   "en": "Choose the time traveler whose story you want to play first. Select with left and right on the D-Pad, and confirm with the <ICON\"font_18\"><BLANK18> button.<I>",
+   "en": "Choose the time traveler whose story you want to play first. Select with left and right on the D-Pad, and confirm with <ICON\"font_18\"><BLANK18>.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

@@ -15,6 +15,7 @@ sys.path.append(str(Path(__file__).resolve().parent))
 import film  # noqa: E402
 import stages  # noqa: E402
 import textlog  # noqa: E402
+import viewer  # noqa: E402
 import warp  # noqa: E402
 
 COUNT = 447
@@ -93,7 +94,8 @@ def main():
                 print("FAILED", error, flush=True)
     with (a.out / "strings.txt").open("w", encoding="utf-8", newline="\n") as f:
         f.writelines(s.replace("\n", "\\n") + "\n" for s in sorted(strings))
-    print(f"{len(a.ids)} entries, {failed} blocks failed, {time.time() - start:.0f} s")
+    shown = viewer.cover(a.out, strings)
+    print(f"{len(a.ids)} entries, {failed} blocks failed, {shown} strings shown, {time.time() - start:.0f} s")
     return int(failed > 0)
 
 

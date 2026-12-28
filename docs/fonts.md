@@ -10,4 +10,4 @@ per file; a font with no known licence doesn't go into a release.
 | `fonts/Anton-Regular.ttf` | Anton 2.116, github.com/googlefonts/AntonFont | SIL OFL 1.1 (`fonts/OFL-Anton.txt`) | Yes, as rendered pixels | Banners, red flashing text | None, only rendered |
 | `fonts/PatrickHand-Regular.ttf` | Patrick Hand 1.003, Patrick Wagesreiter, Google Fonts | SIL OFL 1.1 (`fonts/OFL-PatrickHand.txt`) | Yes, as rendered pixels | Handwriting on phone screens and art | None, only rendered |
 | `fonts/PTSerif-*.ttf` (2 cuts) | PT Serif 1.000W, ParaType, Google Fonts | SIL OFL 1.1 (`fonts/OFL-PTSerif.txt`) | Yes, as rendered pixels | Serif labels, chapter previews, story cards | None, only rendered |
-| Punctuation masks | Original work in tools/latin.py | Repository licence | Yes | Missing ASCII | Five-bit patterns doubled for 14-pixel ink |
+| Punctuation | Fira Sans Medium (row above) for `$ @ ^ + { } ~`, the bar and the backtick; `&` from the game's staff-roll font; `'` and `;` put together from the font's own `,` `:` | SIL Open Font License 1.1 | Yes | Missing ASCII | Drawn by tools/latin.py at the size of the font's letters |

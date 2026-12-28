@@ -22,7 +22,7 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[物語/ものがたり]の[途中/とちゅう]で、<ICON\"font_22\"><BLANK18>ボタンを[押/お]すとモードが\\n[起動/きどう]し、<ICON\"font_22\"><BLANK18>ボタンを[押/お]したまま、<ICON\"font_18\"><BLANK18>ボタン\\nで[画面写真/がめんしゃしん]を[撮影/さつえい]します。<I>",
-   "en": "Press the <ICON\"font_22\"><BLANK18> button during the story to enter Capture Mode. Hold the <ICON\"font_22\"><BLANK18> button and press the <ICON\"font_18\"><BLANK18> button to take a screenshot.<I>",
+   "en": "Press <ICON\"font_22\"><BLANK18> during the story to enter Capture Mode. Then hold the <ICON\"font_22\"><BLANK18> button and press <ICON\"font_18\"><BLANK18> to take a screenshot.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

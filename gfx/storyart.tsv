@@ -26633,11 +26633,13 @@ sep/H03/psp/telop/h03a_1120_c5.xa	000	82,57,176,32	font=serif-b size=25 min=13 f
 sep/H03/psp/telop/h03a_1120_c5.xa	000	25,46,42,17	font=serif-b size=12 min=10 fill=f4fafc clear=none	TU
 sep/H03/psp/telop/h03a_1120_c5.xa	000	5,142,138,21	font=sans-s size=15 min=11 fill=10505c clear=none	About Teito
 sep/H03/psp/telop/h03a_1120_c5.xa	000	155,142,142,21	font=sans-s size=15 min=11 fill=10505c clear=none	Research Centers
+sep/H03/psp/telop/h03a_1120_c5.xa	000	172,224,78,18	font=sans-m size=17 min=13 fill=dcdcf4 align=l clear=cols	Research
 sep/H03/psp/telop/h03a_1120_c5.xa	000	314,142,152,21	font=sans-s size=15 min=11 fill=10505c clear=none	Admissions
 sep/H03/psp/telop/h03a_1120_c5.xa	000	13,176,112,21	font=sans-s size=15 min=11 fill=10505c clear=none	Alumni
 sep/H03/psp/telop/h03a_1120_c5.xa	000	138,176,113,21	font=sans-s size=15 min=11 fill=10505c clear=none	International Students
 sep/H03/psp/telop/h03a_1120_c5.xa	000	262,176,160,21	font=sans-s size=15 min=11 fill=10505c clear=none	General Public
 sep/H03/psp/telop/h03a_1120_c5.xa	000	433,176,46,21	font=sans-s size=15 min=11 fill=10505c clear=none	Business
+sep/H03/psp/telop/h03a_1120_c5.xa	000	2,250,67,38	clear=cols	-
 sep/H03/psp/telop/h03a_1120_c5.xa	000	3,228,64,40	font=serif-b size=18 min=13 fill=f4eef8 clear=none	Papers
 sep/M07/psp/telop/m07a_6000_c15.xa	000	87,129,300,20	font=sans-x size=16 min=12 fill=101418 rot=10 clear=none	44th Idea Showdown
 sep/M07/psp/telop/m07a_6000_c15.xa	000	83,147,300,20	font=sans-x size=16 min=12 fill=101418 rot=10 clear=none	Tech College Robot Contest 2031
@@ -26683,5 +26685,5 @@ sep/M07/psp/telop/m07a_6000_c5.xa	001	20,243,120,11	font=sans-b size=8 min=6 fil
 sep/M07/psp/telop/m07a_6000_c5.xa	001	14,249,84,16	font=serif size=13 min=9 fill=ffffff rot=19 clear=none	Yuri Fukase
 sep/R03/psp/telop/r03a_2510.xa	000	28,52,236,66	font=impact size=52 min=36 fill=000000 skew=0.22 clear=none	RESSENTI
 sep/R03/psp/telop/r03a_2510.xa	000	180,126,104,62	font=impact size=50 min=34 fill=000000 skew=0.22 clear=none	MAN
-sep/R03/psp/telop/r03b_0400_c8.xa	000	300,210,180,28	font=serif-b size=14 min=11 fill=101820 stroke=2:d8faff rot=17 clear=none	—— I long to be the star
-sep/R03/psp/telop/r03b_0400_c8.xa	000	298,233,170,28	font=serif-b size=14 min=11 fill=101820 stroke=2:d8faff rot=17 clear=none	that shines in your eyes
+sep/R03/psp/telop/r03b_0400_c8.xa	000	300,197,180,28	font=serif-b size=14 min=11 fill=101820 stroke=2:d8faff rot=17 clear=none	—— I long to be the star
+sep/R03/psp/telop/r03b_0400_c8.xa	000	298,219,170,28	font=serif-b size=14 min=11 fill=101820 stroke=2:d8faff rot=17 clear=none	that shines in your eyes

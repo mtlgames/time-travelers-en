@@ -18,7 +18,8 @@ EXTRA = "☆★♪♭♯○△□×→◎●◇◆■♂♀∀ωφψΩΘΛμν�
 # Rows per page where the box is fixed. Groups that open another page have no entry (PAGE); nothing in the game scrolls.
 ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "ending": 1, "hint": 3, "navigation": 3,
         "qte": 1, "menu": 4, "dialog_option": 1, "system": 4, "chapter": 1, "character": 1, "outline_chapter": 1,
-        "outline_hour": 1, "outline": 10, "tip": 10, "tip_media": 10, "help_list": 1, "help_title": 1, "help_page": 1, "help": 5, "tutorial": 4, "tip_filter": 1,
+        "outline_hour": 1, "outline": 10, "tip": 10, "tip_media": 10, "help_list": 1, "help_title": 1, "help_page": 1, "help": 5, "tutorial": 4,
+        "tutorial_notice": 3, "tip_filter": 1,
         "tip_title": 1, "tip_category": 1, "staffroll": 1, "phone_call": 3, "phone_response": 1, "phone_ui": 2,
         "phone_mail_title": 1, "phone_mail_reply": 1, "phone_tips_title": 2, "phone_credits": 1, "phone_dialog": 2}
 # Boxes our build makes wider than the game's (docs/boxes.tsv measures the original):
@@ -33,7 +34,7 @@ SLOT = 0xE000  # a variable while its row is being broken: one private-use chara
 # The build (menu_staffroll.lua) scales a staff-roll row wider than 460 px down to 460, at most to STAFF_MIN of its size.
 STAFF_MIN = 0.8
 PAGE = {"phone_mail": 5, "phone_diary": 5, "phone_tips": 5}  # more rows go to another page
-CENTRED = {"event", "hint", "navigation", "system", "menu", "phone_call"}  # rows of even length read better
+CENTRED = {"event", "hint", "navigation", "tutorial_notice", "system", "menu", "phone_call"}  # rows of even length read better
 PICTURES = Path(__file__).with_name("tip_pictures.tsv")
 TIP_X, TIP_Y, TIP_STEP = 62, 37, 22  # where the first row of a TIPS entry starts, and the distance to the next (patches.tips)
 
@@ -134,6 +135,8 @@ def room(group, i=0, beside=None):
         return limits()[group] - beside[1] * face(group)[" "]
     if group == "narration" and i == 0:
         return 416
+    if group == "tutorial" and i == 3:
+        return 220  # the Cancel button starts 239 px in, and the cursor follows the last row
     if group == "staffroll":
         return int(limits()[group] / STAFF_MIN)
     return limits().get(group, 368)
@@ -162,7 +165,8 @@ def rows(group, text, reserve=(), one_line=None, beside=None):
         if len(made) > 1 and (group in CENTRED or len(CODE.sub("", made[-1])) < 8):
             for narrow in range(top // 3, top, 4):  # the narrowest block with as many rows: no orphaned last word
                 even = fill(words, group, lambda i: narrow, reserve)
-                if len(even) == len(made) and max(pixels(r, group, reserve) for r in even) <= top:
+                if len(even) == len(made) and all(pixels(r, group, reserve) <= min(top, room(group, done + i, beside))
+                                                  for i, r in enumerate(even)):
                     made = even
                     break
         out += made

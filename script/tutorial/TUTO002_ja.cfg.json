@@ -35,7 +35,7 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[複数/ふくすう]のＴＩＰＳがある[場合/ばあい]は、[方向/ほうこう]キーの\\n[上下/じょうげ]で[選/えら]んで、<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]だ。これで\\nＴＩＰＳ[画面/がめん]が[開/ひら]くはずだ。<I>",
-   "en": "If there's more than one, pick with up and down on the D-Pad and confirm with the <ICON\"font_18\"><BLANK18> button. That should open the TIPS screen.<I>",
+   "en": "If there's more than one, pick with up and down on the D-Pad and confirm with <ICON\"font_18\"><BLANK18>. That should open the TIPS screen.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

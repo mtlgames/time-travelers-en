@@ -659,7 +659,7 @@
    "ptr": null,
    "form": "literal",
    "jp": "きせかえを[反映/はんえい]して、[再生/さいせい]を[開始/かいし]します。",
-   "en": "Apply the new look and start playback.",
+   "en": "Play with the new look.",
    "max": null,
    "box": "phone_ui",
    "status": "done",

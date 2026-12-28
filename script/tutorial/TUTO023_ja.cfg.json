@@ -61,7 +61,7 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[方向/ほうこう]キーの[上下/じょうげ]で[時間/じかん]を、[左右/さゆう]で[主人公/しゅじんこう]を\\n[切/き]り[替/か]え、[行/い]きたい[場所/ばしょ]にカーソルを[合/あ]わ\\nせたら<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]です。<I>",
-   "en": "Up and down on the D-Pad change the time, left and right the main character. Move the cursor where you want to go and press <ICON\"font_18\"><BLANK18>.<I>",
+   "en": "Up and down on the D-Pad change the time, left and right the main character. Go where you want and press <ICON\"font_18\"><BLANK18> to confirm.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

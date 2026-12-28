@@ -2299,7 +2299,7 @@
    "ptr": 27580,
    "form": "nul",
    "jp": "＊<TIP188>[日本経済連盟/にほんけいざいれんめい]</TIP>　[会長/かいちょう]　[鴨志田/かもしだ][晴久/はるひさ]\\n<B><TIP189>[経済通産省経済産業政策局/けいざいつうさんしょうけいざいさんぎょうせいさくきょく]</TIP>　　　 [局長/きょくちょう]　[富塚/とみづか][清重/きよしげ]",
-   "en": "<TIP188>Economic Federation</TIP> chair Haruhisa Kamoshida. <B><TIP189>Industrial Policy</TIP> chief Kiyoshige Tomizuka.",
+   "en": "Haruhisa Kamoshida, <TIP188>Japan Economic Federation</TIP>. <B>Kiyoshige Tomizuka, <TIP189>Industrial Policy Bureau</TIP>.",
    "max": null,
    "box": "event",
    "status": "done",

@@ -30,8 +30,10 @@ import warp  # noqa: E402
 
 sys.path.append(str(warp.ROOT / "tools"))
 import gametext  # noqa: E402
+import latin  # noqa: E402
 import layout  # noqa: E402
 import marker  # noqa: E402
+import patches  # noqa: E402
 
 AREA = (20, 186, 460, 272)  # the text rows, ruby space included
 SPEED_AT, SPEED = 0x0891F190, 0x3C043F80  # lui $a0, 1.0: a letter an update
@@ -52,6 +54,22 @@ def entries():
 
 def write_strings(path, rows):
     path.write_text("".join(f"{e['id']}\t{n:x}\n" for n, e in rows), encoding="utf-8")
+
+
+def cover(out, drawn):
+    """OUT/log.txt and OUT/strings.tsv for textcover.py from the strings a tour drew (cp932 text as set by the game)."""
+    import gametext
+    said = {plain(text) for text in drawn}
+    rows = entries()
+    write_strings(out / "strings.tsv", rows)
+    shown = [n for n, e in rows if plain(gametext.compose(e, e["en"])) in said]
+    (out / "log.txt").write_text("".join(f"TEXT {n:x}\n" for n in shown), encoding="utf-8")
+    return len(shown)
+
+
+def plain(text):
+    """Without codes, breaks and spaces: a screen cuts its text into rows."""
+    return re.sub(r"^:[a-z]+=.*?:pos=[\d,]+:|<[^>]*>|\\n|\s", "", text)
 
 
 def quick(text):
@@ -164,6 +182,13 @@ def check(shot, back, rows, entry):
     return "" if -14 <= right - left - want <= spare else f"ink is {right - left} px wide, the text {want}"
 
 
+def font_key():
+    """Changes when the build would make other letters, widths or program code: every shot is old then."""
+    fonts = latin.fonts(warp.ROOT / "work/extract")
+    program = patches.eboot((warp.ROOT / "work/extract/EBOOT.ELF").read_bytes())
+    return hashlib.sha256(b"".join(fonts[name] for name in sorted(fonts)) + program).hexdigest()[:12]
+
+
 def make_states(iso, out):
     states = {}
 
@@ -202,6 +227,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--only", default="", help="regular expression on the string id")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--check", action="store_true", help="only tell whether every line was shot as it is now, without a problem")
     a = ap.parse_args()
     a.iso, a.out = a.iso.resolve(), a.out.resolve()
     shots = a.out / "shots"
@@ -209,11 +235,10 @@ def main():
     warp.events.events()
     rows = entries()
     write_strings(a.out / "strings.tsv", rows)
-    states = make_states(a.iso, a.out)
     memory = a.out / "done.json"
     done = json.loads(memory.read_text(encoding="utf-8")) if memory.exists() else {}
     todo, todo_keys = queue.Queue(), {}
-    font = hashlib.sha256((warp.ROOT / "tools/advances.json").read_bytes()).hexdigest()[:12]
+    font = font_key()
     lines = [(n, e) for n, e in rows if marker.group(e) in ("event", "narration") and re.search(a.only, e["id"])]
     for n, e in lines[:a.limit or None]:
         kind, steps = plan(e)
@@ -223,6 +248,9 @@ def main():
             todo_keys[e["id"]] = key
     total, lock = todo.qsize(), threading.Lock()
     print(f"{total} lines to show", flush=True)
+    if a.check:
+        return bool(total or any(note for i, (_, note) in done.items() if i in {e["id"] for _, e in lines}))
+    states = make_states(a.iso, a.out)
 
     def work(number):
         view = Viewer(a.iso, a.out / f"run_{number}", states)

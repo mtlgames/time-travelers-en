@@ -8,7 +8,20 @@ mem/psp/menu/chara_sellect.xa	000	392,332,78,18	@jpname	-
 mem/psp/menu/chara_sellect.xa	000	394,379,84,17	@jpname	-
 mem/psp/menu/chara_sellect.xa	000	285,422,77,17	@jpname	-
 mem/psp/menu/chara_sellect.xa	000	400,422,79,17	@jpname	-
-mem/psp/menu/chara_sellect.xa	000	386,308,92,10	font=sans-b size=11 min=9 fill=686030 clear=rows	Ressenti☆Man
+# one name in the middle of the plate, where the Japanese has kanji over a small Latin name
+@plate	-	-	font=sans-b size=14 min=11 clear=none	-
+mem/psp/menu/chara_sellect.xa	000	386,307,92,11	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	376,290,108,28	@plate fill=686030	Ressenti☆Man
+mem/psp/menu/chara_sellect.xa	000	264,346,79,11	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	262,331,82,24	@plate fill=404155	Hina Fushimi
+mem/psp/menu/chara_sellect.xa	000	388,350,84,11	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	386,334,87,26	@plate fill=404155	Kyugo Shindo
+mem/psp/menu/chara_sellect.xa	000	393,394,87,11	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	391,379,91,25	@plate fill=693133	Mikoto Shindo
+mem/psp/menu/chara_sellect.xa	000	284,438,82,13	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	281,423,87,25	@plate fill=425e4f	Soma Kamiya
+mem/psp/menu/chara_sellect.xa	000	403,438,73,11	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	398,423,82,25	@plate fill=425e4f	Yuri Fukase
 # Mode select (the second sentence gets one cell of its own; its borrowed tail is blanked)
 @mode	-	-	font=sans-s size=14 fill=7f7f7f align=r clear=alpha	-
 mem/psp/menu/modeselect.xa	000	22,4,229,22	@mode	Start the main Time Travelers story

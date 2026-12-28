@@ -124,8 +124,13 @@ class Game:
         hits = [m.start() + 4 for m in re.finditer(NAME_SIGNATURE, self.ram())]
         if len(hits) != 1:
             raise RuntimeError(f"current-event buffer: {len(hits)} matches")
+        self.name_at = RAM + hits[0]
         # the buffer holds "_SEL_" names too (21 characters, then zeros to at least 24)
-        self.write(RAM + hits[0], event.encode().ljust(24, b"\0"))
+        self.write(self.name_at, event.encode().ljust(24, b"\0"))
+
+    def event(self):
+        """The event that runs now (after a warp)."""
+        return self.run.ws.mem(self.name_at, 24).split(b"\0")[0].decode("ascii", "replace")
 
 
 def table_pattern(data):

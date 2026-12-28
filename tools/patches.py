@@ -5,6 +5,7 @@ import re
 import struct
 
 import layout
+import logwrap
 import reserve
 
 PHONE = "sep/TTP/psp/script/lua/phone/"
@@ -47,6 +48,12 @@ def birthday(data):
                rb'v2=""..v3..cTextCmnBaseMonth..v4;', 1, "zan_flowb.lua")
 
 
+def subtitles(data):
+    """TT Phone calls: the script asks for 0 px between letters, but the engine keeps that for the first row only; the rows
+    that scroll in have its default of 1 px. English needs the 1 px everywhere ("You mean it" ran together)."""
+    return sub(data, rb"this\.msg:Msg_SpaceSet\(0,0,0\);", rb"this.msg:Msg_SpaceSet(1,0,0);", 1, "zan_flowb.lua")
+
+
 def outline(data, names):
     """Route names end where the Japanese ones did (370 px; the script's x is in a 400 px wide space)."""
     calls = re.compile(rb"(text_hen01 = env:Text_CreateSet\(string\.char\([0-9a-fx,]+\), )(\d+)")
@@ -81,6 +88,20 @@ def tips(data, name):
     data = sub(data, rb"text_category01:Pos_SetVal\(314\.0\);", rb"text_category01:Pos_SetVal(310.0);", 2, name)
     data = sub(data, rb"env:Text_WidthSet\( TT1_SCREEN_A, 372 \);", rb"env:Text_WidthSet( TT1_SCREEN_A, 408 );", 1, name)
     return close_rows(data, b"tiptext", 2, name)
+
+
+def filters(data, names):
+    """The folders of the TIPS List: each name has an x of its own, made for the Japanese. English is centred in the folder
+    (130 and 354 on the screen; the script's x is in a 400 px wide space), at one height per row. "？？？" stays."""
+    name = "menu_tipslist2.lua"
+    if len(names) != 8:
+        raise ValueError(f"{name}: {len(names)} folder names, not 8")
+    old = [(b"96", 50), (b"280", 50), (b"90", 87), (b"280", 89), (rb"9[47]", 128), (b"280", 128), (b"87", 167), (b"280", 167)]
+    for i, (text, (x, y)) in enumerate(zip(names, old)):
+        new = (354 if i % 2 else 130) - layout.pixels(text, "tip_filter") / 2
+        data = sub(data, rb"(text_koumoku0%d:Pos_(?:Move|Set)Val\()%s\.0, %d\.0" % (i + 1, x, y),
+                   rb"\g<1>%.1f, %d.0" % (new / 1.2, 89 if y == 87 else y), 2, name)
+    return data
 
 
 def guide(data):
@@ -130,7 +151,8 @@ EBOOT_WORDS = [
 
 def eboot(data, log=None):
     out = bytearray(data)
-    for address, old, new, what in EBOOT_WORDS:
+    wrap = [(address, old, new, "the Text Log wrap") for address, (old, new) in logwrap.words(data).items()]
+    for address, old, new, what in EBOOT_WORDS + wrap:
         at = 0xA0 + address - 0x8804000        # first segment at file offset 0xA0, loaded at 0x8804000
         word, = struct.unpack_from("<I", data, at)
         if word != old:
@@ -147,11 +169,13 @@ def code(changes, read, english, log=None):
     changes["EBOOT.ELF"] = eboot(changes.get("EBOOT.ELF") or read("EBOOT.ELF"), log)
     names = [en for key, en in english.items()
              if key.startswith("menu_outline.lua:") and int(key.split(":")[1], 16) < 0x1500]
+    folders = [en for key, en in english.items() if key.startswith("menu_tipslist2.lua:") and en]
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
     for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
-                        (PHONE + "zan_flowb.lua", lambda d: tickers(birthday(d), rb"txt\[i0\]", 1, "zan_flowb.lua")),
+                        (PHONE + "zan_flowb.lua", lambda d: tickers(subtitles(birthday(d)), rb"txt\[i0\]", 1, "zan_flowb.lua")),
                         (PHONE + "zan_base.lua", lambda d: tickers(d, rb"helpObj|help2Obj", 2, "zan_base.lua")),
                         (MENU + "menu_outline.lua", lambda d: recap(d, names)),
+                        (MENU + "menu_tipslist2.lua", lambda d: filters(d, folders)),
                         (MENU + "menu_tutorial.lua", guide),
                         (MENU + "menu_tip.lua", lambda d: tips(d, "menu_tip.lua")),
                         (MENU + "menu_tipslist4.lua", lambda d: tips(d, "menu_tipslist4.lua")),

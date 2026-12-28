@@ -22,7 +22,7 @@
    "ptr": 100,
    "form": "nul",
    "jp": "オートセーブ[機能/きのう]をＯＮにすると、ゲームの\\n[進行/しんこう]が[自動保存/じどうほぞん]されます。オートセーブ[中/ちゅう]は\\n[画面右上/がめんみぎうえ]に<ICON\"font_25\"><BLANK48>と[出/で]ます。<I>",
-   "en": "When Auto Save is ON, your progress is saved automatically. <ICON\"font_25\"><BLANK48> appears at the top right of the screen during an Auto Save.<I>",
+   "en": "When Auto Save is ON, your progress is saved automatically. <ICON\"font_25\"><BLANK48> appears at the top right of the screen as it saves.<I>",
    "max": null,
    "box": "tutorial",
    "status": "done",

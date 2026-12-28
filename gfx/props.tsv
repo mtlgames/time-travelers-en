@@ -1,0 +1,60 @@
+# Lettering on 3D props and maps that carries story; street and shop signs stay (D9). Survey: tools/debug/props.py
+# The big screens: the flash of telop pictures (flashes.tsv), seen from the street and from the meeting room
+@board	-	-	font=sans-x size=13 min=9 fill=ff1010 glow=3:ff0000 clear=none	-
+sep/H03/psp/model/it/it308e.xc	000	0,8,128,25	clear=cols	-
+sep/H03/psp/model/it/it308e.xc	000	2,4,124,32	@board	WHAT DID YOU LOSE?
+sep/H03/psp/model/it/it308e.xc	000	0,48,128,25	clear=cols	-
+sep/H03/psp/model/it/it308e.xc	000	2,44,124,32	@board	WHAT DID YOU LOSE?
+sep/H03/psp/model/it/it308e.xc	000	0,88,128,25	clear=cols	-
+sep/H03/psp/model/it/it308e.xc	000	2,84,124,32	@board	WHAT DID YOU LOSE?
+sep/C03/psp/model/it/it314d.xc	000	3,26,122,25	clear=cols	-
+sep/C03/psp/model/it/it314d.xc	000	4,23,120,32	@board	WHAT DID YOU LOSE?
+sep/I03/psp/model/it/it319a.xc	000	0,87,128,26	clear=cols	-
+sep/I03/psp/model/it/it319a.xc	000	2,84,124,32	@board	WHAT DID YOU LOSE?
+sep/R03/psp/model/it/it311a.xc	000	2,28,122,24	clear=cols	-
+sep/R03/psp/model/it/it311a.xc	000	3,23,120,32	@board size=12 min=8	YOU ARE BIRDS IN A CAGE
+@small	-	-	font=cond-b size=10 min=8 spacing=-1 fill=ff1010 glow=1.5:e00000 clear=none	-
+sep/S03/psp/model/it/it313a.xc	000	3,99,60,19	clear=cols	-
+sep/S03/psp/model/it/it313a.xc	000	0,94,64,30	@small	WHAT DID\nYOU LOSE?
+sep/C03/psp/model/it/it313b.xc	000	3,99,60,19	clear=cols	-
+sep/C03/psp/model/it/it313b.xc	000	0,94,64,30	@small	WHAT DID\nYOU LOSE?
+# The slips of the mind-reading trick: number on the front, answer on the back (S04A_2000, S04A_2010)
+@slip	-	-	font=hand size=20 min=11 fill=202020 clear=none	-
+sep/S04/psp/model/it/it070a.xc	000	18,34,24,62	clear=cols	-
+sep/S04/psp/model/it/it070a.xc	000	2,34,60,62	@slip size=24	Akina
+sep/S04/psp/model/it/it070b.xc	000	18,12,30,108	clear=cols	-
+sep/S04/psp/model/it/it070b.xc	000	2,14,60,100	@slip size=18 spacing=2	The\nbedroom\nfish\ntank
+sep/S04/psp/model/it/it070c.xc	000	13,8,41,114	clear=cols	-
+sep/S04/psp/model/it/it070c.xc	000	2,8,60,112	@slip size=15 spacing=-1	When I\nsaw my\ngrandkid\nplaying\nwith boxing\ngloves
+# The banner that sends the singer off, and the card with the station's number
+sep/R03/psp/model/it/it170a.xc	000	2,9,252,50	clear=fill:f4f4f4	-
+sep/R03/psp/model/it/it170a.xc	000	6,10,244,24	font=hand size=23 min=14 fill=101010 stroke=0.4:101010 clear=none align=l	Off to the Kohaku!
+sep/R03/psp/model/it/it170a.xc	000	6,34,244,26	font=hand size=21 min=13 fill=101010 stroke=0.4:101010 clear=none align=r	Debut Song: "Time Traveler in Love"
+sep/C01/psp/model/it/it049a.xc	000	5,10,117,28	clear=rows	-
+sep/C01/psp/model/it/it049a.xc	000	5,8,117,28	font=hand size=20 min=12 fill=181818 stroke=0.4:181818 clear=none rot=-4	This is TV Five
+# The letter read out in R04A_3310, shortened to the ruled lines
+sep/R04/psp/model/it/it076a.xc	000	20,42,140,171	clear=rows	-
+sep/R04/psp/model/it/it076a.xc	000	20,38,140,190	font=hand size=10 min=9 spacing=-1 xscale=0.98 fill=202020 align=l valign=t clear=none	Thank you for everything. I'm going\nto the Cylinder Lab alone.\nThere's something I should have told\nyou, but time is short, so I'm writing.\nThe five who survived at the center of\nthe Lost Hole can rewrite time. When\nyou're in danger, you go back and do it\nwithout even knowing. I don't know\nwhy only you five gained that power.\nBut it can stop what Skeleton plans.\nThe Lost Hole gave you the power to\nstop it. Could that be your destiny?\nYou must fight, as a time traveler.\nI know how much it hurts to lose\nsomeone precious.\nBut please, stand up again.\nI believe that a hero can do it.
+# Who calls, on the display of Shindo's phone (S02B_3100)
+sep/S02/psp/model/it/it307a.xc	000	11,28,21,8	clear=cols	-
+sep/S02/psp/model/it/it307a.xc	000	6,24,32,15	font=cond-s size=9 min=8 xscale=0.98 fill=807478 clear=none	Mikoto
+# The name a child wrote on the back of the watch
+@child	-	-	font=hand size=18 min=12 fill=000000 stroke=0.4:000000	-
+sep/M07/psp/model/it/it000c.xc	000	0,0,64,32	clear=alpha	-
+sep/M07/psp/model/it/it000c.xc	000	3,0,40,16	@child clear=none align=l	Hina
+sep/M07/psp/model/it/it000c.xc	000	8,14,52,17	@child clear=none align=r	Fushimi
+# The banner of the hero show
+sep/M07/psp/map/bg593a_0.xc	003	276,445,154,34	clear=rows	-
+sep/M07/psp/map/bg593a_0.xc	003	306,475,119,17	clear=rows	-
+sep/M07/psp/map/bg593a_0.xc	003	276,447,154,29	font=sans-bi size=21 min=14 fill=ffb0ff stroke=1.5:ff6090 clear=none	HEROES MARCH!!
+sep/M07/psp/map/bg593a_0.xc	003	290,476,130,16	font=sans-bi size=12 min=9 fill=58d070 clear=none	Ressenti☆Man in Peril
+# Scratched into the ground, twice in the texture: from near and from far (turned)
+@scratch	-	-	font=hand size=18 min=12 fill=4c4b2ae0 clear=none	-
+sep/H02/psp/map/bg240a_0.xc	000	395,14,112,20	clear=from:396,73	-
+sep/H02/psp/map/bg240a_0.xc	000	395,34,112,20	clear=from:396,73	-
+sep/H02/psp/map/bg240a_0.xc	000	398,10,109,50	@scratch rot=-10	COME CLOSE\nAND YOU DIE
+sep/H02/psp/map/bg240a_0.xc	000	129,3,12,28	clear=from:158,28	-
+sep/H02/psp/map/bg240a_0.xc	000	141,3,12,28	clear=from:158,28	-
+sep/H02/psp/map/bg240a_0.xc	000	129,31,12,28	clear=from:158,28	-
+sep/H02/psp/map/bg240a_0.xc	000	141,31,12,28	clear=from:158,28	-
+sep/H02/psp/map/bg240a_0.xc	000	128,2,26,58	@scratch size=12 min=8 rot=270	COME CLOSE\nAND YOU DIE

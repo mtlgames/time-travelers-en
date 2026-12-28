@@ -55,7 +55,7 @@ sep/H02/psp/telop/sb04a_telop.xa	000	4,72,180,18	@sjob @l	Science Club Member
 sep/H02/psp/telop/sb04a_telop.xa	000	4,93,170,36	@sname @l	Masato Nakayama
 sep/P01/psp/telop/sb19a_telop.xa	000	212,64,210,20	@sjob @r	Tokyo Police ESS Squad Leader
 sep/P01/psp/telop/sb19a_telop.xa	000	252,86,170,36	@sname @r	Joji Nonaka
-sep/P02/psp/telop/sb18a_telop.xa	000	9,70,220,21	@sjob @l	Tokyo Police ESS Superintendent
+sep/P02/psp/telop/sb18a_telop.xa	000	9,70,190,21	@sjob min=11 @l	Tokyo Police ESS Superintendent
 sep/P02/psp/telop/sb18a_telop.xa	000	9,94,170,37	@sname @l	Shin Sawaki
 sep/R02/psp/telop/sb08a_telop.xa	000	11,50,170,18	@sjob @l	Temp Office Worker
 sep/R02/psp/telop/sb08a_telop.xa	000	11,71,170,37	@sname @l	Chiriko Yamabuki
@@ -105,12 +105,6 @@ sep/R03/psp/telop/r03a_0210_c3.xa	000	0,48,480,80	@glow	THE GREAT UPRISING
 sep/R03/psp/telop/r03a_0210_c3.xa	000	0,180,480,80	@glow	IS HERE
 sep/R03/psp/telop/r03a_0210_c3.xa	001	0,48,480,80	@glow	THE GREAT UPRISING
 sep/R03/psp/telop/r03a_0210_c3.xa	001	0,180,480,80	@glow	IS HERE
-# Opaque full-screen pictures: the generator's "nothing changed" test only looks at alpha, so one unseen
-# pixel of the padding (outside every cell) is made transparent
-sep/M07/psp/telop/m07a_*_c1.xa	000	511,511,1,1	clear=alpha	-
-sep/C03/psp/telop/c03a_3240_c11.xa	000	511,511,1,1	clear=alpha	-
-sep/R03/psp/telop/r03a_0210_c3.xa	000	511,511,1,1	clear=alpha	-
-sep/R03/psp/telop/r03a_0210_c3.xa	001	511,511,1,1	clear=alpha	-
 # The four idioms, one word each with a red initial, in the wider of the two cells; the other cell is empty
 @idiom	-	-	font=serif-b size=60 min=60 align=l valign=t clear=none	-
 sep/S04/psp/telop/s04b_0100_c9.xa	000	0,0,512,288	clear=alpha	-
