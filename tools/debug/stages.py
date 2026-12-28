@@ -11,6 +11,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import threading
@@ -44,6 +45,29 @@ STAGES = {
     "home": ("answers", "48*{6 circle;600 -};6 cross;600 -"),
     # the phone's own debug switches: every icon, mail, TIPS entry and diary page is there
     "phone": ("home", "!lua _TTP_DEBUG=true;!lua _TTP_DEBUG_SELECT=true;!lua dbgMail=1;!lua dbgTips=1;!lua dbgDiary=1;10 -"),
+    # its debug menu (Start): R + left/right the kind of call, left/right the call, 3 down + right "pick up = true"
+    "phone_menu": ("phone", "!lua textShow=true;6 start;30 -"),
+    "call": ("phone_menu", "4*{6 rtrigger+right;14 rtrigger};3*{6 down;10 -};6 right;20 -;6 circle;30 -;"
+                           "!lua _TTP_DEBUG=false;916 -"),  # 4 frames before a subtitle of three rows
+    "call_choice": ("call", "1084 -"),  # up to 120 frames before two answers
+    "mail_list": ("phone", "6 right;40 -;6 circle;200 -"),
+    "mail": ("mail_list", "6 circle;200 -"),
+    "diary": ("phone", "6 down;40 -;6 right;40 -;6 circle;200 -"),
+    "net_list": ("phone", "6 down;40 -;2*{6 right;40 -};6 circle;200 -"),
+    "net": ("net_list", "6 circle;200 -"),
+    "net_page": ("net", "6 circle;200 -"),
+    "diary_list": ("diary", "2*{6 circle;200 -}"),
+    # boxes of the story part, just before they open
+    "card": ("-", "!event P02A_0000;4*{6 circle;300 -};6 down;30 -;6 circle;680 -"),
+    # the card of the last chapter: its caption is a character's name (the branch at 0x88fed08 decides)
+    "special_card": ("-", "!poke 88fed08=24150001;!event C01A_0020;4*{6 circle;300 -};6 down;30 -;6 circle;680 -"),
+    "choice": ("P01A_0010_SEL_P01A_00", "4*{6 circle;300 -}"),
+    "qte": ("R03Q_2120", "2*{6 circle;300 -}"),
+    "time_stop": ("choice", "6 down;30 -;6 circle;500 -;6 down;60 -;30*{6 circle;300 -};900 -;2*{6 circle;300 -;900 -};"
+                            "6 circle;300 -;400 -"),
+    "help_row": ("help_list", "6 down;40 -"),
+    "menu_help": ("menu", "4*{6 down;20 -}"),
+    "guide": ("-", "!event P02A_0000;4*{6 circle;300 -};36 -;6 circle;900 -;3*{6 circle;300 -};6 start;200 -;4*{6 down;20 -}"),
 }
 LOCKS = {name: threading.Lock() for name in STAGES}
 
@@ -60,6 +84,11 @@ def play(game, route):
             value = value == "true" if value in ("true", "false") else float(value)
             if not luaram.put(game, name, value):
                 raise RuntimeError(f"no Lua variable {name}")
+        elif step.startswith("!event "):  # at the title menu: the event New Game starts
+            game.set_event(step[7:])
+        elif step.startswith("!poke "):  # "!poke 88fed08=24150001": a 32-bit word in RAM, both in hex
+            address, _, word = step[6:].partition("=")
+            game.write(int(address, 16), struct.pack("<I", int(word, 16)))
         elif step.startswith("!stick "):  # "!stick down 60": hold the analog stick for 60 frames
             _, way, frames = step.split()
             y = {"up": 1, "down": -1}[way]

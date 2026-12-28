@@ -116,12 +116,16 @@ class Game:
         self.play(title)
         if event == "-":
             return
+        self.set_event(event)
+        self.play(new_game)
+
+    def set_event(self, event):
+        """At the title menu: the event New Game starts."""
         hits = [m.start() + 4 for m in re.finditer(NAME_SIGNATURE, self.ram())]
         if len(hits) != 1:
             raise RuntimeError(f"current-event buffer: {len(hits)} matches")
         # the buffer holds "_SEL_" names too (21 characters, then zeros to at least 24)
         self.write(RAM + hits[0], event.encode().ljust(24, b"\0"))
-        self.play(new_game)
 
 
 def table_pattern(data):

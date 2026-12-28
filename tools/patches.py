@@ -83,6 +83,14 @@ def tips(data, name):
     return close_rows(data, b"tiptext", 2, name)
 
 
+def guide(data):
+    """The Beginner's Guide box is a fixed picture made for three rows with furigana, 26 px apart. English has up to four:
+    20 px apart, without the furigana space, they end above the Cancel button."""
+    name = "menu_tutorial.lua"
+    data = sub(data, rb"(?m)^(\t\ttxt_obj:Msg_SpaceSet\( 1, )-6, 1 \);", rb"\g<1>-1, -1 );", 1, name)
+    return sub(data, rb"txt_obj:Pos_SetVal\( 118, 78 \);", rb"txt_obj:Pos_SetVal( 118, 75 );", 1, name)
+
+
 def staffroll(data, rows):
     """Rows wider than 460 px are drawn smaller (D16). rows: every English row of the roll."""
     font, limit = layout.face("staffroll"), layout.WIDER["staffroll"]
@@ -144,6 +152,7 @@ def code(changes, read, english, log=None):
                         (PHONE + "zan_flowb.lua", lambda d: tickers(birthday(d), rb"txt\[i0\]", 1, "zan_flowb.lua")),
                         (PHONE + "zan_base.lua", lambda d: tickers(d, rb"helpObj|help2Obj", 2, "zan_base.lua")),
                         (MENU + "menu_outline.lua", lambda d: recap(d, names)),
+                        (MENU + "menu_tutorial.lua", guide),
                         (MENU + "menu_tip.lua", lambda d: tips(d, "menu_tip.lua")),
                         (MENU + "menu_tipslist4.lua", lambda d: tips(d, "menu_tipslist4.lua")),
                         (MENU + "menu_staffroll.lua", lambda d: staffroll(d, roll))):

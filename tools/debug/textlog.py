@@ -26,7 +26,7 @@ MARKUP = re.compile(r"<[^>\n]*>|\[(?=[^\[\]/]*/[^\]]*\])|/[^\[\]/]*\]")
 
 class Tap:
     def __init__(self, game, swap=None):
-        self.game, self.swap, self.seen, self.cut = game, swap, [], []
+        self.game, self.swap, self.seen, self.cut, self.objects = game, swap, [], [], []
         game.run.ws.call("cpu.breakpoint.add", address=SETTEXT, enabled=True)
         game.run.run_to = self.run_to  # game.play() advances through this
 
@@ -58,6 +58,7 @@ class Tap:
             ws.call("cpu.setReg", name="a2", value=place)
             raw = new
         self.seen.append((self.game.frame, raw))
+        self.objects.append(regs["a0"])
         room, = struct.unpack("<H", ws.mem(regs["a0"] + CAPACITY, 2))
         said = MARKUP.sub("", raw.decode("cp932", "replace"))
         if len(said) >= room:
