@@ -46,6 +46,12 @@ NEW_GAME = "4*{6 circle;300 -};6 down;30 -;6 circle;900 -"
 SLOT_STRIDE, CLEARED = 0x43C, 0x1AC  # one slot record; its "TT Phone open" byte (EBOOT IsOpenTTPhone)
 
 
+# (RAM address, instruction) in the running EBOOT:
+# 1. "bnez v0" after strncmp(chapter, "M07"): else the chart's init closes it when no box was ever reached
+# 2. "jal 0x8943524": the init lists every box, then this rebuilds the list from the reached ones only
+CHART_PATCHES = [(0x0893728C, 0x14400005), (0x089386D0, 0x0E250D49)]
+
+
 def expand(route):
     """N*{a;b} -> a;b;a;b... (no nesting)."""
     return re.sub(r"(\d+)\*\{([^}]*)\}", lambda m: ";".join([m[2]] * int(m[1])), route)
@@ -59,13 +65,17 @@ class Game:
         self.frame = 0
 
     def play(self, route):
-        """Route steps, plus "!clear": mark save slot 1 as cleared (opens TT Phone and the mode select).
+        """Route steps, plus "!clear": mark save slot 1 as cleared (opens TT Phone and the mode select), and
+        "!chart": let the time travel chart open (before pressing Start).
         Rotation QTEs take a D-pad circle: 5*{4 right;4 up;4 left;4 down}."""
         if not route or route == "-":
             return
         for step in expand(route).split(";"):
             if step.strip() == "!clear":
                 self.write(self.play_data() + CLEARED, b"\x01")
+                continue
+            if step.strip() == "!chart":
+                self.open_chart()
                 continue
             for frames, keys in psp.parse_route(step):
                 self.run.press(keys)
@@ -86,6 +96,14 @@ class Game:
         if len(hits) != 1:
             raise RuntimeError(f"play data: {len(hits)} matches")
         return hits[0]
+
+    def open_chart(self):
+        """Show the whole time travel chart on a warped game: nop the two EBOOT instructions in CHART_PATCHES."""
+        for addr, word in CHART_PATCHES:
+            found = struct.unpack("<I", self.run.ws.mem(addr, 4))[0]
+            if found not in (word, 0):
+                raise RuntimeError(f"chart patch: {found:08x} at {addr:08x}, want {word:08x}")
+            self.write(addr, bytes(4))
 
     def ram(self):
         return self.run.ws.mem(RAM, RAM_SIZE)
