@@ -1,10 +1,11 @@
 """The review reports as one list to judge: what each finding wants, beside the English as it stands.
 
-    python -X utf8 tools/findings.py REPORT.md ... [--level critical,important|minor] --out FILE
+    python -X utf8 tools/findings.py REPORT.md ... [--level critical,important|minor] [--over MINE.tsv] --out FILE
 
 FILE gets, for each finding, `id<TAB>suggested English` below comment lines with the reason and the current English.
-Delete or reword what you don't agree with, then `batches.py fix FILE --since none`. Lines that don't parse are listed at the end
-as `#?` and need reading.
+Lines that don't parse are listed at the end as `#?` and need reading. Write your own rulings to MINE.tsv, as `id<TAB>your
+wording` or `id<TAB>-` (the line stays as it is; ids without a finding are added), run it again with --over, which writes the
+plain list, then `batches.py fix FILE --since none`.
 """
 import argparse
 import json
@@ -47,11 +48,10 @@ def findings(path, levels):
         if len(parts) < 3:
             yield found[1], rest, None
             continue
-        new = parts[-1].strip()
-        if len(new) > 1 and new[0] == new[-1] and new[0] in "`":
-            new = new[1:-1]
-        elif len(new) > 1 and new[0] == "“" and new[-1] == "”" and "“" not in new[1:]:
-            new = new[1:-1]
+        new = re.sub(r"^\**Suggested EN:?\**:?\s*", "", parts[-1].strip())
+        for a, b in ("**", "``", '""', "“”") * 2:
+            if len(new) > 1 and new[0] == a and new[-1] == b and a not in new[1:-1].strip("*"):
+                new = new[1:-1]
         yield found[1], " - ".join(parts[:-1]), new.strip()
 
 
@@ -59,8 +59,19 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("reports", nargs="+")
     ap.add_argument("--level", default="critical,important")
+    ap.add_argument("--over")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    if a.over:
+        rows = {name: new for path in a.reports for name, _, new in findings(path, a.level.split(",")) if name and new}
+        for line in Path(a.over).read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith("#"):
+                name, new = line.split("\t", 1)
+                rows[name] = new
+        rows = [f"{name}\t{new}\n" for name, new in rows.items() if new != "-"]
+        Path(a.out).write_text("".join(rows), encoding="utf-8", newline="\n")
+        print(len(rows), "lines to change")
+        return
     now, lines, odd, n = english(), [], [], 0
     for path in a.reports:
         for name, reason, new in findings(path, a.level.split(",")):

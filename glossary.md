@@ -315,3 +315,8 @@ Not enforced by the tool (inflected or context-bound), but binding:
   Spring'; 清楚、可憐、時々おきゃん 'Pure, Pretty, and at Times a Tomboy'.
 - Credits: 白土晴一 Seiichi Shirato (the game's ruby reads しらと); 倉狩健一 Kenichi Kurakari (the opening movie prints it); （50音順） (In Japanese
   alphabetical order).
+- Words drawn into pictures only: うどんはおかず Udon Is a Side Dish; しゅんすけ Shunsuke; K村君 K-mura; セール警報 Sale Alert; 緑ヶ丘高校A Midorigaoka High A;
+  欧州原子核研究機構 CERN; 永田町 Nagatacho; 特命相 Minister; 前川敦美 Atsumi Maekawa; 鈴宮ハルク Hulk Suzumiya; グラップラー河合 Grappler Kawai;
+  即身仏ダイエット Living-Mummy Diet; 桃尻体操 Peach-Butt Workout; 事象の地平線 Event Horizon; 光円錐 Light Cone; 時間的領域 Timelike Region;
+  空間的領域 Spacelike Region; 加速空洞 Accelerating Cavity; 陽電子源 Positron Source.
+- TT Phone: twin calls differ on purpose: まこと in the Japanese stays Makoto, みこと stays Mikoto, also in the player's choices.

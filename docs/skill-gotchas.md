@@ -26,3 +26,11 @@
 - `references/pipeline.md` A TIP resource can hide the first lines of an otherwise valid message. Keep the directive and reserve the image rectangle when generating markers.
 - `references/emulator-qa.md` Shorter markers changed when Time Stop was ready. Wait for the Hint button or an extra Circle press can miss the entire screen.
 - `references/pipeline.md` The repo's `skill.SCRIPTS` is a string. Convert it to a Path before joining script names with the slash operator.
+- `references/translation.md` A codex review can write its report and never exit, and one that dies leaves an empty file: give each agent a time limit, and accept a report only if it holds its Assessment heading. An agent count is not a report count.
+- `references/translation.md` Reviewers that see one line with 2 neighbours "fix" deliberate name swaps (まこと / みこと). Compare twin files before taking such a finding.
+- `references/translation.md` The story pass still found a wrong grammatical subject in a two-man gag after a clean batch review: a silent subject needs the whole scene.
+- `references/platform-psp.md` PMF text burned into frames: re-encode only the closed groups of pictures that hold it and refill the old packets, so the file keeps its size and layout. Seeking with ffmpeg `-ss` in a PMF gives broken frames: decode from the start.
+- `references/platform-psp.md` An erase box must end when the Japanese has faded: a few frames too long cuts into the picture that follows. Compare the first frames after every cue with the original.
+- `references/graphics.md` PIL's `getbbox()` on RGBA ignores colour under zero alpha: use `getbbox(alpha_only=False)` to compare textures.
+- `references/emulator-qa.md` Parallel ffmpeg and x264 jobs fail with "paging file too small" when other agents fill the memory: keep finished pieces in a cache so a rerun goes on from there.
+- `references/pipeline.md` A disc build that ends while an emulator holds the image open fails at the last copy and leaves the old image in place. Check the image's time (or its bytes) before trusting a screenshot, and build to a new name or close the emulators first.

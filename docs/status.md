@@ -2,40 +2,69 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation pending. Phases 0-5 done.
-- **Done:** phase 1 recon (`docs/re/`). Phase 2 debug tool: `tools/debug/warp.py` + `scenes.tsv` (67 scenes, all from a
-  cold boot, `docs/re/debug.md`): every chapter opening, menus, time travel chart and its help, TT Phone, choices, 9 QTE
-  kinds, ending and staffroll, string viewer (`warp.py string EVENT:INDEX`), `events.py` lists every event and string id,
-  `bp.py` shows which code runs.
-- **Phase 3 verified:** `tools/build.py` rebuilds all 38 CPKs and the 14-file ISO byte for byte from a fresh
-  extraction. `build/time_travelers_en.iso` is still Japanese. SHA-1 matches `rom.sha1`, cold boot reaches the
-  title menu. The phase check in `docs/status.json` uses a separate temporary ISO (about 3 minutes).
-- **Phase 4 verified:** 940 JSON banks under `script/`. The fresh-disc gate in `docs/status.json` passed
-  (19,659 text entries, 333 data rows, 19,908 distinct source positions, 47 copies). See `docs/re/text.md`
-  for formats, pointer bases, shared strings, Lua byte lists, QTE answers and UTF-8 exceptions.
-- **Phase 5 verified:** `python -X utf8 tools/marker.py check` passed (smoke and boxes, zero problems). It builds a separate
-  `build/time_travelers_marker.iso` after unpack. 19,370 tags in 925 files, 37 measured groups.
-  Native proportional fonts extended with ASCII. The signed executable and resized data install cold boot
-  in PPSSPP. Routes and caveats in `docs/re/marker.md`. Tag lookup in `work/marker/index.tsv`.
-  Marker SHA-1 `6e870a9ca52ae35e316e3ff850ca17b5708e3480`. Debug material only.
-- **Next (phase 6):** read the skill's translation and graphics references. Set up batches and briefs.
-  Filter via `marker.group` and `marker.unused` (289 extra exclusions beyond phase 4). Translate the
-  diary date formats instead of the stored dummy titles. Use `docs/boxes.tsv`, `tools/widths.py` and
-  the Lua control and variable rules before fitting real English. Keep the QA-only changes out of builds.
-- **Debug tool gaps, needed before phase 8 QA (not for phases 3-7):**
-  - Time travel chart boxes don't draw: their visited flag comes from play history (`docs/re/debug.md`). Set the flags
-    (box `+0x5F`), or play a route that reaches boxes.
-  - Use the marker debug paths for TT Phone mail, diary, TIPS, subtitles and credits as needed.
-    The phone history list still needs a route with calls recorded.
-  - The string viewer shows event strings only, not TIPS, TT Phone or chart text.
-  - A failed QTE ends on a black screen with a SAVE badge in a warped game. Guess: the chart it should go to closes
-    itself (same cause as above); try `!chart` first.
-- **Machine:** other agents share it (their emulators can hold all 10 slots; `--jobs 3` is enough). Long runs go through
-  `trail.py`, which keeps a shot and state per step.
-- **Risks:** `tt1.flo` has fixed records. The marker proved growth but full English needs its own tests.
-  Preserve ENDLESS save keys and the Time Stop delimiter. Audit moved CPK assets before release.
-  `avant_title.pmf` has burned-in Japanese subtitles.
-- **Not checked:** keyboard input in the PPSSPP window (only scripted input, headless) and data precedence
-  with an existing memory stick install. Without an install, renaming the disc DNS gave a black screen.
+- **Phase:** 7. Build pending: everything is translated and redrawn, nothing of it is in the shipped ISO yet. Phases 0-6 done.
+- **Done, phases 1-5:** recon (`docs/re/`), debug tool (`tools/debug/warp.py` + `scenes.tsv`, 67 scenes from a cold boot),
+  byte-identical rebuild (`tools/build.py`, still an unedited disc), extraction (940 banks in `script/`), marker disc and
+  measured boxes (`tools/marker.py`, `docs/boxes.tsv`, `docs/re/marker.md`).
+- **Phase 6 verified:** `python -X utf8 tools/phase6.py` (script check and lint, story-pass verdicts, graphics, movies, survey).
+  - Script: 19,370 entries in `script/*/*.json`, field `en`, flowing English. `tools/gametext.py` turns it into the game's string.
+    114 batches and 56 chapters reviewed by codex, every finding applied or ruled out (`tools/review.py`, `tools/findings.py`).
+    A text change makes its chapter's verdict stale: the steps are in the docstring of `tools/review.py`.
+  - Graphics: `gfx/*.tsv` through `tools/gfx.py`; `gfx.edits()` gives the build 197 files. Survey in `docs/re/graphics.md`.
+  - Movies: 13 `.pmf` through `tools/movie.py`; `movie.edits()`. Cached in `work/mov/cache`; `avant_title` takes 5 minutes
+    after a change of an A01A line (its subtitles come from `script/`).
+  - `tools/gfx_disc.py --movies` put the redraws on a disc with the original text: it boots, and 10 menu scenes and the first minute
+    of the prologue movie were seen in the emulator. The other textures and 12 movies have not been seen in the game.
+    Close the emulators before a build: a locked image keeps its old content and only the log says so.
+
+## Phase 7: what the build must do
+
+- Put `script/`, `gfx.edits()` and `movie.edits()` (add `umd/` before its paths, as `tools/gfx_disc.py` does) through
+  `tools/edited_disc.py`. The marker build (`tools/marker.py`) has the font extension and the signed EBOOT to reuse.
+- **Widened boxes** the texts already count on (`WIDER` in `tools/layout.py`):
+  - `menu_outline.lua` chapter labels need their own x, further left (`text_hen01 = env:Text_CreateSet(label, x, ...)`; the
+    hour is at x=340, the longest Japanese label starts at 180).
+  - `menu_tip.lua`: category centre `Pos_SetVal(314.0)` and its later copy about 5 px left; the bracket in `tipview.xa` already
+    moved 10 px left. Staff roll 460 px, phone dialogs 330 px.
+- **Lua and EBOOT text glue:** `"Mikoto is "..place..", "` needs its spaces (zan_define 000d85, 00d76b). Birthday and TIPS dates
+  end in "." (sp_z01.bin:000140). `getTipsSaveData`/`getDebugTipsSaveData` in zan_flows.lua put a Japanese date (年/月/日。) in `%s`:
+  make it English; tips.bin:0007a4 expects a full date ending in a period; in 0007bc 0007c8 0008dc 0008ec 0008fc 000988 00098c
+  000998 `%s` is only the day number ("day %s of this month"). EBOOT 2ce5d8 キャラ has a 6-byte slot ("Cast") while graphics say
+  "Character". EBOOT 2ce898 "ESS" may be a compared key. The avant list text says "15:00 Preview", its graphics "Episode 2 Preview".
+  `phone_tips_title` rows contain `$\n`: check that split() trims.
+- **Engine, wanted:**
+  - Typing speed counts bytes / 2, so ASCII appears at half speed: small EBOOT patch (find it with `tools/debug/mipsre.py`).
+  - The engine appends "。" to spoken lines without end punctuation: check with English.
+  - Narration boxes show 2 rows a page, `<B>` waits inside a page, Latin text never wraps by itself. A third row would free the trimmed
+    lines in `docs/polish.md`.
+  - One 41-character speech row drew nothing, twice: find out why.
+  - Phone diary, mail and TIPS pages hold 5 rows: longer texts need extra pages (`tools/insert.py` phone()).
+  - TIPS "By Name" sorts by Japanese reading order: check the sort key.
+- **Limits:** Lua rows can grow; EBOOT rows keep their byte slots; chart titles 91 bytes; `tt1.flo` has fixed records. Keep the
+  ENDLESS save keys and the Time Stop delimiter. Audit moved CPK assets before release.
+- `docs/polish.md`: every line ticked or ruled by the end of phase 7.
+
+## To check on screen (phase 8)
+
+- The list at the end of `docs/re/graphics.md`. ① should be a heart, ② is é ("~" stands in for ① in S03A_3100:1, S03Q_3080:1).
+- The French mail H03A_1120 (rows 1, 2, 4 are converted by the build).
+- C06A_3220f_1:0: Kai seems to speak to the soldiers running in. C02A_3100:8: who lacks the item. C01A_0050:0: 彼, "him".
+- Call files hold stage directions ("Makoto strikes a pose"). If any shows on screen, the name gives the reveal away.
+- 75 movies were sampled at two frames only, and nobody listened to them: look for speech without subtitles.
+
+## Debug tool gaps, needed before phase 8
+
+- Time travel chart boxes don't draw: their visited flag comes from play history (`docs/re/debug.md`). Set the flags (box `+0x5F`),
+  or play a route that reaches boxes.
+- Use the marker debug paths for TT Phone mail, diary, TIPS, subtitles and credits. The phone history list still needs a route with
+  calls recorded. The string viewer shows event strings only.
+- A failed QTE ends on a black screen with a SAVE badge in a warped game (guess: the chart it should go to closes itself; try
+  `!chart` first).
+
+## Standing notes
+
+- **Machine:** other agents share it: emulators fill the slots and memory runs out (a movie render failed with "paging file too
+  small"). `--jobs 3`, and no movie render beside other big jobs. Long runs go through `trail.py`.
+- **Not checked:** keyboard input in the PPSSPP window, and data precedence with an existing memory stick install.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing blocking. Rulings D10-D15 in `docs/decisions.md` are the agent's defaults: change any.

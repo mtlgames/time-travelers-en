@@ -2182,7 +2182,7 @@
    "ptr": 24412,
    "form": "nul",
    "jp": "みこと「[何/なん]で[私/わたし]からかかってきてるの？」",
-   "en": "Why am I getting a call from me?",
+   "en": "Why's it say I'm the one calling?",
    "max": null,
    "box": "event",
    "status": "done",

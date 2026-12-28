@@ -12,6 +12,11 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/smoke.py [ISO]` (cold boot to the title menu; boots the original while there is no build)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "2550 -;6 circle;240 -" --sheet` (never pipe it: the exit code is the result)
 - Debug:    `python -X utf8 tools/debug/warp.py go EVENT` | `string EVENT:INDEX` | `regen tools/debug/scenes.tsv` (no user saves needed)
+- Text:     `python -X utf8 tools/batches.py check` | `lint` | `fix FILE.tsv --since none [--dry]` (id, tab, English: the way to change `script/`)
+- Review:   `python -X utf8 tools/review.py batches|story|verdicts` (codex; its docstring has the steps after a text change), `tools/findings.py` to judge
+- Graphics: `python -X utf8 tools/gfx.py check|draw` (`gfx/*.tsv`); movies: `tools/movie.py check|sheet` (`gfx/movies.tsv`, `gfx/previews.tsv` via `tools/tilt.py`)
+- Try art:  `python -X utf8 tools/gfx_disc.py --movies` -> build/time_travelers_gfx.iso (original text, English graphics)
+- Phase 6:  `python -X utf8 tools/phase6.py` (all of the above in one gate)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 

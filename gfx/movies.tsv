@@ -4,11 +4,11 @@
 @card	-	-	-	font=sans-m size=17 min=16 fill=d2d2d2 align=l erase=none	-
 @black	-	-	-	erase=fill:000000	-
 # ---- the prologue that opens a new game
-avant_title	22	310	180,40,120,192	@black	-
-avant_title	60	296	132,70,300,24	@card in=8 out=22	When people learn
-avant_title	88	296	132,94,300,24	@card in=8 out=22	the true nature of this world,
-avant_title	120	296	132,118,300,24	@card in=8 out=22	will that be happiness for them?
-avant_title	190	296	132,142,300,24	@card in=8 out=22	Or will it be misery?
+avant_title	22	288	180,40,120,192	@black	-
+avant_title	60	285	132,70,300,24	@card in=8 out=22	When people learn
+avant_title	88	285	132,94,300,24	@card in=8 out=22	the true nature of this world,
+avant_title	120	285	132,118,300,24	@card in=8 out=22	will that be happiness for them?
+avant_title	190	285	132,142,300,24	@card in=8 out=22	Or will it be misery?
 avant_title	734	830	20,220,440,44	@voice out=6	=A01A_0000a:0
 avant_title	1005	1115	20,220,440,44	@voice	=A01A_0020:0
 avant_title	1118	1229	20,220,440,44	@voice	=A01A_0020:1

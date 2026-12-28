@@ -3,6 +3,7 @@
     python -X utf8 tools/phase6.py
 
 - `batches.py check` and `lint`: the whole script is English, within its boxes, codes and glossary kept
+- every batch has a whole review report (work/review)
 - `qa_gate.py check`: every chapter has a current story-pass verdict ok or fixed
 - `gfx.py check`: every redrawn texture is drawn, changed and fits; and every file of the graphics survey
   (docs/re/graphics.md) is among the files the redraws change
@@ -49,6 +50,16 @@ def uncovered():
     return bad
 
 
+def unreviewed():
+    """Batches without a whole report: a review agent that died leaves an empty or cut one behind."""
+    bad = []
+    for batch in sorted((ROOT / "work/tl").glob("b[0-9][0-9][0-9].tsv")):
+        report = ROOT / "work/review" / f"{batch.stem}.md"
+        if not report.exists() or "# Assessment" not in report.read_text(encoding="utf-8"):
+            bad.append(f"review: no whole report for {batch.stem}")
+    return bad
+
+
 def run(*cmd):
     p = subprocess.run(PY + [str(c) for c in cmd], cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
@@ -69,9 +80,10 @@ def main():
         for name, (code, out) in zip(jobs, pool.map(lambda cmd: run(*cmd), jobs.values())):
             print(f"== {name}: {'ok' if code == 0 else f'FAIL ({code})'}\n{out}", flush=True)
             failed |= code != 0
-    bad = uncovered()
-    print(f"== survey: {'FAIL' if bad else 'ok'}", *bad, sep="\n")
-    return failed or bool(bad)
+    for name, bad in (("batch reviews", unreviewed()), ("survey", uncovered())):
+        print(f"== {name}: {'FAIL' if bad else 'ok'}", *bad, sep="\n")
+        failed |= bool(bad)
+    return failed
 
 
 if __name__ == "__main__":

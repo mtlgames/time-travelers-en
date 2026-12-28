@@ -5,7 +5,8 @@ order, the way a player meets it, judging what per-batch review (single lines, +
 A chapter follows one route for one hour, scene by scene (`P02A_0210`). Choices, quick-time events and bad endings are
 alternatives, listed one after another: don't read them as one sequence. A suggested line is a complete replacement with
 every `<...>` code of the original, short enough for the box (speech about 106 characters, thought and narration 88, phone calls 80, choices, bad-ending
-and TIPS titles 27). Earlier reviews settled single lines: report only what clearly hurts the chapter, not alternatives.
+and TIPS titles 27). Third-person past narration beside
+first-person thoughts is the original's own form (its ＊＊ and ＊ lines): not a finding. Earlier reviews settled single lines: report only what clearly hurts the chapter, not alternatives.
 Read-only: no edits, no git, no subagents. Return the report as your final message.
 
 ## Inputs (paths in your dispatch)

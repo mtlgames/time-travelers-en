@@ -3430,7 +3430,7 @@
    "ptr": 38608,
    "form": "nul",
    "jp": "[雛/ひな]「すみません。でも、これでバスを<TIP368>[足/あし][止/ど]め</TIP>でき\\nました」",
-   "en": "I'm sorry. But now we've <TIP368>stopped the bus in its tracks</TIP>.",
+   "en": "I'm sorry. But at least we've <TIP368>slowed the bus down</TIP>.",
    "max": null,
    "box": "event",
    "status": "done",

@@ -241,7 +241,7 @@ mag((64, 108, 59, 17), lambda c: (c.mean(2) > 195) | ((c[..., 0] > 200) & (c[...
     'font=cond-b size=8 min=5 fill=f07010 stroke=1:ffffff', 'Those Ad Beauties,\\nAll Together!')
 box(P, 124, 14, 7, 32)
 label(P, (123, 12, 9, 36), 'font=cond-b size=7 min=5 fill=201818 rot=90', 'POM!')
-mag((141, 8, 92, 10), dark(200), 'font=cond-b size=8 min=6 fill=604838', 'Only at Five-Leven.')
+mag((141, 8, 92, 10), dark(200), 'font=cond-b size=8 min=6 fill=604838', 'Only at Five Leven.')
 mag((160, 21, 56, 19), pink, 'font=cond-b size=8 min=6 fill=f02878', 'New: Budget\\nSweets!')
 red = lambda c: (c[..., 0] > 170) & (c[..., 1] < 160)
 box(P, 134, 133, 103, 27, red, 1)
