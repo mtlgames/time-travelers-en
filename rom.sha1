@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+e8b6a6fdab73b50948c57818b127cb9b36b87caa  rom/Time Travelers.iso

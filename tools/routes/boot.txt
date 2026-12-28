@@ -1,0 +1,4 @@
+# boot -> warnings, logos, title -> close the data-install notice with circle -> title menu
+2550 -
+6 circle
+240 -
