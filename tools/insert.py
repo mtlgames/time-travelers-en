@@ -73,6 +73,71 @@ def phone(data, rows, call):
     return bytes(out)
 
 
+def pages(data, kind, rows):
+    """A TT Phone table (mail, diary or tips) with each page's text given as a list: one string, or several when the
+    English needs more pages. rows: [(entry, [bytes])]. Titles and replies take one string."""
+    text = {e["ptr"]: parts for e, parts in rows}
+    count = u32(data, 8)
+    records = [list(struct.unpack_from("<8I", data, 16 + 32 * i)) for i in range(count)]
+    start = 16 + 32 * count
+    lists, at = [], []
+    title, listing = (3, 4) if kind == "tips" else (1, 2)
+    for i, r in enumerate(records):
+        if kind == "mail":
+            end = records[i + 1][listing] if i + 1 < count else records[0][3]
+            n = (end - r[listing]) // 4
+        else:
+            n = r[0] if kind == "tips" else r[3]
+        lists.append([part for p in range(r[listing], r[listing] + 4 * n, 4) for part in text[p]])
+        at.append(16 + 32 * i + 4 * title)
+    page_start, pos = start, []
+    for i, parts in enumerate(lists):
+        pos.append(page_start)
+        page_start += 4 * len(parts)
+    answers_old = [(records[i][3], records[i][0] >> 16) for i in range(count)] if kind == "mail" else []
+    answer_bytes = bytearray()
+    answer_ptrs = []
+    for i, (old, n) in enumerate(answers_old):
+        records[i][3] = page_start + len(answer_bytes)
+        for k in range(n):
+            answer_ptrs.append((page_start + len(answer_bytes), old + 8 * k))
+            answer_bytes += data[old + 8 * k:old + 8 * k + 8]
+    out = bytearray(data[:16])
+    for i, (r, parts) in enumerate(zip(records, lists)):
+        r[listing] = pos[i]
+        if kind == "tips":
+            r[0] = len(parts)
+        elif kind == "diary":
+            r[3] = len(parts)
+        else:
+            if len(parts) > 0xFFFF:
+                raise ValueError("too many mail pages")
+            r[0] = r[0] & 0xFFFF0000 | len(parts)
+        out += struct.pack("<8I", *r)
+    out += bytes(4 * sum(map(len, lists))) + answer_bytes
+
+    def add(where, raw):
+        put(out, where, len(out))
+        out.extend(raw + b"\0")
+
+    for i, parts in enumerate(lists):
+        (only,) = text[at[i]]
+        add(at[i], only)
+    for i, parts in enumerate(lists):
+        for k, raw in enumerate(parts):
+            add(pos[i] + 4 * k, raw)
+    for new, old in answer_ptrs:
+        (only,) = text[old]
+        add(new, only)
+    want = [raw for i in range(count) for raw in text[at[i]]]
+    spans = list(pools.phone_table(bytes(out), kind))
+    got = [bytes(out[s.offset:s.offset + s.size]) for s in spans]
+    wanted = sorted(want + [p for parts in lists for p in parts] + [text[old][0] for _, old in answer_ptrs])
+    if sorted(got) != wanted:
+        raise ValueError(f"{kind}: inserted pages differ")
+    return bytes(out)
+
+
 def direct(data, rows):
     out = bytearray(data)
     for entry, raw in sorted(rows, key=lambda r: -r[0]["offset"]):

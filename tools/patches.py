@@ -1,0 +1,100 @@
+"""Code the English needs: glue between translated pieces, boxes made wider, positions that depend on the text.
+
+Each patch names how many places it must hit, so a wrong or already patched input fails the build."""
+import re
+import struct
+
+import layout
+
+PHONE = "sep/TTP/psp/script/lua/phone/"
+MENU = "mem/psp/script/lua/menu/"
+
+
+def sub(data, pattern, repl, count, name):
+    out, n = re.subn(pattern, repl, data)
+    if n != count:
+        raise ValueError(f"{name}: {pattern!r} hit {n} places, not {count}")
+    return out
+
+
+def phone_status(data):
+    """"Mikoto is having lunch at school.": the Japanese puts the place first, English after the activity."""
+    name = "zan_define.lua"
+    data = sub(data, rb'cTextEventMkt\.\.this\.area\.view\.\."[^"]*"\.\.cEvent\[stat\]\.stat;',
+               rb'cTextEventMkt.." "..string.sub(cEvent[stat].stat,1,-2).." "..this.area.view..".";', 2, name)
+    return sub(data, rb"cTextEventMkt\.\.cEvent\[stat\]\.stat;", rb'cTextEventMkt.." "..cEvent[stat].stat;', 2, name)
+
+
+def phone_dates(data):
+    """Dates made in code: month/day/year in half-width digits."""
+    name = "zan_flows.lua"
+    data = sub(data, rb"s2=zanEnToEm\(y\)\.\.[^;]*;", rb's2=mo.."/"..d.."/"..y..".";', 2, name)
+    data = sub(data, rb"t2=zanEnToEm\(y\);", rb"t2=y;", 2, name)
+    return sub(data, rb"s2=zanEnToEm\(y\);", rb"s2=y;", 2, name)
+
+
+def outline(data, names):
+    """Route names end where the Japanese ones did (370 px; the script's x is in a 400 px wide space)."""
+    calls = re.compile(rb"(text_hen01 = env:Text_CreateSet\(string\.char\([0-9a-fx,]+\), )(\d+)")
+    todo = iter(names)
+
+    def place(m):
+        return m[1] + str(int((370 - layout.pixels(next(todo), "outline_chapter")) / 1.2)).encode()
+    out, n = calls.subn(place, data)
+    if n != len(names):
+        raise ValueError(f"menu_outline.lua: {n} route names, {len(names)} in the script")
+    return out
+
+
+def tip_category(data):
+    """The category name is centred 5 px left: its opening bracket moved (gfx/listmenus.tsv)."""
+    return sub(data, rb"text_category01:Pos_SetVal\(314\.0\);", rb"text_category01:Pos_SetVal(310.0);", 2, "menu_tip.lua")
+
+
+def staffroll(data, rows):
+    """Rows wider than 460 px are drawn smaller (D16). rows: every English row of the roll."""
+    font, limit = layout.face("staffroll"), layout.WIDER["staffroll"]
+    wide = {}
+    for row in rows:
+        n = sum(font.get(c, 17) for c in row)
+        if n > limit:
+            if n * layout.STAFF_MIN > limit or '"' in row or "\\" in row:
+                raise ValueError(f"staff roll: {row!r} cannot be scaled to fit ({n} px)")
+            wide[row] = limit / n
+    table = "".join(f'["{row}"]={k:.3f},' for row, k in sorted(wide.items()))
+    name = "menu_staffroll.lua"
+    head = b"local\tline_max = 14;"
+    data = sub(data, rb"local[ \t]+line_max[ \t]*=[ \t]*14;",
+               head + b"\r\nlocal\tfit={" + table.encode("cp932") + b"};", 1, name)
+    k = b"*(fit[str] or 1)"
+    for x, y, tail in ((b"0.07*zm", b"0.07*zm", b", 1.0"), (b"0.1*zm", b"0.1*zm", b",  1.0"),
+                       (b"0.75", b"0.75", b""), (b"1.0", b"1.0", b"")):
+        old = rb"text_line\[i\]:Scl_SetVal\( %s,\s*%s%s \);" % (re.escape(x), re.escape(y), re.escape(tail))
+        new = b"text_line[i]:Scl_SetVal( " + x + k + b", " + y + k + tail + b" );"
+        data = sub(data, old, new.replace(b"\\", b"\\\\"), 1, name)
+    return data
+
+
+def eboot(data):
+    """A spoken line without a Japanese end mark gets "。" appended (compare loop at 0x8916928): every line now takes
+    the path of a match. The word is a branch, so no relocation touches it."""
+    at = 0xA0 + 0x891692C - 0x8804000          # first segment at file offset 0xA0, loaded at 0x8804000
+    word, = struct.unpack_from("<I", data, at)
+    if word != 0x10C4001E:                     # beq $a2, $a0, +30
+        raise ValueError(f"EBOOT: {word:#010x} where the end-mark compare should be")
+    out = bytearray(data)
+    struct.pack_into("<I", out, at, 0x1000001E)   # b +30
+    return bytes(out)
+
+
+def code(changes, read, english):
+    """Add the patched files to changes. read(path): the file as built so far. english: {id: English}."""
+    changes["EBOOT.ELF"] = eboot(changes.get("EBOOT.ELF") or read("EBOOT.ELF"))
+    names = [en for key, en in english.items()
+             if key.startswith("menu_outline.lua:") and int(key.split(":")[1], 16) < 0x1500]
+    roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
+    for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
+                        (MENU + "menu_outline.lua", lambda d: outline(d, names)),
+                        (MENU + "menu_tip.lua", tip_category),
+                        (MENU + "menu_staffroll.lua", lambda d: staffroll(d, roll))):
+        changes[path] = patch(changes.get(path) or read(path))

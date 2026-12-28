@@ -1,4 +1,6 @@
-"""Phase 3. Rebuild the original disc without edits. Run with python -X utf8 tools/build.py."""
+"""python -X utf8 tools/build.py builds the English disc (tools/translate.py).
+
+build() rebuilds the original disc without edits (phase 3, tests/test_identity.py)."""
 import hashlib
 import shutil
 import tempfile
@@ -128,4 +130,5 @@ def build(output=BUILD):
 
 
 if __name__ == "__main__":
-    build()
+    import translate
+    translate.build()

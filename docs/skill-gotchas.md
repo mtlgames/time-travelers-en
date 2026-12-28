@@ -34,3 +34,4 @@
 - `references/graphics.md` PIL's `getbbox()` on RGBA ignores colour under zero alpha: use `getbbox(alpha_only=False)` to compare textures.
 - `references/emulator-qa.md` Parallel ffmpeg and x264 jobs fail with "paging file too small" when other agents fill the memory: keep finished pieces in a cache so a rerun goes on from there.
 - `references/pipeline.md` A disc build that ends while an emulator holds the image open fails at the last copy and leaves the old image in place. Check the image's time (or its bytes) before trusting a screenshot, and build to a new name or close the emulators first.
+- `references/pipeline.md` §Checks: a rebuilt PSP disc may put a grown file at the end, so compare disc files by name, not by listing order.
