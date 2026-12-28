@@ -9,7 +9,7 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip1190.xa:pos=32,40:[重力波/じゅうりょくは]とは[光速/こうそく]で[伝搬/でんぱん]する[時空/じくう]の[歪/ひず]みの[変動/へんどう]のことだが、[検出/けんしゅつ]は[非常/ひじょう]に[難/むずか]しい。２０１２[年現在/ねんげんざい]でも[直接検出/ちょくせつけんしゅつ]されたことはなく、[間接的/かんせつてき]に[捉/とら]えるしか[方法/ほうほう]がない。[新道/しんどう]はレーザーで[二点間/にてんかん]の[距離/きょり]の[変化/へんか]を[計測/けいそく]。その[振幅/しんぷく]を[捉/とら]えようとしている。",
-   "en": "Gravitational waves are fluctuations in the distortion of spacetime that travel at the speed of light, but they are extremely difficult to detect. As of 2012, they had never been detected directly, and could only be observed by indirect means. Shindo is using lasers to measure changes in the distance between two points, in an attempt to capture their amplitude.",
+   "en": "Gravitational waves are fluctuations in the distortion of spacetime that travel at the speed of light, but they are extremely hard to detect. As of 2012, they had never been detected directly, only observed by indirect means. Shindo is using lasers to measure changes in the distance between two points, trying to capture their amplitude.",
    "max": null,
    "box": "tip",
    "status": "done",

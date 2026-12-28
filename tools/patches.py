@@ -52,9 +52,27 @@ def outline(data, names):
     return out
 
 
-def tip_category(data):
-    """The category name is centred 5 px left: its opening bracket moved (gfx/listmenus.tsv)."""
-    return sub(data, rb"text_category01:Pos_SetVal\(314\.0\);", rb"text_category01:Pos_SetVal(310.0);", 2, "menu_tip.lua")
+def close_rows(data, string, count, name):
+    """Rows 22 px apart (21 + 1) instead of 33: no room for furigana (-1), so ten rows fit where the Japanese needs six.
+    The game lays a string out when it is set, so it is set again with the new spacing."""
+    return sub(data, rb"(?m)^([ \t]*)(text_outline01:Color_SetALP\(0\.0\);)",
+               rb"\1text_outline01:Msg_SpaceSet(1, 1, -1);\r\n\1text_outline01:Msg_SetString(env, " + string
+               + rb");\r\n\1\2", count, name)
+
+
+def recap(data, names):
+    """Story So Far: closer rows, and the text starts 56 px further left (the script's x is in a 400 px wide space)."""
+    name = "menu_outline.lua"
+    data = sub(data, rb"(Text_CreateSet\(message01,\s+)83, 29", rb"\g<1>36, 29", 1, name)
+    return close_rows(outline(data, names), b"message01", 1, name)
+
+
+def tips(data, name):
+    """The category name is centred 5 px left: its opening bracket moved (gfx/listmenus.tsv). Closer and wider rows.
+    Two near copies: menu_tip.lua opens an entry from a scene, menu_tipslist4.lua from the TIPS list."""
+    data = sub(data, rb"text_category01:Pos_SetVal\(314\.0\);", rb"text_category01:Pos_SetVal(310.0);", 2, name)
+    data = sub(data, rb"env:Text_WidthSet\( TT1_SCREEN_A, 372 \);", rb"env:Text_WidthSet( TT1_SCREEN_A, 408 );", 1, name)
+    return close_rows(data, b"tiptext", 2, name)
 
 
 def staffroll(data, rows):
@@ -116,7 +134,8 @@ def code(changes, read, english, log=None):
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
     for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
                         (PHONE + "zan_flowb.lua", birthday),
-                        (MENU + "menu_outline.lua", lambda d: outline(d, names)),
-                        (MENU + "menu_tip.lua", tip_category),
+                        (MENU + "menu_outline.lua", lambda d: recap(d, names)),
+                        (MENU + "menu_tip.lua", lambda d: tips(d, "menu_tip.lua")),
+                        (MENU + "menu_tipslist4.lua", lambda d: tips(d, "menu_tipslist4.lua")),
                         (MENU + "menu_staffroll.lua", lambda d: staffroll(d, roll))):
         changes[path] = patch(changes.get(path) or read(path))

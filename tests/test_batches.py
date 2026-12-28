@@ -34,9 +34,11 @@ def test_compose():
     assert gametext.compose(raw("……", "phone_response", "a.bin:1"), "") == "......"
     hint = gametext.compose(raw("あ", "hint", "tt1.scn:2"), "word " * 15 + "end.")
     assert "\n" in hint and "\\n" not in hint
-    media = gametext.compose(raw(":texture=#/tip/a.xa:pos=32,40:あ", "tip"), "word " * 30 + "end.")
-    assert media.startswith(":texture=#/tip/a.xa:pos=32,40:" + layout.INSET + "word")
-    assert media.count(layout.INSET) == layout.INSET_ROWS
+    count, spaces = layout.inset("TIP063_ja.cfg.bin:000050")
+    assert (count, spaces) == (5, 43)  # a landscape picture, 219 px wide and 128 px down
+    media = gametext.compose(raw(":texture=#/tip/a.xa:pos=32,40:あ", "tip", "TIP063_ja.cfg.bin:000050"), "word " * 50 + "end.")
+    assert media.startswith(":texture=#/tip/a.xa:pos=32,40:" + " " * spaces + "word")
+    assert media.count(" " * spaces) == count
 
 
 def test_rows():

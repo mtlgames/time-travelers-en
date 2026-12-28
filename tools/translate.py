@@ -2,7 +2,8 @@
 
     python -X utf8 tools/translate.py [--out ISO] [--no-movies]     build/time_travelers_en.iso (needs unpack.py output)
 
---no-movies leaves the movies Japanese: for quick rounds while the text is being checked, never for a release."""
+--no-movies leaves the movies Japanese: for quick rounds while the text is being checked, never for a release.
+--only REGEX puts in just the files whose path matches (no movies): to try one change on screen, with its own --out."""
 import argparse
 import json
 from pathlib import Path
@@ -111,9 +112,11 @@ def files(movies=True, log=None, charts=None):
     return changes
 
 
-def build(output=ISO, movies=True, log=None, charts=None):
+def build(output=ISO, movies=True, log=None, charts=None, only=None):
     check_rom.check()
     changes = files(movies, log, charts)
+    if only:
+        changes = {name: data for name, data in changes.items() if re.search(only, name)}
     WORK.mkdir(parents=True, exist_ok=True)
     print(len(changes), "files changed", flush=True)
     edited_disc.build(DATA, WORK, changes, output)
@@ -125,5 +128,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=ISO)
     ap.add_argument("--no-movies", action="store_true")
+    ap.add_argument("--only", metavar="REGEX")
     a = ap.parse_args()
-    build(a.out, not a.no_movies)
+    if a.only and a.out == ISO:
+        ap.error("--only needs --out: a partial disc must not replace the real one")
+    build(a.out, not (a.no_movies or a.only), only=a.only)

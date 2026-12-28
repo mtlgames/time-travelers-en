@@ -69,11 +69,12 @@ def compose(entry, en):
     group, raw = marker.group(entry), entry["jp"]
     if not en:
         en = automatic(view(entry)["jp"])
-    text = "\n".join(layout.rows(group, en, **reserve.options(entry["id"], group)))
+    options = reserve.options(entry["id"], group)
+    text = "\n".join(layout.rows(group, en, **options))
     if group == "tip_media":
+        count, spaces = options["beside"]
         made = text.split("\n")
-        text = "\n".join([layout.INSET + row for row in made[:layout.INSET_ROWS]] + made[layout.INSET_ROWS:])
-        text = RESOURCE.match(raw)[0] + text
+        text = RESOURCE.match(raw)[0] + "\n".join([" " * spaces + row for row in made[:count]] + made[count:])
     elif group == "narration":
         text = re.match("＊+", raw)[0] + text
     elif group == "event" and (m := SPEECH.fullmatch(RUBY.sub(r"\1", raw).replace("\\n", "\n"))):
@@ -102,7 +103,7 @@ def shown(entry):
         text = text.replace("$\n", "$").replace("$", "\n")  # two titles, drawn apart
     rows = text.split("\n")
     if group == "tip_media":
-        rows = [r.removeprefix(layout.INSET) for r in rows]
+        rows = [r.lstrip(" ") for r in rows]
     return rows
 
 
@@ -115,7 +116,7 @@ def composed_problems(entry):
     bad = [f"composed: {len(rows)} rows, the box holds {most}"] if most and len(rows) > most else []
     marked = layout.mark("\n".join(rows), options["reserve"])[0].split("\n")
     for i, row in enumerate(marked):
-        limit = options["one_line"] or layout.room(group, i)
+        limit = options["one_line"] or layout.room(group, i, options["beside"])
         if (n := layout.pixels(row, group, options["reserve"])) > limit:
             bad.append(f"composed: row {i + 1} is {n} px, the limit is {limit}: {rows[i]!r}")
     return bad

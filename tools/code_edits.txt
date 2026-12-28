@@ -11,6 +11,10 @@ mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string
 mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x53,0x74,0x75,0x64,0x65,0x6e,0x74), 254, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
 mem/psp/script/lua/menu/menu_outline.lua	-text_hen01 = env:Text_CreateSet(string.char(0x83,0x5e,0x83,0x43,0x83,0x80,0x83,0x67,0x83,0x89,0x83,0x78,0x83,0x89,0x81,0x5b,0x5b,0x95,0xd2,0x2f,0x82,0xd6,0x82,0xf1,0x5d), 180, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA)
 mem/psp/script/lua/menu/menu_outline.lua	+text_hen01 = env:Text_CreateSet(string.char(0x54,0x69,0x6d,0x65,0x20,0x54,0x72,0x61,0x76,0x65,0x6c,0x65,0x72), 211, -1, 0.52, 0.73, 0.82, string.char(0x74,0x65,0x78,0x74,0x5f,0x68,0x65,0x6e,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA)
+mem/psp/script/lua/menu/menu_outline.lua	-83, 29, 0.96, 0.93, 0.45, string.char(0x74,0x65,0x78,0x74,0x5f,0x6f,0x75,0x74,0x6c,0x69,0x6e,0x65,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+36, 29, 0.96, 0.93, 0.45, string.char(0x74,0x65,0x78,0x74,0x5f,0x6f,0x75,0x74,0x6c,0x69,0x6e,0x65,0x30,0x31), 1024, TT1_RES_FNT_NRM, TT1_LAYER_NOW, TT1_SCREEN_A, TT1_2DO_PRIO_WIN_M, TT1_2DO_ATTR_LUA);
+mem/psp/script/lua/menu/menu_outline.lua	+text_outline01:Msg_SpaceSet(1, 1, -1);
+mem/psp/script/lua/menu/menu_outline.lua	+text_outline01:Msg_SetString(env, message01);
 mem/psp/script/lua/menu/menu_staffroll.lua	+local	fit={["Chie Nakaizumi, Reina Oki, Yasuaki Sato, Daisuke Fukuda"]=0.983,["Eijiro Nakagawa, Koichi Nonoshita, Akira Okumura, Maiko Hoshino"]=0.857,["Hiromi Miya, Koichi Watanuki, Yasunobu Maeda, Yusuke Ueki"]=0.933,["Kazuo Watanabe, Amiko Watabe, Sachie Onuma, Saori Oka"]=0.960,["Otohiko Fujita, Jo Kishigami, Hitoshi Imai, Kazuko Nomiyama"]=0.937,["Takuya Komiyama, Tamaki Ide, Masanori Koshio, Norihiko Katsumata"]=0.823,["Tsuyoshi Aoki, Yuka Keicho, Takahiro Miyamoto, Hironori Kondo"]=0.883,};
 mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 0.07*zm,0.07*zm, 1.0 );
 mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 0.07*zm*(fit[str] or 1), 0.07*zm*(fit[str] or 1), 1.0 );
@@ -22,8 +26,24 @@ mem/psp/script/lua/menu/menu_staffroll.lua	-text_line[i]:Scl_SetVal( 1.0, 1.0 );
 mem/psp/script/lua/menu/menu_staffroll.lua	+text_line[i]:Scl_SetVal( 1.0*(fit[str] or 1), 1.0*(fit[str] or 1) );
 mem/psp/script/lua/menu/menu_tip.lua	-text_category01:Pos_SetVal(314.0);
 mem/psp/script/lua/menu/menu_tip.lua	+text_category01:Pos_SetVal(310.0);
+mem/psp/script/lua/menu/menu_tip.lua	-env:Text_WidthSet( TT1_SCREEN_A, 372 );
+mem/psp/script/lua/menu/menu_tip.lua	+env:Text_WidthSet( TT1_SCREEN_A, 408 );
+mem/psp/script/lua/menu/menu_tip.lua	+text_outline01:Msg_SpaceSet(1, 1, -1);
+mem/psp/script/lua/menu/menu_tip.lua	+text_outline01:Msg_SetString(env, tiptext);
 mem/psp/script/lua/menu/menu_tip.lua	-text_category01:Pos_SetVal(314.0);
 mem/psp/script/lua/menu/menu_tip.lua	+text_category01:Pos_SetVal(310.0);
+mem/psp/script/lua/menu/menu_tip.lua	+text_outline01:Msg_SpaceSet(1, 1, -1);
+mem/psp/script/lua/menu/menu_tip.lua	+text_outline01:Msg_SetString(env, tiptext);
+mem/psp/script/lua/menu/menu_tipslist4.lua	-text_category01:Pos_SetVal(314.0);
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_category01:Pos_SetVal(310.0);
+mem/psp/script/lua/menu/menu_tipslist4.lua	-env:Text_WidthSet( TT1_SCREEN_A, 372 );
+mem/psp/script/lua/menu/menu_tipslist4.lua	+env:Text_WidthSet( TT1_SCREEN_A, 408 );
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_outline01:Msg_SpaceSet(1, 1, -1);
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_outline01:Msg_SetString(env, tiptext);
+mem/psp/script/lua/menu/menu_tipslist4.lua	-text_category01:Pos_SetVal(314.0);
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_category01:Pos_SetVal(310.0);
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_outline01:Msg_SpaceSet(1, 1, -1);
+mem/psp/script/lua/menu/menu_tipslist4.lua	+text_outline01:Msg_SetString(env, tiptext);
 sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string=this.string..cTextEventMkt..cEvent[stat].stat;
 sep/TTP/psp/script/lua/phone/zan_define.lua	-this.string2=this.string2..cTextEventMkt..cEvent[stat].stat;
 sep/TTP/psp/script/lua/phone/zan_define.lua	+this.string=this.string..cTextEventMkt.." "..cEvent[stat].stat;

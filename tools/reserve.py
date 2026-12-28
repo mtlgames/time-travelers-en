@@ -52,4 +52,5 @@ def widest(key, group):
 
 def options(key, group):
     """The keyword arguments layout.rows and layout.problems take for a row."""
-    return {"reserve": widest(key, group), "one_line": ONE_LINE.get(key)}
+    return {"reserve": widest(key, group), "one_line": ONE_LINE.get(key),
+            "beside": layout.inset(key) if group == "tip_media" else None}

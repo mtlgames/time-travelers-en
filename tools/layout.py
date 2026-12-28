@@ -15,16 +15,17 @@ CODE = re.compile(r"<[^>\n]*>")
 BLANK = re.compile(r"<BLANK(\d+)>")
 EXTRA = "☆★♪♭♯○△□×→◎●◇◆■♂♀∀ωφψΩΘΛμν①②＜＞　"
 
-# Rows per page where the box is fixed. Groups that scroll or open another page have no entry.
+# Rows per page where the box is fixed. Groups that open another page have no entry (PAGE); nothing in the game scrolls.
 ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "ending": 1, "hint": 3, "navigation": 3,
         "qte": 1, "menu": 4, "dialog_option": 1, "system": 4, "chapter": 1, "character": 1, "outline_chapter": 1,
-        "outline_hour": 1, "help_list": 1, "help_title": 1, "help_page": 1, "help": 5, "tutorial": 4, "tip_filter": 1,
+        "outline_hour": 1, "outline": 10, "tip": 10, "tip_media": 10, "help_list": 1, "help_title": 1, "help_page": 1, "help": 5, "tutorial": 4, "tip_filter": 1,
         "tip_title": 1, "tip_category": 1, "staffroll": 1, "phone_call": 3, "phone_response": 1, "phone_ui": 2,
         "phone_mail_title": 1, "phone_mail_reply": 1, "phone_tips_title": 2, "phone_credits": 1, "phone_dialog": 2}
 # Boxes our build makes wider than the game's (docs/boxes.tsv measures the original):
 # outline_chapter: menu_outline.lua gives every label its own x, so a longer one starts further left (its longest starts at 180).
 # tip_category: gfx/listmenus.tsv moves the opening bracket, menu_tip.lua's centre moves with it. staffroll: 480 px screen, centred.
-WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460}
+# outline, tip, tip_media: patches.recap and patches.tips.
+WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460, "outline": 372, "tip": 392, "tip_media": 392}
 VARIABLE = re.compile(r"%[sd]")
 GLYPH = re.compile(r"<[^>\n]*>|.")  # a control code stays whole when a symbol run is split
 WORD = re.compile("[A-Za-z0-9]")
@@ -33,7 +34,8 @@ SLOT = 0xE000  # a variable while its row is being broken: one private-use chara
 STAFF_MIN = 0.8
 PAGE = {"phone_mail": 5, "phone_diary": 5, "phone_tips": 5}  # more rows go to another page
 CENTRED = {"event", "hint", "navigation", "system", "menu", "phone_call"}  # rows of even length read better
-INSET, INSET_ROWS, INSET_WIDTH = " " * 46, 3, 170  # a TIPS picture covers the left of the first three rows
+PICTURES = Path(__file__).with_name("tip_pictures.tsv")
+TIP_X, TIP_Y, TIP_STEP = 62, 37, 22  # where the first row of a TIPS entry starts, and the distance to the next (patches.tips)
 
 
 def tidy(text):
@@ -112,10 +114,24 @@ def units(paragraph):
     return [w.replace("\0", " ") for w in CODE.sub(lambda m: m[0].replace(" ", "\0"), paragraph).split(" ") if w]
 
 
-def room(group, i=0):
-    """Pixels row i may use. Narration keeps space for the cursor after the last row only."""
-    if group == "tip_media" and i < INSET_ROWS:
-        return INSET_WIDTH
+@functools.cache
+def pictures():
+    rows = [line.split("\t") for line in PICTURES.read_text(encoding="utf-8").splitlines() if line[0] != "#"]
+    return {name: (int(right), int(bottom)) for name, right, bottom in rows[1:]}
+
+
+def inset(key):
+    """(rows beside the picture of a TIPS entry, the spaces that push them clear of it), or None without a picture."""
+    if (name := key.split("_")[0]) not in pictures():
+        return None
+    right, bottom = pictures()[name]
+    return -((TIP_Y - bottom - 1) // TIP_STEP), -((TIP_X - right - 14) // int(face("tip")[" "]))
+
+
+def room(group, i=0, beside=None):
+    """Pixels row i may use. Narration keeps space for the cursor after the last row only. beside: see inset()."""
+    if beside and i < beside[0]:
+        return limits()[group] - beside[1] * face(group)[" "]
     if group == "narration" and i == 0:
         return 416
     if group == "staffroll":
@@ -123,8 +139,9 @@ def room(group, i=0):
     return limits().get(group, 368)
 
 
-def rows(group, text, reserve=(), one_line=None):
-    """The rows the player sees, breaks included. reserve: see pixels(); one_line: the game never breaks this one."""
+def rows(group, text, reserve=(), one_line=None, beside=None):
+    """The rows the player sees, breaks included. reserve: see pixels(); one_line: the game never breaks this one;
+    beside: see inset()."""
     if one_line:
         return tidy(text).split("\n")
     text, found = mark(text, reserve)
@@ -132,8 +149,14 @@ def rows(group, text, reserve=(), one_line=None):
     out = []
     for paragraph in tidy(text).split("\n"):
         words, done = units(paragraph), len(out)
-        made = fill(words, group, lambda i: room(group, done + i), reserve)
-        if group == "tip_media":
+        made = fill(words, group, lambda i: room(group, done + i, beside), reserve)
+        if beside:
+            for less in range(4, 80, 4):  # no orphaned last word: every row a little shorter
+                if len(made) == 1 or len(CODE.sub("", made[-1])) >= 8:
+                    break
+                even = fill(words, group, lambda i: room(group, done + i, beside) - less, reserve)
+                if len(even) == len(made):
+                    made = even
             out += made
             continue
         if len(made) > 1 and (group in CENTRED or len(CODE.sub("", made[-1])) < 8):
@@ -146,17 +169,17 @@ def rows(group, text, reserve=(), one_line=None):
     return [unmark(row, found) for row in out]
 
 
-def problems(group, text, reserve=(), one_line=None):
+def problems(group, text, reserve=(), one_line=None, beside=None):
     """What does not fit, with every variable at its widest value."""
     if (n := len(VARIABLE.findall(text))) != len(reserve):
         return [f"{n} variables, {len(reserve)} reserved widths: add the row to tools/reserve.py"]
-    made = rows(group, text, reserve, one_line)
+    made = rows(group, text, reserve, one_line, beside)
     bad = []
     most = 1 if one_line else ROWS.get(group)
     if most and len(made) > most:
         bad.append(f"{len(made)} rows, the box holds {most} (about {capacity(group)} characters)")
     for i, row in enumerate(made):
-        limit = one_line or room(group, i)
+        limit = one_line or room(group, i, beside)
         if (n := pixels(mark(row, reserve)[0], group, reserve)) > limit:
             bad.append(f"row {i + 1} is {n} px, the limit is {limit}: {row!r}")
     return bad

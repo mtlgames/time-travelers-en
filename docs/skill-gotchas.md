@@ -37,3 +37,8 @@
 - `references/emulator-qa.md` Parallel ffmpeg and x264 jobs fail with "paging file too small" when other agents fill the memory: keep finished pieces in a cache so a rerun goes on from there.
 - `references/pipeline.md` A disc build that ends while an emulator holds the image open fails at the last copy and leaves the old image in place. Check the image's time (or its bytes) before trusting a screenshot, and build to a new name or close the emulators first.
 - `references/pipeline.md` §Checks: a rebuilt PSP disc may put a grown file at the end, so compare disc files by name, not by listing order.
+- `references/pipeline.md` §Width gate: a group without a row limit passes any height. "Scrolls" in a box note must be seen on screen: here nothing scrolled, and 300 texts ran off the bottom until phase 8.
+- `references/platform-psp.md` Level-5 menus come in near copies (`menu_tip.lua` in scenes, `menu_tipslist4.lua` from the list): search the whole script folder for the line you patch.
+- `references/platform-psp.md` A breakpoint on the engine's set-text function gives an exact log of every string drawn, and lets a tool replace the string or its spacing in RAM: layout ideas can be tried without a build.
+- `references/emulator-qa.md` PPSSPP log-only breakpoints count hits but send nothing over the WebSocket: stop and resume instead.
+- `references/pipeline.md` Parallel numpy workers fail with MemoryError when other agents fill the commit limit: set `OPENBLAS_NUM_THREADS=1`.

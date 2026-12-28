@@ -15,7 +15,7 @@ staffroll	px	360	work/marker/tour/credits/00.png	1 line per role or name. Large 
 menu	px	368	work/marker/tour/recap/01.png	Standard dialogue, stored breaks, centred x=240. Check EBOOT slots separately
 dialog_option	px	96	work/marker/tour/recap/01.png	1 line per option. Also fits adjacent tutorial buttons 109 apart
 system	px	368	work/marker/tour/system/01.png	Common notice, 3 lines, x=240. Firmware prompts also at intro/00, respect byte slots
-outline	px	314	work/marker/tour/recap/00.png	Stored lines, scroll x=100 to 424, step 33
+outline	px	314	work/marker/tour/recap/00.png	Stored lines x=100 to 424, step 33, 6 rows, no scrolling. Our build: x=44 to 416, step 22, 10 rows (patches.recap)
 outline_chapter	px	68	work/marker/tour/recap/00.png	1 line x=312 to left arrow at 385
 outline_hour	px	52	work/marker/tour/recap/00.png	1 line between arrows x=406 to 461
 help_list	px	344	work/marker/tour/help2/00.png	1 line x=88 to 440 after index
@@ -25,8 +25,8 @@ tutorial	px	290	work/marker/tour/tutorial_yes/01.png	Portrait guide x=142 to 460
 tip_filter	px	182	work/marker/tour/tips_end/03.png	One line per tile, inner width of 204 less margins
 tip_title	px	232	work/marker/tour/tips_end/00.png	1 row x=94 to 333, also in list x=122 to 445
 tip_category	px	52	work/marker/tour/tips_end/00.png	1 row between arrows x=354 to 407 before No.
-tip	px	356	work/marker/tour/tips_end/02.png	Scroll x=62 to 426, step 33. Prewrap
-tip_media	px	356	work/marker/tour/tips_end/00.png	Scroll x=62 to 426, right of image only x=245 to 420 on top 3 rows
+tip	px	356	work/marker/tour/tips_end/02.png	x=62 to 426, step 33, 6 rows, no scrolling. Our build: 392 px, step 22, 10 rows (patches.tips)
+tip_media	px	356	work/marker/tour/tips_end/00.png	As tip. Rows beside the picture start right of it: its size per entry is in tools/tip_pictures.tsv
 phone_call	px	248	work/marker/tour/pcred/02.png	Subtitles centred near x=240, 3 stored rows. Enable text in phone settings
 phone_response	px	244	work/marker/tour/pcred/01.png	1 row per button x=118 to 362
 phone_ui	px	200	work/marker/tour/mail2/02.png	Prompt above replies. Also scrolling header to right of x=244, dates at diary2/02
