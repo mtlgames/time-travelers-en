@@ -14,3 +14,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through every checkpoint |
 | D7 | 2026-12-28 | Review agent | claude, codex, opencode, antigravity | codex |
 | D8 | 2026-12-28 | Existing saves | provided, none | None; the debug tool reaches every scene |
+| D9 | 2026-12-28 | Logo and 3D scenery text (agent default under D5) | redraw, keep | Keep the logo (official: English with katakana under it) and world-art signs on 3D models and maps; translate every UI, caption, banner, card and picture that carries story or instructions (`docs/re/graphics.md`) |
