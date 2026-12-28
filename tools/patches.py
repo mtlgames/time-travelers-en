@@ -81,17 +81,29 @@ def staffroll(data, rows):
     return data
 
 
+# (RAM address, original word, new word, what it is). No relocation touches these words.
+EBOOT_WORDS = [
+    # A spoken line without a Japanese end mark gets "。" appended (compare loop at 0x8916928): every line now takes the
+    # path of a match. beq $a2, $a0, +30 -> b +30
+    (0x891692C, 0x10C4001E, 0x1000001E, "the end-mark compare"),
+    # Voiced text types at (bytes of the line) / (length of the voice * 100): two-byte Japanese is complete at about 60%
+    # of the voice, one-byte English only at its end. lui $a0, 100.0 -> 37.5 gives English the Japanese pace
+    # (P02A_0140:0 filmed on both discs, tools/debug/film.py).
+    (0x891F190, 0x3C0442C8, 0x3C044216, "the typing speed of the message window"),
+    (0x8890038, 0x3C0442C8, 0x3C044216, "the typing speed of Lua captions"),
+]
+
+
 def eboot(data, log=None):
-    """A spoken line without a Japanese end mark gets "。" appended (compare loop at 0x8916928): every line now takes
-    the path of a match. The word is a branch, so no relocation touches it."""
-    at = 0xA0 + 0x891692C - 0x8804000          # first segment at file offset 0xA0, loaded at 0x8804000
-    word, = struct.unpack_from("<I", data, at)
-    if word != 0x10C4001E:                     # beq $a2, $a0, +30
-        raise ValueError(f"EBOOT: {word:#010x} where the end-mark compare should be")
     out = bytearray(data)
-    struct.pack_into("<I", out, at, 0x1000001E)   # b +30
-    if log is not None:
-        log.append((at, data[at:at + 4], bytes(out[at:at + 4]), "patches.eboot"))
+    for address, old, new, what in EBOOT_WORDS:
+        at = 0xA0 + address - 0x8804000        # first segment at file offset 0xA0, loaded at 0x8804000
+        word, = struct.unpack_from("<I", data, at)
+        if word != old:
+            raise ValueError(f"EBOOT: {word:#010x} where {what} should be")
+        struct.pack_into("<I", out, at, new)
+        if log is not None:
+            log.append((at, data[at:at + 4], bytes(out[at:at + 4]), "patches.eboot"))
     return bytes(out)
 
 

@@ -1,6 +1,8 @@
 # The only bytes of the program (decrypted EBOOT.BIN) the English build may change: inclusive hex ranges.
 # Text slots are the original string and its NUL. Add a range here when a patch is added.
+08c0d8-08c0db	constant of patches.eboot (typing speed, Lua captions)
 1129cc-1129cf	branch of patches.eboot (end-mark compare)
+11b230-11b233	constant of patches.eboot (typing speed, message window)
 2bfe3c-2bfea9	text slot EBOOT.ELF:2bfe3c (system)
 2c1eec-2c1f0c	text slot EBOOT.ELF:2c1eec (system)
 2c1f70-2c1fa0	text slot EBOOT.ELF:2c1f70 (system)

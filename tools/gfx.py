@@ -29,13 +29,18 @@ import fnmatch
 import functools
 import hashlib
 import json
+import os
 from pathlib import Path
 import struct
 import sys
+import zipfile
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 import level5
+
+# numpy reserves hundreds of MB for one BLAS thread per core, in each worker; nothing here uses them
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRACT = ROOT / "work/extract"
@@ -418,9 +423,30 @@ def copies():
 
 
 def edits(names=None):
-    """{path under work/extract: new bytes} for the build, every copy of a redrawn texture included."""
+    """{path under work/extract: new bytes} for the build, every copy of a redrawn texture included. The whole set is kept
+    in work/gfx, named by the hash of everything it is made from (the extract never changes)."""
+    if names:
+        return drawn(names)
+    digest = hashlib.sha256()
+    for path in [*sorted(GROUPS.glob("*.*")), *sorted((ROOT / "fonts").glob("*.ttf")), Path(__file__), Path(level5.__file__)]:
+        digest.update(path.name.encode() + b"\0" + hashlib.sha256(path.read_bytes()).digest())
+    cache = ROOT / f"work/gfx/edits_{digest.hexdigest()[:16]}.zip"
+    if not cache.exists():
+        out = drawn(groups())
+        for old in cache.parent.glob("edits_*.*"):
+            old.unlink()
+        part = cache.with_suffix(".part")
+        with zipfile.ZipFile(part, "w") as z:
+            for path, data in out.items():
+                z.writestr(path, data)
+        part.replace(cache)
+    with zipfile.ZipFile(cache) as z:
+        return {path: z.read(path) for path in z.namelist()}
+
+
+def drawn(names):
     where, new, moved = copies(), {}, {}
-    for _, (textures, old, quads, problems, _) in every(names or groups()):
+    for _, (textures, old, quads, problems, _) in every(names):
         if problems:
             raise ValueError("\n".join(problems))
         for key, data in textures.items():
