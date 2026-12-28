@@ -12,8 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | disc layout, PGD, CPK, XPCK, compression, EBOOT, growing files | fixed-layout ISO and all 38 CPKs byte-identical, growth untested |
+| [disc.md](disc.md) | disc layout, PGD, CPK, XPCK, compression, EBOOT, growing files | fixed-layout ISO and all 38 CPKs byte-identical |
 | [text.md](text.md) | encoding, markup, pointers, script banks, aliases | fresh-disc roundtrip and pool coverage verified, runtime limits open |
-| [font.md](font.md) | XF fonts | table layout verified; glyph records open |
-| [debug.md](debug.md) | warp to any event, string viewer, play-data flags, controls | warps verified; time chart not reachable yet |
+| [font.md](font.md) | XF fonts | metrics and pages verified by marker boot |
+| [marker.md](marker.md) | edited disc, scope, measurement routes and limits | grown CPKs, signed EBOOT and marker text boot in PPSSPP |
+| [debug.md](debug.md) | warp to any event, string viewer, play-data flags, controls | warps verified, chart opens without visited boxes |
 | [graphics.md](graphics.md) | graphics-text survey | textures and movies listed; marker tour pending |

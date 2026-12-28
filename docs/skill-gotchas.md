@@ -20,3 +20,9 @@
   closes itself (time-travelers-en `tools/debug/bp.py`).
 - `references/platform-psp.md`: rea has no MIPS provider on Windows; dump user RAM (relocations applied) and read it
   with capstone (time-travelers-en `tools/debug/mipsre.py`).
+- `references/platform-psp.md` Level-5 IMGP 512-wide 4bpp pages have 128 bytes of tile indices per **eight** rows. Using that as a row stride rendered vertical stripes.
+- `references/platform-psp.md` TT1 uses a full-width space to split a title, and the dialogue parser consumes bare ASCII <. Preserve the separator and alias literal angle brackets.
+- `references/emulator-qa.md` A PPSSPP debugger session can keep logging after an invalid read. Record the PID and add a wall timer to custom routes even with socket timeouts.
+- `references/pipeline.md` A TIP resource can hide the first lines of an otherwise valid message. Keep the directive and reserve the image rectangle when generating markers.
+- `references/emulator-qa.md` Shorter markers changed when Time Stop was ready. Wait for the Hint button or an extra Circle press can miss the entire screen.
+- `references/pipeline.md` The repo's `skill.SCRIPTS` is a string. Convert it to a Path before joining script names with the slash operator.

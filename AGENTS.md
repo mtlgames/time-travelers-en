@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py` -> build/time_travelers_en.iso (checks `rom.sha1` first, currently an unedited rebuild)
+- Markers:  `python -X utf8 tools/marker.py check` after unpack (separate debug ISO and width gate, `docs/re/marker.md`)
 - Identity: `python -X utf8 -m pytest -q -s tests/test_identity.py` (fresh temporary build and byte comparison)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Unpack:   `python -X utf8 tools/unpack.py` (disc data into `work/extract/`; needs `requirements.txt`)

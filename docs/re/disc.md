@@ -39,13 +39,14 @@
 
 ## Growing files (free space)
 
-These are options for the first edited build. The identity path rejects size changes.
+The identity path rejects size changes. The phase 5 marker path in `tools/edited_disc.py` implements
+the following separately and boots in PPSSPP. See [marker.md](marker.md) for its scope.
 
 - ISO: `iso9660.patch` appends a file that no longer fits at the end of the image.
 - CPK: the skill's generic `cpk.rebuild` writes a block per row and misses the alignment before the ETOC.
   Preserve the sharing above when expanding nested archives.
-- PGD: size is in the encrypted descriptor and the block MAC table; `pgd.py` has `macs`/`seal`, but a writer for a
-  changed size is still to be written and proven before the marker build. The keystream depends on position, so a file that moves
+- PGD: size is in the encrypted descriptor and the block MAC table. The marker uses `pgd.py` for
+  serialization. The keystream depends on position, so a file that moves
   inside the CPK re-encrypts differently and lands in the xdelta: keep unchanged files at their offsets and append
   replaced ones at the end (`platform-psp.md`).
 - EBOOT: strings sit in NUL-terminated slots; a longer string needs relocation of its pointer (relocatable ELF).

@@ -111,9 +111,9 @@ class Game:
     def write(self, addr, data):
         self.run.ws.call("memory.write", address=addr, base64=base64.b64encode(data).decode())
 
-    def warp(self, event):
+    def warp(self, event, title=TITLE, new_game=NEW_GAME):
         """From a cold boot to the opening of EVENT ("-": the title menu)."""
-        self.play(TITLE)
+        self.play(title)
         if event == "-":
             return
         hits = [m.start() + 4 for m in re.finditer(NAME_SIGNATURE, self.ram())]
@@ -121,7 +121,7 @@ class Game:
             raise RuntimeError(f"current-event buffer: {len(hits)} matches")
         # the buffer holds "_SEL_" names too (21 characters, then zeros to at least 24)
         self.write(RAM + hits[0], event.encode().ljust(24, b"\0"))
-        self.play(NEW_GAME)
+        self.play(new_game)
 
 
 def table_pattern(data):
