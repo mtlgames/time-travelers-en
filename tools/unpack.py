@@ -8,15 +8,11 @@ CRILAYLA entries are written decompressed.
 """
 import os
 import struct
-import subprocess
-import sys
+from pathlib import Path
 
-from skill import SKILL
-
-sys.path.append(os.path.join(SKILL, "scripts"))
-import cpk  # noqa: E402
-
-import pgd  # noqa: E402
+import cri
+import disc
+import pgd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "work", "extract")
@@ -65,37 +61,47 @@ def unlayla(c):
 
 
 def unpack_cpk(path, dest, skip=()):
-    _, entries = cpk.open_cpk(path)
+    _, entries = cri.open_cpk(path)
+    seen = {}
     with open(path, "rb") as f:
         for e in entries:
-            name = f"{e.dir}/{e.name}" if e.dir else e.name
+            name = cri.filename(e)
             if name.endswith(skip):
                 continue
+            extent = e.off, e.csize, e.size
+            if name in seen:
+                if seen[name] != extent:
+                    raise ValueError(f"{name}: duplicate name with different data")
+                continue
+            seen[name] = extent
             f.seek(e.off)
-            data = f.read(e.csize)
-            if data[:8] == b"CRILAYLA":
-                data = unlayla(data)
-            assert len(data) == e.size, (name, len(data), e.size)
-            out = os.path.join(dest, name)
-            os.makedirs(os.path.dirname(out), exist_ok=True)
-            with open(out, "wb") as o:
-                o.write(data)
+            out = Path(dest) / name
+            out.parent.mkdir(parents=True, exist_ok=True)
+            with out.open("wb") as o:
+                if f.read(8) == b"CRILAYLA":
+                    f.seek(e.off)
+                    o.write(unlayla(f.read(e.csize)))
+                else:
+                    f.seek(e.off)
+                    disc.copy_bytes(f, o, e.csize)
+                if o.tell() != e.size:
+                    raise ValueError(f"{name}: unpacked {o.tell()} bytes, expected {e.size}")
     return len(entries)
 
 
 def main():
-    disc = os.path.join(OUT, "iso")
-    if not os.path.isdir(disc):
-        subprocess.run([sys.executable, os.path.join(SKILL, "scripts", "iso9660.py"), "x", ISO, disc], check=True)
+    directory = Path(OUT) / "iso"
+    if not directory.is_dir():
+        disc.extract(ISO, directory)
     mem = os.path.join(OUT, "tt1mem.cpk")
-    pgd.decrypt(os.path.join(disc, "PSP_GAME", "INSDIR", "TT1MEM.DNS"), mem)
+    pgd.decrypt(directory / "PSP_GAME/INSDIR/TT1MEM.DNS", mem)
     import pyeboot.decrypt
-    pyeboot.decrypt(os.path.join(disc, "PSP_GAME", "SYSDIR", "EBOOT.BIN"), os.path.join(OUT, "EBOOT.ELF"))
+    pyeboot.decrypt(str(directory / "PSP_GAME/SYSDIR/EBOOT.BIN"), os.path.join(OUT, "EBOOT.ELF"))
     print(unpack_cpk(mem, os.path.join(OUT, "mem")), "files in tt1mem.cpk")
     sep = os.path.join(OUT, "mem", "psp", "cpk", "separate")
     for name in sorted(os.listdir(sep)):
         print(name, unpack_cpk(os.path.join(sep, name), os.path.join(OUT, "sep", name[:-4])))
-    unpack_cpk(os.path.join(disc, "PSP_GAME", "USRDIR", "TT1_PSP.CPK"), os.path.join(OUT, "umd"),
+    unpack_cpk(directory / "PSP_GAME/USRDIR/TT1_PSP.CPK", os.path.join(OUT, "umd"),
                skip=(".pmf", ".awb"))
 
 

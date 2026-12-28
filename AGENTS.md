@@ -3,7 +3,8 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json). `python tools/skill.py` prints its folder; `python tools/skill.py X.py ...` runs one of its scripts. Read its SKILL.md before ROM, text or QA work; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py` -> build/time_travelers_en.iso (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py` -> build/time_travelers_en.iso (checks `rom.sha1` first, currently an unedited rebuild)
+- Identity: `python -X utf8 -m pytest -q -s tests/test_identity.py` (fresh temporary build and byte comparison)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Unpack:   `python -X utf8 tools/unpack.py` (disc data into `work/extract/`; needs `requirements.txt`)
 - Smoke:    `python -X utf8 tools/smoke.py [ISO]` (cold boot to the title menu; boots the original while there is no build)

@@ -1,5 +1,7 @@
 # Skill gotchas
 
+- `references/platform-psp.md`: `cpk.rebuild` duplicates shared TOC extents and omits pre-ETOC padding on Time Travelers. Group by offset and align the ETOC (see `tools/build.py`).
+
 - `references/platform-psp.md`: `pyeboot.decrypt` takes two paths, not bytes: `import pyeboot.decrypt;
   pyeboot.decrypt(eboot_path, elf_path)`.
 - `references/platform-psp.md`: Level-5 PSP `IMGP` = tile table of 8x8 tiles that rebuilds a PSP-swizzled buffer
