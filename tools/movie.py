@@ -18,6 +18,9 @@ styles. "=ID ID" as text takes the approved script lines (game codes dropped). S
   area=x,y,w,h      what is erased (default: the text box)
   in=N out=N        frames of fade at the start and the end; blur=1 lets the text blur away as it leaves
   grow=N            hat and still: erase N pixels more around each letter (its shadow)
+  linger=1          a subtitle: it stays on into the silence after its line until it can be read (CPS)
+"=ID / ID" gives each line of an exchange its own row, with a dash. check fails a linger cue that shows for less than
+SECONDS or has to be read faster than CPS_MAX.
 The previews yokoku_chapter02-06 have no rows here: their words are in gfx/previews.tsv and tilt.py draws them."""
 import functools
 import hashlib
@@ -40,7 +43,9 @@ ROOT = Path(__file__).resolve().parents[1]
 CUES = ROOT / "gfx/movies.tsv"
 CACHE = ROOT / "work/mov/cache"
 DISC = ROOT / "work/extract/iso/PSP_GAME/USRDIR/TT1_PSP.CPK"
-EXTRA = {"erase", "area", "in", "out", "blur", "grow"}
+EXTRA = {"erase", "area", "in", "out", "blur", "grow", "linger"}
+FPS = 30000 / 1001
+CPS, CPS_MAX, SECONDS = 15, 17.5, 1.0     # reading speed aimed at and allowed, shortest subtitle
 STILL = 6                       # frames a subtitle letter stands still at least
 RIM = np.ones((5, 5), np.uint8)
 JOBS = 5
@@ -73,8 +78,31 @@ def script():
 def spoken(text):
     if not text.startswith("="):
         return text.replace("\\n", "\n")
-    said = " ".join(script()[i] for i in text[1:].split())
-    return " ".join(re.sub(r"<[^>]*>", "", said).replace("\n", " ").split())
+    said = []
+    for turn in text[1:].split("/"):
+        line = " ".join(script()[i] for i in turn.split())
+        said.append(" ".join(re.sub(r"<[^>]*>", "", line).replace("\n", " ").split()))
+    return said[0] if len(said) == 1 else "\n".join("- " + s for s in said)
+
+
+def linger(rows):
+    """Keep a linger cue on screen until it can be read, but never into the next cue."""
+    out = []
+    for i, (first, last, box, style, text) in enumerate(rows):
+        if "linger" in style and text:
+            need = first + round(max(len(text) / CPS, SECONDS + 0.2) * FPS) - 1
+            after = min((r[0] for r in rows if r[0] > first), default=need + 2)
+            last = max(last, min(need, after - 2))
+        out.append((first, last, box, style, text))
+    return out
+
+
+def unreadable(rows):
+    """(first frame, why, text) of every linger cue that goes by too fast."""
+    for first, last, _, style, text in rows:
+        seconds = (last - first + 1) / FPS
+        if "linger" in style and text and (seconds < SECONDS or len(text) / seconds > CPS_MAX):
+            yield first, f"{seconds:.2f} s, {len(text) / seconds:.0f} characters a second", text
 
 
 def cues():
@@ -103,6 +131,7 @@ def cues():
             out.setdefault(movie, []).append((int(first), int(last), gfx.numbers(box), merged, "" if text == "-" else spoken(text)))
         except (ValueError, KeyError) as error:
             raise ValueError(f"movies.tsv:{n}: {error!r}") from None
+    out = {name: linger(rows) for name, rows in out.items()}
     for name, cards in tilt.words().items():
         if sorted(cards) != list(range(tilt.CARDS)):
             raise ValueError(f"previews.tsv: {name} has cards {sorted(cards)}")
@@ -393,6 +422,7 @@ def misfits(todo):
     bad = []
     for name, rows in todo.items():
         w, h = pmf.size(source(name))
+        bad += [f"{name} {first}: {why}: {text[:40]!r}" for first, why, text in unreadable(rows)]
         for first, last, box, s, text in rows:
             if text:
                 try:

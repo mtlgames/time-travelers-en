@@ -1,0 +1,17 @@
+# Critical or Important review findings that stay as they are: report, line id, reason (tools/coverage.py reads this)
+b024	tt1.scn:0250b3	The choice is Shindo's own answer, beside "I'm a genius physicist": the self-reference is the pun on 何屋さん
+b028	R03B_0150:4	"debut" adds a fourth row to a three-row box
+b060	Tip_List_ja.cfg.bin:0003c0	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b063	Tip_List_ja.cfg.bin:000974	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b063	Tip_List_ja.cfg.bin:0009ec	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b064	Tip_List_ja.cfg.bin:000bcc	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b064	Tip_List_ja.cfg.bin:000d48	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b064	Tip_List_ja.cfg.bin:000dac	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b066	Tip_List_ja.cfg.bin:00107c	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b071	Tip_List_ja.cfg.bin:001fe0	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b072	Tip_List_ja.cfg.bin:002080	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b072	Tip_List_ja.cfg.bin:00215c	The TIPS title row holds 232 px; the full wording does not fit (docs/polish.md)
+b088	sp_d17.bin:000120	The junior is Miku of the archery club (diary.bin:0014fc), so "she" is known
+b088	sp_d17.bin:0001f0	The junior is Miku of the archery club (diary.bin:0014fc), so "her" is known
+b110	tips.bin:0007bc	%s receives only the day number from zan_flows.lua, so "day %s of this month" is what the line needs
+b110	tips.bin:0007c8	%s receives only the day number from zan_flows.lua, so "day %s of this month" is what the line needs

@@ -9,8 +9,7 @@ Small things to settle before phase 8. Tick a line when it is done or ruled.
   00107c 001090 001194 0011d0 001220 00134c 001374 0013ec 0014f0 001568 001608 00161c 00166c 001770 00184c 00193c 0019b4 001c34
   001cc0 001cfc 001fe0 0020bc 002120 002134 00215c 002184, and 0003c0 000424 0004b0 000528 000578 000690 0007e4 000974 0009ec 000a8c
   000ab4 001194 002080. The full wordings the reviewers wanted are in glossary.md where the title names a thing.
-- [ ] Staff roll rows still with initials (`staffroll_ja.cfg.bin` 000ff0 001310 001504 001f40 0020a8 0020d0 002274): four full names need more
-  than 460 px. Try a second row.
+- [x] Staff roll rows with initials: full names now; the build scales the long rows (D16).
 - [ ] Narration box shows 2 rows a page. Trimmed lines: C01A_1122:3 C01A_1121:0 C01A_1130:11 C02A_1210:1 S02A_1010:7 P01A_0005:1
   P01A_0005:6 P01A_1008:1 P01A_1008:15 P01A_1240:3 P02A_0120:0 P02A_0120:1 P02A_0120:4 P02B_2110:9 P02B_2200:6 R02B_2100:1
   R02B_2120:1 R03B_0150:4 R03B_0180:2 C03A_3240:3 C03A_3240:4 C03B_1200:2 S05A_0230:4 P03A_1000:4 R05A_3010i:0.

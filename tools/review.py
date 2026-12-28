@@ -59,6 +59,7 @@ def review(brief, source, report):
     if r.returncode:
         return f"{source.stem}: FAILED {r.stderr.decode('utf-8', 'replace')[-300:]}"
     stamp.write_text(digest)
+    report.with_suffix(".src").write_text(text, encoding="utf-8", newline="\n")  # what was reviewed (coverage.py)
     return f"{source.stem}: {time.time() - start:.0f} s"
 
 

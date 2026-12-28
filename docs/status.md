@@ -6,7 +6,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done, phases 1-5:** recon (`docs/re/`), debug tool (`tools/debug/warp.py` + `scenes.tsv`, 67 scenes from a cold boot),
   byte-identical rebuild (`tools/build.py`, still an unedited disc), extraction (940 banks in `script/`), marker disc and
   measured boxes (`tools/marker.py`, `docs/boxes.tsv`, `docs/re/marker.md`).
-- **Phase 6 verified:** `python -X utf8 tools/phase6.py` (script check and lint, story-pass verdicts, graphics, movies, survey).
+- **Phase 6 verified:** `python -X utf8 tools/phase6.py` (script check and lint, story-pass verdicts, graphics, movies,
+  review coverage, survey). The third review's four findings are fixed (D16, D17; `docs/review-dismissed.tsv`).
+  The merged prologue subtitles were seen in rendered frames, not yet in the emulator.
   - Script: 19,370 entries in `script/*/*.json`, field `en`, flowing English. `tools/gametext.py` turns it into the game's string.
     114 batches and 56 chapters reviewed by codex, every finding applied or ruled out (`tools/review.py`, `tools/findings.py`).
     A text change makes its chapter's verdict stale: the steps are in the docstring of `tools/review.py`.
@@ -24,6 +26,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Widened boxes** the texts already count on (`WIDER` in `tools/layout.py`):
   - `menu_outline.lua` chapter labels need their own x, further left (`text_hen01 = env:Text_CreateSet(label, x, ...)`; the
     hour is at x=340, the longest Japanese label starts at 180).
+  - `menu_staffroll.lua`: scale a row wider than 460 px down to 460 (D16; both the Text and Text3D rolls).
   - `menu_tip.lua`: category centre `Pos_SetVal(314.0)` and its later copy about 5 px left; the bracket in `tipview.xa` already
     moved 10 px left. Staff roll 460 px, phone dialogs 330 px.
 - **Lua and EBOOT text glue:** `"Mikoto is "..place..", "` needs its spaces (zan_define 000d85, 00d76b). Birthday and TIPS dates

@@ -26,6 +26,8 @@ ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "en
 # tip_category: gfx/listmenus.tsv moves the opening bracket, menu_tip.lua's centre moves with it. staffroll: 480 px screen, centred.
 # phone_dialog: the phone's full-width message window. The other phone_ui rows sit in narrow headers.
 WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460, "phone_dialog": 330}
+# The build (menu_staffroll.lua) scales a staff-roll row wider than 460 px down to 460, at most to STAFF_MIN of its size.
+STAFF_MIN = 0.8
 PAGE = {"phone_mail": 5, "phone_diary": 5, "phone_tips": 5}  # more rows go to another page
 CENTRED = {"event", "hint", "navigation", "system", "menu", "phone_call"}  # rows of even length read better
 INSET, INSET_ROWS, INSET_WIDTH = " " * 46, 3, 170  # a TIPS picture covers the left of the first three rows
@@ -81,6 +83,8 @@ def room(group, i=0):
         return INSET_WIDTH
     if group == "narration" and i == 0:
         return 416
+    if group == "staffroll":
+        return int(limits()[group] / STAFF_MIN)
     return limits().get(group, 368)
 
 

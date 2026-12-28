@@ -737,7 +737,7 @@
    "ptr": null,
    "form": "literal",
    "jp": "[印刷/いんさつ]したARマーカーを[床/ゆか]に[置/お]き、\\nニンテンドー３ＤＳ[本体/ほんたい]のカメラで[映/うつ]してください。",
-   "en": "Point your 3DS at the AR marker you printed.",
+   "en": "Lay the AR marker on the floor. Aim at it.",
    "max": null,
    "box": "phone_ui",
    "status": "done",

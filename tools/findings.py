@@ -14,7 +14,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-ID = re.compile(r"^(?:[-*]\s+)?(?:\[\s?\]\s*)?`?((?:[A-Za-z0-9_./]+?)(?:\.[a-z]+)*:[0-9A-Za-z_]+)`?\s*(?:[-–—:|]|$)")
+ID = re.compile(r"^(?:[-*]\s+)?(?:\[\s?\]\s*)?(?:\*\*)?`?((?:[A-Za-z0-9_./]+?)(?:\.[a-z]+)*:[0-9A-Za-z_]+)`?(?:\*\*)?\s*(?:[-–—:|]|$)")
 
 
 def english():
