@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[正/ただ]しくは『“[一寸/いっすん]の”[光陰軽/こういんかろ]んずべからず』である。わずかな[時間/じかん]でも[無駄/むだ]にしてはいけないという[意味/いみ]のこと\\nわざ。",
-   "en": "",
+   "en": "The correct form is 'a STITCH in time saves nine.' The proverb means that dealing with a problem promptly saves you more trouble later.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

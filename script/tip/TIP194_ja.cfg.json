@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[労働人口/ろうどうじんこう]の[中/なか]の[失業者/しつぎょうしゃ]の[割合/わりあい]を[示/しめ]す[数値/すうち]。２０３１[年/ねん]の[日本/にほん]では[男女計/だんじょけい]の[完全失業率/かんぜんしつぎょうりつ]は９．８３％という[高/たか]い[数字/すうじ]となっている。こうした[状況/じょうきょう]は[様々/さまざま]な[要因/よういん]が[関係/かんけい]しているが、「[新/しん]エネルギー[国家管理法/こっかかんりほう]」による[産業構造/さんぎょうこうぞう]\\n[改革/かいかく]の[失敗/しっぱい]が[大/おお]きく[影響/えいきょう]している。",
-   "en": "",
+   "en": "The percentage of the labor force that is unemployed. In Japan in 2031, the overall unemployment rate stands at a staggering 9.83%. Many factors are at play, but a major one is the failure of industrial restructuring under the \"National New Energy Management Act.\"",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

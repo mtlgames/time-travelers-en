@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "なんか、[輸入/ゆにゅう]した[牛肉/ぎゅうにく]を[国産牛/こくさんぎゅう]って\n[騙/だま]して[売/う]ってた[会社/かいしゃ]があるんだって。",
-   "en": "",
+   "en": "Apparently, there was a company passing off imported beef as Japanese beef.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "……あ、[牛肉/ぎゅうにく]の[話/はなし]してたら、\nハンバーガー[食/た]べたくなってきちゃった。",
-   "en": "",
+   "en": "...Oh, all this beef talk is making me want a hamburger.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

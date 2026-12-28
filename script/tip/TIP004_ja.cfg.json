@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip0040.xa:pos=32,40:[全高/ぜんこう]２０００ｍを[超/こ]える[巨大/きょだい]な[太陽光/たいようこう]\\n[発電塔/はつでんとう]。『[宇宙/うちゅう]エレベーター』は[俗称/ぞくしょう]\\nで、[正式名称/せいしきめいしょう]は『メガソーラータワー』。まだ[建設中/けんせつちゅう]ながら、すでに[発/はつ]\\n[電施設/でんしせつ]として[試験運用/しけんうんよう]を[始/はじ]めている。",
-   "en": "",
+   "en": "A colossal solar power tower, over 2,000 meters tall. 'Space elevator' is only its popular name; officially, it is the 'Mega Solar Tower.' Though still under construction, it has already begun trial operation as a power plant.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[誰/だれ]かカタパルトの[研究/けんきゅう]してないの？",
-   "en": "",
+   "en": "Is anyone studying catapults?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "[誰/だれ]かカタパルトの[研究/けんきゅう]してないの？",
-   "en": "",
+   "en": "Is anyone studying catapults?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うーん……。",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[誰/だれ]かって……アメリカとか？\n[確/たし]かにアメリカは[軍/ぐん]がかなり[本格的/ほんかくてき]に\n[研究/けんきゅう]してるらしいけど。",
-   "en": "",
+   "en": "Anyone... Like America? I hear their military really is doing serious research on it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "ローンチ・リングとか\nスリンガトロン……だっけかな？",
-   "en": "",
+   "en": "The Launch Ring, or the Slingatron... I think it was?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "なにそれ。[兵器/へいき]の[名前/なまえ]？",
-   "en": "",
+   "en": "What's that? A weapon?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "アメリカ[軍/ぐん]は[何/なん]でも[作/つく]るね",
-   "en": "",
+   "en": "US military makes anything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "まぁ、そう[言/い]う[側面/そくめん]もあるんだろうね。\nロケットも[元/もと]はミサイルだし。",
-   "en": "",
+   "en": "Well, I guess there's that side to it, too. Rockets started out as missiles, after all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "でも、すごいんだよ。これ。",
-   "en": "",
+   "en": "But it's amazing stuff, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[確/たし]かにね。",
-   "en": "",
+   "en": "That's true.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "こういう[技術/ぎじゅつ]も[開発/かいはつ]してるのは\n[当然/とうぜん]、[軍事/ぐんじ]にも[応用/おうよう]できるからだと\n[思/おも]うけど……。",
-   "en": "",
+   "en": "I guess they're developing this stuff because it has military uses, too...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "でも、すごいんだよ。これ。",
-   "en": "",
+   "en": "But it's amazing stuff, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ん？ [難/むずか]しいかな？",
-   "en": "",
+   "en": "Hm? Is it too hard?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "えっとね。",
-   "en": "",
+   "en": "Let's see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "レールガンみたいな[加速/かそく]したり、\n[円形/えんけい]の[特殊/とくしゅ]な[機構/きこう]で[回転/かいてん]させたり……。",
-   "en": "",
+   "en": "They accelerate things like a railgun, or whirl them around in a special circular device...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "それを[借/か]りればいい",
-   "en": "",
+   "en": "We could just borrow that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "ん？ [考/かんが]えごと？",
-   "en": "",
+   "en": "Hm? Lost in thought?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "それを[借/か]りればいい",
-   "en": "",
+   "en": "We could just borrow that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "……て[言/い]うか、[貸/か]してくれるわけないでしょ。",
-   "en": "",
+   "en": "...I mean, there's no way they'd lend it to us.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

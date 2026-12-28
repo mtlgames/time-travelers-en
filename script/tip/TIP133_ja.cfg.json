@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[非常/ひじょう]にディープでマニアックな[内容/ないよう]について[語/かた]ること。[話題/わだい]はアニメ、アイドルといった[典型的/てんけいてき]なオタクの[好/この]むものから、[音楽/おんがく]、[絵画/かいが]、はては[家電/かでん]など、なんでもアリ。\\nその[分野/ぶんや]に[興味/きょうみ]がない[者/もの]にとって、オタトークを[聞/き]かされることほどつらいものはない。",
-   "en": "",
+   "en": "Talking about a subject in extremely deep and obsessive detail. Anything goes, from typical otaku favorites such as anime and idols to music, painting and even home appliances.\\nFor those with no interest in the field, nothing is more painful than being made to listen to Otatalk.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

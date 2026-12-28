@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[歩兵/ほへい]などと[共/とも]に[前線/ぜんせん]で[活動/かつどう]し、[敵/てき]の[設置/せっち]した[障害物/しょうがいぶつ]の[除去/じょきょ]や[渡河/とか][攻撃/こうげき]の[支援/しえん]などを[行/おこな]う[兵種/へいしゅ]。その[任務/にんむ]は[地雷/じらい]の[除去/じょきょ]やトーチカの[爆破/ばくは]など[多岐/たき]に[渡/わた]るため、[爆発物/ばくはつぶつ]の[取/と]り[扱/あつか]いにも[精通/せいつう]しなければならない。",
-   "en": "",
+   "en": "Soldiers who work on the front lines alongside the infantry and others, removing obstacles set by the enemy, supporting assaults across rivers and so on. As their duties range widely, from clearing mines to blowing up pillboxes, they must also be expert in handling explosives.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

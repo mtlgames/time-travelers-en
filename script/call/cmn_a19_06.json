@@ -9,10 +9,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[学校/がっこう]の[近/ちか]くに……",
-   "en": "",
+   "en": "So, near my school...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ハンバーガーショップがあるんだけど……",
-   "en": "",
+   "en": "There's this burger place...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[新/あたら]しいメニューが[出/で]てたんだ。\nお[小遣/こづか]い[貰/もら]ったら[行/い]かなきゃ。",
-   "en": "",
+   "en": "They've got something new on the menu. I've gotta go once I get my allowance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[連/つ]れてって",
-   "en": "",
+   "en": "Take me with you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "カロリー[高/たか]そう",
-   "en": "",
+   "en": "Sounds high in calories",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "いつかキミと……\n[一緒/いっしょ]に[行/い]けたらいいな。",
-   "en": "",
+   "en": "I hope someday you and I... can go together.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "もぉ！ [別/べつ]にいいじゃん！",
-   "en": "",
+   "en": "Geez! What's wrong with that!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "デリカシーないんだから……。",
-   "en": "",
+   "en": "You've got no tact, you know that...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[興味/きょうみ]なさそうにしないでよ。",
-   "en": "",
+   "en": "Don't act so bored.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "はぁ……。",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "お[腹空/なかす]いたなぁ。",
-   "en": "",
+   "en": "I'm so hungry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

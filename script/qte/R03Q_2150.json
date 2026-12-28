@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "２９[歳/さい]",
-   "en": "",
+   "en": "29 years old",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "３０[歳/さい]",
-   "en": "",
+   "en": "30 years old",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "３１[歳/さい]",
-   "en": "",
+   "en": "31 years old",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[秘密/ひみつ]①",
-   "en": "",
+   "en": "A secret①",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   }
  ]

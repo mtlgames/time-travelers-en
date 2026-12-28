@@ -9,10 +9,10 @@
    "ptr": 64,
    "form": "nul",
    "jp": "あったま、きたぁぁぁぁ！",
-   "en": "",
+   "en": "I am SO MAAAAAD!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ど、どうした？",
-   "en": "",
+   "en": "Wh-What's wrong?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "ま、またね……",
-   "en": "",
+   "en": "T-Talk to you later...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

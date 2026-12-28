@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[支給/しきゅう][総額/そうがく]１６[万円/まんえん]。[各種/かくしゅ][保険料/ほけんりょう]と[税金/ぜいきん]を[引/ひ]いて[手取/てど]り１４[万円/まんえん]。[休日/きゅうじつ]の[多/おお]い[月/つき]は１２[万円/まんえん]を[切/き]る[場合/ばあい]もある。",
-   "en": "",
+   "en": "Total pay: 160,000 yen. Take-home pay after insurance premiums and taxes: 140,000 yen. In months with many holidays, it can drop below 120,000 yen.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

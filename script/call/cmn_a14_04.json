@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "ああ……キミか……。",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "……[怒/おこ]ってるように[見/み]えるでしょ。\nそうだよ。[怒/おこ]ってるの。[憤/いきどお]ってるの。\n[今日/きょう]、[駅前/えきまえ]でナンパされたわけ。",
-   "en": "",
+   "en": "...I look mad, don't I? I am. I'm mad. I'm outraged. A guy hit on me by the station.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "まあね、[私/わたし]みたいなカワイイ[子/こ]をみたら\n[声/こえ]をかけたくなる[気持/きも]ちはすごいよくわかる。\nとってもよくわかるんだよ。",
-   "en": "",
+   "en": "I mean, I totally get wanting to talk to a girl as cute as me. I really, really do.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "でもね、こっちはね、\nそんなのにホイホイついていくほど、\n[暇/ひま]じゃないってーの！",
-   "en": "",
+   "en": "But I'm not so bored that I'd go trotting off with a guy like that!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[部活/ぶかつ]に[研究/けんきゅう]に[勉強/べんきょう]に\nやることたくさんあって[大変/たいへん]なんだから！",
-   "en": "",
+   "en": "I've got club, and research, and studying. I've got my hands full!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[自分/じぶん]が[暇/ひま]だから[他人/たにん]も[暇/ひま]だろうなんて\n[考/かんが]えが[浅/あさ]いにもほどがあるよ！",
-   "en": "",
+   "en": "He's got time to kill, so everyone else must too? How thoughtless can you get!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "……はあ、はあ。\n……[怒/おこ]ったらちょっとすっきりした。",
-   "en": "",
+   "en": "...*Pant*, *pant*. ...Getting mad made me feel a bit better.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もういいや。",
-   "en": "",
+   "en": "Ah, forget it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "おやすみ。",
-   "en": "",
+   "en": "Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

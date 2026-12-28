@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あ、ここよさそうじゃない？",
-   "en": "",
+   "en": "Oh, doesn't this place look good?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "じゃあ、[私/わたし]は[自分/じぶん]の[選/えら]んでくる。\nキミも[真面目/まじめ]に[選/えら]んどいてね。",
-   "en": "",
+   "en": "Okay, I'll go pick mine. You take yours seriously too, got it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "　　まこと、画面から掃ける。\n※これだけ時間制限無しにしたい。",
-   "en": "",
+   "en": "Makoto exits the screen. * Want no time limit on this one only.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "タキシードを[選/えら]ぶ",
-   "en": "",
+   "en": "Pick the tuxedo",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "トナカイの[被/かぶ]り[物/もの]を[選/えら]ぶ",
-   "en": "",
+   "en": "Pick the reindeer headgear",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ドクロのマスクを[選/えら]ぶ",
-   "en": "",
+   "en": "Pick the skull mask",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "　　選ぶとまことが画面内に戻ってくる。",
-   "en": "",
+   "en": "Once a choice is made, Makoto comes back on-screen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "お[待/ま]たせ。じゃ、行こうか。",
-   "en": "",
+   "en": "Thanks for waiting. Okay, let's go.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "　　フェードアウト→駅のホームへ",
-   "en": "",
+   "en": "Fade out -> to the station platform",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

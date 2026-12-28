@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[就職希望者/しゅうしょくきぼうしゃ]が[実際/じっさい]に[就職/しゅうしょく]に[至/いた]ったかの[割合/わりあい]を[示/しめ]す[数値/すうち]。２０３１[年/ねん]の[日本/にほん]では、[新卒者/しんそつしゃ]の[就職/しゅうしょく]も[非常/ひじょう]に[難/むずか]しく、[大学卒業者/だいがくそつぎょうしゃ]の[内定率/ないていりつ]は４０％[台/だい]まで[落/お]ち[込/こ]んでる。[多少/たしょう][景気/けいき]が[回復/かいふく]しても、[就職率/しゅうしょくりつ]が[上/あ]がる[兆候/ちょうこう]はなく、[一部/いちぶ]\\n[専門家/せんもんか]は[構造的/こうぞうてき]な[問題/もんだい]と[指摘/してき]している。",
-   "en": "",
+   "en": "The percentage of job seekers who find work. In Japan in 2031, even new graduates struggle to find jobs. The percentage of university graduates with job offers has fallen into the 40s. Even with a modest economic recovery, the hiring rate shows no sign of improving. Some experts blame structural problems.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

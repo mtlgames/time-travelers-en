@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "このように、[俺/おれ]たちがピンチに[陥/おちい]ったとき、\\n[君/きみ]の[手/て]で[俺/おれ]たちを[直接操作/ちょくせつそうさ]できる[場面/ばめん]が\\nある。<I>",
-   "en": "",
+   "en": "When we're in a tight spot like this, there are times you can control us directly.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "これを『プレイングシネマイベント（ＰＣ\\nＥ）』と[呼/よ]ぶ。ＰＣＥでは、[画面/がめん]の[指示/しじ]に\\n[合/あ]わせて、ボタンを[押/お]してくれ。<I>",
-   "en": "",
+   "en": "That's called a 'Playing Cinema Event' (PCE). In a PCE, press the buttons as shown on the screen.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[入力内容/にゅうりょくないよう]は、[状況次第/じょうきょうしだい]で[様々/さまざま]だ。たとえば、\\nこの[爆弾解除/ばくだんかいじょ]はアナログパッドを[左回/ひだりまわ]しし\\nネジを[外/はず]す[操作/そうさ]から[始/はじ]まる。<I>",
-   "en": "",
+   "en": "Inputs vary. To defuse this bomb, rotate the analog stick counterclockwise to undo the screws.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "ボタンのアイコンが[現/あらわ]れたときは、その\\nボタンをタイミングよく[押/お]してくれ。[点滅/てんめつ]\\nしている[場合/ばあい]は[連打/れんだ]だ。<I>",
-   "en": "",
+   "en": "When a button icon appears, press that button with the right timing. If it's flashing, press it repeatedly.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[何/なん]とか[時間内/じかんない]に[起爆装置/きばくそうち]を[解除/かいじょ]して、\\n[惨劇/さんげき]を[食/く]い[止/と]めなければ……。<I>",
-   "en": "",
+   "en": "I've got to disarm the detonator in time somehow and stop this tragedy...<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

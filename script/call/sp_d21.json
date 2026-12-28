@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[後輩/こうはい]のお[父/とう]さんが[再婚/さいこん]を[考/かんが]えてるんだって。",
-   "en": "",
+   "en": "A girl in the year below me says her dad's thinking of getting remarried.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ただその[後輩/こうはい]、お[父/とう]さんの[再婚/さいこん]に[反対/はんたい]みたい。",
-   "en": "",
+   "en": "The thing is, she seems to be against it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "それでね……[実/じつ]はそのお[父/とう]さんから、\n[娘/むすめ]を[説得/せっとく]してくれって[頼/たの]まれちゃって。",
-   "en": "",
+   "en": "And, well... her dad's actually asked me to talk her into it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "どうすればいいと[思/おも]う？",
-   "en": "",
+   "en": "What do you think I should do?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[説得/せっとく]するしかないな",
-   "en": "",
+   "en": "You'll have to persuade her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そんな[頼/たの]みは[聞/き]かなくていい",
-   "en": "",
+   "en": "You don't have to do that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "お[父/とう]さんの[必死/ひっし]な[様子/ようす][見/み]てたら\n[力/ちから]になってあげたいとは[思/おも]ったんだけど……。",
-   "en": "",
+   "en": "Seeing how desperate her dad was, I did want to help him out...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "でもやっぱり[簡単/かんたん]には[引/ひ]き[受/う]けられないよ。",
-   "en": "",
+   "en": "But I really can't say yes to that so easily.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "そうだよね。[私/わたし]が[間/あいだ]に[入/はい]っても、\n[余計/よけい]にややこしくなりそうだし……。",
-   "en": "",
+   "en": "Yeah. If I step in between them, it'll probably just get messier...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[黙/だま]ってないでどうすればいいか[考/かんが]えてよ。",
-   "en": "",
+   "en": "Don't just sit there, think about what I should do.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[説得/せっとく]するしかないな",
-   "en": "",
+   "en": "You'll have to persuade her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そんな[頼/たの]みは[聞/き]かなくていい",
-   "en": "",
+   "en": "You don't have to do that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ここはさ、[２人/ふたり]がちゃんと\nお[互/たが]いの[気持/きも]ちに[向/む]き[合/あ]って、\nきちんと[話/はな]し[合/あ]うのが[一番/いちばん]だよね。",
-   "en": "",
+   "en": "The best thing is for them both to face their feelings and talk it out properly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

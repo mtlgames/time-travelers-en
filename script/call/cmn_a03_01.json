@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？　[今/いま]、[休/やす]み[時間/じかん]なの。",
-   "en": "",
+   "en": "Hello? I'm on break between classes.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "ごめん。あんまり[時間/じかん]ないんだ。\n[悪/わる]いんだけど、またにしてくれる？\nじゃあ……ごめんね。",
-   "en": "",
+   "en": "Sorry, I don't have much time. Could you call back later? Okay... sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

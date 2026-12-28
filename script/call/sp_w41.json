@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "ん～。[別/べつ]に……[普段通/ふだんどお]り？",
-   "en": "",
+   "en": "Mmmm. Nothing really... Same as usual?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

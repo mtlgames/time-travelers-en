@@ -9,10 +9,10 @@
    "ptr": 1584,
    "form": "nul",
    "jp": "[昨日/きのう]の[電話/でんわ]……。\n[私/わたし]が[事故/じこ]に[巻/ま]き[込/こ]まれないように\n[助/たす]けるためだったんだね。",
-   "en": "",
+   "en": "That call yesterday... You did it to save me from that accident, didn't you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1600,
    "form": "nul",
    "jp": "……[忘/わす]れたの？ [約束/やくそく]したじゃない。\n[未来/みらい]を[教/おし]えちゃダメだって。",
-   "en": "",
+   "en": "...Did you forget? You promised me. You can't tell me the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1616,
    "form": "nul",
    "jp": "[私/わたし]が[助/たす]かっちゃったから、\nきっと[未来/みらい]が[変/か]わっちゃったよ。",
-   "en": "",
+   "en": "Because I survived, the future must have changed.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 2864,
    "form": "nul",
    "jp": "それでもキミを[助/たす]けたかった",
-   "en": "",
+   "en": "I still wanted to save you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 2880,
    "form": "nul",
    "jp": "キミのいない[未来/みらい]なんて[意味/いみ]がない",
-   "en": "",
+   "en": "A future without you is empty",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 1632,
    "form": "nul",
    "jp": "……それって[間違/まちが]ってるよ。",
-   "en": "",
+   "en": "...That's wrong, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 1648,
    "form": "nul",
    "jp": "でも……でも……。",
-   "en": "",
+   "en": "But... But...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 1680,
    "form": "nul",
    "jp": "……[私/わたし]、[死/し]にたくなかった。\n[死/し]にたくなかったよ。",
-   "en": "",
+   "en": "...I didn't want to die. I really didn't want to die.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 2912,
    "form": "nul",
    "jp": "もう[大丈夫/だいじょうぶ]",
-   "en": "",
+   "en": "It's all right now",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 2928,
    "form": "nul",
    "jp": "キミはオレが[守/まも]る",
-   "en": "",
+   "en": "I'll protect you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1696,
    "form": "nul",
    "jp": "……ありがとう、[本当/ほんとう]にありがとう。",
-   "en": "",
+   "en": "...Thank you. Really, thank you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 1712,
    "form": "nul",
    "jp": "……[私/わたし]たちこれからも[一緒/いっしょ]だね。",
-   "en": "",
+   "en": "...We'll stay together from now on, won't we?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 1728,
    "form": "nul",
    "jp": "うん。[私/わたし]、キミとずっと[一緒/いっしょ]にいたい。",
-   "en": "",
+   "en": "Yeah. I want to be with you forever.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1760,
    "form": "nul",
    "jp": "……あ、あのね……[私/わたし]、キミにまだちゃんと\n[言/い]ってなかったことがあるんだ。",
-   "en": "",
+   "en": "...U-Um, listen... There's something I still haven't properly told you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 2960,
    "form": "nul",
    "jp": "オレもある",
-   "en": "",
+   "en": "Me too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 2976,
    "form": "nul",
    "jp": "[好/す]きってこと？",
-   "en": "",
+   "en": "That you like me?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1776,
    "form": "nul",
    "jp": "えっ？ちょ、ちょっと[待/ま]って。\nまだなんにも[言/い]わないで。",
-   "en": "",
+   "en": "Huh? W-Wait a second. Don't say anything yet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1792,
    "form": "nul",
    "jp": "わっ、や、やめてよ。\nな、[何/なに]、[勝手/かって]に[言/い]ってるの。",
-   "en": "",
+   "en": "Wha-- S-Stop it! Wh-Who said you could say it for me!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1808,
    "form": "nul",
    "jp": "そ、そりゃ、もうわかってるかも\nしれないけど、こういうのは\nちゃんと[言/い]っておきたいものなんだから。",
-   "en": "",
+   "en": "I-I mean, maybe you already know, but this is the kind of thing I want to say properly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1824,
    "form": "nul",
    "jp": "……うん。\n[私/わたし]の[気持/きも]ち、もうわかってると[思/おも]うけど……\nそれでも、ちゃんと[言葉/ことば]にしておきたいんだ。",
-   "en": "",
+   "en": "...Yeah. You probably know how I feel... But I still want to put it into words.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 1856,
    "form": "nul",
    "jp": "……それじゃ、[言/い]うね。[私/わたし]、キミのことが……。",
-   "en": "",
+   "en": "...Okay, I'm going to say it. I...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 1872,
    "form": "nul",
    "jp": "とっても……とっても……だいす",
-   "en": "",
+   "en": "I really... really... lo--",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 1888,
    "form": "nul",
    "jp": "……これが[原因/げんいん]か。",
-   "en": "",
+   "en": "...So this is the cause.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 3008,
    "form": "nul",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 3024,
    "form": "nul",
    "jp": "[誰/だれ]？",
-   "en": "",
+   "en": "Who's this?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1904,
    "form": "nul",
    "jp": "[今/いま]から[状況/じょうきょう]を[説明/せつめい]する。",
-   "en": "",
+   "en": "I will now explain the situation.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1920,
    "form": "nul",
    "jp": "その[質問/しつもん]には[答/こた]えられない。",
-   "en": "",
+   "en": "I cannot answer that question.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1936,
    "form": "nul",
    "jp": "……そのまま[黙/だま]って[話/はなし]を[聞/き]け。",
-   "en": "",
+   "en": "...Stay silent and listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1952,
    "form": "nul",
    "jp": "お[前/まえ]は２００２[年/ねん]の[人間/にんげん]と\n[会話/かいわ]をしていたわけではない。",
-   "en": "",
+   "en": "You have not been talking with a person in 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 1968,
    "form": "nul",
    "jp": "その[携帯端末/けいたいたんまつ]がアクセスしているのは、\n２０４９[年/ねん]の[帝都大学/ていとだいがく]にある\n[量子/りょうし]コンピュータだ。",
-   "en": "",
+   "en": "That handset is accessing a quantum computer at Teito University in 2049.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 3056,
    "form": "nul",
    "jp": "なんの[話/はなし]？",
-   "en": "",
+   "en": "What are you talking about?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 3072,
    "form": "nul",
    "jp": "[意味/いみ]がわからない",
-   "en": "",
+   "en": "That makes no sense",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1984,
    "form": "nul",
    "jp": "あれは[量子/りょうし]コンピュータに\n[保管/ほかん]された２００２[年/ねん]だ。\n[現実/げんじつ]のものではない。あくまでデータだ。",
-   "en": "",
+   "en": "That is 2002 as stored in a quantum computer. It is not real. It is only data.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 3104,
    "form": "nul",
    "jp": "[彼女/かのじょ]はデータじゃない！",
-   "en": "",
+   "en": "She isn't data!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 3120,
    "form": "nul",
    "jp": "[彼女/かのじょ]は[現実/げんじつ]にいる！",
-   "en": "",
+   "en": "She's real!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 2000,
    "form": "nul",
    "jp": "……どうしてそう[思/おも]える？\n[彼女/かのじょ]の[命/いのち]を[救/すく]ったからか？",
-   "en": "",
+   "en": "...Why do you think so? Because you saved her life?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 2016,
    "form": "nul",
    "jp": "……[残念/ざんねん]だが[未来/みらい]は[変/か]わっていない。\n[信/しん]じられないならネットで[彼女/かのじょ]のことを\n[調/しら]べてみればいい。",
-   "en": "",
+   "en": "...Unfortunately, the future has not changed. If you doubt it, look her up online.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 2032,
    "form": "nul",
    "jp": "……これでわかっただろう。\n[量子/りょうし]コンピュータに[保管/ほかん]された２００２[年/ねん]の\nデータの[一部/いちぶ]を、お[前/まえ]は[書/か]き[換/か]えた。",
-   "en": "",
+   "en": "...Now you see. You rewrote part of the 2002 data stored in the quantum computer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 2048,
    "form": "nul",
    "jp": "[結果/けっか]として、\n[彼女/かのじょ]のデータは[死亡/しぼう]を[回避/かいひ]した[後/あと]の\nシミュレートを[続/つづ]けるのだろう。",
-   "en": "",
+   "en": "Her data will likely keep simulating a life where she avoided death.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 2064,
    "form": "nul",
    "jp": "いいか、よく[聞/き]け。\nお[前/まえ]の[目/め]にみこととして[映/うつ]っている\nあの[少女/しょうじょ]は、すでに[死/し]んでいる。",
-   "en": "",
+   "en": "Listen carefully. The girl you see as Mikoto is already dead.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 2080,
    "form": "nul",
    "jp": "[彼女/かのじょ]の[本当/ほんとう]の[名前/なまえ]は[里見/さとみ]まこと。\n２００２[年/ねん]に[死/し]んだんだ。",
-   "en": "",
+   "en": "Her real name is Makoto Satomi. She died in 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": 2096,
    "form": "nul",
    "jp": "お[前/まえ]が[見/み]ているのは\nただのシミュレーションだ。",
-   "en": "",
+   "en": "What you are seeing is only a simulation.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": 2128,
    "form": "nul",
    "jp": "[何/なに]か[言/い]いたいことがあるんじゃないのか？",
-   "en": "",
+   "en": "Is there not something you want to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -646,10 +646,10 @@
    "ptr": 3152,
    "form": "nul",
    "jp": "[彼女/かのじょ]はデータじゃない！",
-   "en": "",
+   "en": "She isn't data!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,10 +659,10 @@
    "ptr": 3168,
    "form": "nul",
    "jp": "[彼女/かのじょ]は[現実/げんじつ]にいる！",
-   "en": "",
+   "en": "She's real!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "あれ？ ねぇ？ キミ？ そこにいるの？",
-   "en": "",
+   "en": "Huh? Hey? Is that you? Are you there?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": 2176,
    "form": "nul",
    "jp": "ちょっと？ [見/み]えないんだけど……。\nねぇってば！ [返事/へんじ]くらいしてよ！",
-   "en": "",
+   "en": "Hello? I can't see you... Hey, come on! At least answer me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": 2224,
    "form": "nul",
    "jp": "……そして、ここからが[重要/じゅうよう]な[話/はなし]だ。",
-   "en": "",
+   "en": "...Now, this is the important part.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": 2240,
    "form": "nul",
    "jp": "お[前/まえ]が[量子/りょうし]コンピュータに\nアクセスしていると\nあるメールが[送信/そうしん]できなくなる。",
-   "en": "",
+   "en": "While you access the quantum computer, a certain mail cannot be sent.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,10 +737,10 @@
    "ptr": 2256,
    "form": "nul",
    "jp": "そのメールは[世界/せかい]を[成/な]り[立/た]たせるための\nパーツの１つだ。\n[必/かなら]ず[送/おく]らなければならない……。",
-   "en": "",
+   "en": "That mail is one of the parts that hold the world together. It must be sent...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": 3200,
    "form": "nul",
    "jp": "そのメールって[何/なに]？",
-   "en": "",
+   "en": "What is this mail?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": 3216,
    "form": "nul",
    "jp": "[必/かなら]ず[送/おく]る？",
-   "en": "",
+   "en": "It must be sent?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,10 +789,10 @@
    "ptr": 2272,
    "form": "nul",
    "jp": "……２０４９[年/ねん]から２０１３[年/ねん]に[送/おく]るものだ。\n[送/おく]り[主/ぬし]は[甲斐美命/かいみこと]。[受取人/うけとりにん]は[深瀬有理/ふかせゆうり]。",
-   "en": "",
+   "en": "...It goes from 2049 to 2013. Sender, Mikoto Kai. Recipient, Yuri Fukase.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,10 +802,10 @@
    "ptr": 2288,
    "form": "nul",
    "jp": "[内容/ないよう]は\n『[物質/ぶっしつ]と[情報/じょうほう]の[時間跳躍/じかんちょうやく]に[関/かん]する[考察/こうさつ]』\nという[論文/ろんぶん]だ。",
-   "en": "",
+   "en": "It holds a paper titled 'A Study on the Time Leap of Matter and Information.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,10 +815,10 @@
    "ptr": 2304,
    "form": "nul",
    "jp": "……このメールを[送/おく]ろうとしたときにちょうど\nお[前/まえ]が[量子/りょうし]コンピュータにアクセスした。",
-   "en": "",
+   "en": "...Just as this mail was to be sent, you accessed the quantum computer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,10 +828,10 @@
    "ptr": 2320,
    "form": "nul",
    "jp": "そのときに、みことの[情報/じょうほう]が\n２００２[年/ねん]のデータに[混濁/こんだく]してしまった。",
-   "en": "",
+   "en": "At that moment, Mikoto's information became mixed into the 2002 data.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,10 +841,10 @@
    "ptr": 2336,
    "form": "nul",
    "jp": "[彼女/かのじょ]とみことのデータが\n[混/ま]じっていたのはそのためだ。",
-   "en": "",
+   "en": "That is why her data and Mikoto's were mingled.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,10 +854,10 @@
    "ptr": 2352,
    "form": "nul",
    "jp": "[実際/じっさい]、[彼女/かのじょ]の[映像/えいぞう]データは、\nずっとみことの[姿/すがた]になっていた。",
-   "en": "",
+   "en": "In fact, the image you have seen of her was Mikoto's all along.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,10 +867,10 @@
    "ptr": 2368,
    "form": "nul",
    "jp": "[今/いま]、[情報/じょうほう]の[混濁/こんだく]を[一部修正/いちぶしゅうせい]した。\nもう[一度/いちど]、ネットでまことのことを[調/しら]べてみろ。",
-   "en": "",
+   "en": "I have now partly corrected the mixed data. Look Makoto up online once more.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,10 +880,10 @@
    "ptr": 2384,
    "form": "nul",
    "jp": "いずれにしても、みことのメールは\nまだ２０４９[年/ねん]から[送信/そうしん]できていない。",
-   "en": "",
+   "en": "In any case, Mikoto's mail still has not been sent from 2049.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,10 +893,10 @@
    "ptr": 2400,
    "form": "nul",
    "jp": "もし、そのままメールが[届/とど]かなければ……\n[世界/せかい]は[今/いま]の[形/かたち]を[維持/いじ]できなくなる。",
-   "en": "",
+   "en": "If that mail never arrives... the world will not be able to keep its present form.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,10 +906,10 @@
    "ptr": 2416,
    "form": "nul",
    "jp": "だから、お[前/まえ]には[今/いま]すぐ[量子/りょうし]コンピュータへの\nアクセスをやめてもらいたい。",
-   "en": "",
+   "en": "Therefore, I want you to stop accessing the quantum computer immediately.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,10 +919,10 @@
    "ptr": 3248,
    "form": "nul",
    "jp": "[世界/せかい]を[犠牲/ぎせい]にしても[彼女/かのじょ]を[守/まも]る",
-   "en": "",
+   "en": "I'd trade the world for her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,10 +932,10 @@
    "ptr": 3264,
    "form": "nul",
    "jp": "[世界/せかい]のためにアクセスをやめる",
-   "en": "",
+   "en": "I'll stop, for the world",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,10 +958,10 @@
    "ptr": 2432,
    "form": "nul",
    "jp": "……お[前/まえ]がアクセスしているのは、\n２００２[年/ねん]のデータベースだ。",
-   "en": "",
+   "en": "...What you are accessing is a database of the year 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,10 +971,10 @@
    "ptr": 2448,
    "form": "nul",
    "jp": "このままアクセスを[続/つづ]けても、\n[延々/えんえん]と２００２[年/ねん]を[繰/く]り[返/かえ]すだけだぞ。\nそれでもいいのか？",
-   "en": "",
+   "en": "If you go on accessing it, you will only repeat 2002 forever. Do you accept that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,10 +984,10 @@
    "ptr": 3296,
    "form": "nul",
    "jp": "まことのためなら、それでもいい",
-   "en": "",
+   "en": "If it's for Makoto, yes",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,10 +997,10 @@
    "ptr": 3312,
    "form": "nul",
    "jp": "そんな[辛/つら]い[運命/うんめい]は[耐/た]えられない",
-   "en": "",
+   "en": "I couldn't bear such a fate",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": 2464,
    "form": "nul",
    "jp": "そうか……。\nもとより[強要/きょうよう]できることではないからな……。",
-   "en": "",
+   "en": "I see... It is not something I could force on you to begin with...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": 2480,
    "form": "nul",
    "jp": "ねぇ、なんだかおかしいよ！\nキミ、[返事/へんじ]してよ！ お[願/ねが]い！",
-   "en": "",
+   "en": "Hey, something's wrong! Answer me! Please!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,10 +1049,10 @@
    "ptr": 2496,
    "form": "nul",
    "jp": "……[嘘/うそ]でしょ。\nまさか……これでお[別/わか]れなの？",
-   "en": "",
+   "en": "...You're kidding. Don't tell me... this is goodbye?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": 2512,
    "form": "nul",
    "jp": "やだよ！ こんなの[急/きゅう]すぎるよ！",
-   "en": "",
+   "en": "No! This is way too sudden!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": 2528,
    "form": "nul",
    "jp": "ねぇ、[返事/へんじ]して！ お[願/ねが]いだから、[返事/へんじ]して！",
-   "en": "",
+   "en": "Hey, answer me! I'm begging you, answer me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": 3344,
    "form": "nul",
    "jp": "……ごめん",
-   "en": "",
+   "en": "...I'm sorry",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": 3360,
    "form": "nul",
    "jp": "[本当/ほんとう]のことを[話/はな]すよ",
-   "en": "",
+   "en": "I'll tell you the truth",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": 2544,
    "form": "nul",
    "jp": "どうして！？ どうしてお[別/わか]れなの！？",
-   "en": "",
+   "en": "Why!? Why does it have to be goodbye!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": 2560,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": 3392,
    "form": "nul",
    "jp": "……さよなら",
-   "en": "",
+   "en": "...Goodbye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": 3408,
    "form": "nul",
    "jp": "[今/いま]までありがとう",
-   "en": "",
+   "en": "Thank you for everything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1192,10 +1192,10 @@
    "ptr": 2576,
    "form": "nul",
    "jp": "……[本当/ほんとう]のこと？",
-   "en": "",
+   "en": "...The truth?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": 3440,
    "form": "nul",
    "jp": "……いや、やっぱりなんでもない",
-   "en": "",
+   "en": "...No. Never mind",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": 3456,
    "form": "nul",
    "jp": "キミはもう[死/し]んでいるんだ",
-   "en": "",
+   "en": "You're already dead",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1244,10 +1244,10 @@
    "ptr": 2592,
    "form": "nul",
    "jp": "[黙/だま]ってないでなんとか[言/い]ってよ！\nこんな[形/かたち]でキミと[別/わか]れたくない！",
-   "en": "",
+   "en": "Don't just go quiet, say something! I don't want to say goodbye like this!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,10 +1257,10 @@
    "ptr": 2608,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1270,10 +1270,10 @@
    "ptr": 3488,
    "form": "nul",
    "jp": "……さよなら",
-   "en": "",
+   "en": "...Goodbye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,10 +1283,10 @@
    "ptr": 3504,
    "form": "nul",
    "jp": "[今/いま]までありがとう",
-   "en": "",
+   "en": "Thank you for everything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,10 +1309,10 @@
    "ptr": 2624,
    "form": "nul",
    "jp": "[何/なに]よ、[何/なに]が[言/い]いたいの！ ちゃんと[話/はな]してよ！\nこんなんでキミと[別/わか]れたくない！",
-   "en": "",
+   "en": "What? What are you trying to say!? Talk to me! I don't want to say goodbye like this!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1322,10 +1322,10 @@
    "ptr": 2640,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1335,10 +1335,10 @@
    "ptr": 3536,
    "form": "nul",
    "jp": "……さよなら",
-   "en": "",
+   "en": "...Goodbye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,10 +1348,10 @@
    "ptr": 3552,
    "form": "nul",
    "jp": "[今/いま]までありがとう",
-   "en": "",
+   "en": "Thank you for everything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1374,10 +1374,10 @@
    "ptr": 2656,
    "form": "nul",
    "jp": "……[死/し]んでる？\n[私/わたし]が？",
-   "en": "",
+   "en": "...Dead? Me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1387,10 +1387,10 @@
    "ptr": 2672,
    "form": "nul",
    "jp": "……ふざけないで。ふざけないでよ！\nだったら、こうやって[話/はな]してる[私/わたし]はなんなの！",
-   "en": "",
+   "en": "...That's not funny. That's not funny! Then what am I, talking to you right now!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,10 +1400,10 @@
    "ptr": 2688,
    "form": "nul",
    "jp": "もういい！\n[私/わたし]と[話/はな]したくないなら、もういい！",
-   "en": "",
+   "en": "Fine! If you don't want to talk to me, then fine!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1413,10 +1413,10 @@
    "ptr": 3584,
    "form": "nul",
    "jp": "……さよなら",
-   "en": "",
+   "en": "...Goodbye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1426,10 +1426,10 @@
    "ptr": 3600,
    "form": "nul",
    "jp": "[今/いま]までありがとう",
-   "en": "",
+   "en": "Thank you for everything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,10 +1452,10 @@
    "ptr": 2704,
    "form": "nul",
    "jp": "そんな、[待/ま]って！",
-   "en": "",
+   "en": "No, wait!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1465,10 +1465,10 @@
    "ptr": 2720,
    "form": "nul",
    "jp": "これで[世界/せかい]は[今/いま]の[形/かたち]を[維持/いじ]できるはずだ。",
-   "en": "",
+   "en": "With this, the world should be able to keep its present form.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1478,10 +1478,10 @@
    "ptr": 2736,
    "form": "nul",
    "jp": "お[前/まえ]の[決断/けつだん]に[感謝/かんしゃ]する。",
-   "en": "",
+   "en": "I am grateful for your decision.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1491,10 +1491,10 @@
    "ptr": 2752,
    "form": "nul",
    "jp": "ちなみにお[前/まえ]が[拾/ひろ]った\nメモリーカードだが……。",
-   "en": "",
+   "en": "Incidentally, about the memory card you picked up...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1504,10 +1504,10 @@
    "ptr": 2768,
    "form": "nul",
    "jp": "あれは、まことが[死/し]んだ[後/あと]に、\nまことの[両親/りょうしん]や[友人/ゆうじん]たちの[手/て]によって\n[打/う]ち[上/あ]げられたものだ。",
-   "en": "",
+   "en": "After Makoto died, her parents and friends launched it with their own hands.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1517,10 +1517,10 @@
    "ptr": 2784,
    "form": "nul",
    "jp": "それをお[前/まえ]が[拾/ひろ]ったことの[意味/いみ]は……\n[正直/しょうじき]、[私/わたし]にはよくわからない。",
-   "en": "",
+   "en": "As for what it means that you found it... Frankly, I do not really know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1530,10 +1530,10 @@
    "ptr": 2800,
    "form": "nul",
    "jp": "……[今/いま]、２００２[年/ねん]のデータの[一部/いちぶ]を、\nそちらの[携帯端末/けいたいたんまつ]に[送/おく]った。",
-   "en": "",
+   "en": "...I have just sent part of the 2002 data to your handset.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,10 +1543,10 @@
    "ptr": 2816,
    "form": "nul",
    "jp": "[私/わたし]からのささやかな[礼/れい]だ。[受/う]け[取/と]ってほしい。",
-   "en": "",
+   "en": "It is a small token of my thanks. Please accept it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,10 +1556,10 @@
    "ptr": 2832,
    "form": "nul",
    "jp": "……まことは２００２[年/ねん]に[死/し]んでいるが……。",
-   "en": "",
+   "en": "...Makoto died in 2002, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1569,10 +1569,10 @@
    "ptr": 2848,
    "form": "nul",
    "jp": "お[前/まえ]の[記憶/きおく]の[中/なか]では[生/い]きているのかもな……。",
-   "en": "",
+   "en": "Perhaps, in your memory, she is still alive...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

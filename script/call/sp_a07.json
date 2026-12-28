@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもし？ ねぇねぇ、[覚/おぼ]えてる？\n[前/まえ]に[話/はな]したサギっぽい[未来人/みらいじん]のこと。",
-   "en": "",
+   "en": "Hello? Hey, do you remember? That shady guy from the future I told you about?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[上村貴彰/かみむらたかあき]っていう[人/ひと]らしいんだけど\n[今週/こんしゅう]、この[街/まち]にくるんだって。",
-   "en": "",
+   "en": "His name's Takaaki Kamimura, apparently, and he's coming to town this week.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[私/わたし]、[会/あ]って[話/はなし]を[聞/き]こうと[思/おも]うんだけど、\nどう[思/おも]う？",
-   "en": "",
+   "en": "I'm thinking of meeting him to hear him out. What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[騙/だま]されないようにね",
-   "en": "",
+   "en": "Don't let him fool you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "いっそのこと、[投資/とうし]してみれば？",
-   "en": "",
+   "en": "Why not invest with him?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[騙/だま]される？ [私/わたし]が？",
-   "en": "",
+   "en": "Fool me? Me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "この[知性/ちせい]と[理性/りせい]と[教養/きょうよう]の[固/かた]まりの[私/わたし]が？\nバカ[言/い]ってもらっちゃ[困/こま]るね。",
-   "en": "",
+   "en": "Me, a walking bundle of intellect, reason and culture? Don't be ridiculous.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "わかった。やってみる。\nその[代/か]わり、[投資/とうし]するのはあなたのお[金/かね]ね。",
-   "en": "",
+   "en": "Okay. I'll do it. But it's your money I'll be investing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[何/なに]、その[沈黙/ちんもく]。[私/わたし]のことバカにしてるわけ？",
-   "en": "",
+   "en": "What's with the silence? Are you making fun of me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "まぁ、[本物/ほんもの]か[偽者/にせもの]か。\n[私/わたし]が[見極/みきわ]めてきてあげるから！",
-   "en": "",
+   "en": "Well, is he real or a fake? I'll go and find out for you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "よし、[早速/さっそく]アポ[取/と]ってみよっと。じゃね～。",
-   "en": "",
+   "en": "Right, I'll go set up a meeting. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

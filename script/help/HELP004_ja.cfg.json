@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ゲームを[進/すす]めていくと、[選択肢/せんたくし]が[出/で]てきます。\\n[方向/ほうこう]キーの[上下/じょうげ]で[正/ただ]しいと[思/おも]う[方/ほう]を[選/えら]び、<ICON\"font_18\"><BLANK18>ボタ\\nンで[選択/せんたく]してください。\\nこの[選択/せんたく]で、プレイ[中/ちゅう]の[主人公/しゅじんこう]や、[他/ほか]の[主人公/しゅじんこう]の\\nその[後/ご]の[運命/うんめい]が[変/か]わることがあります。",
-   "en": "",
+   "en": "You will be given choices as you play. Pick one with up and down on the D-Pad and press the <ICON\"font_18\"><BLANK18> button. This may change the fate of the current main character or of others.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "また、[選択肢/せんたくし]には[制限時間/せいげんじかん]が[設定/せってい]されています。\\n[制限時間内/せいげんじかんない]に[選/えら]ばなかった[場合/ばあい]、どの[選択肢/せんたくし]も\\n[選/えら]ばなかったものとして[物語/ものがたり]が[進/すす]むのでご[注意/ちゅうい]\\nください。",
-   "en": "",
+   "en": "Choices also have a time limit. Please note that if you do not choose in time, the story continues as if you had picked none of them.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

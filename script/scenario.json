@@ -18,10 +18,10 @@
    "ptr": 10155,
    "form": "nul",
    "jp": "[中身/なかみ]はチョコレートです",
-   "en": "",
+   "en": "It's chocolate!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0020_SEL_C01A_00 option 1"
   },
   {
@@ -31,10 +31,10 @@
    "ptr": 10155,
    "form": "nul",
    "jp": "[中身/なかみ]はマイクです",
-   "en": "",
+   "en": "It's a microphone!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0020_SEL_C01A_00 option 2"
   },
   {
@@ -44,10 +44,10 @@
    "ptr": 10155,
    "form": "nul",
    "jp": "[中身/なかみ]はかつお[節/ぶし]です",
-   "en": "",
+   "en": "It's dried bonito!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0020_SEL_C01A_00 option 3"
   },
   {
@@ -57,10 +57,10 @@
    "ptr": 10743,
    "form": "nul",
    "jp": "[注意/ちゅうい]しましょう",
-   "en": "",
+   "en": "I'd better warn him!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1123_SEL_C01A_10 option 1"
   },
   {
@@ -70,10 +70,10 @@
    "ptr": 10743,
    "form": "nul",
    "jp": "[注意/ちゅうい]したら[叱/しか]られるかも……",
-   "en": "",
+   "en": "He might yell if I warn him",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1123_SEL_C01A_10 option 2"
   },
   {
@@ -83,10 +83,10 @@
    "ptr": 11063,
    "form": "nul",
    "jp": "[車/くるま]を[止/と]めて、[追/お]いかけましょう！",
-   "en": "",
+   "en": "Stop the car! Let's chase him!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1130_SEL_C01A_20 option 1"
   },
   {
@@ -96,10 +96,10 @@
    "ptr": 11063,
    "form": "nul",
    "jp": "あれは、ただの『コスプレ』です",
-   "en": "",
+   "en": "That's just 'cosplay'",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1130_SEL_C01A_20 option 2"
   },
   {
@@ -109,10 +109,10 @@
    "ptr": 13549,
    "form": "nul",
    "jp": "そこを[何/なん]とかお[願/ねが]いします",
-   "en": "",
+   "en": "Please, can't you help us?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1030_SEL_C02A_00 option 1"
   },
   {
@@ -122,10 +122,10 @@
    "ptr": 13549,
    "form": "nul",
    "jp": "[人生/じんせい]がかかってるんです……",
-   "en": "",
+   "en": "My whole life's at stake...",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1030_SEL_C02A_00 option 2"
   },
   {
@@ -135,10 +135,10 @@
    "ptr": 13549,
    "form": "nul",
    "jp": "[奥歯/おくば]ガタガタいわせたろか！",
-   "en": "",
+   "en": "Want yer back teeth rattled!?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1030_SEL_C02A_00 option 3"
   },
   {
@@ -148,10 +148,10 @@
    "ptr": 15441,
    "form": "nul",
    "jp": "[音声/おんせい]だけで[十分/じゅうぶん]です",
-   "en": "",
+   "en": "Audio alone will do",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1000_SEL_C03A_00 option 1"
   },
   {
@@ -161,10 +161,10 @@
    "ptr": 15441,
    "form": "nul",
    "jp": "[正面/しょうめん]から[映像/えいぞう]をおさえるべきです",
-   "en": "",
+   "en": "Film them from the front",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1000_SEL_C03A_00 option 2"
   },
   {
@@ -174,10 +174,10 @@
    "ptr": 15441,
    "form": "nul",
    "jp": "ホフク[前進/ぜんしん]で[接近/せっきん]しましょう",
-   "en": "",
+   "en": "Let's crawl in closer",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1000_SEL_C03A_00 option 3"
   },
   {
@@ -187,10 +187,10 @@
    "ptr": 15653,
    "form": "nul",
    "jp": "あなたたちの[目的/もくてき]は？",
-   "en": "",
+   "en": "What is your goal?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1100_SEL_C03A_10 option 1"
   },
   {
@@ -200,10 +200,10 @@
    "ptr": 15653,
    "form": "nul",
    "jp": "あなたたちの[黒幕/くろまく]は[誰/だれ]ですか？",
-   "en": "",
+   "en": "Who's pulling your strings?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1100_SEL_C03A_10 option 2"
   },
   {
@@ -213,10 +213,10 @@
    "ptr": 15653,
    "form": "nul",
    "jp": "あなたたちの[好/す]きな[食/た]べ[物/もの]は？",
-   "en": "",
+   "en": "What's your favorite food?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1100_SEL_C03A_10 option 3"
   },
   {
@@ -226,10 +226,10 @@
    "ptr": 16543,
    "form": "nul",
    "jp": "[蔵元/くらもと]さんを[追/お]いかけましょう",
-   "en": "",
+   "en": "Go after Kuramoto-san",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3020_SEL_C03A_30 option 1"
   },
   {
@@ -239,10 +239,10 @@
    "ptr": 16543,
    "form": "nul",
    "jp": "あの[着/き]ぐるみが[気/き]になります",
-   "en": "",
+   "en": "Check out that costume",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3020_SEL_C03A_30 option 2"
   },
   {
@@ -252,10 +252,10 @@
    "ptr": 18193,
    "form": "nul",
    "jp": "[納得/なっとく]できません！",
-   "en": "",
+   "en": "I can't accept that!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0000_SEL_C04A_00 option 1"
   },
   {
@@ -265,10 +265,10 @@
    "ptr": 18193,
    "form": "nul",
    "jp": "それでもジャーナリストですか！",
-   "en": "",
+   "en": "Call yourself a journalist!?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0000_SEL_C04A_00 option 2"
   },
   {
@@ -278,10 +278,10 @@
    "ptr": 18193,
    "form": "nul",
    "jp": "[知/し]ってます、それぐらい",
-   "en": "",
+   "en": "I know that much",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0000_SEL_C04A_00 option 3"
   },
   {
@@ -291,10 +291,10 @@
    "ptr": 18873,
    "form": "nul",
    "jp": "[力/ちから]を[貸/か]してください",
-   "en": "",
+   "en": "Please lend me a hand",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1000_SEL_C04A_10 option 1"
   },
   {
@@ -304,10 +304,10 @@
    "ptr": 18873,
    "form": "nul",
    "jp": "カメラを[貸/か]してください",
-   "en": "",
+   "en": "Please lend me your camera",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1000_SEL_C04A_10 option 2"
   },
   {
@@ -317,10 +317,10 @@
    "ptr": 18873,
    "form": "nul",
    "jp": "お[金/かね]を[貸/か]してください",
-   "en": "",
+   "en": "Please lend me some money",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1000_SEL_C04A_10 option 3"
   },
   {
@@ -330,10 +330,10 @@
    "ptr": 19449,
    "form": "nul",
    "jp": "もちろん、[行/い]きます",
-   "en": "",
+   "en": "Of course I'll go",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3120_SEL_C04A_20 option 1"
   },
   {
@@ -343,10 +343,10 @@
    "ptr": 19449,
    "form": "nul",
    "jp": "これは[罠/わな]です！",
-   "en": "",
+   "en": "It's a trap!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3120_SEL_C04A_20 option 2"
   },
   {
@@ -356,10 +356,10 @@
    "ptr": 19449,
    "form": "nul",
    "jp": "[続/つづ]きはまた[来週/らいしゅう]～♪",
-   "en": "",
+   "en": "Tune in again next weeek! ♪",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3120_SEL_C04A_20 option 3"
   },
   {
@@ -369,10 +369,10 @@
    "ptr": 20395,
    "form": "nul",
    "jp": "[父/ちち]の[影響/えいきょう]です",
-   "en": "",
+   "en": "I get it from my father",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1000_SEL_C05A_00 option 1"
   },
   {
@@ -382,10 +382,10 @@
    "ptr": 20395,
    "form": "nul",
    "jp": "[譲/ゆず]れない[夢/ゆめ]があるからです",
-   "en": "",
+   "en": "I have a dream I must chase",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1000_SEL_C05A_00 option 2"
   },
   {
@@ -395,10 +395,10 @@
    "ptr": 20395,
    "form": "nul",
    "jp": "[横顔/よこがお]に[自信/じしん]がないからです",
-   "en": "",
+   "en": "My profile's my bad side",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1000_SEL_C05A_00 option 3"
   },
   {
@@ -408,10 +408,10 @@
    "ptr": 20607,
    "form": "nul",
    "jp": "いえ、[続/つづ]けます",
-   "en": "",
+   "en": "No, I'll keep going",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1100_SEL_C05A_10 option 1"
   },
   {
@@ -421,10 +421,10 @@
    "ptr": 20607,
    "form": "nul",
    "jp": "そんな[方法/ほうほう]は[嫌/いや]です",
-   "en": "",
+   "en": "I refuse to do it that way",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1100_SEL_C05A_10 option 2"
   },
   {
@@ -434,10 +434,10 @@
    "ptr": 20607,
    "form": "nul",
    "jp": "あみだくじの[方/ほう]がいいです",
-   "en": "",
+   "en": "I'd prefer a ladder lottery",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1100_SEL_C05A_10 option 3"
   },
   {
@@ -447,10 +447,10 @@
    "ptr": 24143,
    "form": "nul",
    "jp": "キスする",
-   "en": "",
+   "en": "Kiss her",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0040_SEL_H02A_00 option 1"
   },
   {
@@ -460,10 +460,10 @@
    "ptr": 24143,
    "form": "nul",
    "jp": "キスしない",
-   "en": "",
+   "en": "Don't kiss her",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0040_SEL_H02A_00 option 2"
   },
   {
@@ -473,10 +473,10 @@
    "ptr": 24613,
    "form": "nul",
    "jp": "もしかしたら、あるかもしれない",
-   "en": "",
+   "en": "There just might be",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0120_SEL_H02A_10 option 1"
   },
   {
@@ -486,10 +486,10 @@
    "ptr": 24613,
    "form": "nul",
    "jp": "そんなの[絶対/ぜったい]、あるわけない",
-   "en": "",
+   "en": "There can't possibly be",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0120_SEL_H02A_10 option 2"
   },
   {
@@ -499,10 +499,10 @@
    "ptr": 24613,
    "form": "nul",
    "jp": "[粋/いき]なジョークでごまかそう",
-   "en": "",
+   "en": "Dodge it with a classy joke",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0120_SEL_H02A_10 option 3"
   },
   {
@@ -512,10 +512,10 @@
    "ptr": 25297,
    "form": "nul",
    "jp": "[１人/ひとり]でラボに[向/む]かおう",
-   "en": "",
+   "en": "Head to the lab alone",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1000_SEL_H02A_20 option 1"
   },
   {
@@ -525,10 +525,10 @@
    "ptr": 25297,
    "form": "nul",
    "jp": "みことのワガママに[付/つ]き[合/あ]おう",
-   "en": "",
+   "en": "Go along with Mikoto's whim",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1000_SEL_H02A_20 option 2"
   },
   {
@@ -538,10 +538,10 @@
    "ptr": 25297,
    "form": "nul",
    "jp": "[粋/いき]なジョークで[落/お]ち[着/つ]こう",
-   "en": "",
+   "en": "Calm down with a classy joke",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1000_SEL_H02A_20 option 3"
   },
   {
@@ -551,10 +551,10 @@
    "ptr": 25877,
    "form": "nul",
    "jp": "しかたない……やるか",
-   "en": "",
+   "en": "Oh, well... here goes",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3000_SEL_H02A_30 option 1"
   },
   {
@@ -564,10 +564,10 @@
    "ptr": 25877,
    "form": "nul",
    "jp": "[頼/たの]むから[許/ゆる]してくれ",
-   "en": "",
+   "en": "Please, spare me",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3000_SEL_H02A_30 option 2"
   },
   {
@@ -577,10 +577,10 @@
    "ptr": 25877,
    "form": "nul",
    "jp": "[今/いま]こそ、[粋/いき]なジョークだ！",
-   "en": "",
+   "en": "Time for a classy joke!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3000_SEL_H02A_30 option 3"
   },
   {
@@ -590,10 +590,10 @@
    "ptr": 26171,
    "form": "nul",
    "jp": "ここを[離/はな]れよう",
-   "en": "",
+   "en": "Get away from here",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3110_SEL_H02A_40 option 1"
   },
   {
@@ -603,10 +603,10 @@
    "ptr": 26171,
    "form": "nul",
    "jp": "[逃/に]げ[隠/かく]れするほどじゃない",
-   "en": "",
+   "en": "No need to run and hide",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3110_SEL_H02A_40 option 2"
   },
   {
@@ -616,10 +616,10 @@
    "ptr": 26519,
    "form": "nul",
    "jp": "パワーローダーでシステム[破壊/はかい]！",
-   "en": "",
+   "en": "Smash it with a Power Loader",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3220_SEL_H02A_50 option 1"
   },
   {
@@ -629,10 +629,10 @@
    "ptr": 26519,
    "form": "nul",
    "jp": "ハッキングでシステム[停止/ていし]！",
-   "en": "",
+   "en": "Shut it down by hacking!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3220_SEL_H02A_50 option 2"
   },
   {
@@ -642,10 +642,10 @@
    "ptr": 26519,
    "form": "nul",
    "jp": "[粋/いき]なジョークがあるじゃないか！",
-   "en": "",
+   "en": "There's always a classy joke!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3220_SEL_H02A_50 option 3"
   },
   {
@@ -655,10 +655,10 @@
    "ptr": 28793,
    "form": "nul",
    "jp": "[一応/いちおう]、[話/はな]しておこう",
-   "en": "",
+   "en": "Better mention it, just in case",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0000_SEL_H03A_00 option 1"
   },
   {
@@ -668,10 +668,10 @@
    "ptr": 28793,
    "form": "nul",
    "jp": "[話/はな]さなくてもいいだろう",
-   "en": "",
+   "en": "No need to mention it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0000_SEL_H03A_00 option 2"
   },
   {
@@ -681,10 +681,10 @@
    "ptr": 28793,
    "form": "nul",
    "jp": "[話/はな]すなら[粋/いき]なジョークだ",
-   "en": "",
+   "en": "If anything, a classy joke",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0000_SEL_H03A_00 option 3"
   },
   {
@@ -694,10 +694,10 @@
    "ptr": 29389,
    "form": "nul",
    "jp": "シフォンケーキだったかな？",
-   "en": "",
+   "en": "Was it chiffon cake?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1030_SEL_H03A_10 option 1"
   },
   {
@@ -707,10 +707,10 @@
    "ptr": 29389,
    "form": "nul",
    "jp": "ショートケーキだったかな？",
-   "en": "",
+   "en": "Was it shortcake?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1030_SEL_H03A_10 option 2"
   },
   {
@@ -720,10 +720,10 @@
    "ptr": 29389,
    "form": "nul",
    "jp": "ショコラケーキだったかな？",
-   "en": "",
+   "en": "Was it chocolat cake?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1030_SEL_H03A_10 option 3"
   },
   {
@@ -733,10 +733,10 @@
    "ptr": 30195,
    "form": "nul",
    "jp": "こういうときは[止/と]めても[無駄/むだ]だ",
-   "en": "",
+   "en": "No use stopping her now",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3240_SEL_H03A_20 option 1"
   },
   {
@@ -746,10 +746,10 @@
    "ptr": 30195,
    "form": "nul",
    "jp": "[停学/ていがく]になったらお[父/とう]さんが[悲/かな]しむぞ",
-   "en": "",
+   "en": "Suspended? Your poor dad!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3240_SEL_H03A_20 option 2"
   },
   {
@@ -759,10 +759,10 @@
    "ptr": 30195,
    "form": "nul",
    "jp": "こんなときこそ、[粋/いき]なジョークだ",
-   "en": "",
+   "en": "Now for a classy joke",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3240_SEL_H03A_20 option 3"
   },
   {
@@ -772,10 +772,10 @@
    "ptr": 30491,
    "form": "nul",
    "jp": "みことの[携帯/けいたい]の[写真/しゃしん]を[見/み]せよう",
-   "en": "",
+   "en": "Show Mikoto's phone photo",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3320_SEL_H03A_30 option 1"
   },
   {
@@ -785,10 +785,10 @@
    "ptr": 30491,
    "form": "nul",
    "jp": "[言/い]い[訳/わけ]なら[生徒会長/せいとかいちょう]に[任/まか]せよう",
-   "en": "",
+   "en": "Let Mr. President explain",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3320_SEL_H03A_30 option 2"
   },
   {
@@ -798,10 +798,10 @@
    "ptr": 30491,
    "form": "nul",
    "jp": "ここはひとつ、[粋/いき]なジョークだ",
-   "en": "",
+   "en": "Try a classy joke here",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3320_SEL_H03A_30 option 3"
   },
   {
@@ -811,10 +811,10 @@
    "ptr": 33133,
    "form": "nul",
    "jp": "[心配/しんぱい]かけて[悪/わる]かった",
-   "en": "",
+   "en": "Sorry I made you worry",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2000_SEL_H04A_00 option 1"
   },
   {
@@ -824,10 +824,10 @@
    "ptr": 33133,
    "form": "nul",
    "jp": "[別/べつ]にそこまで[心配/しんぱい]しなくたって……",
-   "en": "",
+   "en": "You didn't have to worry",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2000_SEL_H04A_00 option 2"
   },
   {
@@ -837,10 +837,10 @@
    "ptr": 33601,
    "form": "nul",
    "jp": "[急/きゅう]に[言/い]われても[何/なに]もない",
-   "en": "",
+   "en": "Nothing comes to mind",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3000_SEL_H04A_10 option 1"
   },
   {
@@ -850,10 +850,10 @@
    "ptr": 33601,
    "form": "nul",
    "jp": "よく[考/かんが]えたらあるかも……",
-   "en": "",
+   "en": "Come to think of it, maybe...",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3000_SEL_H04A_10 option 2"
   },
   {
@@ -863,10 +863,10 @@
    "ptr": 34427,
    "form": "nul",
    "jp": "みことを[置/お]いて[戻/もど]ろう",
-   "en": "",
+   "en": "Leave Mikoto and go back",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0010_SEL_H05A_00 option 1"
   },
   {
@@ -876,10 +876,10 @@
    "ptr": 34427,
    "form": "nul",
    "jp": "みことと[一緒/いっしょ]にいよう",
-   "en": "",
+   "en": "Stay with Mikoto",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0010_SEL_H05A_00 option 2"
   },
   {
@@ -889,10 +889,10 @@
    "ptr": 35343,
    "form": "nul",
    "jp": "[包/つつ]み[隠/かく]さず[話/はな]そう",
-   "en": "",
+   "en": "Tell him everything",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3000_SEL_H05A_10 option 1"
   },
   {
@@ -902,10 +902,10 @@
    "ptr": 35343,
    "form": "nul",
    "jp": "[修一郎/しゅういちろう]のことは[隠/かく]しておこう",
-   "en": "",
+   "en": "Keep quiet about Shuichiro",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3000_SEL_H05A_10 option 2"
   },
   {
@@ -915,10 +915,10 @@
    "ptr": 35343,
    "form": "nul",
    "jp": "[縛/しば]られるの、[好/す]きなんだ",
-   "en": "",
+   "en": "I like being tied up",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3000_SEL_H05A_10 option 3"
   },
   {
@@ -928,10 +928,10 @@
    "ptr": 35639,
    "form": "nul",
    "jp": "[自分/じぶん]が[囮/おとり]になろう",
-   "en": "",
+   "en": "I'll be the decoy myself",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3120_SEL_H05A_20 option 1"
   },
   {
@@ -941,10 +941,10 @@
    "ptr": 35639,
    "form": "nul",
    "jp": "ここは[雅人/まさと]に[任/まか]せよう",
-   "en": "",
+   "en": "Leave this one to Masato",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3120_SEL_H05A_20 option 2"
   },
   {
@@ -954,10 +954,10 @@
    "ptr": 35857,
    "form": "nul",
    "jp": "[言/い]う[通/とお]りにするしかない",
-   "en": "",
+   "en": "I have to do as she says",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3210_SEL_H05A_30 option 1"
   },
   {
@@ -967,10 +967,10 @@
    "ptr": 35857,
    "form": "nul",
    "jp": "やられる[前/まえ]に、やるしかない！",
-   "en": "",
+   "en": "Get her before she gets me!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3210_SEL_H05A_30 option 2"
   },
   {
@@ -980,10 +980,10 @@
    "ptr": 37075,
    "form": "nul",
    "jp": "[死/し]ぬのは[嫌/いや]だ",
-   "en": "",
+   "en": "I don't want to die",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3100_SEL_H06A_00 option 1"
   },
   {
@@ -993,10 +993,10 @@
    "ptr": 37075,
    "form": "nul",
    "jp": "それでもみんなを[助/たす]ける",
-   "en": "",
+   "en": "I'll still save everyone",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3100_SEL_H06A_00 option 2"
   },
   {
@@ -1006,10 +1006,10 @@
    "ptr": 42209,
    "form": "nul",
    "jp": "レバーを[回/まわ]す",
-   "en": "",
+   "en": "Turn the lever",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4010_SEL_M07A_00 option 1"
   },
   {
@@ -1019,10 +1019,10 @@
    "ptr": 42209,
    "form": "nul",
    "jp": "レバーを[回/まわ]さない",
-   "en": "",
+   "en": "Don't turn the lever",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4010_SEL_M07A_00 option 2"
   },
   {
@@ -1032,10 +1032,10 @@
    "ptr": 43863,
    "form": "nul",
    "jp": "[大事/だいじ]なもの……[何/なに]が[入/はい]ってるんだ？",
-   "en": "",
+   "en": "Something precious? What?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0010_SEL_P01A_00 option 1"
   },
   {
@@ -1045,10 +1045,10 @@
    "ptr": 43863,
    "form": "nul",
    "jp": "[大事/だいじ]なもの……それより[女子高生/じょしこうせい]だ",
-   "en": "",
+   "en": "Precious? No, the girl first",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0010_SEL_P01A_00 option 2"
   },
   {
@@ -1058,10 +1058,10 @@
    "ptr": 44637,
    "form": "nul",
    "jp": "この[場/ば]から[逃/に]げるしかない",
-   "en": "",
+   "en": "I've got to run for it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1100_SEL_P01A_10 option 1"
   },
   {
@@ -1071,10 +1071,10 @@
    "ptr": 44637,
    "form": "nul",
    "jp": "[野中/のなか]さんを[撃/う]ち[殺/ころ]すしかない",
-   "en": "",
+   "en": "I've got to kill Nonaka-san",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1100_SEL_P01A_10 option 2"
   },
   {
@@ -1084,10 +1084,10 @@
    "ptr": 45203,
    "form": "nul",
    "jp": "[野中/のなか]さんの[誤解/ごかい]を[解/と]こう",
-   "en": "",
+   "en": "Set Nonaka-san straight",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1250_SEL_P01A_20 option 1"
   },
   {
@@ -1097,10 +1097,10 @@
    "ptr": 45203,
    "form": "nul",
    "jp": "[車/くるま]を[降/お]りるしかない",
-   "en": "",
+   "en": "Get out of the car",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1250_SEL_P01A_20 option 2"
   },
   {
@@ -1110,10 +1110,10 @@
    "ptr": 45887,
    "form": "nul",
    "jp": "ここは[電話/でんわ]するべきだ",
-   "en": "",
+   "en": "I should make the call",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2130_SEL_P01A_30 option 1"
   },
   {
@@ -1123,10 +1123,10 @@
    "ptr": 45887,
    "form": "nul",
    "jp": "[危険/きけん]だ。やめておこう",
-   "en": "",
+   "en": "Too risky. Better not",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2130_SEL_P01A_30 option 2"
   },
   {
@@ -1136,10 +1136,10 @@
    "ptr": 46165,
    "form": "nul",
    "jp": "あの[子/こ]の[足元/あしもと]から[爆弾/ばくだん]を[奪/うば]おう",
-   "en": "",
+   "en": "Grab the bomb at her feet",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3000_SEL_P01A_40 option 1"
   },
   {
@@ -1149,10 +1149,10 @@
    "ptr": 46165,
    "form": "nul",
    "jp": "[運転手/うんてんしゅ]の[銃/じゅう]を[奪/うば]おう",
-   "en": "",
+   "en": "Grab the driver's gun",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3000_SEL_P01A_40 option 2"
   },
   {
@@ -1162,10 +1162,10 @@
    "ptr": 46165,
    "form": "nul",
    "jp": "[運転手/うんてんしゅ]を[落/お]ち[着/つ]かせよう",
-   "en": "",
+   "en": "Calm the driver down",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3000_SEL_P01A_40 option 3"
   },
   {
@@ -1175,10 +1175,10 @@
    "ptr": 49569,
    "form": "nul",
    "jp": "[赤/あか]く[塗/ぬ]られたビデオテープ",
-   "en": "",
+   "en": "The tape painted red",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0000_SEL_P02A_00 option 1"
   },
   {
@@ -1188,10 +1188,10 @@
    "ptr": 49569,
    "form": "nul",
    "jp": "ピンクラベルのビデオテープ",
-   "en": "",
+   "en": "The tape with a pink label",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0000_SEL_P02A_00 option 2"
   },
   {
@@ -1201,10 +1201,10 @@
    "ptr": 50003,
    "form": "nul",
    "jp": "[銃/じゅう]を[奪/うば]おう",
-   "en": "",
+   "en": "Grab her gun",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0140_SEL_P02A_10 option 1"
   },
   {
@@ -1214,10 +1214,10 @@
    "ptr": 50003,
    "form": "nul",
    "jp": "[動/うご]きを[封/ふう]じよう",
-   "en": "",
+   "en": "Restrain her",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0140_SEL_P02A_10 option 2"
   },
   {
@@ -1227,10 +1227,10 @@
    "ptr": 50003,
    "form": "nul",
    "jp": "[押/お]し[倒/たお]そう",
-   "en": "",
+   "en": "Push her down",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0140_SEL_P02A_10 option 3"
   },
   {
@@ -1240,10 +1240,10 @@
    "ptr": 50517,
    "form": "nul",
    "jp": "[俺/おれ]を[殺/ころ]すこと",
-   "en": "",
+   "en": "To kill me",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2100_SEL_P02A_20 option 1"
   },
   {
@@ -1253,10 +1253,10 @@
    "ptr": 50517,
    "form": "nul",
    "jp": "[晴美/はるみ]たちを[殺/ころ]すこと",
-   "en": "",
+   "en": "To kill Harumi and Yota",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2100_SEL_P02A_20 option 2"
   },
   {
@@ -1266,10 +1266,10 @@
    "ptr": 50517,
    "form": "nul",
    "jp": "みことを[殺/ころ]すこと",
-   "en": "",
+   "en": "To kill Mikoto",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2100_SEL_P02A_20 option 3"
   },
   {
@@ -1279,10 +1279,10 @@
    "ptr": 50945,
    "form": "nul",
    "jp": "[銃/じゅう]を[奪/うば]う",
-   "en": "",
+   "en": "Grab her gun",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3000_SEL_P02A_30 option 1"
   },
   {
@@ -1292,10 +1292,10 @@
    "ptr": 50945,
    "form": "nul",
    "jp": "[殴/なぐ]りかかる",
-   "en": "",
+   "en": "Throw a punch",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3000_SEL_P02A_30 option 2"
   },
   {
@@ -1305,10 +1305,10 @@
    "ptr": 50945,
    "form": "nul",
    "jp": "[押/お]し[倒/たお]す",
-   "en": "",
+   "en": "Push her down",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3000_SEL_P02A_30 option 3"
   },
   {
@@ -1318,10 +1318,10 @@
    "ptr": 53089,
    "form": "nul",
    "jp": "この[２人/ふたり]を[隠/かく]さなければ",
-   "en": "",
+   "en": "I must hide these two",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0000_SEL_P03A_00 option 1"
   },
   {
@@ -1331,10 +1331,10 @@
    "ptr": 53089,
    "form": "nul",
    "jp": "[俺/おれ]が[隠/かく]れて、[犯人/はんにん]を[困/こま]らせよう",
-   "en": "",
+   "en": "I'll hide and give them trouble",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0000_SEL_P03A_00 option 2"
   },
   {
@@ -1344,10 +1344,10 @@
    "ptr": 53089,
    "form": "nul",
    "jp": "この[２人/ふたり]を[押/お]し[倒/たお]さなければ",
-   "en": "",
+   "en": "I must push these two down",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0000_SEL_P03A_00 option 3"
   },
   {
@@ -1357,10 +1357,10 @@
    "ptr": 55607,
    "form": "nul",
    "jp": "……わかりました",
-   "en": "",
+   "en": "...All right",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0120_SEL_P04A_00 option 1"
   },
   {
@@ -1370,10 +1370,10 @@
    "ptr": 55607,
    "form": "nul",
    "jp": "とても[堪/こら]えられない",
-   "en": "",
+   "en": "There's no way I can bear it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0120_SEL_P04A_00 option 2"
   },
   {
@@ -1383,10 +1383,10 @@
    "ptr": 55951,
    "form": "nul",
    "jp": "[連/つ]れては[行/い]けない",
-   "en": "",
+   "en": "I can't take you with me",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0220_SEL_P04A_10 option 1"
   },
   {
@@ -1396,10 +1396,10 @@
    "ptr": 55951,
    "form": "nul",
    "jp": "……[勝手/かって]にしろ",
-   "en": "",
+   "en": "...Do what you want",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0220_SEL_P04A_10 option 2"
   },
   {
@@ -1409,10 +1409,10 @@
    "ptr": 56301,
    "form": "nul",
    "jp": "[車/くるま]を[発進/はっしん]しよう",
-   "en": "",
+   "en": "Let's get the car moving",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_2010_SEL_P04A_20 option 1"
   },
   {
@@ -1422,10 +1422,10 @@
    "ptr": 56301,
    "form": "nul",
    "jp": "[俺/おれ]が[代/か]わりに[言/い]おう",
-   "en": "",
+   "en": "I'll tell them instead",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_2010_SEL_P04A_20 option 2"
   },
   {
@@ -1435,10 +1435,10 @@
    "ptr": 58327,
    "form": "nul",
    "jp": "ビルの５００[人/にん]の[命/いのち]をとる",
-   "en": "",
+   "en": "Save the 500 in the building",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1100_SEL_P05A_00 option 1"
   },
   {
@@ -1448,10 +1448,10 @@
    "ptr": 58327,
    "form": "nul",
    "jp": "[陽太/ようた][１人/ひとり]の[命/いのち]をとる",
-   "en": "",
+   "en": "Save one life: Yota's",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1100_SEL_P05A_00 option 2"
   },
   {
@@ -1461,10 +1461,10 @@
    "ptr": 58327,
    "form": "nul",
    "jp": "どちらも[選/えら]べない",
-   "en": "",
+   "en": "I can't choose either one",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1100_SEL_P05A_00 option 3"
   },
   {
@@ -1474,10 +1474,10 @@
    "ptr": 59791,
    "form": "nul",
    "jp": "ゲートへ[飛/と]び[込/こ]め！",
-   "en": "",
+   "en": "Dive through the gate!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_1000_SEL_P06A_00 option 1"
   },
   {
@@ -1487,10 +1487,10 @@
    "ptr": 59791,
    "form": "nul",
    "jp": "[有理/ゆうり][君/くん]の[盾/たて]に！",
-   "en": "",
+   "en": "Shield Yuri-kun!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_1000_SEL_P06A_00 option 2"
   },
   {
@@ -1500,10 +1500,10 @@
    "ptr": 60983,
    "form": "nul",
    "jp": "[仕送/しおく]りを[忘/わす]れてるんだ！",
-   "en": "",
+   "en": "Dad forgot my allowance!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0010_SEL_R02A_00 option 1"
   },
   {
@@ -1513,10 +1513,10 @@
    "ptr": 60983,
    "form": "nul",
    "jp": "[機械/きかい]の[読取/よみと]りエラーだ！",
-   "en": "",
+   "en": "The machine misread it!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0010_SEL_R02A_00 option 2"
   },
   {
@@ -1526,10 +1526,10 @@
    "ptr": 60983,
    "form": "nul",
    "jp": "さっぱりわからないよ！",
-   "en": "",
+   "en": "I don't get it at all!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0010_SEL_R02A_00 option 3"
   },
   {
@@ -1539,10 +1539,10 @@
    "ptr": 61295,
    "form": "nul",
    "jp": "ナパに[借/か]りよう！",
-   "en": "",
+   "en": "Borrow from Napa!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1000_SEL_R02A_10 option 1"
   },
   {
@@ -1552,10 +1552,10 @@
    "ptr": 61295,
    "form": "nul",
    "jp": "サラ[金/きん]だ！",
-   "en": "",
+   "en": "Get a payday loan!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1000_SEL_R02A_10 option 2"
   },
   {
@@ -1565,10 +1565,10 @@
    "ptr": 61295,
    "form": "nul",
    "jp": "レジから[拝借/はいしゃく]だ！",
-   "en": "",
+   "en": "Borrow from the register!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1000_SEL_R02A_10 option 3"
   },
   {
@@ -1578,10 +1578,10 @@
    "ptr": 61771,
    "form": "nul",
    "jp": "やっぱり、ちーちゃん[優先/ゆうせん]だ",
-   "en": "",
+   "en": "No, Chi-chan comes first",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2000_SEL_R02A_20 option 1"
   },
   {
@@ -1591,10 +1591,10 @@
    "ptr": 61771,
    "form": "nul",
    "jp": "[犯人/はんにん]の[顔/かお]だけでも[観/み]ていこう",
-   "en": "",
+   "en": "Just a look at the culprit",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2000_SEL_R02A_20 option 2"
   },
   {
@@ -1604,10 +1604,10 @@
    "ptr": 62161,
    "form": "nul",
    "jp": "[仕送/しおく]りで[生活/せいかつ]しよう",
-   "en": "",
+   "en": "We'd live on my allowance",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3000_SEL_R02A_30 option 1"
   },
   {
@@ -1617,10 +1617,10 @@
    "ptr": 62161,
    "form": "nul",
    "jp": "ちーちゃんが[稼/かせ]げばＯＫ",
-   "en": "",
+   "en": "Chi-chan can support us",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3000_SEL_R02A_30 option 2"
   },
   {
@@ -1630,10 +1630,10 @@
    "ptr": 62421,
    "form": "nul",
    "jp": "[少/すこ]し、スッキリした……",
-   "en": "",
+   "en": "I feel a little better...",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3120_SEL_R02A_40 option 1"
   },
   {
@@ -1643,10 +1643,10 @@
    "ptr": 62421,
    "form": "nul",
    "jp": "うおおおん！　[泣/な]き[足/た]りないよぉ",
-   "en": "",
+   "en": "Waaah! I'm not done crying!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3120_SEL_R02A_40 option 2"
   },
   {
@@ -1656,10 +1656,10 @@
    "ptr": 63193,
    "form": "nul",
    "jp": "[少/すこ]し、スッキリした……",
-   "en": "",
+   "en": "I feel a little better...",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_3250_SEL_R02B_00 option 1"
   },
   {
@@ -1669,10 +1669,10 @@
    "ptr": 63193,
    "form": "nul",
    "jp": "[全然/ぜんぜん]スッキリしない！",
-   "en": "",
+   "en": "I don't feel better at all!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_3250_SEL_R02B_00 option 2"
   },
   {
@@ -1682,10 +1682,10 @@
    "ptr": 64075,
    "form": "nul",
    "jp": "それより[僕/ぼく]の[話/はなし]を[聞/き]いてよ",
-   "en": "",
+   "en": "Forget that and hear me out",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0000_SEL_R03A_00 option 1"
   },
   {
@@ -1695,10 +1695,10 @@
    "ptr": 64075,
    "form": "nul",
    "jp": "[雑誌/ざっし]といえば、[悩/なや]み[相談/そうだん]コーナーだ",
-   "en": "",
+   "en": "Magazine advice columns!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0000_SEL_R03A_00 option 2"
   },
   {
@@ -1708,10 +1708,10 @@
    "ptr": 64075,
    "form": "nul",
    "jp": "そうだ、[雑誌/ざっし]を[売/う]っちゃえ！",
-   "en": "",
+   "en": "I know, sell the magazines!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0000_SEL_R03A_00 option 3"
   },
   {
@@ -1721,10 +1721,10 @@
    "ptr": 64483,
    "form": "nul",
    "jp": "[今/いま]はゲームをしてる[場合/ばあい]じゃない！",
-   "en": "",
+   "en": "This is no time for games!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0120_SEL_R03A_10 option 1"
   },
   {
@@ -1734,10 +1734,10 @@
    "ptr": 64483,
    "form": "nul",
    "jp": "ちょっとだけ、やってみようかな",
-   "en": "",
+   "en": "Maybe I'll try it, for a bit",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0120_SEL_R03A_10 option 2"
   },
   {
@@ -1747,10 +1747,10 @@
    "ptr": 64483,
    "form": "nul",
    "jp": "モミモミするなら、[僕/ぼく]を[揉/も]んでよ！",
-   "en": "",
+   "en": "Wanna squeeze? Squeeze me!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0120_SEL_R03A_10 option 3"
   },
   {
@@ -1760,10 +1760,10 @@
    "ptr": 64967,
    "form": "nul",
    "jp": "ホストクラブだ！",
-   "en": "",
+   "en": "The host club!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0320_SEL_R03A_20 option 1"
   },
   {
@@ -1773,10 +1773,10 @@
    "ptr": 64967,
    "form": "nul",
    "jp": "[芸能/げいのう][事務所/じむしょ]だ！",
-   "en": "",
+   "en": "The talent agency!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0320_SEL_R03A_20 option 2"
   },
   {
@@ -1786,10 +1786,10 @@
    "ptr": 64967,
    "form": "nul",
    "jp": "[宇宙/うちゅう]エレベーターだ！",
-   "en": "",
+   "en": "The space elevator!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0320_SEL_R03A_20 option 3"
   },
   {
@@ -1799,10 +1799,10 @@
    "ptr": 65311,
    "form": "nul",
    "jp": "[社員/しゃいん]と[勘違/かんちが]いしてるのかな？",
-   "en": "",
+   "en": "She thinks I work here?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2000_SEL_R03A_30 option 1"
   },
   {
@@ -1812,10 +1812,10 @@
    "ptr": 65311,
    "form": "nul",
    "jp": "[僕/ぼく]に[告白/こくはく]しようとしてる！？",
-   "en": "",
+   "en": "She's about to confess!?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2000_SEL_R03A_30 option 2"
   },
   {
@@ -1825,10 +1825,10 @@
    "ptr": 65311,
    "form": "nul",
    "jp": "[悪/あく]の[組織/そしき]に[追/お]われてるのか！？",
-   "en": "",
+   "en": "An evil society's after her!?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2000_SEL_R03A_30 option 3"
   },
   {
@@ -1838,10 +1838,10 @@
    "ptr": 65859,
    "form": "nul",
    "jp": "ちーちゃんの[友達/ともだち]だ！",
-   "en": "",
+   "en": "I'm Chi-chan's friend!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2350_SEL_R03A_40 option 1"
   },
   {
@@ -1851,10 +1851,10 @@
    "ptr": 65859,
    "form": "nul",
    "jp": "ちーちゃんの[元彼/もとかれ]だ！",
-   "en": "",
+   "en": "I'm Chi-chan's ex!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2350_SEL_R03A_40 option 2"
   },
   {
@@ -1864,10 +1864,10 @@
    "ptr": 65859,
    "form": "nul",
    "jp": "あなたの[街/まち]のルサンチ☆マンです！",
-   "en": "",
+   "en": "I'm your local Ressenti☆Man!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2350_SEL_R03A_40 option 3"
   },
   {
@@ -1877,10 +1877,10 @@
    "ptr": 71615,
    "form": "nul",
    "jp": "[私情/しじょう]は[捨/す]てて[助/たす]けよう",
-   "en": "",
+   "en": "Forget my feelings. Help him",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0020_SEL_R04A_00 option 1"
   },
   {
@@ -1890,10 +1890,10 @@
    "ptr": 71615,
    "form": "nul",
    "jp": "[放/ほう]っておいても[大丈夫/だいじょうぶ]さ",
-   "en": "",
+   "en": "He'll be fine left alone",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0020_SEL_R04A_00 option 2"
   },
   {
@@ -1903,10 +1903,10 @@
    "ptr": 71615,
    "form": "nul",
    "jp": "[顔/かお]にラクガキしてやれ",
-   "en": "",
+   "en": "Scribble on his face",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0020_SEL_R04A_00 option 3"
   },
   {
@@ -1916,10 +1916,10 @@
    "ptr": 72397,
    "form": "nul",
    "jp": "なんとか[引/ひ]きとめなきゃ",
-   "en": "",
+   "en": "I've got to stop him somehow",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0130_SEL_R04A_10 option 1"
   },
   {
@@ -1929,10 +1929,10 @@
    "ptr": 72397,
    "form": "nul",
    "jp": "ここは[行/い]かせてあげよう",
-   "en": "",
+   "en": "I should let him go",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0130_SEL_R04A_10 option 2"
   },
   {
@@ -1942,10 +1942,10 @@
    "ptr": 72397,
    "form": "nul",
    "jp": "お[金/かね]で[話/はなし]をつけよう",
-   "en": "",
+   "en": "I'll settle this with money",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0130_SEL_R04A_10 option 3"
   },
   {
@@ -1955,10 +1955,10 @@
    "ptr": 72923,
    "form": "nul",
    "jp": "ちょっと[待/ま]ってよ",
-   "en": "",
+   "en": "Hold on a minute",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0220_SEL_R04A_20 option 1"
   },
   {
@@ -1968,10 +1968,10 @@
    "ptr": 72923,
    "form": "nul",
    "jp": "わかった。[渡/わた]すよ",
-   "en": "",
+   "en": "Okay. I'll hand her over",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0220_SEL_R04A_20 option 2"
   },
   {
@@ -1981,10 +1981,10 @@
    "ptr": 72923,
    "form": "nul",
    "jp": "[女/おんな]の[子/こ]の[意思/いし]に[任/まか]せよう",
-   "en": "",
+   "en": "Leave it up to the girl",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0220_SEL_R04A_20 option 3"
   },
   {
@@ -1994,10 +1994,10 @@
    "ptr": 73387,
    "form": "nul",
    "jp": "ナパと[一緒/いっしょ]に[戦/たたか]おう！",
-   "en": "",
+   "en": "Fight alongside Napa!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0310_SEL_R04A_30 option 1"
   },
   {
@@ -2007,10 +2007,10 @@
    "ptr": 73387,
    "form": "nul",
    "jp": "ナパを[信/しん]じて[逃/に]げよう！",
-   "en": "",
+   "en": "Trust Napa and run!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0310_SEL_R04A_30 option 2"
   },
   {
@@ -2020,10 +2020,10 @@
    "ptr": 74291,
    "form": "nul",
    "jp": "[僕/ぼく]の[気持/きも]ちは[変/か]わってないよ",
-   "en": "",
+   "en": "My feelings haven't changed",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3100_SEL_R04A_40 option 1"
   },
   {
@@ -2033,10 +2033,10 @@
    "ptr": 74291,
    "form": "nul",
    "jp": "ちーちゃん[次第/しだい]だね",
-   "en": "",
+   "en": "That's up to you, Chi-chan",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3100_SEL_R04A_40 option 2"
   },
   {
@@ -2046,10 +2046,10 @@
    "ptr": 74291,
    "form": "nul",
    "jp": "[僕/ぼく]、[彼女/かのじょ]ができたんだ",
-   "en": "",
+   "en": "I've got a girlfriend now",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3100_SEL_R04A_40 option 3"
   },
   {
@@ -2059,10 +2059,10 @@
    "ptr": 74609,
    "form": "nul",
    "jp": "この[子/こ]を[助/たす]けよう",
-   "en": "",
+   "en": "I'll save this girl",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3210_SEL_R04A_50 option 1"
   },
   {
@@ -2072,10 +2072,10 @@
    "ptr": 74609,
    "form": "nul",
    "jp": "ちーちゃんを[助/たす]けよう",
-   "en": "",
+   "en": "I'll save Chi-chan",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3210_SEL_R04A_50 option 2"
   },
   {
@@ -2085,10 +2085,10 @@
    "ptr": 74609,
    "form": "nul",
    "jp": "どっちも[選/えら]べない",
-   "en": "",
+   "en": "I can't choose either one",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3210_SEL_R04A_50 option 3"
   },
   {
@@ -2098,10 +2098,10 @@
    "ptr": 75989,
    "form": "nul",
    "jp": "[額/ひたい]に[肉/にく]の[字/じ]",
-   "en": "",
+   "en": "'Meat' on his forehead",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04Q_0150 option 1"
   },
   {
@@ -2111,10 +2111,10 @@
    "ptr": 75989,
    "form": "nul",
    "jp": "まぶたに[目/め]を[描/か]く",
-   "en": "",
+   "en": "Draw eyes on his eyelids",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04Q_0150 option 2"
   },
   {
@@ -2124,10 +2124,10 @@
    "ptr": 75989,
    "form": "nul",
    "jp": "まゆげをつなげる",
-   "en": "",
+   "en": "Give him a unibrow",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R04Q_0150 option 3"
   },
   {
@@ -2137,10 +2137,10 @@
    "ptr": 76541,
    "form": "nul",
    "jp": "ホントです",
-   "en": "",
+   "en": "I mean it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0140_SEL_R05A_00 option 1"
   },
   {
@@ -2150,10 +2150,10 @@
    "ptr": 76541,
    "form": "nul",
    "jp": "すみません、[嘘/うそ]です",
-   "en": "",
+   "en": "Sorry, I lied",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0140_SEL_R05A_00 option 2"
   },
   {
@@ -2163,10 +2163,10 @@
    "ptr": 76541,
    "form": "nul",
    "jp": "はい、[快感/かいかん]です",
-   "en": "",
+   "en": "Yes, it feels good",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0140_SEL_R05A_00 option 3"
   },
   {
@@ -2176,10 +2176,10 @@
    "ptr": 77171,
    "form": "nul",
    "jp": "３[人/にん]でやっつけよう",
-   "en": "",
+   "en": "Let's fight them together",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1310_SEL_R05A_10 option 1"
   },
   {
@@ -2189,10 +2189,10 @@
    "ptr": 77171,
    "form": "nul",
    "jp": "[僕/ぼく]に[任/まか]せてよ",
-   "en": "",
+   "en": "Leave it to me",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1310_SEL_R05A_10 option 2"
   },
   {
@@ -2202,10 +2202,10 @@
    "ptr": 77171,
    "form": "nul",
    "jp": "[生/い]け[贄/にえ]は[只野君/ただのくん]だ",
-   "en": "",
+   "en": "Let's sacrifice Tadano-kun",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1310_SEL_R05A_10 option 3"
   },
   {
@@ -2215,10 +2215,10 @@
    "ptr": 77767,
    "form": "nul",
    "jp": "[素直/すなお]に[謝/あやま]ろう",
-   "en": "",
+   "en": "Just apologize",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2040_SEL_R05A_20 option 1"
   },
   {
@@ -2228,10 +2228,10 @@
    "ptr": 77767,
    "form": "nul",
    "jp": "[遅/おく]れた[理由/りゆう]を[言/い]っておこう",
-   "en": "",
+   "en": "Explain why I'm late",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2040_SEL_R05A_20 option 2"
   },
   {
@@ -2241,10 +2241,10 @@
    "ptr": 77767,
    "form": "nul",
    "jp": "カッコつけて、ごまかしちゃえ",
-   "en": "",
+   "en": "Act cool and dodge it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2040_SEL_R05A_20 option 3"
   },
   {
@@ -2254,10 +2254,10 @@
    "ptr": 80643,
    "form": "nul",
    "jp": "[僕/ぼく]が[動/うご]かします",
-   "en": "",
+   "en": "I'll operate it",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0010_SEL_R06A_00 option 1"
   },
   {
@@ -2267,10 +2267,10 @@
    "ptr": 80643,
    "form": "nul",
    "jp": "[新道/しんどう]さん、お[願/ねが]いします",
-   "en": "",
+   "en": "Shindo-san, please",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0010_SEL_R06A_00 option 2"
   },
   {
@@ -2280,10 +2280,10 @@
    "ptr": 80643,
    "form": "nul",
    "jp": "[雛/ひな]さん、お[願/ねが]いします",
-   "en": "",
+   "en": "Hina-san, please",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0010_SEL_R06A_00 option 3"
   },
   {
@@ -2293,10 +2293,10 @@
    "ptr": 81097,
    "form": "nul",
    "jp": "[雛/ひな]さんを[守/まも]らなきゃ",
-   "en": "",
+   "en": "I have to protect Hina-san",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0110_SEL_R06A_10 option 1"
   },
   {
@@ -2306,10 +2306,10 @@
    "ptr": 81097,
    "form": "nul",
    "jp": "[新道/しんどう]さんを[助/たす]けなきゃ",
-   "en": "",
+   "en": "I have to save Shindo-san",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0110_SEL_R06A_10 option 2"
   },
   {
@@ -2319,10 +2319,10 @@
    "ptr": 82865,
    "form": "nul",
    "jp": "[表/おもて]",
-   "en": "",
+   "en": "Heads",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0010_SEL_S02A_00 option 1"
   },
   {
@@ -2332,10 +2332,10 @@
    "ptr": 82865,
    "form": "nul",
    "jp": "[裏/うら]",
-   "en": "",
+   "en": "Tails",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0010_SEL_S02A_00 option 2"
   },
   {
@@ -2345,10 +2345,10 @@
    "ptr": 83937,
    "form": "nul",
    "jp": "すまんが、[急用/きゅうよう]がある",
-   "en": "",
+   "en": "Sorry, urgent business.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0000_SEL_S03A_00 option 1"
   },
   {
@@ -2358,10 +2358,10 @@
    "ptr": 83937,
    "form": "nul",
    "jp": "[天才/てんさい][物理/ぶつり][学者/がくしゃ]だ",
-   "en": "",
+   "en": "I'm a genius physicist.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0000_SEL_S03A_00 option 2"
   },
   {
@@ -2371,10 +2371,10 @@
    "ptr": 83937,
    "form": "nul",
    "jp": "[見/み]ての[通/とお]り、[照/て]れ[屋/や]さんだ",
-   "en": "",
+   "en": "I'm the bashful type.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0000_SEL_S03A_00 option 3"
   },
   {
@@ -2384,10 +2384,10 @@
    "ptr": 84463,
    "form": "nul",
    "jp": "[気持/きも]ちだけもらっておこう",
-   "en": "",
+   "en": "I appreciate the offer.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1020_SEL_S03A_10 option 1"
   },
   {
@@ -2397,10 +2397,10 @@
    "ptr": 84463,
    "form": "nul",
    "jp": "こんな[大切/たいせつ]な[金/かね]は[受/う]け[取/と]れない",
-   "en": "",
+   "en": "I can't take your nest egg.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1020_SEL_S03A_10 option 2"
   },
   {
@@ -2410,10 +2410,10 @@
    "ptr": 84463,
    "form": "nul",
    "jp": "この[金/かね]で[愛/あい]のハネムーンだ！",
-   "en": "",
+   "en": "Hello, honeymoon of love!",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1020_SEL_S03A_10 option 3"
   },
   {
@@ -2423,10 +2423,10 @@
    "ptr": 86935,
    "form": "nul",
    "jp": "[俺/おれ]の[命/いのち]だ",
-   "en": "",
+   "en": "My own life",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0000_SEL_S04A_00 option 1"
   },
   {
@@ -2436,10 +2436,10 @@
    "ptr": 86935,
    "form": "nul",
    "jp": "[篠原君/しのはらくん]の[命/いのち]だ",
-   "en": "",
+   "en": "Shinohara-kun's life",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0000_SEL_S04A_00 option 2"
   },
   {
@@ -2449,10 +2449,10 @@
    "ptr": 86935,
    "form": "nul",
    "jp": "[目崎/めざき]の[命/いのち]だ",
-   "en": "",
+   "en": "Mezaki's life",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0000_SEL_S04A_00 option 3"
   },
   {
@@ -2462,10 +2462,10 @@
    "ptr": 87253,
    "form": "nul",
    "jp": "[親/おや]が[有利/ゆうり]だ",
-   "en": "",
+   "en": "The dealer has the edge.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0110_SEL_S04A_10 option 1"
   },
   {
@@ -2475,10 +2475,10 @@
    "ptr": 87253,
    "form": "nul",
    "jp": "[子/こ]が[有利/ゆうり]だ",
-   "en": "",
+   "en": "The player has the edge.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0110_SEL_S04A_10 option 2"
   },
   {
@@ -2488,10 +2488,10 @@
    "ptr": 87253,
    "form": "nul",
    "jp": "さっぱりわからん",
-   "en": "",
+   "en": "I haven't the foggiest.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0110_SEL_S04A_10 option 3"
   },
   {
@@ -2501,10 +2501,10 @@
    "ptr": 87943,
    "form": "nul",
    "jp": "[普通/ふつう]に[着/つ]ければいいんだろ？",
-   "en": "",
+   "en": "Wear them normally, right?",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3000_SEL_S04A_20 option 1"
   },
   {
@@ -2514,10 +2514,10 @@
    "ptr": 87943,
    "form": "nul",
    "jp": "[頭/あたま]に[着/つ]けて、おしゃれさんだ",
-   "en": "",
+   "en": "On my head, for style.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3000_SEL_S04A_20 option 2"
   },
   {
@@ -2527,10 +2527,10 @@
    "ptr": 87943,
    "form": "nul",
    "jp": "[篠原君/しのはらくん]に[着/つ]けてあげよう",
-   "en": "",
+   "en": "Put them on Shinohara-kun.",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3000_SEL_S04A_20 option 3"
   },
   {
@@ -2540,10 +2540,10 @@
    "ptr": 89627,
    "form": "nul",
    "jp": "[未来/みらい]を[知/し]りすぎるな",
-   "en": "",
+   "en": "Don't know too much future",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0020_SEL_S05A_00 option 1"
   },
   {
@@ -2553,10 +2553,10 @@
    "ptr": 89627,
    "form": "nul",
    "jp": "[過去/かこ]を[知/し]りすぎるな",
-   "en": "",
+   "en": "Don't know too much past",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0020_SEL_S05A_00 option 2"
   },
   {
@@ -2566,10 +2566,10 @@
    "ptr": 89627,
    "form": "nul",
    "jp": "[俺/おれ]のケーキが[食/た]べられた",
-   "en": "",
+   "en": "Somebody ate my cake",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0020_SEL_S05A_00 option 3"
   },
   {
@@ -2579,10 +2579,10 @@
    "ptr": 89923,
    "form": "nul",
    "jp": "[仕方/しかた]ない。[乗/の]せてやろう",
-   "en": "",
+   "en": "Oh, very well. Hop in",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0120_SEL_S05A_10 option 1"
   },
   {
@@ -2592,10 +2592,10 @@
    "ptr": 89923,
    "form": "nul",
    "jp": "[男/おとこ]の[同乗者/どうじょうしゃ]はお[断/ことわ]りだ",
-   "en": "",
+   "en": "No male passengers allowed",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0120_SEL_S05A_10 option 2"
   },
   {
@@ -2605,10 +2605,10 @@
    "ptr": 92075,
    "form": "nul",
    "jp": "……わかった",
-   "en": "",
+   "en": "...All right",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S06A_2000_SEL_S06A_00 option 1"
   },
   {
@@ -2618,10 +2618,10 @@
    "ptr": 92075,
    "form": "nul",
    "jp": "どう[脅/おど]してもムダだ",
-   "en": "",
+   "en": "Your threats are useless",
    "max": null,
    "box": "choice",
-   "status": "todo",
+   "status": "done",
    "notes": "S06A_2000_SEL_S06A_00 option 2"
   },
   {
@@ -2631,10 +2631,10 @@
    "ptr": 12217,
    "form": "nul",
    "jp": "Ｎｏ．３　[蔵元/くらもと]の[人身事故/じんしんじこ]",
-   "en": "",
+   "en": "Kuramoto Hits a Pedestrian",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_003"
   },
   {
@@ -2644,10 +2644,10 @@
    "ptr": 12271,
    "form": "nul",
    "jp": "Ｎｏ．５　[置/お]いてけぼり",
-   "en": "",
+   "en": "Left Behind",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_005"
   },
   {
@@ -2657,10 +2657,10 @@
    "ptr": 12325,
    "form": "nul",
    "jp": "Ｎｏ．６　テレビファイブ[炎上/えんじょう]",
-   "en": "",
+   "en": "TV Five in Flames",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_006"
   },
   {
@@ -2670,10 +2670,10 @@
    "ptr": 12379,
    "form": "nul",
    "jp": "Ｎｏ．８　お[前/まえ]の[方/ほう]がテロリスト",
-   "en": "",
+   "en": "You're the Real Terrorist",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_008"
   },
   {
@@ -2683,10 +2683,10 @@
    "ptr": 14671,
    "form": "nul",
    "jp": "Ｎｏ．１５　ロクロの[怪人/かいじん]",
-   "en": "",
+   "en": "Phantom of the Potter's Wheel",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_015"
   },
   {
@@ -2696,10 +2696,10 @@
    "ptr": 14725,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_01"
   },
   {
@@ -2709,10 +2709,10 @@
    "ptr": 14779,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_02"
   },
   {
@@ -2722,10 +2722,10 @@
    "ptr": 14833,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_03"
   },
   {
@@ -2735,10 +2735,10 @@
    "ptr": 18039,
    "form": "nul",
    "jp": "Ｎｏ．２７　[迷/めい][探偵/たんてい]・[雛/ひな]",
-   "en": "",
+   "en": "Hina, Defective Detective",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_027"
   },
   {
@@ -2748,10 +2748,10 @@
    "ptr": 18093,
    "form": "nul",
    "jp": "Ｎｏ．３３　[嵐/あらし]の[始/はじ]まり",
-   "en": "",
+   "en": "The Storm Begins",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_033"
   },
   {
@@ -2761,10 +2761,10 @@
    "ptr": 20127,
    "form": "nul",
    "jp": "Ｎｏ．３９　[決別/けつべつ]のお[小遣/こづか]い",
-   "en": "",
+   "en": "Parting Pocket Money",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C04B_BadEnd_039"
   },
   {
@@ -2774,10 +2774,10 @@
    "ptr": 23863,
    "form": "nul",
    "jp": "Ｎｏ．６４　[黒/くろ]い[光/ひかり]（１）",
-   "en": "",
+   "en": "Black Light (1)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_064"
   },
   {
@@ -2787,10 +2787,10 @@
    "ptr": 23917,
    "form": "nul",
    "jp": "Ｎｏ．６５　[黒/くろ]い[光/ひかり]（２）",
-   "en": "",
+   "en": "Black Light (2)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_065"
   },
   {
@@ -2800,10 +2800,10 @@
    "ptr": 27959,
    "form": "nul",
    "jp": "Ｎｏ．１９　アニョハセヨ",
-   "en": "",
+   "en": "Annyeonghaseyo",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_019"
   },
   {
@@ -2813,10 +2813,10 @@
    "ptr": 28013,
    "form": "nul",
    "jp": "Ｎｏ．２０　[謎/なぞ]の[人影/ひとかげ]",
-   "en": "",
+   "en": "The Mysterious Figure",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_020"
   },
   {
@@ -2826,10 +2826,10 @@
    "ptr": 31881,
    "form": "nul",
    "jp": "Ｎｏ．２９　ドクロたちの[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Skulls",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_029"
   },
   {
@@ -2839,10 +2839,10 @@
    "ptr": 31935,
    "form": "nul",
    "jp": "Ｎｏ．３４　[糸/いと]ちゃんの[逆鱗/げきりん]",
-   "en": "",
+   "en": "Ito-chan's Wrath",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_034"
   },
   {
@@ -2852,10 +2852,10 @@
    "ptr": 34119,
    "form": "nul",
    "jp": "Ｎｏ．３６　[閉/と]じられた[道/みち]",
-   "en": "",
+   "en": "The Closed Path",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H04B_BadEnd_036"
   },
   {
@@ -2865,10 +2865,10 @@
    "ptr": 36673,
    "form": "nul",
    "jp": "Ｎｏ．４６　[後悔/こうかい]",
-   "en": "",
+   "en": "Regret",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_046"
   },
   {
@@ -2878,10 +2878,10 @@
    "ptr": 36727,
    "form": "nul",
    "jp": "Ｎｏ．４７　[有理/ゆうり]、[射殺/しゃさつ]",
-   "en": "",
+   "en": "Yuri, Shot Dead",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_047"
   },
   {
@@ -2891,10 +2891,10 @@
    "ptr": 37611,
    "form": "nul",
    "jp": "Ｎｏ．６０　[果/は]たせぬ[思/おも]い（１）",
-   "en": "",
+   "en": "Unfulfilled Wish (1)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_060"
   },
   {
@@ -2904,10 +2904,10 @@
    "ptr": 37665,
    "form": "nul",
    "jp": "Ｎｏ．６１　[果/は]たせぬ[思/おも]い（２）",
-   "en": "",
+   "en": "Unfulfilled Wish (2)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_061"
   },
   {
@@ -2917,10 +2917,10 @@
    "ptr": 37719,
    "form": "nul",
    "jp": "Ｎｏ．６８　みことの[腕/うで]の[中/なか]で",
-   "en": "",
+   "en": "In Mikoto's Arms",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_068"
   },
   {
@@ -2930,10 +2930,10 @@
    "ptr": 48149,
    "form": "nul",
    "jp": "Ｎｏ．１　[迷惑防止条例違反/めいわくぼうしじょうれいいはん]",
-   "en": "",
+   "en": "Public Nuisance Violation",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_001"
   },
   {
@@ -2943,10 +2943,10 @@
    "ptr": 48203,
    "form": "nul",
    "jp": "Ｎｏ．２　[交通事故/こうつうじこ]",
-   "en": "",
+   "en": "Traffic Accident",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_002"
   },
   {
@@ -2956,10 +2956,10 @@
    "ptr": 48257,
    "form": "nul",
    "jp": "Ｎｏ．４　[神谷射殺/かみやしゃさつ]",
-   "en": "",
+   "en": "Kamiya Shot Dead",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_004"
   },
   {
@@ -2969,10 +2969,10 @@
    "ptr": 48311,
    "form": "nul",
    "jp": "Ｎｏ．７　テロ[阻止失敗/そししっぱい]",
-   "en": "",
+   "en": "Failed to Stop the Attack",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_007"
   },
   {
@@ -2982,10 +2982,10 @@
    "ptr": 48365,
    "form": "nul",
    "jp": "Ｎｏ．９　[爆弾作動/ばくだんさどう]",
-   "en": "",
+   "en": "Bomb Activated",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_009"
   },
   {
@@ -2995,10 +2995,10 @@
    "ptr": 48419,
    "form": "nul",
    "jp": "Ｎｏ．１０　[身代/みが]わり",
-   "en": "",
+   "en": "In His Place",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_010"
   },
   {
@@ -3008,10 +3008,10 @@
    "ptr": 48473,
    "form": "nul",
    "jp": "Ｎｏ．１１　[大惨事/だいさんじ]",
-   "en": "",
+   "en": "Catastrophe",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_011"
   },
   {
@@ -3021,10 +3021,10 @@
    "ptr": 52379,
    "form": "nul",
    "jp": "Ｎｏ．１３　[未成年/みせいねん]は[見/み]ちゃダメ",
-   "en": "",
+   "en": "No Minors Allowed",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_013"
   },
   {
@@ -3034,10 +3034,10 @@
    "ptr": 52433,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_01"
   },
   {
@@ -3047,10 +3047,10 @@
    "ptr": 52487,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_02"
   },
   {
@@ -3060,10 +3060,10 @@
    "ptr": 52541,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_03"
   },
   {
@@ -3073,10 +3073,10 @@
    "ptr": 52595,
    "form": "nul",
    "jp": "Ｎｏ．１６　[指名手配犯逮捕/しめいてはいはんたいほ]",
-   "en": "",
+   "en": "Wanted Man Arrested",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_016"
   },
   {
@@ -3086,10 +3086,10 @@
    "ptr": 52649,
    "form": "nul",
    "jp": "Ｎｏ．２２　オオカミさん[感電死/かんでんし]",
-   "en": "",
+   "en": "Big Bad Wolf Electrocuted",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_022"
   },
   {
@@ -3099,10 +3099,10 @@
    "ptr": 54393,
    "form": "nul",
    "jp": "Ｎｏ．２４　かくれんぼ",
-   "en": "",
+   "en": "Hide-and-Seek",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_024"
   },
   {
@@ -3112,10 +3112,10 @@
    "ptr": 54447,
    "form": "nul",
    "jp": "Ｎｏ．２５　[美女/びじょ]と[美少女/びしょうじょ]と[野獣/やじゅう]",
-   "en": "",
+   "en": "Two Beauties and the Beast",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_025"
   },
   {
@@ -3125,10 +3125,10 @@
    "ptr": 54501,
    "form": "nul",
    "jp": "Ｎｏ．３５　タイムオーバー",
-   "en": "",
+   "en": "Time Over",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_035"
   },
   {
@@ -3138,10 +3138,10 @@
    "ptr": 57347,
    "form": "nul",
    "jp": "Ｎｏ．３８　[建設資材/けんせつしざい]の[下敷/したじ]き",
-   "en": "",
+   "en": "Crushed by Building Materials",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_038"
   },
   {
@@ -3151,10 +3151,10 @@
    "ptr": 57401,
    "form": "nul",
    "jp": "Ｎｏ．４２　[避難/ひなん]、[間/ま]に[合/あ]わず",
-   "en": "",
+   "en": "Too Late to Evacuate",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_042"
   },
   {
@@ -3164,10 +3164,10 @@
    "ptr": 57455,
    "form": "nul",
    "jp": "Ｎｏ．４４　まるで[磁石/じしゃく]のように",
-   "en": "",
+   "en": "Just Like Magnets",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_044"
   },
   {
@@ -3177,10 +3177,10 @@
    "ptr": 59491,
    "form": "nul",
    "jp": "Ｎｏ．５３　５００[人/にん]の[命/いのち]の[代償/だいしょう]",
-   "en": "",
+   "en": "The Price of 500 Lives",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_053"
   },
   {
@@ -3190,10 +3190,10 @@
    "ptr": 59545,
    "form": "nul",
    "jp": "Ｎｏ．５４　[不正/ふせい]アクセス[検知/けんち]",
-   "en": "",
+   "en": "Unauthorized Access Detected",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_054"
   },
   {
@@ -3203,10 +3203,10 @@
    "ptr": 59599,
    "form": "nul",
    "jp": "Ｎｏ．５５　[父/ちち]の[背中/せなか]",
-   "en": "",
+   "en": "A Father's Back",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_055"
   },
   {
@@ -3216,10 +3216,10 @@
    "ptr": 60607,
    "form": "nul",
    "jp": "Ｎｏ．５８　[果/は]たせぬ[約束/やくそく]（１）",
-   "en": "",
+   "en": "A Promise He Can't Keep (1)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_058"
   },
   {
@@ -3229,10 +3229,10 @@
    "ptr": 60661,
    "form": "nul",
    "jp": "Ｎｏ．５９　[果/は]たせぬ[約束/やくそく]（２）",
-   "en": "",
+   "en": "A Promise He Can't Keep (2)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_059"
   },
   {
@@ -3242,10 +3242,10 @@
    "ptr": 60715,
    "form": "nul",
    "jp": "Ｎｏ．６７　[強/つよ]く[生/い]きてくれ",
-   "en": "",
+   "en": "Be Strong and Live",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_067"
   },
   {
@@ -3255,10 +3255,10 @@
    "ptr": 63323,
    "form": "nul",
    "jp": "Ｎｏ．１７　[着信拒否/ちゃくしんきょひ]",
-   "en": "",
+   "en": "Call Blocked",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_BadEnd_017"
   },
   {
@@ -3268,10 +3268,10 @@
    "ptr": 67813,
    "form": "nul",
    "jp": "Ｎｏ．２３　フルボッコ",
-   "en": "",
+   "en": "Beaten to a Pulp",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_023"
   },
   {
@@ -3281,10 +3281,10 @@
    "ptr": 67867,
    "form": "nul",
    "jp": "Ｎｏ．２６　もみもみ",
-   "en": "",
+   "en": "Squeezy Squeezy",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_026"
   },
   {
@@ -3294,10 +3294,10 @@
    "ptr": 67921,
    "form": "nul",
    "jp": "Ｎｏ．３０　[非現実/アンリアル]へようこそ",
-   "en": "",
+   "en": "Welcome to the Unreal",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_030"
   },
   {
@@ -3307,10 +3307,10 @@
    "ptr": 75877,
    "form": "nul",
    "jp": "Ｎｏ．４１　[幼少期/ようしょうき]のトラウマ",
-   "en": "",
+   "en": "Childhood Trauma",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_041"
   },
   {
@@ -3320,10 +3320,10 @@
    "ptr": 75931,
    "form": "nul",
    "jp": "Ｎｏ．４５　[自分/じぶん]でまいたタネ",
-   "en": "",
+   "en": "You Reap What You Sow",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_045"
   },
   {
@@ -3333,10 +3333,10 @@
    "ptr": 79873,
    "form": "nul",
    "jp": "Ｎｏ．４８　[絶望/ぜつぼう]の[特攻/とっこう]",
-   "en": "",
+   "en": "A Charge Born of Despair",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_048"
   },
   {
@@ -3346,10 +3346,10 @@
    "ptr": 79927,
    "form": "nul",
    "jp": "Ｎｏ．４９　[起爆/きばく]スイッチ[作動/さどう]",
-   "en": "",
+   "en": "Detonator Activated",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_049"
   },
   {
@@ -3359,10 +3359,10 @@
    "ptr": 79981,
    "form": "nul",
    "jp": "Ｎｏ．５０　[手元/てもと]がくるって[大/だい][爆発/ばくはつ]",
-   "en": "",
+   "en": "One Slip and Kaboom",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_01"
   },
   {
@@ -3372,10 +3372,10 @@
    "ptr": 80035,
    "form": "nul",
    "jp": "Ｎｏ．５０　[手元/てもと]がくるって[大/だい][爆発/ばくはつ]",
-   "en": "",
+   "en": "One Slip and Kaboom",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_02"
   },
   {
@@ -3385,10 +3385,10 @@
    "ptr": 80089,
    "form": "nul",
    "jp": "Ｎｏ．５１　[無念/むねん]のダークヒーロー",
-   "en": "",
+   "en": "A Dark Hero's Regret",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_051"
   },
   {
@@ -3398,10 +3398,10 @@
    "ptr": 80143,
    "form": "nul",
    "jp": "Ｎｏ．５２　[最後/さいご]の[一撃/いちげき]",
-   "en": "",
+   "en": "The Final Blow",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_052"
   },
   {
@@ -3411,10 +3411,10 @@
    "ptr": 82573,
    "form": "nul",
    "jp": "Ｎｏ．５６　[突然/とつぜん]の[全滅/ぜんめつ]",
-   "en": "",
+   "en": "Suddenly Wiped Out",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_056"
   },
   {
@@ -3424,10 +3424,10 @@
    "ptr": 82627,
    "form": "nul",
    "jp": "Ｎｏ．５７　[女/おんな]の[銃撃/じゅうげき]",
-   "en": "",
+   "en": "The Woman Opens Fire",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_057"
   },
   {
@@ -3437,10 +3437,10 @@
    "ptr": 82681,
    "form": "nul",
    "jp": "Ｎｏ．６６　なれたかな、[星/ほし]に",
-   "en": "",
+   "en": "Did I Become... a Star...?",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_066"
   },
   {
@@ -3450,10 +3450,10 @@
    "ptr": 83783,
    "form": "nul",
    "jp": "Ｎｏ．１２　[表/おもて]、[裏/うら]、[裏/うら]、[表/おもて]、[裏/うら]、[表/おもて]",
-   "en": "",
+   "en": "H, T, T, H, T, H",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_012"
   },
   {
@@ -3463,10 +3463,10 @@
    "ptr": 83837,
    "form": "nul",
    "jp": "Ｎｏ．１８　みことからの[電話/でんわ]",
-   "en": "",
+   "en": "A Call from Mikoto",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_018"
   },
   {
@@ -3476,10 +3476,10 @@
    "ptr": 85951,
    "form": "nul",
    "jp": "Ｎｏ．２８　[愛/あい]の[逃避行/とうひこう]",
-   "en": "",
+   "en": "Lovers on the Run",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_028"
   },
   {
@@ -3489,10 +3489,10 @@
    "ptr": 86005,
    "form": "nul",
    "jp": "Ｎｏ．３１　[女子/じょし]トイレ[籠城/ろうじょう]",
-   "en": "",
+   "en": "Holed Up in the Ladies' Room",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_031"
   },
   {
@@ -3502,10 +3502,10 @@
    "ptr": 86059,
    "form": "nul",
    "jp": "Ｎｏ．３２　あいつは[何番目/なんばんめ]？",
-   "en": "",
+   "en": "What Number Is This One?",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_032"
   },
   {
@@ -3515,10 +3515,10 @@
    "ptr": 89073,
    "form": "nul",
    "jp": "Ｎｏ．３７　ヨークシャテリア",
-   "en": "",
+   "en": "Yorkshire Terrier",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_037"
   },
   {
@@ -3528,10 +3528,10 @@
    "ptr": 89127,
    "form": "nul",
    "jp": "Ｎｏ．４０　やっぱり[言/い]ったよな",
-   "en": "",
+   "en": "I Knew You Said It",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_040"
   },
   {
@@ -3541,10 +3541,10 @@
    "ptr": 89181,
    "form": "nul",
    "jp": "Ｎｏ．４３　サングラス",
-   "en": "",
+   "en": "Sunglasses",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_043"
   },
   {
@@ -3554,10 +3554,10 @@
    "ptr": 92961,
    "form": "nul",
    "jp": "Ｎｏ．６２　[止/と]められない[運命/うんめい]（１）",
-   "en": "",
+   "en": "Unstoppable Fate (1)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_062"
   },
   {
@@ -3567,10 +3567,10 @@
    "ptr": 93015,
    "form": "nul",
    "jp": "Ｎｏ．６３　[止/と]められない[運命/うんめい]（２）",
-   "en": "",
+   "en": "Unstoppable Fate (2)",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_063"
   },
   {
@@ -3580,10 +3580,10 @@
    "ptr": 93069,
    "form": "nul",
    "jp": "Ｎｏ．６９　[最後/さいご]の[大仕事/おおしごと]",
-   "en": "",
+   "en": "The Last Big Job",
    "max": null,
    "box": "ending",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_069"
   },
   {
@@ -3593,10 +3593,10 @@
    "ptr": 12221,
    "form": "nul",
    "jp": "[怖/こわ]がらず、[蔵元/くらもと]に[飛/と]び[出/だ]しを[報/しら]せ\nよう。",
-   "en": "",
+   "en": "Don't be scared. Warn Kuramoto about the man running out.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_003"
   },
   {
@@ -3606,10 +3606,10 @@
    "ptr": 12275,
    "form": "nul",
    "jp": "コスプレ[男/おとこ]に[関/かか]わるな。",
-   "en": "",
+   "en": "Don't get mixed up with the cosplay guy.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_005"
   },
   {
@@ -3619,10 +3619,10 @@
    "ptr": 12329,
    "form": "nul",
    "jp": "[刑事編/けいじへん]に[切/き]り[替/か]えて、バスから[電話/でんわ]\nをかけよう。",
-   "en": "",
+   "en": "Switch to the Detective route and make a call from the bus.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_006"
   },
   {
@@ -3632,10 +3632,10 @@
    "ptr": 12383,
    "form": "nul",
    "jp": "サイドブレーキをうまく[引/ひ]け。",
-   "en": "",
+   "en": "Pull the hand brake just right.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_008"
   },
   {
@@ -3645,10 +3645,10 @@
    "ptr": 14675,
    "form": "nul",
    "jp": "[有理/ゆうり]を[捜/さが]しに[消/き]えたみこと。もし\n[有理/ゆうり]がみことに[同行/どうこう]していたら？",
-   "en": "",
+   "en": "Mikoto went off to find Yuri. What if he'd come along in the first place?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_015"
   },
   {
@@ -3658,10 +3658,10 @@
    "ptr": 14729,
    "form": "nul",
    "jp": "[男/おとこ]の[攻撃/こうげき]をかわして、[反撃/はんげき]せよ！",
-   "en": "",
+   "en": "Dodge the man's attacks and strike back!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_01"
   },
   {
@@ -3671,10 +3671,10 @@
    "ptr": 14783,
    "form": "nul",
    "jp": "[男/おとこ]の[攻撃/こうげき]をかわして、[反撃/はんげき]せよ！",
-   "en": "",
+   "en": "Dodge the man's attacks and strike back!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_02"
   },
   {
@@ -3684,10 +3684,10 @@
    "ptr": 14837,
    "form": "nul",
    "jp": "[男/おとこ]の[攻撃/こうげき]をかわして、[反撃/はんげき]せよ！",
-   "en": "",
+   "en": "Dodge the man's attacks and strike back!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_03"
   },
   {
@@ -3697,10 +3697,10 @@
    "ptr": 18043,
    "form": "nul",
    "jp": "[只野/ただの]を[車/くるま]から[降/お]ろそうとしていた[時/とき]\n[検問/けんもん]をしていたある[人物/じんぶつ]が[蔵元/くらもと]に\n[電話/でんわ]をかけようとしていた。",
-   "en": "",
+   "en": "As they tried to get Tadano out, someone working a checkpoint was about to call Kuramoto.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_027"
   },
   {
@@ -3710,10 +3710,10 @@
    "ptr": 18097,
    "form": "nul",
    "jp": "テレビファイブの[廊下/ろうか]に、なぜあの\n[着/き]ぐるみがいたのか？",
-   "en": "",
+   "en": "Why was that cat costume in the hallway at TV Five?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_033"
   },
   {
@@ -3723,10 +3723,10 @@
    "ptr": 20131,
    "form": "nul",
    "jp": "[今/いま]は、お[金/かね]より[大事/だいじ]なことがあるん\nじゃない？",
-   "en": "",
+   "en": "Aren't there more important things than money right now?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C04B_BadEnd_039"
   },
   {
@@ -3736,10 +3736,10 @@
    "ptr": 23867,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_064"
   },
   {
@@ -3749,10 +3749,10 @@
    "ptr": 23921,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_065"
   },
   {
@@ -3762,10 +3762,10 @@
    "ptr": 27963,
    "form": "nul",
    "jp": "タイミングよく[声/こえ]を[出/だ]せ。",
-   "en": "",
+   "en": "Call out on cue.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_019"
   },
   {
@@ -3775,10 +3775,10 @@
    "ptr": 28017,
    "form": "nul",
    "jp": "[倒/たお]れるゴールをかわせ。",
-   "en": "",
+   "en": "Dodge the falling goal.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_020"
   },
   {
@@ -3788,10 +3788,10 @@
    "ptr": 31885,
    "form": "nul",
    "jp": "ドクロたちの[攻撃/こうげき]をかわしきれ。",
-   "en": "",
+   "en": "Dodge every one of the skulls' attacks.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_029"
   },
   {
@@ -3801,10 +3801,10 @@
    "ptr": 31939,
    "form": "nul",
    "jp": "[毎度/まいど]ジョークを[選/えら]び[続/つづ]けてると、\nこういうこともある。",
-   "en": "",
+   "en": "Keep picking the joke every single time, and this is what can happen.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_034"
   },
   {
@@ -3814,10 +3814,10 @@
    "ptr": 34123,
    "form": "nul",
    "jp": "シャッターの[向/む]こうへ[飛/と]び[込/こ]め！",
-   "en": "",
+   "en": "Dive through to the other side of the shutter!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H04B_BadEnd_036"
   },
   {
@@ -3827,10 +3827,10 @@
    "ptr": 36677,
    "form": "nul",
    "jp": "みことが[１人/ひとり]で[行動/こうどう]していたら、\n[撃/う]たれなかったかもしれない。",
-   "en": "",
+   "en": "If Mikoto had been acting alone, she might not have been shot.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_046"
   },
   {
@@ -3840,10 +3840,10 @@
    "ptr": 36731,
    "form": "nul",
    "jp": "[銃/じゅう]を[持/も]った[相手/あいて]に[無理/むり]に[挑/いど]んでは\nいけない。",
-   "en": "",
+   "en": "Never recklessly take on an opponent who has a gun.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_047"
   },
   {
@@ -3853,10 +3853,10 @@
    "ptr": 37615,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_060"
   },
   {
@@ -3866,10 +3866,10 @@
    "ptr": 37669,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_061"
   },
   {
@@ -3879,10 +3879,10 @@
    "ptr": 37723,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_068"
   },
   {
@@ -3892,10 +3892,10 @@
    "ptr": 48153,
    "form": "nul",
    "jp": "いや、そこはカバンを[調/しら]べるで\nしょう、[普通/ふつう]。",
-   "en": "",
+   "en": "No, come on. Any normal person would check the bag there.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_001"
   },
   {
@@ -3905,10 +3905,10 @@
    "ptr": 48207,
    "form": "nul",
    "jp": "[物語/ものがたり]をキャスター[編/へん]に[切/き]り[替/か]えて、\n[取材/しゅざい][車/しゃ]を[止/と]めよう。",
-   "en": "",
+   "en": "Switch the story to the Newscaster route and stop the news van.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_002"
   },
   {
@@ -3918,10 +3918,10 @@
    "ptr": 48261,
    "form": "nul",
    "jp": "そこは、[何/なに]も[撃/う]ち[殺/ころ]さなくても\nよかったのでは？",
-   "en": "",
+   "en": "Did you really have to shoot to kill?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_004"
   },
   {
@@ -3931,10 +3931,10 @@
    "ptr": 48315,
    "form": "nul",
    "jp": "リスクを[恐/おそ]れず[外部/がいぶ]と[連絡/れんらく]をとれ。",
-   "en": "",
+   "en": "Take the risk and contact someone outside.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_007"
   },
   {
@@ -3944,10 +3944,10 @@
    "ptr": 48369,
    "form": "nul",
    "jp": "[運転手/うんてんしゅ]を[刺激/しげき]するな。",
-   "en": "",
+   "en": "Don't provoke the driver.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_009"
   },
   {
@@ -3957,10 +3957,10 @@
    "ptr": 48423,
    "form": "nul",
    "jp": "[少女/しょうじょ]を[守/まも]りきれ。",
-   "en": "",
+   "en": "Protect the girl to the end.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_010"
   },
   {
@@ -3970,10 +3970,10 @@
    "ptr": 48477,
    "form": "nul",
    "jp": "ハンドルを[回/まわ]しきれ。",
-   "en": "",
+   "en": "Turn the wheel all the way.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_011"
   },
   {
@@ -3983,10 +3983,10 @@
    "ptr": 52383,
    "form": "nul",
    "jp": "わかってるよ。こういう[展開/てんかい]を[期待/きたい]\nして、ピンクを[選/えら]んだんだよね？",
-   "en": "",
+   "en": "Oh, we know. You picked the pink one because you were hoping for this, weren't you?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_013"
   },
   {
@@ -3996,10 +3996,10 @@
    "ptr": 52437,
    "form": "nul",
    "jp": "３[発/ぱつ]の[銃撃/じゅうげき]をかわしきれ。",
-   "en": "",
+   "en": "Dodge all three gunshots.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_01"
   },
   {
@@ -4009,10 +4009,10 @@
    "ptr": 52491,
    "form": "nul",
    "jp": "３[発/ぱつ]の[銃撃/じゅうげき]をかわしきれ。",
-   "en": "",
+   "en": "Dodge all three gunshots.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_02"
   },
   {
@@ -4022,10 +4022,10 @@
    "ptr": 52545,
    "form": "nul",
    "jp": "３[発/ぱつ]の[銃撃/じゅうげき]をかわしきれ。",
-   "en": "",
+   "en": "Dodge all three gunshots.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_03"
   },
   {
@@ -4035,10 +4035,10 @@
    "ptr": 52599,
    "form": "nul",
    "jp": "[神谷/かみや]の[素性/すじょう]をルサンチ☆マンに[知/し]ら\nれないようにするには？",
-   "en": "",
+   "en": "How can you keep Ressenti☆Man from finding out who Kamiya is?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_016"
   },
   {
@@ -4048,10 +4048,10 @@
    "ptr": 52653,
    "form": "nul",
    "jp": "ムラムラしてはならない。",
-   "en": "",
+   "en": "Don't get all hot and bothered.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_022"
   },
   {
@@ -4061,10 +4061,10 @@
    "ptr": 54397,
    "form": "nul",
    "jp": "[三十路/みそじ][過/す]ぎての[無邪気/むじゃき]は[邪気/じゃき]。",
-   "en": "",
+   "en": "Past thirty, childlike is just childish.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_024"
   },
   {
@@ -4074,10 +4074,10 @@
    "ptr": 54451,
    "form": "nul",
    "jp": "どっちが[先/さき]とか、そういう[問題/もんだい]じゃ\nないでしょう。[押/お]し[倒/たお]しちゃダメ！",
-   "en": "",
+   "en": "It's not a question of who goes first. No pushing people down!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_025"
   },
   {
@@ -4087,10 +4087,10 @@
    "ptr": 54505,
    "form": "nul",
    "jp": "３０[秒/びょう][以内/いない]にたどりつけ。",
-   "en": "",
+   "en": "Get there within 30 seconds.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_035"
   },
   {
@@ -4100,10 +4100,10 @@
    "ptr": 57351,
    "form": "nul",
    "jp": "[野中/のなか]はある[人物/じんぶつ]に[助/たす]けを[求/もと]められ、\n[到着/とうちゃく]が[遅/おく]れたようだ。",
-   "en": "",
+   "en": "It seems someone asked Nonaka for help, and that made him late.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_038"
   },
   {
@@ -4113,10 +4113,10 @@
    "ptr": 57405,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]と[速水/はやみ]をドクロの[襲撃/しゅうげき]から\n[逃/に]がすには？",
-   "en": "",
+   "en": "How can you help Koimura and Hayami escape the skulls' attack?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_042"
   },
   {
@@ -4126,10 +4126,10 @@
    "ptr": 57459,
    "form": "nul",
    "jp": "[躊躇/ちゅうちょ]せずに[沢木/さわき]を[撃/う]て！",
-   "en": "",
+   "en": "Don't hesitate. Shoot Sawaki!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_044"
   },
   {
@@ -4139,10 +4139,10 @@
    "ptr": 59495,
    "form": "nul",
    "jp": "[神谷/かみや]が[納得/なっとく]することのできる[犠牲/ぎせい]\nとは？",
-   "en": "",
+   "en": "What sacrifice could Kamiya bring himself to accept?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_053"
   },
   {
@@ -4152,10 +4152,10 @@
    "ptr": 59549,
    "form": "nul",
    "jp": "[全日本電力/ぜんにほんでんりょく]ビルの[地下/ちか]で[何/なに]が[起/お]こっ\nたのか？",
-   "en": "",
+   "en": "What happened in the basement of the All Japan Electric Building?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_054"
   },
   {
@@ -4165,10 +4165,10 @@
    "ptr": 59603,
    "form": "nul",
    "jp": "みことは、どうすればよかったのか？　\n[答/こた]えは、ルサンチ☆マン[編/へん]の[未来/みらい]に。",
-   "en": "",
+   "en": "What should Mikoto have done? The answer lies in the future of the Ressenti☆Man route.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_055"
   },
   {
@@ -4178,10 +4178,10 @@
    "ptr": 60611,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_058"
   },
   {
@@ -4191,10 +4191,10 @@
    "ptr": 60665,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_059"
   },
   {
@@ -4204,10 +4204,10 @@
    "ptr": 60719,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_067"
   },
   {
@@ -4217,10 +4217,10 @@
    "ptr": 63327,
    "form": "nul",
    "jp": "ここは[街/まち]の[平和/へいわ]よりも、デートを\n[優先/ゆうせん]で！",
-   "en": "",
+   "en": "This time, your date comes before the peace of the city!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_BadEnd_017"
   },
   {
@@ -4230,10 +4230,10 @@
    "ptr": 67817,
    "form": "nul",
    "jp": "オタクには[決/けっ]して[触/ふ]れちゃいけない\n[聖域/せいいき]があるものだ。",
-   "en": "",
+   "en": "Every otaku has a sanctuary that must never be touched.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_023"
   },
   {
@@ -4243,10 +4243,10 @@
    "ptr": 67871,
    "form": "nul",
    "jp": "[今/いま]はもみもみしてる[場合/ばあい]じゃない\nでしょう。",
-   "en": "",
+   "en": "This is hardly the time for squeezy squeezy, is it?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_026"
   },
   {
@@ -4256,10 +4256,10 @@
    "ptr": 67925,
    "form": "nul",
    "jp": "[焦/あせ]らずに[答/こた]えを[選/えら]ぼう。",
-   "en": "",
+   "en": "Don't rush. Take your time and choose your answer.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_030"
   },
   {
@@ -4269,10 +4269,10 @@
    "ptr": 75881,
    "form": "nul",
    "jp": "もし、[鯉/こい][村/むら]と[速水/はやみ]が[殺/ころ]されずに\n[済/す]んでいれば？",
-   "en": "",
+   "en": "What if Koimura and Hayami hadn't been killed?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_041"
   },
   {
@@ -4282,10 +4282,10 @@
    "ptr": 75935,
    "form": "nul",
    "jp": "[出来心/できごころ]が[命取/いのちと]りに。[千里子/ちりこ]の[気持/きも]ち\nは[素直/すなお]に[受/う]け[止/と]めよう。",
-   "en": "",
+   "en": "A passing whim proves fatal. Take Chiriko's feelings at face value.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_045"
   },
   {
@@ -4295,10 +4295,10 @@
    "ptr": 79877,
    "form": "nul",
    "jp": "[瀕死/ひんし]のルサンチマンの[前/まえ]に[現/あらわ]れた\nこの[男/おとこ]が、もっと[早/はや]く[現/あらわ]れてさえ\nいれば……。",
-   "en": "",
+   "en": "If only the man who appeared as Ressenti☆Man lay dying had shown up sooner...",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_048"
   },
   {
@@ -4308,10 +4308,10 @@
    "ptr": 79931,
    "form": "nul",
    "jp": "この[爆弾/ばくだん]の[遠隔/えんかく][起爆/きばく]スイッチを[押/お]し\nたのは[誰/だれ]か？",
-   "en": "",
+   "en": "Who was it that pressed this bomb's remote detonation switch?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_049"
   },
   {
@@ -4321,10 +4321,10 @@
    "ptr": 79985,
    "form": "nul",
    "jp": "[解除/かいじょ]の[操作/そうさ]を[間違/まちが]えるな。",
-   "en": "",
+   "en": "Don't make a mistake when disarming the bomb.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_01"
   },
   {
@@ -4334,10 +4334,10 @@
    "ptr": 80039,
    "form": "nul",
    "jp": "[解除/かいじょ]の[操作/そうさ]を[間違/まちが]えるな。",
-   "en": "",
+   "en": "Don't make a mistake when disarming the bomb.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_02"
   },
   {
@@ -4347,10 +4347,10 @@
    "ptr": 80093,
    "form": "nul",
    "jp": "[非人道的/ひじんどうてき]な[行/おこな]いをすれば、[報/むく]いを\n[受/う]けるものだ。",
-   "en": "",
+   "en": "Commit an inhumane act, and you will pay the price.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_051"
   },
   {
@@ -4360,10 +4360,10 @@
    "ptr": 80147,
    "form": "nul",
    "jp": "ひざ[蹴/げ]りを[決/き]めろ。",
-   "en": "",
+   "en": "Land the knee strike.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_052"
   },
   {
@@ -4373,10 +4373,10 @@
    "ptr": 82577,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_056"
   },
   {
@@ -4386,10 +4386,10 @@
    "ptr": 82631,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_057"
   },
   {
@@ -4399,10 +4399,10 @@
    "ptr": 82685,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_066"
   },
   {
@@ -4412,10 +4412,10 @@
    "ptr": 83787,
    "form": "nul",
    "jp": "[裏/うら]の[裏/うら]は？",
-   "en": "",
+   "en": "What's the flip side of the flip side?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_012"
   },
   {
@@ -4425,10 +4425,10 @@
    "ptr": 83841,
    "form": "nul",
    "jp": "[同/どう][時間帯/じかんたい]に[新道/しんどう]に[電話/でんわ]しようと\nしているみことはどこに？",
-   "en": "",
+   "en": "Where's Mikoto trying to call Shindo from around that same time?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_018"
   },
   {
@@ -4438,10 +4438,10 @@
    "ptr": 85955,
    "form": "nul",
    "jp": "ここで[篠原/しのはら]の[想/おも]いをダイレクトに\n[受/う]け[止/と]めてはまずいのでは？",
-   "en": "",
+   "en": "Might it be a bad idea to accept Shinohara's feelings so directly here?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_028"
   },
   {
@@ -4451,10 +4451,10 @@
    "ptr": 86009,
    "form": "nul",
    "jp": "[的確/てきかく]に[指示/しじ]を[出/だ]して、[篠原/しのはら]が[恥/は]ずか\nしがる[前/まえ]に[高井戸/たかいど]を[悩殺/のうさつ]だ！",
-   "en": "",
+   "en": "Give the right cues and make Takaido swoon before Shinohara gets too embarrassed!",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_031"
   },
   {
@@ -4464,10 +4464,10 @@
    "ptr": 86063,
    "form": "nul",
    "jp": "[着/き]ぐるみのみことが[捜/さが]していたのは\n[誰/だれ]？",
-   "en": "",
+   "en": "Who was the Mikoto in the costume looking for?",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_032"
   },
   {
@@ -4477,10 +4477,10 @@
    "ptr": 89077,
    "form": "nul",
    "jp": "こういう[場面/ばめん]ではふざけない[方/ほう]が。\n[何/なに]が[逆鱗/げきりん]に[触/ふ]れるかわからない。",
-   "en": "",
+   "en": "Best not to fool around in a scene like this. You never know what might set someone off.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_037"
   },
   {
@@ -4490,10 +4490,10 @@
    "ptr": 89131,
    "form": "nul",
    "jp": "[円城/えんじょう]の[手/て]を[正/ただ]しく[読/よ]め。",
-   "en": "",
+   "en": "Read Enjo's moves correctly.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_040"
   },
   {
@@ -4503,10 +4503,10 @@
    "ptr": 89185,
    "form": "nul",
    "jp": "[着/つ]けてくださいと[言/い]われれば、[普通/ふつう]\nは[自分/じぶん]が[着/つ]けるものでしょう。",
-   "en": "",
+   "en": "When someone says 'Put these on,' they normally mean on yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_043"
   },
   {
@@ -4516,10 +4516,10 @@
    "ptr": 92965,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_062"
   },
   {
@@ -4529,10 +4529,10 @@
    "ptr": 93019,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_063"
   },
   {
@@ -4542,10 +4542,10 @@
    "ptr": 93073,
    "form": "nul",
    "jp": "　　　　　　１９[時/じ][以降/いこう]はヒントはありません。\n　　　　　　ここから[先/さき]は、あなた[自身/じしん]の[手/て]で\nタイムトラベラー[達/たち]を[結末/けつまつ]に[導/みちび]いてください。",
-   "en": "",
+   "en": "There are no hints from 19:00 onward. From here on, guide the Time Travelers to their conclusion yourself.",
    "max": null,
    "box": "hint",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_069"
   }
  ]

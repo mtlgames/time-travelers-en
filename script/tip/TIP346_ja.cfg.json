@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この[入/い]り[口/ぐち]はタイムトラベル５[周目/しゅうめ]のみことが、シリンダーラボに[侵入/しんにゅう]するために[使用/しよう]しています。[着/き]ぐるみが[脱/ぬ]ぎ[捨/す]ててあるのは、みことが[侵入/しんにゅう]した[名残/なご]りです。\\n【イシイ】",
-   "en": "",
+   "en": "This is the entrance the Mikoto on her 5th time travel loop uses to break into the Cylinder Lab. The costume lying discarded here is left over from her break-in. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "もしもし？　あっ、[今/いま]、[勉強中/べんきょうちゅう]。\n[悪/わる]いんだけど、またかけ[直/なお]してくれる？\nごめんね。",
-   "en": "",
+   "en": "Hello? Oh, I'm studying right now. Would you mind calling back later? Sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

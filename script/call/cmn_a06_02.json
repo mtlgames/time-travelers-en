@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもし？　[今日/きょう]も[元気/げんき]そうだね。\n[私/わたし]、[本/ほん][読/よ]んでたんだ。\nって[言/い]ってもファッション[雑誌/ざっし]だけどね。",
-   "en": "",
+   "en": "Hello? You sound cheerful as ever. I was just reading. Well, a fashion magazine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "なぁんだ",
-   "en": "",
+   "en": "Oh, is that all?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[意外/いがい]！",
-   "en": "",
+   "en": "That's a surprise!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "……[何/なに]よ。[科学者/かがくしゃ]の[卵/たまご]だって\nファッション[雑誌/ざっし]ぐらい[読/よ]むよ。",
-   "en": "",
+   "en": "...What? Even a budding scientist reads fashion magazines.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "いつも[研究/けんきゅう]ばっかしてるわけじゃ\nないんだからね。",
-   "en": "",
+   "en": "It's not like I'm doing research all the time, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か。\nごめん。[出/で]かけるから[切/き]るね。じゃあまた。",
-   "en": "",
+   "en": "Oh, is that the time? Sorry, I'm going out, so I'll hang up. Talk later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

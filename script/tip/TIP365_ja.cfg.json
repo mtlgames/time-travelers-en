@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "シナリオのはじめの[段階/だんかい]では、スタート[地点/ちてん]は[現代/げんだい]の[六本木交差点/ろっぽんぎこうさてん]でした。それがいろいろとあって、いつの[間/ま]にか[未来/みらい]の[渋谷/しぶや]に……。【[北島/きたじま]】",
-   "en": "",
+   "en": "In the earliest stage of the scenario, the starting point was the Roppongi crossing in the present day. Then one thing led to another, and before I knew it, we were in the Shibuya of the future... -- Kitajima",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

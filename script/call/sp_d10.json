@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "あーあ。もう[着/つ]いちゃった",
-   "en": "",
+   "en": "Awww. We're here already",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[今日/きょう]は[本当/ほんとう]にありがと。\nキミとの[思/おも]い[出/で]がまた１つ[増/ふ]えたね",
-   "en": "",
+   "en": "Thank you so much for today. Now we have one more memory together",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "じゃあ、また[誘/さそ]ってね",
-   "en": "",
+   "en": "Okay, ask me out again, all right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

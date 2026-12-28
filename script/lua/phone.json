@@ -11,10 +11,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブ[中/ちゅう]",
-   "en": "",
+   "en": "Saving...",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "vSaving:Msg_SetString"
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ナパのファイトマネーは１[試合/しあい][平均/へいきん]５[万円/まんえん]。しかも、[試合/しあい]は[月/つき]に１[試合/しあい]あればいいほう。",
-   "en": "",
+   "en": "Napa earns an average of 50,000 yen per fight. And she is lucky if she gets one fight a month.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

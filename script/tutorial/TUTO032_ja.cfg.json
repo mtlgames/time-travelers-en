@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ここまでの[俺/おれ]の[物語/ものがたり]を[覚/おぼ]えてるか？　[忘/わす]れ\\nていたら[方向/ほうこう]キーの[左/ひだり]を[押/お]してくれ。[前/まえ]の\\n[時間/じかん]の『あらすじ』が[出/で]るぞ。<I>",
-   "en": "",
+   "en": "Remember my story so far? If not, press left on the D-Pad. That brings up the 'Story So Far' for the previous hour.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

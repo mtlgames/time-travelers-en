@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもし？\n[明日/あした]はインターハイの[予選/よせん]なんだ。",
-   "en": "",
+   "en": "Hello? Tomorrow's the Inter-High qualifiers.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "しっかりしないと……。",
-   "en": "",
+   "en": "I've got to pull myself together...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "……よし！ [頑張/がんば]るぞ！",
-   "en": "",
+   "en": "...Okay! I'm gonna do my best!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もう[切/き]るね？",
-   "en": "",
+   "en": "I'm hanging up now, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

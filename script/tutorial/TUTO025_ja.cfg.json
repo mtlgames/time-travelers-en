@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この『オプション』の[画面/がめん]では、ゲームに\\n[関/かん]する[様々/さまざま]な[機能/きのう]の[設定/せってい]を[変更/へんこう]することが\\nできます。<I>",
-   "en": "",
+   "en": "On the 'Options' screen, you can change the settings for various game features.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "オートセーブ[機能/きのう]をＯＮにすると、ゲームの\\n[進行/しんこう]が[自動保存/じどうほぞん]されます。オートセーブ[中/ちゅう]は\\n[画面右上/がめんみぎうえ]に<ICON\"font_25\"><BLANK48>と[出/で]ます。<I>",
-   "en": "",
+   "en": "When Auto Save is ON, your progress is saved automatically. <ICON\"font_25\"><BLANK48> appears at the top right of the screen during an Auto Save.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[初期状態/しょきじょうたい]では、オートセーブはＯＮになって\\nいます。セーブ[中/ちゅう]は[本体/ほんたい]の[電源/でんげん]をＯＦＦに\\nしないようご[注意/ちゅうい]ください。<I>",
-   "en": "",
+   "en": "Auto Save is ON by default. Please do not turn off the power while the game is saving.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "またこの[画面/がめん]では[他/ほか]にもセリフの[字幕表示/じまくひょうじ]\\nのＯＮ／ＯＦＦや、メッセージスキップ[機能/きのう]\\nも[設定/せってい]できます。<I>",
-   "en": "",
+   "en": "On this screen you can also turn the subtitles for spoken lines ON or OFF and set up Message Skip.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "メッセージスキップは「[既読/きどく]」にすれば[以前/いぜん]\\n[観/み]た[場面/ばめん]のみ。「[全/すべ]て」にすれば[初/はじ]めての\\n[場面/ばめん]でも[使用/しよう][可能/かのう]です。<I>",
-   "en": "",
+   "en": "With Message Skip set to 'Read Only', you can skip only scenes you have seen. With 'All', you can also skip new scenes.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

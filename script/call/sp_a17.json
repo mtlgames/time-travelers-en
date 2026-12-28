@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "なんで[切/き]るの！ ちょっと[聞/き]きなさいよ！",
-   "en": "",
+   "en": "Why'd you hang up!? Hey, listen to me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[私/わたし]が[頭/あたま]にきている[理由/りゆう]はただ１つ！\nなめるな、アメリカってこと！",
-   "en": "",
+   "en": "There's just one reason I'm mad! And it's this: don't mess with me, America!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ふーっ……ふーっ……。",
-   "en": "",
+   "en": "*Huff*... *Huff*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[私/わたし]、ネットのサークルに[属/ぞく]してるんだけど……\nモデルロケットってわかる？",
-   "en": "",
+   "en": "I'm in this online group... Do you know what a model rocket is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[玩具/おもちゃ]のロケットでしょ",
-   "en": "",
+   "en": "A toy rocket, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "わからない",
-   "en": "",
+   "en": "I don't know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[非金属材質/ひきんぞくざいしつ]で[作/つく]られた[趣味/しゅみ]や[教育用/きょういくよう]の\n[打/う]ち[上/あ]げロケットのこと。",
-   "en": "",
+   "en": "It's a rocket made of nonmetal parts, for hobby or educational launches.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "あれ？ [聞/き]こえなかった？",
-   "en": "",
+   "en": "Huh? Didn't you hear me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "モデルロケットってわかる？",
-   "en": "",
+   "en": "Do you know what a model rocket is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[玩具/おもちゃ]のロケットでしょ",
-   "en": "",
+   "en": "A toy rocket, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "わからない",
-   "en": "",
+   "en": "I don't know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[本物/ほんもの]じゃないからってバカにしないでね。\nモデルロケットのマニアは\n[世界中/せかいじゅう]にいるんだから。",
-   "en": "",
+   "en": "Don't you laugh just because they're not real. There are model rocket fans worldwide.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "それで、[私/わたし]もそのモデルロケットの\nサークルに[入/はい]ってるんだけど。",
-   "en": "",
+   "en": "Anyway, I'm a member of a model rocket group too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[昨日/きのう]、メンバーのアメリカ[人大学生/ じん だいがくせい]が\n[高度/こうど]８０キロまで[打/う]ち[上/あ]げに[成功/せいこう]したのね。",
-   "en": "",
+   "en": "Yesterday one of our members, an American college kid, got one up to 80 km.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "で、[私/わたし]が[素直/すなお]な[気持/きも]ちで、いい[目標/もくひょう]が\nできたって、[掲示板/けいじばん]に[書/か]き[込/こ]みしたら、\nなんて[返/かえ]ってきたと[思/おも]う！？",
-   "en": "",
+   "en": "So I posted that he'd given me a great goal to shoot for. Guess what I got back!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[頑張/がんば]れ、とか？",
-   "en": "",
+   "en": "Good luck, or something?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "ありがとう、かな？",
-   "en": "",
+   "en": "Thank you, maybe?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "『[日本/にほん]jin[無理/むり]』だって！！\nどう[思/おも]う？ ひどくない？ ホント、[頭/あたま]くる！",
-   "en": "",
+   "en": "'Japanese no can do'!! What do you think? Isn't that awful? It makes me so mad!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[私/わたし]、[絶対/ぜったい]に[記録/きろく]を[塗/ぬ]りかえて、\nあいつを[見返/みかえ]してやるんだから！",
-   "en": "",
+   "en": "I swear I'm going to break that record and make them eat their words!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

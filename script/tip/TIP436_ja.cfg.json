@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[雛/ひな]を[狙/ねら]った[ＳＩＦ/シフ]の[銃弾/じゅうだん]が[逸/そ]れたのは、[甲斐/かい]が[一時/いちじ][的/てき]に\\n[重力異常/じゅうりょくいじょう]による[空間歪曲/くうかんわいきょく]を[行/おこな]ったという[流/なが]れです。[強引/ごういん]だと[言/い]われれば、その[通/とお]りですねと[答/こた]えるほかありませんが、シリンダー[内部/ないぶ]かその[近接/きんせつ]しか[効力/こうりょく]がなく、[甲斐/かい]の[立/た]ち[位置/いち]では[効果/こうか]がないという[設定/せってい]です。【[白土/しらと]】",
-   "en": "",
+   "en": "The SIF bullet aimed at Hina missed because Kai momentarily warped space with a gravitational anomaly. If you say that's a stretch, I can only answer that you're quite right, but in our setting it only works inside the cylinder or right next to it, and it has no effect where Kai is standing. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

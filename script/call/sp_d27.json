@@ -9,10 +9,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あ、そう[言/い]えばさ、\n[修学旅行/しゅうがくりょこう]、[沖縄/おきなわ]になったんだって。",
-   "en": "",
+   "en": "Oh, that reminds me. We're going to Okinawa on our school trip.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[今/いま]まではずっとオーストラリアだったんだよ？",
-   "en": "",
+   "en": "It's always been Australia until now, you know?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[先輩/せんぱい]たち[問題/もんだい][起/お]こして、[当分/とうぶん][海外/かいがい]は\nやめるんだって。ひどいと[思/おも]わない？",
-   "en": "",
+   "en": "Older students caused trouble, so no trips abroad for a while. Isn't that awful?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "[可哀相/かわいそう]に……",
-   "en": "",
+   "en": "You poor thing...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[来年/らいねん]は、[京都/きょうと]、[奈良/なら]だな",
-   "en": "",
+   "en": "Next year, Kyoto and Nara",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ほんとだよ。\n[私/わたし]たちが[悪/わる]いことしたわけじゃないのに……。",
-   "en": "",
+   "en": "I know, right? It's not like we're the ones who did anything wrong...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ん～？",
-   "en": "",
+   "en": "Hmmm?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "あっ、ひどい！\n[私/わたし]が[問題/もんだい][起/お]こすって[言/い]いたいの？",
-   "en": "",
+   "en": "Hey, that's mean! Are you saying I'm going to cause trouble?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "そんな[事/こと]しないよ！\nそれに[京都/きょうと]、[奈良/なら]だっていいじゃん！\n[私/わたし]、お[寺巡/てらめぐ]りとかしたいよ！",
-   "en": "",
+   "en": "I'd never! And what's wrong with Kyoto and Nara? I want to go see temples!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "でもさ……[距離/きょり]が[近/ちか]くなると\n[損/そん]したような[感/かん]じがしちゃうのは……\n[貧乏性/びんぼうしょう]なのかな？",
-   "en": "",
+   "en": "But, you know... feeling cheated because it's closer... Am I just a cheapskate?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ちょっと……[無視/むし]ですか？",
-   "en": "",
+   "en": "Um... Are you ignoring me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "でも[実/じつ]はそんなに[残念/ざんねん]じゃないんだ。\n[本場/ほんば]のサーターアンタギーも[楽/たの]しみだし。",
-   "en": "",
+   "en": "I'm not really that let down, though. I can't wait to try real Okinawan sata andagi.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "サーターアンタギーって？",
-   "en": "",
+   "en": "What's sata andagi?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "[本場/ほんば]でなくても[味/あじ]は[同/おな]じだよ",
-   "en": "",
+   "en": "It tastes the same anywhere",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "あれ？　[知/し]らない？\nこう……なんて[言/い]うか……\n[丸/まる]めて[揚/あ]げたドーナツみたいな。",
-   "en": "",
+   "en": "Huh? You don't know? It's like... how do I put it... a deep-fried doughnut ball.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[沖縄/おきなわ]の[名物/めいぶつ]なんだよ。",
-   "en": "",
+   "en": "It's an Okinawan specialty.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "えー！？\n[本場/ほんば]の[方/ほう]が[美味/おい]しいに[決/き]まってるって。",
-   "en": "",
+   "en": "Whaaat!? It's obviously better in the place it comes from.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[本場/ほんば]のはね、[水牛/すいぎゅう]のミルク[使/つか]ってたり\nマンゴーが[入/はい]ってるのがあったり\nいろんなのがあるみたい。",
-   "en": "",
+   "en": "Over there, some have water buffalo milk or mango in them. There are all kinds.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[他/ほか]にもいろいろ[新発見/しんはっけん]が\nあるかもしれないじゃない。",
-   "en": "",
+   "en": "And who knows what else I might discover.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "あっ、[電車/でんしゃ][来/き]たね。\n[一旦/いったん][切/き]って、[向/む]こうでかけなおすね。\n[降/お]りる[駅/えき]、[間違/まちが]えないでね。",
-   "en": "",
+   "en": "Oh, the train's here. I'll hang up and call you there. Don't miss your stop, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "フェードアウト（時間進行演出）→砂浜へ",
-   "en": "",
+   "en": "Fade out (time passes), to the sandy beach",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

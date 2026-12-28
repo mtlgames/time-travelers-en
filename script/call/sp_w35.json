@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[大/だい]ニュース、[大/だい]ニュース！\n[歌手/かしゅ]の[宇多田/うただ]ヒカルさんが[結婚/けっこん]したんだって。",
-   "en": "",
+   "en": "Big news, big news! The singer Hikaru Utada-san got married!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[知/し]ってるよ",
-   "en": "",
+   "en": "I know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[実/じつ]はこの[２人/ふたり]はね……",
-   "en": "",
+   "en": "Actually, those two...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あ、そっか。\nそっちじゃずっと[前/まえ]のニュースだもんね。",
-   "en": "",
+   "en": "Oh, right. Over there, that's really old news.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "ちょっと[待/ま]って！ [未来/みらい]のことは[言/い]わないで！",
-   "en": "",
+   "en": "Wait a sec! Don't tell me about the future!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "どうなるかは[知/し]らないけど、\n[私/わたし]は[幸/しあわ]せになってほしいな。",
-   "en": "",
+   "en": "I don't know how it'll turn out, but I hope they'll be happy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "あ、ゴメン。\n[芸能/げいのう]ネタとかあんまり[興味/きょうみ]ないかな。",
-   "en": "",
+   "en": "Oh, sorry. You're not really into celebrity news, I guess.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

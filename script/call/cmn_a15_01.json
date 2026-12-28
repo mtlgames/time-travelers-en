@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "ああ……キミか……。",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "……はあ。[失/な]くしちゃったんだ。\nお[気/き]に[入/い]りのシャーペン。\nあれ、もうどこにも[売/う]ってないんだ。",
-   "en": "",
+   "en": "...*Sigh*. I lost my favorite mechanical pencil. They don't sell it anywhere now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "ハァ……。",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "また……ね。",
-   "en": "",
+   "en": "Talk to you... later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

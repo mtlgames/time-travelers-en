@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "この[間/あいだ]、[靴屋/くつや]さんで\nハイヒールを[試/ため]してみたんだけど、\nみんなよくあんなので[歩/ある]けるよね。",
-   "en": "",
+   "en": "I tried on heels at a shoe store the other day. How do people walk in those?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ムリ。\n[私/わたし]にはムリだな、あれ。",
-   "en": "",
+   "en": "Can't do it. Those things are not for me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "コケた？",
-   "en": "",
+   "en": "Did you fall over?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "いつもはかないの？",
-   "en": "",
+   "en": "You don't usually wear them?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うん……。",
-   "en": "",
+   "en": "Yeah...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[別/べつ]にいいじゃん！",
-   "en": "",
+   "en": "What's wrong with that!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "うん……。",
-   "en": "",
+   "en": "Yeah...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

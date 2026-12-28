@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "２０[時前/じまえ]。[甲斐/かい]は[雛/ひな]にこの[世界/せかい]で[起/お]きてい\\nる[時間/じかん]のループについて[語/かた]っていた。２０\\n[時/じ]にエネルギーが１８[年前/ねんまえ]に[跳/と]び[爆発/ばくはつ]し、\\n[世界/せかい]は[同/おな]じ[時間/じかん]を[繰/く]り[返/かえ]す。[甲斐/かい]の[目的/もくてき]は\\nそれをリセットし[世界/せかい]をあるべき[姿/すがた]へ[戻/もど]す\\nことだった。だがそこにみことが[現/あらわ]れる。",
-   "en": "",
+   "en": "Just before 20:00. Kai was telling Hina about the time loop taking place in this world. At 20:00, energy leaps back 18 years and explodes, and the world goes through the same years again. Kai's goal was to reset the loop and return the world to the way it should be. But then Mikoto appears.",
    "max": null,
    "box": "outline",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[甲斐/かい]の[説得/せっとく]を[試/こころ]みるみこと。[新道/しんどう]から[数式/すうしき]\\nを[聞/き]いた[甲斐/かい]は、[何故/なぜ]か[世界/せかい]のリセットを\\n[思/おも]い[止/とど]まる。そこに[武装集団/ぶそうしゅうだん][ＳＩＦ/シフ]が[突入/とつにゅう]。\\n[撃/う]たれた[甲斐/かい]はみことの[腕/うで]の[中/なか]で[絶命/ぜつめい]する。\\n[同時/どうじ]に[東京/とうきょう]は[黒球/こっきゅう]に[飲/の]まれ、[雛/ひな]は１８[年前/ねんまえ]\\nに、みことは１１[時/じ]にタイムトラベルする。",
-   "en": "",
+   "en": "Mikoto tries to talk Kai out of it. When Kai hears a formula from Shindo, for some reason he decides against resetting the world. At that moment, the armed unit SIF storms in.\\nKai is shot, and dies in Mikoto's arms.\\nAt the same time, Tokyo is swallowed by a black sphere. Hina time travels to 18 years ago, and Mikoto to 11:00.",
    "max": null,
    "box": "outline",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

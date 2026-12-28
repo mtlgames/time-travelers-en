@@ -37,10 +37,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１５：００へつづく",
-   "en": "",
+   "en": "To Be Continued at 15:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -50,10 +50,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１６：００へつづく",
-   "en": "",
+   "en": "To Be Continued at 16:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -63,10 +63,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１７：００へつづく",
-   "en": "",
+   "en": "To Be Continued at 17:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -76,10 +76,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１８：００へつづく",
-   "en": "",
+   "en": "To Be Continued at 18:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -89,10 +89,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９：００へつづく",
-   "en": "",
+   "en": "To Be Continued at 19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -102,10 +102,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムトラベラー[編/へん]へつづく",
-   "en": "",
+   "en": "To Be Continued in Time Traveler",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "title ="
   },
   {
@@ -115,10 +115,10 @@
    "ptr": null,
    "form": "char",
    "jp": "セーブしますか？",
-   "en": "",
+   "en": "Save the game?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "return global.Dialog"
   },
   {
@@ -128,10 +128,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "return global.Dialog"
   },
   {
@@ -141,10 +141,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "return global.Dialog"
   },
   {

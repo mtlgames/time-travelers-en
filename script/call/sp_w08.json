@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[紫外線観測衛星/しがいせんかんそくえいせい]の『[ＥＵＶＥ/ユーヴ]』が\nとうとうペルシャ[湾/わん]に[落/お]ちたんだって。",
-   "en": "",
+   "en": "The EUVE, an ultraviolet observation satellite, finally fell into the Persian Gulf.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[紫外線観測/しがいせんかんそく]？",
-   "en": "",
+   "en": "Ultraviolet observation?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "うん、[極紫外線/きょくしがいせん]を[観測/かんそく]できる\n[初/はじ]めての[人工衛星/じんこうえいせい]で、\n[線源/せんげん]をいくつも[発見/はっけん]したんだよ。",
-   "en": "",
+   "en": "Yeah, it was the first to observe extreme ultraviolet, and it found lots of sources.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "でも、[成果/せいか]とコストが[見合/みあ]わないからって\n２０００[年/ねん]に[運用停止/うんようていし]になっちゃって。",
-   "en": "",
+   "en": "But they said the results weren't worth the cost, so it was shut down in 2000.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "コストの[問題/もんだい]でお[役御免/やくごめん]って、\nなんかかわいそうな[気/き]もするね。",
-   "en": "",
+   "en": "Losing its job over cost... I kinda feel sorry for it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

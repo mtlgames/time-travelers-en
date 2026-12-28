@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[刑事編/けいじへん]",
-   "en": "",
+   "en": "Detective",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "char",
    "jp": "キャスター[編/へん]",
-   "en": "",
+   "en": "Newscaster",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "ルサンチ[編/へん]",
-   "en": "",
+   "en": "Ressenti",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[詐欺師編/さぎしへん]",
-   "en": "",
+   "en": "Con Artist",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[高校生編/こうこうせいへん]",
-   "en": "",
+   "en": "Student",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムトラベラー[編/へん]",
-   "en": "",
+   "en": "Time Traveler",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_hen01 = env:Text_CreateSet"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１４[時/じ]",
-   "en": "",
+   "en": "14:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１４[時/じ]",
-   "en": "",
+   "en": "14:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１４[時/じ]",
-   "en": "",
+   "en": "14:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１５[時/じ]",
-   "en": "",
+   "en": "15:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１５[時/じ]",
-   "en": "",
+   "en": "15:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１５[時/じ]",
-   "en": "",
+   "en": "15:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１５[時/じ]",
-   "en": "",
+   "en": "15:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -230,10 +230,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１６[時/じ]",
-   "en": "",
+   "en": "16:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -243,10 +243,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -256,10 +256,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１７[時/じ]",
-   "en": "",
+   "en": "17:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -269,10 +269,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -282,10 +282,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１８[時/じ]",
-   "en": "",
+   "en": "18:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   },
   {
@@ -295,10 +295,10 @@
    "ptr": null,
    "form": "char",
    "jp": "１９[時/じ]",
-   "en": "",
+   "en": "19:00",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_story01 = env:Text_CreateSet"
   }
  ]

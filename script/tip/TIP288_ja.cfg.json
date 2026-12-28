@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "シリンダーラボ[内/ない]で[発生/はっせい]している[反粒子放出現象/はんりゅうしほうしゅつげんしょう]を[利用/りよう]した[発電/はつでん][方法/ほうほう]を[指/さ]す。[反/はん][粒子/りゅうし]と[粒子/りゅうし]の[対消滅/ついしょうめつ]で[発生/はっせい]する[莫大/ばくだい]なエネルギーを[制御/せいぎょ]・[活用/かつよう]しているが、[現象/げんしょう][自体/じたい]が[人類/じんるい]にとって[未知/みち]であるため、[制御/せいぎょ][技術/ぎじゅつ]が[完全/かんぜん]に[確立/かくりつ]しているとは[言/い]い[難/がた]い。",
-   "en": "",
+   "en": "A method of generating power that uses the antiparticle emission phenomenon occurring inside the Cylinder Lab. It controls and harnesses the enormous energy released by the annihilation of antiparticles and particles, but as the phenomenon itself is unknown to humanity, the technology to control it can hardly be called fully established.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

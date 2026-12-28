@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[時間/じかん]の[流/なが]れのこと。ここでは[単一/たんいつ][世界/せかい]の[時間/じかん]の[流/なが]れのことを[指/さ]している。ある[世界/せかい]の[時間/じかん]ごとの[連続/れんぞく][変化/へんか]を１つのラインとすれば、イベントによって[世界/せかい]がいくつも[分岐/ぶんき]する、いわゆる[多世界解釈的世界/たせかいかいしゃくてきせかい]は[複数/ふくすう]のラインで[表現/ひょうげん]できることになる。",
-   "en": "",
+   "en": "The flow of time. Here it refers to the flow of time in a single world. If the continuous changes of one world from moment to moment are taken as a single line, then a world in which events cause any number of branches, as in the so-called many-worlds interpretation, can be expressed as multiple lines.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

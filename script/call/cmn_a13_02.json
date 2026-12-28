@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "あっ！　もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[今日/きょう]、[友/とも]だちとカフェに[行/い]ったんだけどさ。\nトールとかノンファットとか[注文/ちゅうもん]が[難/むずか]しくてさ。",
-   "en": "",
+   "en": "I went to a cafe with a friend today. 'Tall,' 'nonfat'... Ordering's so hard.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[Ｌ/エル]とか[脂肪分/しぼうぶん]なしでもいいじゃん。\nキミはちゃんと[注文/ちゅうもん]できる？",
-   "en": "",
+   "en": "What's wrong with 'large' or 'no fat'? Can you order properly?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[出来/でき]るよ",
-   "en": "",
+   "en": "Sure I can",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[無理/むり]！",
-   "en": "",
+   "en": "No way!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "……あっ、できるの？\nあ、そう。そうなんだ。",
-   "en": "",
+   "en": "...Oh, you can? Oh. Right. I see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そうだよね？",
-   "en": "",
+   "en": "I know, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ん？　[難/むずか]しいかな？",
-   "en": "",
+   "en": "Hm? Is it too hard?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "それにさぁ……。",
-   "en": "",
+   "en": "And besides...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "はーい。すぐ[行/い]く！",
-   "en": "",
+   "en": "Yeees. I'm coming!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ごめん。ってことだから、またね。",
-   "en": "",
+   "en": "Sorry. So, yeah, talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

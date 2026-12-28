@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もう！ なんでもっと[早/はや]く[電話/でんわ]してくれないの！\n[聞/き]いて[聞/き]いて！",
-   "en": "",
+   "en": "Geez! Why didn't you call me sooner!? Listen, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "あれ？ [機嫌/きげん][悪/わる]いの？\nこっちはいいことあったんだから[聞/き]いてよ！\n[聞/き]いたらキミの[機嫌/きげん]も[直/なお]ると[思/おも]うよ。",
-   "en": "",
+   "en": "Huh? Are you in a bad mood? I've got good news, so listen! It'll cheer you up too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ほら、[私/わたし]、モデルロケットのサークルで\nバカにされたでしょ。",
-   "en": "",
+   "en": "You remember how they made fun of me in my model rocket group?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "それで、なんとか[見返/みかえ]そうと[思/おも]って、\nロケット[打/う]ち[上/あ]げの[歴史/れきし]を[調/しら]べてたら、\n[面白/おもしろ]い[方法/ほうほう]を[見/み]つけたんだ。",
-   "en": "",
+   "en": "I wanted to show them, so I read up on rocket history and found a cool method.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "どんな？",
-   "en": "",
+   "en": "What is it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ふーん",
-   "en": "",
+   "en": "Hmm",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "うん……[実/じつ]はキミが[言/い]ってた\n『[高/たか]い[所/ところ]から[打/う]ち[上/あ]げれば？』\nって[話/はなし]がヒントになってね。",
-   "en": "",
+   "en": "Yeah... Actually, you gave me the hint: 'Why not launch it from somewhere high?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[調/しら]べてみたらあったんだよ！",
-   "en": "",
+   "en": "So I looked into it, and there it was!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[興味/きょうみ]なさそうにしないでよ！",
-   "en": "",
+   "en": "Don't act so bored!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "その[名/な]も『ロックーン』って[言/い]うんだけどさ、\nアイデアは[昔/むかし]からあって、[気球/ききゅう]にロケットを\n[吊/つり][下/さ]げて[高/こう][高度/こうど]からロケットを[発射/はっしゃ]するの！",
-   "en": "",
+   "en": "It's an old idea, the 'rockoon.' A balloon lifts a rocket way up, and it fires there!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[高度/こうど]が[上/あ]がるほど[空気抵抗/くうきていこう]が[減/へ]るから、\nロケットの[推進効率/すいしんこうりつ]はよくなるわけ。",
-   "en": "",
+   "en": "The higher you go, the less air resistance, so the rocket's thrust is more efficient.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "もちろん、[気球/ききゅう]に[吊/つ]り[下/さ]げるから、ロケットの\n[大/おお]きさは[限界/げんかい]があるけど、この[方法/ほうほう]なら[私/わたし]でも\n[衛星軌道/えいせいきどう]まで[打/う]ち[上/あ]げられそう！",
-   "en": "",
+   "en": "Sure, the balloon limits the size, but this way even I could put one into orbit!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[高度/こうど]８０キロの[記録/きろく]なんて[目/め]じゃないよ！\nやっぱ、[私/わたし]、[天才/てんさい]だね。\n[忙/いそが]しくなってきたぁ！ じゃ、またねー。",
-   "en": "",
+   "en": "An 80 km record is nothing! I really am a genius. I'm gonna be busy! Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

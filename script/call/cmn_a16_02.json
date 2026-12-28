@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なんかさぁ……",
-   "en": "",
+   "en": "You know...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[映画/えいが]の[ＣＭ見/シーエムみ]るたびに[思/おも]わない？\nほら、『[全米Ｎｏ．１/ぜんべいナンバーワン]』ってやつ。",
-   "en": "",
+   "en": "Don't you think this whenever you see movie ads? You know, 'Number one in America!'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[同/おな]じ[時期/じき]にあれも[Ｎｏ．１/ナンバーワン]、\nこれも[Ｎｏ．１/ナンバーワン]っていうのはどうかと[思/おも]うな。\nやっぱり[Ｎｏ．１/ナンバーワン]はひとつだけじゃないとね。",
-   "en": "",
+   "en": "How can they all be number one at the same time? There can only be ONE number one!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "1つじゃないとわかり[辛/づら]いね",
-   "en": "",
+   "en": "More than one is confusing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "きっとどれも[面白/おもしろ]いんだよ",
-   "en": "",
+   "en": "I bet they're all good",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そうだよねぇ。",
-   "en": "",
+   "en": "Yeah, exactly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "まぁ、いいや……。",
-   "en": "",
+   "en": "Oh, whatever...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "じゃあね……。",
-   "en": "",
+   "en": "See ya...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

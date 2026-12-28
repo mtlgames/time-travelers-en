@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip0860.xa:pos=32,40:[薄暗/うすぐら]いアジトの[実験室/じっけんしつ]で、[千里子/ちりこ]は[洗脳手術/せんのうしゅじゅつ]を[受/う]けた。\\nそれによって[千里子/ちりこ]は、[世界/せかい][征服/せいふく]を[企/たくら]む[悪/あく]の[総統/そうとう]のことしか[考/かんが]えられなくなってしまった……と、ルサンチ☆マンは[現実/げんじつ][逃避/とうひ]をしているのだった。",
-   "en": "",
+   "en": "In the laboratory of a dimly lit hideout, Chiriko underwent brainwashing surgery.\\nAs a result, she could no longer think of anyone but the evil overlord bent on world domination... Or so Ressenti☆Man tells himself, in full flight from reality.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

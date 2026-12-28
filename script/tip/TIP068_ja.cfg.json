@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "イヌ[科/か]の[哺乳類/ほにゅうるい]。[日本/にほん]では[神格化/しんかくか]されることもあり、\\n[狼信仰/おおかみしんこう]のある[地域/ちいき]も[存在/そんざい]する。ただし、ここでの[意味/いみ][合/あ]\\nいは、[童話/どうわ]の『[赤/あか]ずきん』に[出/で]てくるような[欲望/よくぼう]に[満/み]ちた[狼/おおかみ]である。",
-   "en": "",
+   "en": "A mammal of the dog family. In Japan, wolves are sometimes regarded as divine, and there are regions where they are worshipped. What is meant here, however, is a big bad wolf full of lust, like the one in the fairy tale 'Little Red Riding Hood.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

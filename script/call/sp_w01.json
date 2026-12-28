@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[今日/きょう]から[ＥＵ加盟/イーユーかめい]１２[カ国/かこく]で\nユーロって[言/い]う[通貨/つうか]が[流通/りゅうつう]するんだって。",
-   "en": "",
+   "en": "From today, a currency called the euro is being used in 12 EU countries.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[ＥＵ同士/イーユーどうし]って[入国/にゅうこく]する[時/とき]に\nパスポートがいらないらしいから、\n[旅行/りょこう]にいくときは[便利/べんり]だよね。",
-   "en": "",
+   "en": "You don't need a passport between EU countries, so it's handy for traveling.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ずいぶん[懐/なつ]かしい[話/はなし]だな",
-   "en": "",
+   "en": "That takes me back",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "こっちは[ＥＵ/イーユー]が[崩壊/ほうかい]しそうだ",
-   "en": "",
+   "en": "The EU's near collapse here",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "あ、そっか。そっちだと、[昔/むかし]のニュースだよね。",
-   "en": "",
+   "en": "Oh, right. It's old news over there, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ちょっと！　[未来/みらい]のことは[言/い]っちゃダメだって。",
-   "en": "",
+   "en": "Hey! I told you, you can't talk about the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[何/なに]があったか[知/し]らないけど……。\n[便利/べんり]なままでいてほしい！",
-   "en": "",
+   "en": "I don't know what happened... But I want it to stay convenient!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "うーん……。\nどうしようかなぁ。",
-   "en": "",
+   "en": "Hmmm... What should I do?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

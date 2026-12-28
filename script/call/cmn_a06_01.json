@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ふぁ～。",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[学校/がっこう]が[休/やす]みだとダラダラ[過/す]ごしちゃって。",
-   "en": "",
+   "en": "When there's no school, I just end up lazing around.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "でも、お[母/かあ]さん[帰/かえ]ってくるまでに\n[部屋/へや]の[掃除/そうじ]しないと……",
-   "en": "",
+   "en": "But I've gotta clean my room before Mom gets home...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "また[今度/こんど]かけてくれる？　またね……。",
-   "en": "",
+   "en": "Could you call another time? Talk to you later...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

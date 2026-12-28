@@ -9,10 +9,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "もしもし？ どうかした？",
-   "en": "",
+   "en": "Hello? What's the matter?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[本屋/ほんや]さんから[電話/でんわ]があってさ。",
-   "en": "",
+   "en": "I got a call from the bookstore.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[予約/よやく]してた[小説/しょうせつ]が[入荷/にゅうか]したんだって。",
-   "en": "",
+   "en": "The novel I reserved has come in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[取寄/とりよ]せて[貰/もら]った[専門書/せんもんしょ]が\n[入荷/にゅうか]したんだって。",
-   "en": "",
+   "en": "The technical book I had them order has come in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[定期購読/ていきこうどく]してる[雑誌/ざっし]が\n[入荷/にゅうか]したんだって。",
-   "en": "",
+   "en": "The magazine I subscribe to has come in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[早/はや]く[取/と]りに[行/い]かないとなぁ。",
-   "en": "",
+   "en": "I've gotta go pick it up soon.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "しまったなぁ。\n[今月/こんげつ]、お[小遣/こづか]いピンチなのになぁ。",
-   "en": "",
+   "en": "Oh, no. My allowance is almost gone this month.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "ハァ……",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[早/はや]く[読/よ]みたいなぁ。",
-   "en": "",
+   "en": "I can't wait to read it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ふふ。",
-   "en": "",
+   "en": "Hehe.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[面白/おもしろ]ければいいなぁ。",
-   "en": "",
+   "en": "I hope it's good.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "じゃあ、[今日/きょう]はこの[辺/へん]で。\nまたね。",
-   "en": "",
+   "en": "Okay, that's it for today. Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

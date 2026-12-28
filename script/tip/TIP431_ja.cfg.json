@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[ＳＩＦ/シフ]のモデルはイタリア[国家憲兵隊/こっかけんぺいたい]の[特殊部隊/とくしゅぶたい]である\\n「[ＧＩＳ/ジーアイエス]」だったのですが、そのうちにブラジルの[治安/ちあん][部隊/ぶたい]「[ＢＯＰＥ/ボッペ]」などが[混/ま]じってきて、[最終的/さいしゅうてき]には[装備/そうび]などは、かなり[ＳＦ/エスエフ]が[加味/かみ]されていきました。【[白土/しらと]】",
-   "en": "",
+   "en": "SIF was modeled on \"GIS,\" a special forces unit of Italy's Carabinieri, but along the way Brazil's \"BOPE\" security unit and others got mixed in, and by the end, its equipment and so on had taken on a good deal of SF flavor. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

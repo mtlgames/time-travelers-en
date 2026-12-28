@@ -76,7 +76,10 @@ daughter: Hina is thrown back to 2013 pregnant, falls into a coma after giving b
 
 ## TT Phone (after the ending)
 
-The player (no name, addressed as キミ, sex open: use "you", no gendered words) phones **Makoto Satomi**, a high-school
-archer living in 2002, through a time-crossing phone and grows close to her over a year of calls, mails and diary
-entries. She is warm, teasing, easily flustered, calls the player キミ. Twist: she is a simulation inside a 2049 quantum
-computer, built from a girl killed by a truck in 2002. Early calls must not hint at it. サトミ / 里見 is her family name.
+The player (no name, addressed as キミ, sex open: use "you", no gendered words) phones a high-school archer living in
+2002 through a time-crossing phone and grows close to her over a year of calls, mails and diary entries. She introduces
+herself as **Mikoto Fushimi** (伏見みこと). She is warm, teasing, easily flustered, calls the player キミ. Late twist: her
+real name is **Makoto Satomi** (里見まこと), killed by a truck in 2002; the girl on the phone is a simulation inside a 2049
+quantum computer whose data was mixed up with Mikoto's. Early calls must not hint at it: use the name the Japanese uses
+in each line. サトミ (katakana) is **Satomi**, a schoolfriend of hers, always with マユ (**Mayu**); no relation. アイツ in the
+diary is the player: "that person" / "my caller", no gender.

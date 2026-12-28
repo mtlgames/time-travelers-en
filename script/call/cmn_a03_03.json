@@ -9,10 +9,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "[次/つぎ]、[体育/たいいく]だから[着替/きが]えなきゃ。\nごめん、[時間/じかん]ないから[切/き]るね。またね。",
-   "en": "",
+   "en": "I've got P.E. next, so I need to change. Sorry, no time, gotta go. Talk later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

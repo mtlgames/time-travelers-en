@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "アメリカの[会社/かいしゃ]から[新/あたら]しいゲーム[機/き]が\n[発売/はつばい]されたってクラスの[男子/だんし]が[騒/さわ]いでたよ。",
-   "en": "",
+   "en": "The boys in class were going wild over a new game console from an American company.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "すごい[高性能/こうせいのう]で、『でっかいゲーム[機/き]』\nなんだって。まさに、アメリカって[感/かん]じだね。",
-   "en": "",
+   "en": "It's super powerful and 'one huge console,' they say. That's America for you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

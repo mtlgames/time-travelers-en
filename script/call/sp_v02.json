@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "やっとかかってきた！\n[明/あ]けましておめでとー！",
-   "en": "",
+   "en": "You finally called! Happy New Yeeear!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[明/あ]けましておめでとう",
-   "en": "",
+   "en": "Best wishes for the new year",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[今年/ことし]もよろしくね",
-   "en": "",
+   "en": "Here's to another year",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今年/ことし]もよろしくね！\nそれと……",
-   "en": "",
+   "en": "Here's to another year with you! And also...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[年/ねん]に１[回/かい]しか[着/き]ないから\nちょっともったいないんだけどね。",
-   "en": "",
+   "en": "I only wear it once a year, so it's kind of a waste, though.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[似合/にあ]ってるよ。",
-   "en": "",
+   "en": "It looks good on you.",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[馬子/まご]にも[衣装/いしょう]だね",
-   "en": "",
+   "en": "Even you clean up nice!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ありがと……\n[来年/らいねん]は[初詣/はつもうで]とか、[一緒/いっしょ]に[行/い]ければいいね。",
-   "en": "",
+   "en": "Thanks... I hope we can go to a shrine together next New Year's.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[失礼/しつれい]だなぁ。もう、[見/み]せるんじゃなかったよ。",
-   "en": "",
+   "en": "How rude. Geez, I shouldn't have shown you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ちょっと……\nなんとか[言/い]ってくれてもいいでしょ。",
-   "en": "",
+   "en": "Hey... You could at least say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[似合/にあ]ってるよ。",
-   "en": "",
+   "en": "It looks good on you.",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[馬子/まご]にも[衣装/いしょう]だね",
-   "en": "",
+   "en": "Even you clean up nice!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "それじゃあ、[私/わたし]これから\nお[母/かあ]さんと[出/で]かけるから。またね～。",
-   "en": "",
+   "en": "Okay, I'm going out with Mom now. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

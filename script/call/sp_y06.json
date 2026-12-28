@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "座りモーション確認用イベント３です。\nこれは全て座りモーションです\nフェイシャルは全てデフォルトを使用",
-   "en": "",
+   "en": "Sitting motion test event 3. All sitting motions. All faces use the default.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "必ず背景が自宅であることを確認して下さい。\n再生箇所が自宅以外だった場合は正常に動作しません。\nそれでは再生が開始されます。",
-   "en": "",
+   "en": "Make sure the background is home, or it will not work. Playback starts now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "No.112驚く「再生中」",
-   "en": "",
+   "en": "No.112 Surprised: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "上に視線外し「再生準備」○で再生開始",
-   "en": "",
+   "en": "Look away upward: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "No.113上に視線外し「再生中」",
-   "en": "",
+   "en": "No.113 Look away upward: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "片手をうちわにして仰ぐ「再生準備」○で再生開始",
-   "en": "",
+   "en": "Fan self with one hand: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "No.114片手をうちわにして仰ぐ「再生中」",
-   "en": "",
+   "en": "No.114 Fan self with one hand: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "口を手に当ててあくびをする「再生準備」○で再生開始",
-   "en": "",
+   "en": "Yawn behind hand: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "No.115口を手に当ててあくびをする「再生中」",
-   "en": "",
+   "en": "No.115 Yawn behind hand: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "くしゃみ「再生準備」○で再生開始",
-   "en": "",
+   "en": "Sneeze: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "No.116くしゃみ「再生中」",
-   "en": "",
+   "en": "No.116 Sneeze: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "座りモーション確認用イベント３終了",
-   "en": "",
+   "en": "End of sitting motion test event 3",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip0120.xa:pos=32,40:[関東広域圏/かんとうこういきけん]を[放送対象地域/ほうそうたいしょうちいき]とする[特定/とくてい][地上基幹放送事業者/ちじょうきかんほうそうじぎょうしゃ]。[長年/ながねん]『[報道/ほうどう]、[天/てん]を\\n[衝/つ]く！』というキャッチコピーを[掲/かか]げて\\nいたが、ロストホールで[本当/ほんとう]に[空/そら]に[穴/あな]\\nがあいてからは[変更/へんこう]された。",
-   "en": "",
+   "en": "A specified terrestrial core broadcaster whose service area is the greater Kanto region. For many years its slogan was 'News That Pierces the Sky!' This was changed after the Lost Hole really did punch a hole in the sky.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

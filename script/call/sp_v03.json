@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもし？ うー、もう[大変/たいへん]だよ。",
-   "en": "",
+   "en": "Hello? Ugh, this is a nightmare.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[冬休/ふゆやす]みの[宿題/しゅくだい]サボってた？",
-   "en": "",
+   "en": "Put off your homework?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[年賀状/ねんがじょう]だよ！ [年賀状/ねんがじょう]！",
-   "en": "",
+   "en": "It's New Year's cards! New Year's cards!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[違/ちが]うよ！\n[宿題/しゅくだい]なんかとっくに[終/お]わってるって！",
-   "en": "",
+   "en": "No! I finished my homework ages ago!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "こんな[日/ひ]に[予想外/よそうがい]の[人/ひと]たちから\n[年賀状/ねんがじょう]が[届/とど]いたから、\n[急/いそ]いで[返事/へんじ][書/か]いてるの！",
-   "en": "",
+   "en": "I got cards from people I never expected, today of all days, so I'm rushing out replies!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "これから[急/いそ]いで[出/だ]しても\n[明後日/あさって]、[新学期/しんがっき]で[顔/かお][合/あ]わす[方/ほう]が\n[先/さき]になっちゃうんだけど……",
-   "en": "",
+   "en": "Even if I rush, I'll see them at school in two days, before the cards get there...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "でも、もらった[以上/いじょう]は[返事/へんじ][出/だ]さないと。",
-   "en": "",
+   "en": "But if I got one, I have to send one back.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "もう２１[世紀/せいき]なんだから、\nメールで[済/す]ませられたらいいのにね。",
-   "en": "",
+   "en": "It's the 21st century already. I wish we could just do this by email.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ふう……あと、[何枚/なんまい][書/か]けばいいんだっけ……。",
-   "en": "",
+   "en": "Phew... How many more do I have to write...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "あっ！ [住所/じゅうしょ]、[間違/まちが]えちゃった。\nもう……ちょっと[集中/しゅうちゅう]したいから[切/き]るね。",
-   "en": "",
+   "en": "Oh! I got the address wrong. Geez... I need to focus, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

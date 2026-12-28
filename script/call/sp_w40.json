@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "[今日/きょう]、[初雪/はつゆき]が[降/ふ]ったんだよ。\n１[月/がつ]の[大雪/おおゆき]ほどは[降/ふ]らなかったけど……。",
-   "en": "",
+   "en": "We had the first snow of the season today. Not as much as January's big one, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[空/そら]から[結晶/けっしょう]がゆっくり[降/お]りてくる[姿/すがた]は\nやっぱり[幻想的/げんそうてき]できれいだよね。",
-   "en": "",
+   "en": "Crystals drifting slowly down from the sky really are magical and beautiful, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

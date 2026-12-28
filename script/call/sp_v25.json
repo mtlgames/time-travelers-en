@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？これから[友/とも]だちと[花火大会/はなびたいかい]に[行/い]くんだ。[結構大/けっこうおお]きな[花火/はなび]も[上/あ]げるし、[派手/はで]なんだよ",
-   "en": "",
+   "en": "Hello? I'm off to see fireworks with my friends. They do really big ones. Quite a show.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "それと、これ……かわいくない？",
-   "en": "",
+   "en": "And, um, this... Isn't it cute?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "いつかキミと[一緒/いっしょ]に[行/い]きたいな。あっ、そろそろ[待/ま]ち[合/あ]わせの[時間/じかん]だ。じゃあ[行/い]くね",
-   "en": "",
+   "en": "I hope we can go together someday. Oh, it's almost time to meet up. Okay, I'm off.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

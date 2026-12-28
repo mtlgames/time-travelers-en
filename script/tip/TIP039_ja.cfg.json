@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『[治安/ちあん]の[悪化/あっか]はインターネットが[原因/げんいん]』と[主張/しゅちょう]する[政治/せいじ]\\n[勢力/せいりょく]の[台頭/たいとう]により、この[時代/じだい]にはネット[規制/きせい]の[様々/さまざま]な[法律/ほうりつ]・[条例/じょうれい]が[作/つく]られている。そのため、[検閲/けんえつ]を[緩/ゆる]やかながらも[徹底/てってい]される[技術/ぎじゅつ]が[開発/かいはつ]されており、プロバイダーに[対/たい]する[締/し]め[付/つ]けも[厳/きび]しくなっている。",
-   "en": "",
+   "en": "With the rise of political forces who claim that 'the Internet is to blame for the decline in public safety,' various laws and ordinances to regulate the web have been created in this era. Technology has been developed that keeps censorship light yet thorough, and the grip on Internet providers is growing tighter.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

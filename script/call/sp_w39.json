@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[南米/なんべい]のアルゼンチンが[破綻/はたん]したって。\n[日本/にほん]も[他人事/ひとごと]じゃないって\nお[母/かあ]さんが[言/い]ってた。",
-   "en": "",
+   "en": "Argentina, in South America, went bankrupt. Mom says Japan's not safe, either.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "でもさ、[日本人/にほんじん]って、もしそうなっても\n[銀行/ぎんこう]の[前/まえ]できちんと[列/れつ][作/つく]って[並/なら]んでそう。",
-   "en": "",
+   "en": "But even if that happened, I bet we Japanese would line up neatly at the bank.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[暴動/ぼうどう]とかしてるイメージが\n[浮/う]かばないんだよね。",
-   "en": "",
+   "en": "I just can't picture us rioting or anything.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[私/わたし]はそんな[規律/きりつ][正/ただ]しい[日本人/にほんじん]が\n[逆/ぎゃく]に[誇/ほこ]らしいけど。",
-   "en": "",
+   "en": "If anything, I'm proud of how orderly we Japanese are.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

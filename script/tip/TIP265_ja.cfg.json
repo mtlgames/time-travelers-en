@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "シリンダーラボで[発生/はっせい]する[緊急事態/きんきゅうじたい]を[想定/そうてい]し、その[対処/たいしょ]をまとめたマニュアル。[極/きわ]めて[機密性/きみつせい]が[高/たか]く[省力化/しょうりょくか]が\\n[進/すす]んだ[施設/しせつ]であるため、セキュリティーシステムはほとんど[自動化/じどうか]されている。[施設/しせつ][内/ない]が[無人/むじん]であっても、マニュアルに[沿/そ]った[対応/たいおう]が[自動的/じどうてき]に[行/おこな]われる。",
-   "en": "",
+   "en": "The Emergency Response Manual anticipates emergencies that could occur at the Cylinder Lab and sets out how to deal with them. As the facility is highly classified and runs on minimal staff, its security system is almost entirely automated. Even when there is no one inside, the responses laid down in the manual are carried out automatically.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

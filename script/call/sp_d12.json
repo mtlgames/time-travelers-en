@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[友/とも]だちが[彼氏/かれし]の[誕生日/たんじょうび]プレゼントに\n[何/なに]を[贈/おく]ればいいのか[悩/なや]んでて。\n[男/おとこ]の[子/こ]って[何/なに]をもらうと[嬉/うれ]しいの？",
-   "en": "",
+   "en": "My friend can't decide what to get her boyfriend for his birthday. What do guys like?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そばにいてくれるのが[嬉/うれ]しい",
-   "en": "",
+   "en": "Just having you there is nice",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[高級/こうきゅう]ブランド[品/ひん]とかかな",
-   "en": "",
+   "en": "Luxury brand stuff, maybe?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "……ふーん。キミはそうなんだ。\nでも、それじゃ[友/とも]だちの[参考/さんこう]に\nならないかなあ。",
-   "en": "",
+   "en": "...Hmmm. So that's how you are. But I don't think that'll help my friend much.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[高校生/こうこうせい]がそんなに[高/たか]いもの\n[買/か]えるわけないでしょ。",
-   "en": "",
+   "en": "There's no way a high schooler can afford anything that expensive.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "そんな[真剣/しんけん]に[悩/なや]まなくても……。\n[一般論/いっぱんろん]でいいんだよ、[一般論/いっぱんろん]で。",
-   "en": "",
+   "en": "You don't have to agonize over it... Just generally speaking. Generally.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そばにいてくれるのが[嬉/うれ]しい",
-   "en": "",
+   "en": "Just having you there is nice",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[高級/こうきゅう]ブランド[品/ひん]とかかな",
-   "en": "",
+   "en": "Luxury brand stuff, maybe?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "でも、[結局/けっきょく]プレゼントって[気持/きも]ちなんだよね。",
-   "en": "",
+   "en": "But, in the end, with presents, it's the thought that counts.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[友達/ともだち]の[気持/きも]ちがこもったものなら、\nどんなものであっても[嬉/うれ]しいはずだし。",
-   "en": "",
+   "en": "As long as my friend puts her heart into it, he'll be happy, whatever it is.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うん。[絶対/ぜったい]そうだよ。\n……だって、[私/わたし]だってそうだし。",
-   "en": "",
+   "en": "Yeah. I'm sure of it. ...I mean, I'd feel the same way.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

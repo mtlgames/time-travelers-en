@@ -9,10 +9,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "……あのさ。この[前/まえ]のことだけど……。",
-   "en": "",
+   "en": "...Um. About the other day...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "[謝/あやま]る",
-   "en": "",
+   "en": "Apologize",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "[開/ひら]き[直/なお]る",
-   "en": "",
+   "en": "Act unapologetic",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "もっと[早/はや]い[時期/じき]に[教/おし]えて[欲/ほ]しかった……。",
-   "en": "",
+   "en": "I wish you'd told me a lot sooner...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[私/わたし]も[変態/へんたい]は[言/い]い[過/す]ぎたと[思/おも]ってるよ。",
-   "en": "",
+   "en": "I know I went too far, calling you a pervert.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[黙/だま]ってないでなんか[言/い]ってよ。",
-   "en": "",
+   "en": "Don't just sit there. Say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "……[考/かんが]えてみればさ、キミがそんな[機能/きのう]を\n[作/つく]ったわけじゃないんだよね。",
-   "en": "",
+   "en": "...Come to think of it, it's not like you're the one who made that feature.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "……まさかとは[思/おも]うから、\n[一応念/いちおうねん]のため[聞/き]いとくけど。",
-   "en": "",
+   "en": "...I'm sure it doesn't, but let me ask, just in case.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[着替/きが]えとかお[風呂/ふろ]をのぞくような[機能/きのう]は\nもちろん[付/つ]いてないよね？",
-   "en": "",
+   "en": "It doesn't have a feature for spying on me changing or in the bath, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[残念/ざんねん]ながら[付/つ]いてない",
-   "en": "",
+   "en": "Sadly, it doesn't",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "[付/つ]いてて[欲/ほ]しかった",
-   "en": "",
+   "en": "I wish it did",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "……ま、まあ、[付/つ]いてないなら、いっか。",
-   "en": "",
+   "en": "...W-Well, if it doesn't, I guess it's okay.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ちょっ、ちょっとぉ……。\n[変/へん]なこと[考/かんが]えないでよね。",
-   "en": "",
+   "en": "H-Hey, now... Don't go thinking weird things.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "いやらしい[機能/きのう]がついてないのは\nわかったけど……。",
-   "en": "",
+   "en": "Okay, so it doesn't have any dirty features...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[私/わたし]が[日記/にっき]を[書/か]いているのも……[知/し]ってる？\n[別/べつ]に[知/し]っててもいいんだけどね。",
-   "en": "",
+   "en": "Do you also know... that I keep a diary? Not that I mind if you do.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[中身/なかみ]までは[読/よ]めないでしょ？\nちゃんとパスワードでロックしてあるし。",
-   "en": "",
+   "en": "You can't read what's in it, can you? I've got it locked with a password.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[何/なに][書/か]いてるの？",
-   "en": "",
+   "en": "What do you write?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "パスワード[教/おし]えて",
-   "en": "",
+   "en": "Tell me the password",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "えっ？ [何/なに]を[書/か]いているかって？",
-   "en": "",
+   "en": "Huh? What do I write?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "に、[日記/にっき]だから[日記/にっき]に[決/き]まってるでしょ。\nべ、[別/べつ]にいいじゃん。[何/なに]を[書/か]いてたって。",
-   "en": "",
+   "en": "I-It's a diary, so diary stuff, obviously. Wh-Who cares what I write?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[教/おし]えるわけないでしょ！",
-   "en": "",
+   "en": "As if I'd tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "まぁ……この[世界/せかい]に[存在/そんざい]しない[人/ひと]の\n[誕生日/たんじょうび]だから、[絶対/ぜったい]にバレっこないけどね。",
-   "en": "",
+   "en": "Well... it's the birthday of someone who doesn't exist in this world. You'll never guess.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "て[言/い]うかさ……。\nそんなこと、[聞/き]くもんじゃないでしょ。",
-   "en": "",
+   "en": "I mean... That's not something you ask a person.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "デリカシーないんだから……。",
-   "en": "",
+   "en": "You've got no tact, you know that...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "じ、じゃあ……[今日/きょう]はそういうことで。",
-   "en": "",
+   "en": "O-Okay, then... That's it for today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

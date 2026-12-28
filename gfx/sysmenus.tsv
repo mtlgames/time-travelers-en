@@ -1,0 +1,112 @@
+# Options, save/load, help, tutorial frame, Avant-Title & preview list. Help lines carry no full stop, as on the main menu.
+@item	-	-	font=sans-b size=13 min=11 fill=ffffff align=l clear=alpha	-
+@value	-	-	@item align=c	-
+@desc	-	-	font=sans-s size=12 min=11 fill=808080 align=c clear=alpha	-
+@head	-	-	font=sans-b size=15 min=13 fill=ff5a12 align=l clear=alpha	-
+
+# Options: setting names
+mem/psp/menu/optionmenu.xa	000	0,422,94,16	@item	Auto Save
+mem/psp/menu/optionmenu.xa	000	95,421,138,17	@item	Message Skip
+mem/psp/menu/optionmenu.xa	000	244,354,141,17	@item	Data Install
+mem/psp/menu/optionmenu.xa	000	388,354,61,17	@item	Sound
+mem/psp/menu/optionmenu.xa	000	420,416,78,22	clear=alpha	-
+mem/psp/menu/optionmenu.xa	000	420,423,78,15	@item	Subtitles
+mem/psp/menu/optionmenu.xa	000	344,414,71,24	clear=alpha	-
+mem/psp/menu/optionmenu.xa	000	344,422,71,15	@value	Done
+mem/psp/menu/optionmenu.xa	000	305,384,89,17	@head	Options
+# values
+mem/psp/menu/optionmenu.xa	000	0,337,84,14	@value	Headphones
+mem/psp/menu/optionmenu.xa	000	396,387,76,15	@value	Speakers
+mem/psp/menu/optionmenu.xa	000	481,227,31,22	clear=alpha	-
+mem/psp/menu/optionmenu.xa	000	481,234,31,15	@value	All
+mem/psp/menu/optionmenu.xa	000	481,250,31,24	clear=alpha	-
+mem/psp/menu/optionmenu.xa	000	481,258,31,15	@value	None
+mem/psp/menu/optionmenu.xa	000	2,352,65,23	clear=alpha	-
+mem/psp/menu/optionmenu.xa	000	2,360,65,15	@value	Read Only
+# help line at the bottom
+mem/psp/menu/optionmenu.xa	000	4,441,268,20	@desc	Apply the settings and return to the Main Menu
+mem/psp/menu/optionmenu.xa	000	332,440,177,20	@desc	Set up the sound output
+mem/psp/menu/optionmenu.xa	000	4,464,243,20	@desc	Choose how Message Skip works
+mem/psp/menu/optionmenu.xa	000	264,464,245,20	@desc	Choose whether to use installed data
+mem/psp/menu/optionmenu.xa	000	4,488,272,20	@desc	Turn Auto Save ON or OFF
+mem/psp/menu/optionmenu.xa	000	280,488,221,20	@desc	Show or hide subtitles
+
+# Save / load
+mem/psp/menu/saveloadmenu.xa	000	1,273,100,17	@head	Save Data
+mem/psp/menu/saveloadmenu.xa	000	101,273,101,17	@head pad=2	Load Data
+@prompt	-	-	font=sans-s size=13 min=11 fill=ffffff8c align=r clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	4,3,193,23	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	4,10,193,16	@prompt	Choose where to save
+# the load sentence gets a wider cell of its own; the tail it borrowed from the save sentence is pointed at nothing
+mem/psp/menu/saveloadmenu.xa	001	148,171,107,16	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	89,171,166,16	@prompt	Choose the data to load
+mem/psp/menu/saveloadmenu.xa	001	quad 30.0	u=89,171,166,16 s=27,-123,166,16	-
+mem/psp/menu/saveloadmenu.xa	001	quad 30.1	u=200,240,1,1 s=192,-131,1,1	-
+# route names on the save slots
+@route	-	-	font=sans-b size=13 min=11 fill=ffffff align=c clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	180,27,75,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	180,34,75,15	@route	Student
+mem/psp/menu/saveloadmenu.xa	001	180,51,75,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	180,58,75,15	@route	Con Artist
+mem/psp/menu/saveloadmenu.xa	001	169,75,86,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	169,82,86,15	@route	Ressenti
+mem/psp/menu/saveloadmenu.xa	001	170,99,85,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	170,106,85,15	@route	Detective
+mem/psp/menu/saveloadmenu.xa	001	quad 37.0	u=170,99,85,22 s=-49,-71,85,22	-
+mem/psp/menu/saveloadmenu.xa	001	quad 38.0	u=170,99,85,22 s=-49,41,85,22	-
+mem/psp/menu/saveloadmenu.xa	001	166,123,89,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	166,130,89,15	@route	Newscaster
+mem/psp/menu/saveloadmenu.xa	001	169,147,86,23	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	169,154,86,15	@route	Mikoto
+mem/psp/menu/saveloadmenu.xa	001	124,187,131,22	clear=alpha	-
+mem/psp/menu/saveloadmenu.xa	001	124,193,131,15	@route	Time Traveler
+
+# Help list
+mem/psp/menu/helplistmenu.xa	000	1,352,58,25	clear=alpha	-
+mem/psp/menu/helplistmenu.xa	000	1,358,57,18	@head	Help
+mem/psp/menu/helplistmenu.xa	000	264,376,246,24	clear=alpha	-
+mem/psp/menu/helplistmenu.xa	000	264,383,244,17	font=sans-s size=15 min=13 fill=a0a0a0 align=r clear=alpha	Choose a help topic to view
+# Help page: header on the orange band, and the two button captions
+mem/psp/menu/helpview.xa	000	16,243,54,18	font=sans-bi size=15 fill=ffffff align=l clear=cols	Help
+@button	-	-	font=sans-b size=13 fill=ffffff align=l shadow=1,1:00000060 clear=alpha	-
+mem/psp/menu/helpview.xa	001	389,20,40,22	clear=alpha	-
+mem/psp/menu/helpview.xa	001	390,26,39,16	@button	Next
+mem/psp/menu/helpview.xa	001	389,59,46,22	clear=alpha	-
+mem/psp/menu/helpview.xa	001	390,65,45,16	@button	Close
+
+# Tutorial frame
+mem/psp/menu/tutorial.xa	000	399,19,54,14	font=sans-b size=12 fill=ffffff align=c clear=rows	Cancel
+mem/psp/menu/tutorial.xa	000	29,52,55,18	font=sans-b size=15 fill=fff303 align=l shadow=1,1:00000080 clear=rows	Guide
+
+# Avant-Title and preview list
+mem/psp/menu/avantlist.xa	000	1,352,253,25	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	1,358,253,19	@head	Avant-Title & Preview List
+mem/psp/menu/avantlist.xa	000	1,384,127,17	@item size=14	Avant-Title
+mem/psp/menu/avantlist.xa	000	135,384,129,17	@item size=14 fill=010101	Avant-Title
+@ep	-	-	font=xcond-b size=13 min=13 fill=ffffff align=l clear=alpha	-
+mem/psp/menu/avantlist.xa	000	1,404,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	2,414,92,18	@ep	Episode 2 Preview
+mem/psp/menu/avantlist.xa	000	1,436,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	2,446,92,18	@ep	Episode 3 Preview
+mem/psp/menu/avantlist.xa	000	1,468,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	2,478,92,18	@ep	Episode 4 Preview
+mem/psp/menu/avantlist.xa	000	193,404,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	194,414,92,18	@ep	Episode 5 Preview
+mem/psp/menu/avantlist.xa	000	193,436,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	194,446,92,18	@ep	Episode 6 Preview
+mem/psp/menu/avantlist.xa	000	193,468,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	194,478,92,18	@ep	Episode 7 Preview
+mem/psp/menu/avantlist.xa	000	97,404,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	98,414,92,18	@ep fill=010101	Episode 2 Preview
+mem/psp/menu/avantlist.xa	000	97,436,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	98,446,92,18	@ep fill=010101	Episode 3 Preview
+mem/psp/menu/avantlist.xa	000	97,468,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	98,478,92,18	@ep fill=010101	Episode 4 Preview
+mem/psp/menu/avantlist.xa	000	289,404,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	290,414,92,18	@ep fill=010101	Episode 5 Preview
+mem/psp/menu/avantlist.xa	000	289,436,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	290,446,92,18	@ep fill=010101	Episode 6 Preview
+mem/psp/menu/avantlist.xa	000	289,468,93,29	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	290,478,92,18	@ep fill=010101	Episode 7 Preview
+mem/psp/menu/avantlist.xa	000	264,376,229,24	clear=alpha	-
+mem/psp/menu/avantlist.xa	000	266,384,227,16	font=sans-s size=13 min=11 fill=a0a0a0 align=l clear=alpha	Choose a scene to watch

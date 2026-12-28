@@ -11,10 +11,10 @@
    "ptr": 884,
    "form": "nul",
    "jp": "＊……また[戻/もど]ってきた。\\n<B>これで<TIP356>６[回目/かいめ]</TIP>だ。",
-   "en": "",
+   "en": "...I'm back again. <B>This makes the <TIP356>sixth time</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 1156,
    "form": "nul",
    "jp": "[新道/しんどう]「だから、[俺/おれ]はお[前/まえ]を[止/と]める。」",
-   "en": "",
+   "en": "So I'm going to stop you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 1176,
    "form": "nul",
    "jp": "[新道/しんどう]「それが[正/ただ]しいことだとしても、お[前/まえ]がこの[世界/せかい]を[本来/ほんらい]のタイムラインに[戻/もど]すことを、[俺/おれ]は[見逃/みのが]せ\\nない」",
-   "en": "",
+   "en": "Even if it's the right thing to do... I can't let you return this world to its original timeline.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 1196,
    "form": "nul",
    "jp": "[新道/しんどう]「[悪/わる]いが[今/いま]の[俺/おれ]は、[世界/せかい]が[永遠/えいえん]に[繰/く]り[返/かえ]しても[構/かま]わないというスタンスだ」",
-   "en": "",
+   "en": "Sorry, but my stance now is that I don't mind if the world repeats forever.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 1816,
    "form": "nul",
    "jp": "＊……お[父/とう]さんは[世界/せかい]が[繰/く]り[返/かえ]しても[構/かま]わないと[言/い]っていた。",
-   "en": "",
+   "en": "...Dad said he didn't mind if the world repeats.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 1836,
    "form": "nul",
    "jp": "＊その[理由/りゆう]はわからないけど、[今/いま]はお[父/とう]さんの[言葉/ことば]を[頼/たよ]るしかない。",
-   "en": "",
+   "en": "I don't know why, but for now, Dad's words are all I have to go on.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 1856,
    "form": "nul",
    "jp": "＊[世界/せかい]がちゃんと[繰/く]り[返/かえ]すように[私/わたし]も[協力/きょうりょく]しよう。\\n<B>そのために[私/わたし]ができること……。",
-   "en": "",
+   "en": "I'll help make sure the world repeats the way it should. <B>So, what I can do to help is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 1896,
    "form": "nul",
    "jp": "＊そうか。\\n<B>そういうことだったんだ。",
-   "en": "",
+   "en": "Oh. <B>So that's what it was.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 2552,
    "form": "nul",
    "jp": "＊[何度/なんど]も[同/おな]じ[時間/じかん]をやり[直/なお]して、ようやく[爆発/ばくはつ]を[止/と]めるチャンスがきた。",
-   "en": "",
+   "en": "After reliving the same hours over and over, I finally had a chance to stop the explosion.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 2572,
    "form": "nul",
    "jp": "＊それなのにスケルトンの[目的/もくてき]はテロじゃなかった。",
-   "en": "",
+   "en": "And yet terrorism wasn't what Skeleton was after.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 2592,
    "form": "nul",
    "jp": "＊[間違/まちが]った[世界/せかい]を[修正/しゅうせい]する……そのこと[自体/じたい]にはお[父/とう]さんも[反対/はんたい]していない[様子/ようす]だった。",
-   "en": "",
+   "en": "Correcting a world gone wrong... Dad didn't seem to be against that in itself.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 2612,
    "form": "nul",
    "jp": "＊でも、[結局/けっきょく]、スケルトンは[世界/せかい]を[元/もと]に[戻/もど]さなかった。",
-   "en": "",
+   "en": "But in the end, Skeleton didn't put the world back.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 2632,
    "form": "nul",
    "jp": "＊[一体/いったい]、どうして？\\n<B>……もう[何/なに]がなんだかわからない。",
-   "en": "",
+   "en": "Why on earth not? <B>...I don't understand anything anymore.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 2652,
    "form": "nul",
    "jp": "＊[私/わたし]はこれからどうしたらいいの？",
-   "en": "",
+   "en": "What am I supposed to do now?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 3624,
    "form": "nul",
    "jp": "＊テレビ[局/きょく]の[資料室/しりょうしつ]に[赤/あか]いビデオがある。\\n<B>[赤/あか]いビデオを[雛/ひな]に。",
-   "en": "",
+   "en": "There is a red videotape in the TV station's archive room. <B>Give the red videotape to Hina.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 3644,
    "form": "nul",
    "jp": "＊ヒーローのマスクと[一緒/いっしょ]に[行動/こうどう]する。\\n<B>[神谷/かみや]という[刑事/けいじ]をシリンダーラボに[連/つ]れて[行/い]く。",
-   "en": "",
+   "en": "Stay with the hero's mask. <B>Take a detective named Kamiya to the Cylinder Lab.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 3664,
    "form": "nul",
    "jp": "＊[以上/いじょう]。[意味/いみ]のわかった[者/もの]が[実行/じっこう]する。",
-   "en": "",
+   "en": "That is all. Whoever understands this must carry it out.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 3684,
    "form": "nul",
    "jp": "＊この<TIP445>メール</TIP>……<B>[私/わたし]が[私/わたし]に[送/おく]っていたんだ。",
-   "en": "",
+   "en": "This <TIP445>email</TIP>... <B>I was the one sending it to myself.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 3704,
    "form": "nul",
    "jp": "＊[世界/せかい]が[同/おな]じように[繰/く]り[返/かえ]すためには、シリンダーラボにみんなを[集/あつ]めなければならない。",
-   "en": "",
+   "en": "For the world to repeat the same way, I have to gather everyone at the Cylinder Lab.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 3724,
    "form": "nul",
    "jp": "＊<TIP446>メール</TIP>はそのために[必要/ひつよう]だったんだ。",
-   "en": "",
+   "en": "That's what the <TIP446>email</TIP> was needed for.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 4592,
    "form": "nul",
    "jp": "[甲斐/かい]「この[世界/せかい]は[全/すべ]て[偽/いつわ]りってことさ。<WV98>[今/いま]の[俺/おれ]たちは[時間/じかん]という[鳥篭/とりかご]の[中/なか]にいるようなものだ<W20>」",
-   "en": "",
+   "en": "This whole world is false, you see. <WV98>Right now, we're like birds in a cage called time.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 4960,
    "form": "nul",
    "jp": "＊スケルトン……[甲斐/かい]っていう[人/ひと]のやろうとしていたことが、もしかしたら[正/ただ]しかったのかもしれない。",
-   "en": "",
+   "en": "Skeleton... Maybe what that man Kai was trying to do was the right thing after all.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 4980,
    "form": "nul",
    "jp": "＊……でも、だとしたら、どうして？",
-   "en": "",
+   "en": "...But if it was, then why?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 5000,
    "form": "nul",
    "jp": "＊なんで、お[父/とう]さんは[世界/せかい]が[繰/く]り[返/かえ]しても[構/かま]わないなんて[言/い]ったの？",
-   "en": "",
+   "en": "Why would Dad say he didn't mind if the world repeats?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 5020,
    "form": "nul",
    "jp": "＊どうして、[甲斐/かい]って[人/ひと]は[世界/せかい]を[元/もと]に[戻/もど]さなかったの？",
-   "en": "",
+   "en": "Why didn't that man Kai put the world back?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 5040,
    "form": "nul",
    "jp": "＊これは……。",
-   "en": "",
+   "en": "This is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 5672,
    "form": "nul",
    "jp": "[新道/しんどう]「みことはロストホールのときに[俺/おれ]を[助/たす]けてくれた[女/おんな]が[産/う]んだ[子/こ]だ<W45>」",
-   "en": "",
+   "en": "Mikoto is the child of the woman who saved me during the Lost Hole.<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 6032,
    "form": "nul",
    "jp": "みこと「この[人/ひと]が[私/わたし]のお[母/かあ]さん？」",
-   "en": "",
+   "en": "This woman is my mom?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 6052,
    "form": "nul",
    "jp": "みこと「キャスターの[雛/ひな]さん……どういうこと？」",
-   "en": "",
+   "en": "Hina-san, the newscaster... What does this mean?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 6072,
    "form": "nul",
    "jp": "みこと「<WV20>まさか……」",
-   "en": "",
+   "en": "<WV20>It can't be...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 6092,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「その[女/おんな]は２０[時/じ]にクォンタム・エネルギーと[共/とも]に<TIP357>１８[年前/ねんまえ]</TIP>へと[跳/と]ぶ」",
-   "en": "",
+   "en": "At 20:00, that woman will jump <TIP357>18 years into the past</TIP> together with the Quantum Energy.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 6112,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「そして、[本来/ほんらい][死/し]んでいたはずの５[人/にん]を[助/たす]けた」",
-   "en": "",
+   "en": "And there, she saved five people who should have died.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 6132,
    "form": "nul",
    "jp": "みこと「え……？」",
-   "en": "",
+   "en": "Huh...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 6152,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「その５[人/にん]とは、お[前/まえ]の[父親/ちちおや]たちのことだ<W15>」",
-   "en": "",
+   "en": "Those five are your father and the others.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 6172,
    "form": "nul",
    "jp": "みこと「ちょっと[待/ま]って……それじゃ……」",
-   "en": "",
+   "en": "Wait a minute... Then...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 6192,
    "form": "nul",
    "jp": "みこと「[雛/ひな]さんが[私/わたし]のお[母/かあ]さんなの？」",
-   "en": "",
+   "en": "Hina-san is my mom?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 6212,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「そうだ。[今/いま]、[彼女/かのじょ]は[妊娠/にんしん]している。まだ[本人/ほんにん]は[気付/きづ]いてないがな<W20>」",
-   "en": "",
+   "en": "Yes. She is pregnant now. She herself has not noticed it yet.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 6232,
    "form": "nul",
    "jp": "みこと「そんな……」",
-   "en": "",
+   "en": "No way...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 6252,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[雛/ひな]は[新道/しんどう]から[真実/しんじつ]を[聞/き]かされる。そして[彼女/かのじょ]は[使命/しめい]を[全/まっと]うするため、[自/みずか]ら[進/すす]んで[過去/かこ]に[跳/と]ぶ<W40>」",
-   "en": "",
+   "en": "Hina will hear the truth from Shindo. Then, to fulfill her mission, she will jump into the past of her own free will.<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 7668,
    "form": "nul",
    "jp": "＊……でも、[本当/ほんとう]にこれでいいの？\\n<B>[午後/ごご]５[時/じ]になれば、テロで[大勢/おおぜい]の[人/ひと]が[死/し]ぬ。",
-   "en": "",
+   "en": "...But is this really okay? <B>At 17:00, an act of terror will kill a great many people.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 7688,
    "form": "nul",
    "jp": "＊さらに、[午後/ごご]８[時/じ]には[何/なに]もかも[消滅/しょうめつ]し、[世界/せかい]は１８[年前/ねんまえ]からやり[直/なお]すことになる。",
-   "en": "",
+   "en": "Then at 20:00, everything vanishes, and the world starts over from 18 years ago.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 7708,
    "form": "nul",
    "jp": "＊……[何度/なんど]も、[何度/なんど]も。",
-   "en": "",
+   "en": "...Over and over again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 7728,
    "form": "nul",
    "jp": "＊これから[起/お]こることを[考/かんが]えると、[正直/しょうじき]、わからなくなってしまう。",
-   "en": "",
+   "en": "When I think about what's going to happen, I honestly don't know anymore.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 7748,
    "form": "nul",
    "jp": "＊お[父/とう]さんは[永遠/えいえん]に[繰/く]り[返/かえ]してもいいと[言/い]っていたけど……[本当/ほんとう]にそれが[正/ただ]しいの？",
-   "en": "",
+   "en": "Dad said it's okay if it repeats forever, but... is that really right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 7768,
    "form": "nul",
    "jp": "＊[何度/なんど]も[時間/じかん]を[遡/さかのぼ]った[私/わたし]だからわかる。",
-   "en": "",
+   "en": "I know, because I've gone back in time over and over.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 7788,
    "form": "nul",
    "jp": "＊[同/おな]じ[会話/かいわ]、[同/おな]じ[光景/こうけい]、[同/おな]じ[時間/じかん]……[同/おな]じことを[繰/く]り[返/かえ]す[世界/せかい]は、まるでテレビドラマの[再放送/さいほうそう]だ。",
-   "en": "",
+   "en": "Same conversations, same sights, same hours... This repeating world is like a TV rerun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 7808,
    "form": "nul",
    "jp": "＊[結末/けつまつ]のわかっている[世界/せかい]で、[人/ひと]は[生/い]きていると[言/い]えるの？",
-   "en": "",
+   "en": "If you already know how it all ends, can you really call that living?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 9064,
    "form": "nul",
    "jp": "[雛/ひな]「しっかりしてください！<W10>」",
-   "en": "",
+   "en": "Please, hang on!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 9084,
    "form": "nul",
    "jp": "[神谷/かみや]（１５[歳/さい]）「うぅぅぅ……」",
-   "en": "",
+   "en": "...Uuugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 9124,
    "form": "nul",
    "jp": "[雛/ひな]「しっかり、[今/いま]、[助/たす]けるから！」",
-   "en": "",
+   "en": "Hang in there, I'm getting you out!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 9164,
    "form": "nul",
    "jp": "[雛/ひな]「<WV25>[大丈夫/だいじょうぶ]？<W20>」",
-   "en": "",
+   "en": "<WV25>Are you okay?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 9204,
    "form": "nul",
    "jp": "[雛/ひな]「<WV30>この[子/こ]は……<W15>」",
-   "en": "",
+   "en": "<WV30>This child is...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 9224,
    "form": "nul",
    "jp": "[雛/ひな]「……[私/わたし]<W15>」",
-   "en": "",
+   "en": "...me.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 9244,
    "form": "nul",
    "jp": "[雛/ひな]「<WV30>[私/わたし]、まだ<TIP358>[助/たす]けないといけない[人/ひと]</TIP>がいるの。ここで[待/ま]っていられる？<W35>」",
-   "en": "",
+   "en": "<WV30>There's still <TIP358>someone else I have to save</TIP>. Can you wait here for me?<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 9264,
    "form": "nul",
    "jp": "[雛/ひな]（６[歳/さい]）「うん<W25>」",
-   "en": "",
+   "en": "Uh-huh.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 9284,
    "form": "nul",
    "jp": "[雛/ひな]「……[頑張/がんば]ってね<W20>」",
-   "en": "",
+   "en": "...Be strong, okay?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 10264,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「そしてお[前/まえ]の[父親/ちちおや]は[甲斐駿介/かいしゅんすけ]……<WV108>スケルトンだ<W15>」",
-   "en": "",
+   "en": "And your father is Shunsuke Kai... <WV108>Skeleton.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 10284,
    "form": "nul",
    "jp": "みこと「スケルトン……？　<WV75>[私/わたし]のお[父/とう]さんが……？<W15>」",
-   "en": "",
+   "en": "Skeleton...? <WV75>He's my dad...?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 10304,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[甲斐/かい]は[時空/じくう]に[開/あ]いた[穴/あな]を[閉/と]じて、[世界/せかい]をあるべき[姿/すがた]に[戻/もど]そうとする」",
-   "en": "",
+   "en": "Kai will try to close the hole in spacetime and return the world to the way it should be.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 10324,
    "form": "nul",
    "jp": "みこと「でも、[結局/けっきょく]それはやらなかった。どうしてなの？<W13>」",
-   "en": "",
+   "en": "But in the end, he didn't do it. Why not?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 10344,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「やらなかった？　<WV81>そうか。お[前/まえ]には[過去/かこ]のことか<WV15>」",
-   "en": "",
+   "en": "He did not? <WV81>I see. To you, it is already in the past.<WV15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 10364,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「あるべき[姿/すがた]とは、[雛/ひな]が[過去/かこ]に[跳/と]んではいない[世界/せかい]だ。そうなればお[前/まえ]が１７[年前/ねんまえ]に[生/う]まれ\\nることもない」",
-   "en": "",
+   "en": "If the world were the way it should be, Hina would never have gone back or had you 17 years ago.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 10384,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「つまり、[世界/せかい]を[元/もと]に[戻/もど]すと、お[前/まえ]という[存在/そんざい]は\\n[消/き]えてしまう<W17>」",
-   "en": "",
+   "en": "In other words, if the world is put back, you will cease to exist.<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 10404,
    "form": "nul",
    "jp": "＊……[私/わたし]が[消/き]える。",
-   "en": "",
+   "en": "...I'll disappear.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 10424,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[新道/しんどう]はお[前/まえ]の[育/そだ]ての[親/おや]だ。[一緒/いっしょ]に[暮/く]らしてきた\\nお[前/まえ]を[消/け]すことはできなかったのだろう<W15>」",
-   "en": "",
+   "en": "Shindo is the father who raised you. He could not erase the daughter he had lived with, I expect.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 10444,
    "form": "nul",
    "jp": "みこと「だったら、[甲斐/かい]って[人/ひと]は……」",
-   "en": "",
+   "en": "Then that man Kai...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 10464,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[甲斐/かい]にも[葛藤/かっとう]はあったはずだ。しかし[最終的/さいしゅうてき]には[実/じつ]の[父親/ちちおや]として[娘/むすめ]のために[行動/こうどう]したのだろう<W30>」",
-   "en": "",
+   "en": "Kai must have been torn as well. But in the end, I expect he acted as her biological father, for her sake.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 10484,
    "form": "nul",
    "jp": "みこと「そんな、[信/しん]じられない。あの[人/ひと]は[私/わたし]が[娘/むすめ]だって\\n[知/し]らなかったんだよ」",
-   "en": "",
+   "en": "No, I can't believe that. He didn't even know I was his daughter.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 10504,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[確/たし]かに[甲斐/かい]が[全/すべ]てを[理解/りかい]したのは、[新道/しんどう]から[数式/すうしき]を[聞/き]いてからだ<W15>」",
-   "en": "",
+   "en": "It is true that Kai understood everything only after he heard the formula from Shindo.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 10524,
    "form": "nul",
    "jp": "みこと「そんな[急/きゅう]に[私/わたし]のために[行動/こうどう]できるわけが……」",
-   "en": "",
+   "en": "There's no way he could do something for me, just like that...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 10544,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「できるんじゃないのか？<W10>」",
-   "en": "",
+   "en": "Could he not?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 10564,
    "form": "nul",
    "jp": "みこと「どうしてそんなことがわかるの？<W10>」",
-   "en": "",
+   "en": "How would you know a thing like that?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 10584,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「<TIP403>[血/ち]の[繋/つな]がり</TIP>というのは、そういうものではない\\nのか？<W25>」",
-   "en": "",
+   "en": "Is that not what <TIP403>blood ties</TIP> are?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 10604,
    "form": "nul",
    "jp": "みこと「[雛/ひな]さんは……<WV70>[私/わたし]のお[母/かあ]さんは……<WV190>[自分/じぶん]が[死/し]ぬとわかっているのに[過去/かこ]に[跳/と]んだんだね<W35>」",
-   "en": "",
+   "en": "Hina-san... <WV70>My mom... <WV190>jumped into the past, even though she knew she would die.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 10624,
    "form": "nul",
    "jp": "みこと「お[父/とう]さんは……<WV70>[私/わたし]を[守/まも]るために……<WV160>またずっと\\n[誰/だれ]からも[認/みと]められなくて……<WV270>[詐欺師/さぎし]って[呼/よ]ばれ\\nる[日々/ひび]を[繰/く]り[返/かえ]すんだね<W40>」",
-   "en": "",
+   "en": "And Dad... <WV70>to protect me... <WV160>he'll go back to getting no recognition... <WV270>to being called a con artist.<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 10644,
    "form": "nul",
    "jp": "みこと「<WV50>[甲斐/かい]って[人/ひと]は[私/わたし]のために[憎/にく]しみにとりつかれて、<WV231>[何度/なんど]もテロリストになるの？<WV60>」",
-   "en": "",
+   "en": "<WV50>For my sake, that man Kai will be consumed by hatred <WV231>and become a terrorist, again and again?<WV60>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 10664,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それでもいいと[思/おも]ったのだろう<W5>」",
-   "en": "",
+   "en": "They must have thought even that was acceptable.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 10684,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「３[人/にん]は、お[前/まえ]が[消/き]えないように、[繰/く]り[返/かえ]す[世界/せかい]を[選/えら]んだ<W5>」",
-   "en": "",
+   "en": "The three of them chose a world that repeats, so that you would not disappear.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 10704,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「きっと３[人/にん]にとっては、それが[何/なに]よりも[正/ただ]しい\\nことだったのだろう<W15>」",
-   "en": "",
+   "en": "To the three of them, that must have been the right thing to do, above all else.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 14128,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「お[腹/なか]が[空/す]いているんじゃないか？」",
-   "en": "",
+   "en": "Are you not hungry?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 14188,
    "form": "nul",
    "jp": "みこと「なんで<TIP302>どら[焼/や]き</TIP>なの……？<W15>」",
-   "en": "",
+   "en": "Why <TIP302>dorayaki</TIP>, of all things...?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 14208,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「こんな<TIP404>[美味/おい]しいもの</TIP>[他/ほか]にあるか？<W15>」",
-   "en": "",
+   "en": "Is there anything else <TIP404>this delicious</TIP>?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 14248,
    "form": "nul",
    "jp": "みこと「……[私/わたし][決/き]めた<W20>」",
-   "en": "",
+   "en": "...I've decided.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 14268,
    "form": "nul",
    "jp": "みこと「[私/わたし]がお[父/とう]さんたちを[止/と]める<W10>」",
-   "en": "",
+   "en": "I'm going to stop Dad and the others.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 14288,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[本当/ほんとう]にそれでいいのか？<W10>」",
-   "en": "",
+   "en": "Are you truly sure of that?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 14308,
    "form": "nul",
    "jp": "みこと「うん<W20>」",
-   "en": "",
+   "en": "Yeah.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 14328,
    "form": "nul",
    "jp": "みこと「<TIP405>[私/わたし]が[世界/せかい]をあるべき[姿/すがた]に[戻/もど]す</TIP>。<WV121>たとえそれで\\n[私/わたし]が[消/き]えてしまったとしても<W15>」",
-   "en": "",
+   "en": "<TIP405>I'll return the world to the way it should be</TIP>. <WV121>Even if it means I disappear.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 14348,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「そうか<W30>」",
-   "en": "",
+   "en": "I see.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 14368,
    "form": "nul",
    "jp": "みこと「お[願/ねが]い。そのために[力/ちから]を[貸/か]して」",
-   "en": "",
+   "en": "Please. Help me do it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 14388,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[言/い]ったはずだ。[私/わたし]はお[前/まえ]の[味方/みかた]だと。<WV107>お[前/まえ]が[望/のぞ]むのなら[私/わたし]は[全/すべ]てを[賭/か]けて[戦/たたか]おう<W15>」",
-   "en": "",
+   "en": "I told you. I am on your side. <WV107>If it is what you wish, I will stake everything and fight.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 14408,
    "form": "nul",
    "jp": "みこと「ありがとう……<WV73>でも、どうしてそこまでしてくれるの？<W15>」",
-   "en": "",
+   "en": "Thank you... <WV73>But why would you do so much for me?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 14428,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それは……<W10>」",
-   "en": "",
+   "en": "That is...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 14448,
    "form": "nul",
    "jp": "みこと「いずれわかる。でしょ？<W10>」",
-   "en": "",
+   "en": "I'll know in time. Right?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 14468,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「その[通/とお]りだ<W10>」",
-   "en": "",
+   "en": "Correct.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 14488,
    "form": "nul",
    "jp": "みこと「あっ、[笑/わら]ったの[初/はじ]めて[見/み]た<W10>」",
-   "en": "",
+   "en": "Oh. That's the first time I've seen you smile.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 14508,
    "form": "nul",
    "jp": "みこと「<WV20>……[最後/さいご]まで、よろしくね<W20>」",
-   "en": "",
+   "en": "<WV20>...I'm counting on you, right to the end.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 14528,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「まかせておけ<W10>」",
-   "en": "",
+   "en": "Leave it to me.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 14548,
    "form": "nul",
    "jp": "みこと「あっ、そうだ<W10>」",
-   "en": "",
+   "en": "Oh, that's right.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 14568,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「どうした？」",
-   "en": "",
+   "en": "What is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 14588,
    "form": "nul",
    "jp": "みこと「ラボに[行/い]く[前/まえ]に、[話/はなし]をしておきたい[人/ひと]がいるの」",
-   "en": "",
+   "en": "Before we go to the lab, there's someone I want to talk to.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 16644,
    "form": "nul",
    "jp": "みこと「ねぇ」",
-   "en": "",
+   "en": "Hey.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 16664,
    "form": "nul",
    "jp": "みこと「キスしてもいい？<W15>」",
-   "en": "",
+   "en": "Can I kiss you?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1337,10 +1337,10 @@
    "ptr": 16684,
    "form": "nul",
    "jp": "[有理/ゆうり]「[今/いま]、あっちにいなかった？<W15>」",
-   "en": "",
+   "en": "Weren't you over there just now?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 16704,
    "form": "nul",
    "jp": "みこと「あたしが[聞/き]いてるんだけど。\\nキスしてもいい？　って<W30>」",
-   "en": "",
+   "en": "I'm the one asking here. I said, can I kiss you?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 16724,
    "form": "nul",
    "jp": "[有理/ゆうり]「どうしてキスしなきゃいけないんだ<W15>」",
-   "en": "",
+   "en": "Why do we have to kiss?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 16744,
    "form": "nul",
    "jp": "みこと「どうして？　[好/す]きだからだけど<W15>」",
-   "en": "",
+   "en": "Why? Because I like you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 16764,
    "form": "nul",
    "jp": "[有理/ゆうり]「[好/す]きって……いきなりだし、[脈絡/みゃくらく]もない<W15>」",
-   "en": "",
+   "en": "You like me...? That's pretty sudden. Talk about coming out of nowhere.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 16784,
    "form": "nul",
    "jp": "みこと「いきなりじゃないし。[脈絡/みゃくらく]もあるの……<WV118>[有理/ゆうり]が\\n[知/し]らないだけで……<W40>」",
-   "en": "",
+   "en": "It's not sudden. It didn't come out of nowhere... <WV118>You just don't know why, Yuri...<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 16804,
    "form": "nul",
    "jp": "みこと「なんか[全然/ぜんぜん]、[動揺/どうよう]してないのね」",
-   "en": "",
+   "en": "You're not even a little rattled, are you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 16824,
    "form": "nul",
    "jp": "[有理/ゆうり]「そんなこともない<W15>」",
-   "en": "",
+   "en": "That's not true.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 16844,
    "form": "nul",
    "jp": "みこと「やっぱり、やーめた<W30>」",
-   "en": "",
+   "en": "On second thought, neeever mind.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 16864,
    "form": "nul",
    "jp": "みこと「それじゃ、あとで[部室/ぶしつ]でね。[今/いま]のことは[忘/わす]れて\\nいいから」",
-   "en": "",
+   "en": "See you in the clubroom later. You can forget this happened.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 16884,
    "form": "nul",
    "jp": "みこと「さよなら……<WV66>[有理/ゆうり]<W25>」",
-   "en": "",
+   "en": "Goodbye... <WV66>Yuri.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 18356,
    "form": "nul",
    "jp": "みこと「<WV35>あなた[怖/こわ]いものとかないの？<W40>」",
-   "en": "",
+   "en": "<WV35>Isn't there anything you're afraid of?<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 18376,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「<TIP406>[怖/こわ]いもの</TIP>？　<WV50>あえていうなら<TIP303>ネズミ</TIP>だな<W20>」",
-   "en": "",
+   "en": "<TIP406>Something I am afraid of</TIP>? <WV50>If I had to say, <TIP303>mice</TIP>.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 18396,
    "form": "nul",
    "jp": "みこと「<WV40>あなたの[体/からだ]……？<W20>」",
-   "en": "",
+   "en": "<WV40>Your body...?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 18416,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「<TIP359>[新手/あらて]がきた</TIP>。[急/いそ]ぐぞ<W15>」",
-   "en": "",
+   "en": "<TIP359>More of them are here</TIP>. We must hurry.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 19256,
    "form": "nul",
    "jp": "みこと「あっ！」",
-   "en": "",
+   "en": "Ah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 19276,
    "form": "nul",
    "jp": "みこと「<WV25>しっかりして<W25>」",
-   "en": "",
+   "en": "<WV25>Stay with me.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 19296,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[結論/けつろん]は[出/で]たか？<W20>」",
-   "en": "",
+   "en": "Have you reached a conclusion?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 19336,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[私/わたし]はここまでだ……<WV70>とりあえず[先/さき]に[行/い]け……<WV145>[奴/やつ]らがまたこないうちに<W20>」",
-   "en": "",
+   "en": "This is as far as I go... <WV70>Go on ahead for now... <WV145>before they come again.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 19356,
    "form": "nul",
    "jp": "みこと「[駄目/だめ]……。[私/わたし]、[何/なに]が[正/ただ]しいのかわかんなく\\nなっちゃった」",
-   "en": "",
+   "en": "I can't... I don't know what's right anymore.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 19376,
    "form": "nul",
    "jp": "みこと「[世界/せかい]を[元/もと]に[戻/もど]した[方/ほう]がいいのか。それともこの\\nままでいいのか」",
-   "en": "",
+   "en": "Is it better to return the world to how it was? Or is it fine the way it is?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 19396,
    "form": "nul",
    "jp": "みこと「ねぇ、[私/わたし]どうしたらいいの？　どっちに[決/き]めればいいの？」",
-   "en": "",
+   "en": "Hey, what should I do? Which one do I choose?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 19416,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[悪/わる]いが……その[質問/しつもん]には[答/こた]えられない」",
-   "en": "",
+   "en": "I am sorry... but I cannot answer that question.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 19436,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「ただこれだけは[言/い]える。どちらを[選/えら]んだとしてもこの[世界/せかい]はきっと[救/すく]われるはずだ<W10>」",
-   "en": "",
+   "en": "This much, though, I can say. Whichever you choose, this world will surely be saved.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 19456,
    "form": "nul",
    "jp": "みこと「えっ？<W10>」",
-   "en": "",
+   "en": "Huh?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 19476,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[私/わたし]は……そう[思/おも]う<W10>」",
-   "en": "",
+   "en": "That is... what I believe.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 19516,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「だから[涙/なみだ]を[拭/ふ]け……<WV84>ここからは[１人/ひとり]でやるんだ。<WV156>お[前/まえ]ならやれる<W30>」",
-   "en": "",
+   "en": "So dry your tears... <WV84>From here, you do this alone. <WV156>You can do it.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 19536,
    "form": "nul",
    "jp": "みこと「<WV102>うん……<WV156>わかった<W20>」",
-   "en": "",
+   "en": "<WV102>Yeah... <WV156>Okay.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 19556,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[腕/うで][時計/どけい]を……セットするのを[忘/わす]れるな……<W15>」",
-   "en": "",
+   "en": "Do not forget... to set... the wristwatch...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 19576,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それが……お[前/まえ]の[父親/ちちおや]が……<WV111>やろうとしていたことの[代/か]わりになる……<WV210>そのときに……<W20>」",
-   "en": "",
+   "en": "It will stand in... for what your father... <WV111>was trying to do... <WV210>And at that moment...<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 19596,
    "form": "nul",
    "jp": "みこと「<WV30>わかった。ちゃんとやる<W35>」",
-   "en": "",
+   "en": "<WV30>Okay. I'll do it right.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 19636,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「お[前/まえ]なら[必/かなら]ずできる……<WV102>あとは……<TIP447>[第四/だいよん]の[壁/かべ]</TIP>からの……[干渉/かんしょう]…………<WV310>[私/わたし]はお[前/まえ]の……ことが[心配/しんぱい]…………<W25>」",
-   "en": "",
+   "en": "You can do it. I am certain... <WV102>The rest is... interference... from the <TIP447>fourth wall</TIP>...... <WV310>I am... worried about you......<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 19656,
    "form": "nul",
    "jp": "みこと「ありがとう……<WV102>[本当/ほんとう]に<WV168>ありがとう<W20>」",
-   "en": "",
+   "en": "Thank you... <WV102>Really, <WV168>thank you.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 19676,
    "form": "nul",
    "jp": "みこと「<WV48>やってみる。<WV108>[私１人/わたしひとり]で<W20>」",
-   "en": "",
+   "en": "<WV48>I'll try. <WV108>All on my own.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 19696,
    "form": "nul",
    "jp": "みこと「<WV48>よし<W20>」",
-   "en": "",
+   "en": "<WV48>Right.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 22148,
    "form": "nul",
    "jp": "みこと「ヒーローさん……」",
-   "en": "",
+   "en": "Hero-san...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 22364,
    "form": "nul",
    "jp": "みこと「<WV40>……[神谷/かみや]さん<W20>」",
-   "en": "",
+   "en": "<WV40>...Kamiya-san.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 22608,
    "form": "nul",
    "jp": "＊[私/わたし]の[知/し]らないところでこんなことが……。\\n<B>でも、どうして？",
-   "en": "",
+   "en": "All this happened without me knowing... <B>But why?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 22628,
    "form": "nul",
    "jp": "＊みんなタイムトラベラーのはずなのに、なんで[死/し]んでしまったの？",
-   "en": "",
+   "en": "They're all supposed to be time travelers, so why did they die?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 22648,
    "form": "nul",
    "jp": "みこと「<WV7>[死/し]ぬ[前/まえ]の[時間/じかん]からやり[直/なお]せるんじゃなかったの？<W15>」",
-   "en": "",
+   "en": "<WV7>I thought they could start over from before they died?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 22668,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それは……あれが[彼/かれ]らが[望/のぞ]んだ[選択/せんたく]だからだ<W15>」",
-   "en": "",
+   "en": "That is... because it is the choice they wished for.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 23292,
    "form": "nul",
    "jp": "＊ヒーローさんは[彼女/かのじょ]や[友人/ゆうじん]のため。",
-   "en": "",
+   "en": "Hero-san did it for his girlfriend and his friends.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1883,10 +1883,10 @@
    "ptr": 23312,
    "form": "nul",
    "jp": "＊[神谷/かみや]さんは[奥/おく]さんと[子供/こども]たちのため。",
-   "en": "",
+   "en": "Kamiya-san did it for his wife and children.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1896,10 +1896,10 @@
    "ptr": 23744,
    "form": "nul",
    "jp": "＊[２人/ふたり]とも[大切/たいせつ]な[人/ひと]たちを[守/まも]るために[命/いのち]を[懸/か]けた。",
-   "en": "",
+   "en": "They both staked their lives to protect the people they love.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,10 +1909,10 @@
    "ptr": 23764,
    "form": "nul",
    "jp": "＊……ここが[間違/まちが]った[世界/せかい]かどうかなんて、[２人/ふたり]には[関係/かんけい]なかったんだ。",
-   "en": "",
+   "en": "...Whether this was a world gone wrong or not made no difference to the two of them.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1922,10 +1922,10 @@
    "ptr": 23784,
    "form": "nul",
    "jp": "＊ヒーローさんと[神谷/かみや]さんは、[大切/たいせつ]な[人/ひと]のいるこの[世界/せかい]を[愛/あい]していたから……。",
-   "en": "",
+   "en": "Hero-san and Kamiya-san loved this world, because the people they love are in it...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,10 +1935,10 @@
    "ptr": 23804,
    "form": "nul",
    "jp": "みこと「[世界/せかい]が[元/もと]に[戻/もど]ったら[今/いま]の[関係/かんけい]もなくなっちゃうんだよね」",
-   "en": "",
+   "en": "If the world goes back, the bonds we have now will be gone, too, won't they?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,10 +1948,10 @@
    "ptr": 23824,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[今/いま]の[関係/かんけい]とは？」",
-   "en": "",
+   "en": "What bonds do you mean?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,10 +1961,10 @@
    "ptr": 23844,
    "form": "nul",
    "jp": "みこと「[家族/かぞく]とか[恋人/こいびと]とか[友/とも]だちとか……」",
-   "en": "",
+   "en": "Family, lovers, friends...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,10 +1974,10 @@
    "ptr": 23864,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「もちろん、そういった[関係/かんけい]も[全/すべ]て[変/か]わる」",
-   "en": "",
+   "en": "Of course. Bonds of that kind will all change as well.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,10 +1987,10 @@
    "ptr": 23884,
    "form": "nul",
    "jp": "みこと「もう[会/あ]えなくなるってこと？<W15>」",
-   "en": "",
+   "en": "You mean we won't be able to see each other anymore?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,10 +2000,10 @@
    "ptr": 23904,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[同/おな]じということがあり[得/え]ない[以上/いじょう]、[会/あ]えなくなる[可能性/かのうせい]もある」",
-   "en": "",
+   "en": "Since nothing can ever be the same, it is possible that you will not meet again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,10 +2013,10 @@
    "ptr": 23924,
    "form": "nul",
    "jp": "みこと「<WV75>……そうだよね<W15>」",
-   "en": "",
+   "en": "<WV75>...Yeah, I guess so.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2026,10 +2026,10 @@
    "ptr": 23944,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「ただ……それでもお[前/まえ]の[両親/りょうしん]は[出会/であ]って[恋/こい]に\\n[落/お]ちた……」",
-   "en": "",
+   "en": "But... even so, your parents met and fell in love...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,10 +2039,10 @@
    "ptr": 23964,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[互/たが]いに[大切/たいせつ]に[思/おも]っている[者/もの]たちには、[世界/せかい]や[時間/じかん]など[関係/かんけい]ないのかもしれない」",
-   "en": "",
+   "en": "For those who hold each other dear, worlds and time may not matter at all.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,10 +2052,10 @@
    "ptr": 23984,
    "form": "nul",
    "jp": "みこと「<WV45>……[意外/いがい]とロマンチストなのね<W15>」",
-   "en": "",
+   "en": "<WV45>...You're more of a romantic than I thought.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,10 +2065,10 @@
    "ptr": 24004,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「お[前/まえ]に[似/に]てな<W15>」",
-   "en": "",
+   "en": "I take after you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2078,10 +2078,10 @@
    "ptr": 24024,
    "form": "nul",
    "jp": "みこと「<WV83>ねぇ……<WV133>[私/わたし]、[世界/せかい]を[元/もと]に[戻/もど]してしまっていいの\\nかな？<W35>」",
-   "en": "",
+   "en": "<WV83>Hey... <WV133>Is it really okay for me to put the world back?<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,10 +2091,10 @@
    "ptr": 24044,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[今/いま]になってどうした？<W15>」",
-   "en": "",
+   "en": "Why do you ask this now?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2104,10 +2104,10 @@
    "ptr": 24064,
    "form": "nul",
    "jp": "みこと「だって……<W15>」",
-   "en": "",
+   "en": "Because...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2117,10 +2117,10 @@
    "ptr": 24124,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「まだ[少/すこ]し[時間/じかん]がある。[１人/ひとり]で[考/かんが]えてみろ」",
-   "en": "",
+   "en": "There is still a little time. Think it over by yourself.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,10 +2130,10 @@
    "ptr": 24164,
    "form": "nul",
    "jp": "＊……[私/わたし]、<TIP407>[自分/じぶん]のことしか</TIP>[考/かんが]えていなかった。",
-   "en": "",
+   "en": "...I was thinking <TIP407>only about myself</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,10 +2143,10 @@
    "ptr": 24184,
    "form": "nul",
    "jp": "＊ロストホールからの１８[年間/ねんかん]、みんなそれぞれ[人生/じんせい]を[積/つ]み[重/かさ]ねてきたんだ。",
-   "en": "",
+   "en": "In the 18 years since the Lost Hole, everyone has been building a life of their own.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,10 +2156,10 @@
    "ptr": 24204,
    "form": "nul",
    "jp": "＊[大切/たいせつ]な[人/ひと]と[会/あ]えなくなるぐらいなら、[繰/く]り[返/かえ]すだけの[閉/と]じた[世界/せかい]の[方/ほう]がいい……そんな[風/ふう]に[思/おも]う[人/ひと]だっているはずだ。",
-   "en": "",
+   "en": "Some would rather live in an endless loop than never see their loved ones again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2169,10 +2169,10 @@
    "ptr": 24224,
    "form": "nul",
    "jp": "＊[世界/せかい]にはいろいろな[考/かんが]えの[人/ひと]がいるのに、<TIP408>[私１人/わたしひとり]の[意思/いし]</TIP>で[全/すべ]てを[変/か]えてしまっていいの？",
-   "en": "",
+   "en": "Everyone sees things differently. Can I really <TIP408>decide on my own</TIP> to change it all?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,10 +2182,10 @@
    "ptr": 24244,
    "form": "nul",
    "jp": "＊そんなこと[私/わたし]に[決/き]める[権利/けんり]があるの？",
-   "en": "",
+   "en": "Do I even have the right to decide that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2195,10 +2195,10 @@
    "ptr": 24264,
    "form": "nul",
    "jp": "＊……どうしよう。\\n<B><TIP409>ここまできて[迷/まよ]うなんて</TIP>……。",
-   "en": "",
+   "en": "...What do I do? <B>I can't believe I'm <TIP409>wavering at this point</TIP>...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2208,10 +2208,10 @@
    "ptr": 27196,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「ここを[抜/ぬ]ければ、[実験室上部/じっけんしつじょうぶ]にあるクォンタム・エネルギー[保管器/ほかんき]に[辿/たど]り[着/つ]ける<W20>」",
-   "en": "",
+   "en": "Past this point is the Quantum Energy storage chamber, at the top of the laboratory.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2221,10 +2221,10 @@
    "ptr": 27216,
    "form": "nul",
    "jp": "みこと「うん」",
-   "en": "",
+   "en": "Okay.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,10 +2234,10 @@
    "ptr": 27236,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[保管器/ほかんき]に[入/はい]るためには、<TIP437>あれ</TIP>を[着用/ちゃくよう]しなければならない<W20>」",
-   "en": "",
+   "en": "To enter the storage chamber, you must wear <TIP437>that</TIP>.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,10 +2247,10 @@
    "ptr": 27256,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[保管器/ほかんき]の[中/なか]には、[反/はん][粒子/りゅうし]を[転換貯蔵/てんかんちょぞう]した、クォンタム・エネルギー[用/よう]の<TIP304>[磁場/じば]カプセル</TIP>がある<W20>」",
-   "en": "",
+   "en": "Inside is a <TIP304>magnetic field capsule</TIP> for Quantum Energy, which is converted from antiparticles and stored.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,10 +2260,10 @@
    "ptr": 27276,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それを[手動/しゅどう]で[切/き]りはなして[解放/かいほう]、\\n<TIP305>[対消滅/ついしょうめつ]エネルギー</TIP>で[時空/じくう]に[干渉/かんしょう]\\nする。<WV172>できるな？<W15>」",
-   "en": "",
+   "en": "Detach it by hand and release it. The <TIP305>annihilation energy</TIP> will interfere with spacetime. <WV172>Can you do it?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2273,10 +2273,10 @@
    "ptr": 27316,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「ただし、[落下/らっか]させる[前/まえ]に[重要/じゅうよう]なことがある。<WV100>\\nカプセルにお[前/まえ]の[腕時計/うでどけい]をセットするんだ<W25>」",
-   "en": "",
+   "en": "But there is one important thing before you drop it. <WV100>Place your wristwatch in the capsule.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2286,10 +2286,10 @@
    "ptr": 27336,
    "form": "nul",
    "jp": "みこと「えっ？　どうして」",
-   "en": "",
+   "en": "Huh? Why?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,10 +2299,10 @@
    "ptr": 27356,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「それは……」",
-   "en": "",
+   "en": "That is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2312,10 +2312,10 @@
    "ptr": 27376,
    "form": "nul",
    "jp": "みこと「あっ！」",
-   "en": "",
+   "en": "Ah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2325,10 +2325,10 @@
    "ptr": 28904,
    "form": "nul",
    "jp": "＊そうか。\\n<B>そうだよね。",
-   "en": "",
+   "en": "Right. <B>Of course.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,10 +2338,10 @@
    "ptr": 28924,
    "form": "nul",
    "jp": "＊[人/ひと]は[神様/かみさま]じゃないから、できることは[限/かぎ]られている。\\n<B>みんなを[幸/しあわ]せにするなんて[都合/つごう]のいい[手段/しゅだん]はないんだ。",
-   "en": "",
+   "en": "People aren't gods. We can only do so much. <B>There's no easy way to make everyone happy.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2351,10 +2351,10 @@
    "ptr": 29432,
    "form": "nul",
    "jp": "＊レバーが[重/おも]い。\\n<B>……これが[世界/せかい]の[重/おも]さなんだ。",
-   "en": "",
+   "en": "The lever is heavy. <B>...This is the weight of the world.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2364,10 +2364,10 @@
    "ptr": 29452,
    "form": "nul",
    "jp": "アナウンス「[貯蔵/ちょぞう]システムの[手動切/しゅどうき]り[離/はな]し[作業/さぎょう]が[選択/せんたく]されました。[時間内/じかんない]に[既定/きてい]の[操作/そうさ]が[終了/しゅうりょう]しない[場合/ばあい]、システムの[再起動/さいきどう]は２４[時間後/じかんご]となります」",
-   "en": "",
+   "en": "Manual storage detachment selected. If not completed in time, the system will restart in 24 hours.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2377,10 +2377,10 @@
    "ptr": 30120,
    "form": "nul",
    "jp": "＊……[体/からだ]が[思/おも]うように[動/うご]かない。\\n<B>さすがにちょっと[疲/つか]れたかな。",
-   "en": "",
+   "en": "...My body won't move the way I want it to. <B>I guess I really am a little tired.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2390,10 +2390,10 @@
    "ptr": 31024,
    "form": "nul",
    "jp": "みこと「お[母/かあ]さん、ありがとう」",
-   "en": "",
+   "en": "Mom, thank you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2403,10 +2403,10 @@
    "ptr": 31044,
    "form": "nul",
    "jp": "みこと「……そしてもう[１人/ひとり]のお[父/とう]さん、ありがとう」",
-   "en": "",
+   "en": "...And to my other dad, thank you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2416,10 +2416,10 @@
    "ptr": 31368,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん、ありがとう」",
-   "en": "",
+   "en": "Dad, thank you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2429,10 +2429,10 @@
    "ptr": 31624,
    "form": "nul",
    "jp": "みこと「この[世界/せかい]から[失/うしな]われている[未来/みらい]があった」",
-   "en": "",
+   "en": "A future this world had lost.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,10 +2442,10 @@
    "ptr": 31644,
    "form": "nul",
    "jp": "みこと「[元/もと]の[世界/せかい]に[戻/もど]ることで、[不幸/ふこう]になる[人/ひと]もいるかもしれない」",
-   "en": "",
+   "en": "Going back to the original world might make some people unhappy.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2455,10 +2455,10 @@
    "ptr": 31664,
    "form": "nul",
    "jp": "みこと「それでも[未来/みらい]があれば、」",
-   "en": "",
+   "en": "Even so, as long as there's a future,",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2468,10 +2468,10 @@
    "ptr": 31684,
    "form": "nul",
    "jp": "みこと「きっと[人/ひと]は[乗/の]り[越/こ]えられる<W15>」",
-   "en": "",
+   "en": "I'm sure people can get through it.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2481,10 +2481,10 @@
    "ptr": 31704,
    "form": "nul",
    "jp": "みこと「どんな[苦/くる]しみや[悲/かな]しみがあったとしても、その[先/さき]にある[笑顔/えがお]に[辿/たど]り[着/つ]けるはず」",
-   "en": "",
+   "en": "No matter how much pain or sorrow they face, I'm sure they'll find a way to smile again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2494,10 +2494,10 @@
    "ptr": 31724,
    "form": "nul",
    "jp": "みこと「……だから、<TIP410>これが[私/わたし]の[選/えら]んだ[答/こた]え</TIP>」",
-   "en": "",
+   "en": "...So <TIP410>this is the answer I chose</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2507,10 +2507,10 @@
    "ptr": 31744,
    "form": "nul",
    "jp": "みこと「……[私/わたし]の[大切/たいせつ]な[人/ひと]たちに、[素敵/すてき]な[未来/みらい]がありますように」",
-   "en": "",
+   "en": "...May a wonderful future be waiting for the people I love.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,10 +2520,10 @@
    "ptr": 32676,
    "form": "nul",
    "jp": "みこと「[私/わたし]は３[人/にん]からたくさんのものをもらったよ」",
-   "en": "",
+   "en": "The three of you gave me so much.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2533,10 +2533,10 @@
    "ptr": 32696,
    "form": "nul",
    "jp": "みこと「[育/そだ]ててくれたお[父/とう]さんには、いっぱいの[思/おも]い[出/で]を」",
-   "en": "",
+   "en": "The dad who raised me gave me so many memories.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2546,10 +2546,10 @@
    "ptr": 32716,
    "form": "nul",
    "jp": "みこと「[本当/ほんとう]のお[父/とう]さんとお[母/かあ]さんからは、[大切/たいせつ]な[命/いのち]を」",
-   "en": "",
+   "en": "My real dad and mom gave me this precious life.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2559,10 +2559,10 @@
    "ptr": 32736,
    "form": "nul",
    "jp": "みこと「もらいっぱなしじゃ[悪/わる]いから、[今度/こんど]は[私/わたし]が３[人/にん]に[返/かえ]す[番/ばん]ね。<WV210>[最後/さいご]のプレゼントだから、ちゃんと\\n[受/う]け[取/と]ってよ<W15>」",
-   "en": "",
+   "en": "I can't just keep taking, so now it's my turn to give back to you three. <WV210>It's my last present, so please take it.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2572,10 +2572,10 @@
    "ptr": 32756,
    "form": "nul",
    "jp": "みこと「これでお[別/わか]れね……」",
-   "en": "",
+   "en": "So this is goodbye...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,10 +2585,10 @@
    "ptr": 32776,
    "form": "nul",
    "jp": "みこと「[一緒/いっしょ]に[頑張/がんば]ってくれて……[本当/ほんとう]に[感謝/かんしゃ]してる」",
-   "en": "",
+   "en": "Thank you for seeing this through with me... I'm truly grateful.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2598,10 +2598,10 @@
    "ptr": 32796,
    "form": "nul",
    "jp": "みこと「[今/いま]の[世界/せかい]にだって、[大切/たいせつ]なもの、[素敵/すてき]なもの、[大事/だいじ]にしなければいけないものがある」",
-   "en": "",
+   "en": "Even in the world we have now, there are precious things, wonderful things, things we have to cherish.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2611,10 +2611,10 @@
    "ptr": 32816,
    "form": "nul",
    "jp": "みこと「[私/わたし]だってお[父/とう]さんたちや[有理/ゆうり]のいるこの[世界/せかい]が[好/す]きだ」",
-   "en": "",
+   "en": "I love this world, too, with Dad and the others and Yuri in it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2624,10 +2624,10 @@
    "ptr": 32836,
    "form": "nul",
    "jp": "みこと「……だけど、[私/わたし]はやる」",
-   "en": "",
+   "en": "...But I'm going to do it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,10 +2637,10 @@
    "ptr": 32856,
    "form": "nul",
    "jp": "みこと「なぜなら、[元/もと]の[世界/せかい]には[未来/みらい]があった」",
-   "en": "",
+   "en": "Because the original world had a future.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2650,10 +2650,10 @@
    "ptr": 34520,
    "form": "nul",
    "jp": "[甲斐/かい]「……なんだ、これは？<W15>」",
-   "en": "",
+   "en": "...What is this?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2663,10 +2663,10 @@
    "ptr": 36052,
    "form": "nul",
    "jp": "[雛/ひな]「[何/なに]も[起/お]きないのですか？<W10>」",
-   "en": "",
+   "en": "Nothing happens?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2676,10 +2676,10 @@
    "ptr": 36072,
    "form": "nul",
    "jp": "[新道/しんどう]「[別/べつ]の[可能性/かのうせい]の[世界/せかい]が[生/う]まれても、[我々/われわれ]にはその[存在/そんざい]を[認識/にんしき]できないからな」",
-   "en": "",
+   "en": "Even if a world of other possibilities is born, we have no way of perceiving it, you see.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2689,10 +2689,10 @@
    "ptr": 36092,
    "form": "nul",
    "jp": "[職員/しょくいん]「[新道/しんどう][博士/はかせ]、[急/いそ]いでください<W15>」",
-   "en": "",
+   "en": "Professor Shindo, please hurry.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,10 +2702,10 @@
    "ptr": 36112,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ、わかっている<W7>」",
-   "en": "",
+   "en": "Yes, yes, I know.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2715,10 +2715,10 @@
    "ptr": 36132,
    "form": "nul",
    "jp": "[新道/しんどう]「で、[話/はなし]の[続/つづ]きだ<W45>」",
-   "en": "",
+   "en": "Now, where were we?<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,10 +2728,10 @@
    "ptr": 36172,
    "form": "nul",
    "jp": "[新道/しんどう]「しかし、<TIP309>コペンハーゲン[解釈/かいしゃく]</TIP>で[考/かんが]えると、」",
-   "en": "",
+   "en": "By the <TIP309>Copenhagen interpretation</TIP>, however,",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2741,10 +2741,10 @@
    "ptr": 36192,
    "form": "nul",
    "jp": "[新道/しんどう]「[過去/かこ]が[変/か]われば、[観測/かんそく]する[者/もの]によって<TIP438>[可能性/かのうせい]が[収縮/しゅうしゅく]する</TIP>」",
-   "en": "",
+   "en": "if the past changes, <TIP438>the possibilities collapse</TIP> according to whoever observes them.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2754,10 +2754,10 @@
    "ptr": 36212,
    "form": "nul",
    "jp": "[新道/しんどう]「つまり、<W10>」",
-   "en": "",
+   "en": "Which is to say,<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2767,10 +2767,10 @@
    "ptr": 36232,
    "form": "nul",
    "jp": "[新道/しんどう]「[素粒子/そりゅうし][単位/たんい]に[分解/ぶんかい]されてから[再構築/さいこうちく]されることもありえるわけだ」",
-   "en": "",
+   "en": "we could well be broken down into elementary particles, then put back together.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,10 +2780,10 @@
    "ptr": 36252,
    "form": "nul",
    "jp": "[雛/ひな]「[分解/ぶんかい]？！」",
-   "en": "",
+   "en": "Broken down?!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2793,10 +2793,10 @@
    "ptr": 36272,
    "form": "nul",
    "jp": "[雛/ひな]「……[死/し]んじゃうって[事/こと]ですか？<W10>」",
-   "en": "",
+   "en": "...You mean we'd die?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2806,10 +2806,10 @@
    "ptr": 36292,
    "form": "nul",
    "jp": "[雛/ひな]「[博士/はかせ]？！」",
-   "en": "",
+   "en": "Professor?!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2819,10 +2819,10 @@
    "ptr": 37624,
    "form": "nul",
    "jp": "[新道/しんどう]「そうかもね？」",
-   "en": "",
+   "en": "Who knows? We might.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2832,10 +2832,10 @@
    "ptr": 37664,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「[検出器/けんしゅつき]の[異常/いじょう]じゃないのか？」",
-   "en": "",
+   "en": "Isn't it just a detector malfunction?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2845,10 +2845,10 @@
    "ptr": 37684,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ｂ「いや、<TIP310>[磁力線/じりょくせん]</TIP>も[強烈/きょうれつ]にゆがんでいる」",
-   "en": "",
+   "en": "No, the <TIP310>magnetic field lines</TIP> are severely warped, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2858,10 +2858,10 @@
    "ptr": 37704,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「まさか、<TIP311>エルゴ[領域/りょういき]</TIP>が……」",
-   "en": "",
+   "en": "Don't tell me the <TIP311>ergosphere</TIP> is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2871,10 +2871,10 @@
    "ptr": 38468,
    "form": "nul",
    "jp": "[新道/しんどう]「まぁ、わかりやすく[言/い]うと<TIP361>タイムトラベル</TIP>の[実験/じっけん]だな<W10>」",
-   "en": "",
+   "en": "Well, in layman's terms, it's a <TIP361>time travel</TIP> experiment.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,10 +2884,10 @@
    "ptr": 38488,
    "form": "nul",
    "jp": "[雛/ひな]「タイムトラベル……[時速/じそく]８８マイルになると[車/くるま]が[火/ひ]を[噴/ふ]くあれですか？」",
-   "en": "",
+   "en": "Time travel... You mean that thing where the car shoots flames once it hits 88 miles per hour?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2897,10 +2897,10 @@
    "ptr": 38508,
    "form": "nul",
    "jp": "[新道/しんどう]「そう！」",
-   "en": "",
+   "en": "Exactly!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2910,10 +2910,10 @@
    "ptr": 38528,
    "form": "nul",
    "jp": "[新道/しんどう]「そして、[君/きみ]の[部屋/へや]の[勉強机/べんきょうづくえ]の[引/ひ]き[出/だ]しから[出/で]て\\nくるあれでもある<W10>」",
-   "en": "",
+   "en": "And also that thing that comes out of the desk drawer in your bedroom.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2923,10 +2923,10 @@
    "ptr": 38548,
    "form": "nul",
    "jp": "[雛/ひな]「ああ～」",
-   "en": "",
+   "en": "Ohhh, that!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2936,10 +2936,10 @@
    "ptr": 38568,
    "form": "nul",
    "jp": "[新道/しんどう]「と[言/い]っても、[今回/こんかい]、[過去/かこ]に[送/おく]れるのは<TIP306>バンチ</TIP>。\\n[小/ちい]さな[小/ちい]さな[中性子/ちゅうせいし]の[塊/かたまり]だ<W10>」",
-   "en": "",
+   "en": "That said, all we can send to the past this time is a <TIP306>bunch</TIP>. A tiny, tiny clump of neutrons.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2949,10 +2949,10 @@
    "ptr": 38588,
    "form": "nul",
    "jp": "[雛/ひな]「……<TIP307>[中性子/ちゅうせいし]</TIP>の[塊/かたまり]を[過去/かこ]に[送/おく]ったらどうなるん\\nですか？」",
-   "en": "",
+   "en": "...What happens if you send a clump of <TIP307>neutrons</TIP> to the past?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,10 +2962,10 @@
    "ptr": 38608,
    "form": "nul",
    "jp": "[新道/しんどう]「[過去/かこ]を[変/か]えるということになる」",
-   "en": "",
+   "en": "It means we change the past.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2975,10 +2975,10 @@
    "ptr": 38628,
    "form": "nul",
    "jp": "[雛/ひな]「[過去/かこ]を[変/か]える？<W15>」",
-   "en": "",
+   "en": "Change the past?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2988,10 +2988,10 @@
    "ptr": 38648,
    "form": "nul",
    "jp": "[新道/しんどう]「そうなった[場合/ばあい]、[現在/げんざい]の[我々/われわれ]はどうなるか？<W10>」",
-   "en": "",
+   "en": "And if we do, what becomes of us here in the present?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3001,10 +3001,10 @@
    "ptr": 38668,
    "form": "nul",
    "jp": "[新道/しんどう]「<TIP308>エヴェレットの[多/た][世界/せかい][解釈/かいしゃく]</TIP>で[考/かんが]えると[何/なに]も[起/お]き\\nない」",
-   "en": "",
+   "en": "By <TIP308>Everett's many-worlds interpretation</TIP>, nothing happens at all.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3014,10 +3014,10 @@
    "ptr": 38688,
    "form": "nul",
    "jp": "[雛/ひな]「[何/なに]も[起/お]きないのですか？<W10>」",
-   "en": "",
+   "en": "Nothing happens?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3027,10 +3027,10 @@
    "ptr": 38708,
    "form": "nul",
    "jp": "[新道/しんどう]「[別/べつ]の[可能性/かのうせい]の[世界/せかい]が[生/う]まれても、[我々/われわれ]にはその[存在/そんざい]を[認識/にんしき]できないからな」",
-   "en": "",
+   "en": "Even if a world of other possibilities is born, we have no way of perceiving it, you see.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3040,10 +3040,10 @@
    "ptr": 38728,
    "form": "nul",
    "jp": "[職員/しょくいん]「[新道/しんどう][博士/はかせ]、[急/いそ]いでください<W15>」",
-   "en": "",
+   "en": "Professor Shindo, please hurry.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3053,10 +3053,10 @@
    "ptr": 38748,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ、わかっている<W7>」",
-   "en": "",
+   "en": "Yes, yes, I know.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,10 +3066,10 @@
    "ptr": 38768,
    "form": "nul",
    "jp": "[新道/しんどう]「で、[話/はなし]の[続/つづ]きだ<W45>」",
-   "en": "",
+   "en": "Now, where were we?<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3079,10 +3079,10 @@
    "ptr": 38808,
    "form": "nul",
    "jp": "[新道/しんどう]「しかし、<TIP309>コペンハーゲン[解釈/かいしゃく]</TIP>で[考/かんが]えると、」",
-   "en": "",
+   "en": "By the <TIP309>Copenhagen interpretation</TIP>, however,",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3092,10 +3092,10 @@
    "ptr": 38828,
    "form": "nul",
    "jp": "[新道/しんどう]「[過去/かこ]が[変/か]われば、[観測/かんそく]する[者/もの]によって<TIP438>[可能性/かのうせい]が[収縮/しゅうしゅく]する</TIP>」",
-   "en": "",
+   "en": "if the past changes, <TIP438>the possibilities collapse</TIP> according to whoever observes them.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3105,10 +3105,10 @@
    "ptr": 38848,
    "form": "nul",
    "jp": "[新道/しんどう]「つまり、<W10>」",
-   "en": "",
+   "en": "Which is to say,<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3118,10 +3118,10 @@
    "ptr": 38868,
    "form": "nul",
    "jp": "[新道/しんどう]「[素粒子/そりゅうし][単位/たんい]に[分解/ぶんかい]されてから[再構築/さいこうちく]されることもありえるわけだ」",
-   "en": "",
+   "en": "we could well be broken down into elementary particles, then put back together.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3131,10 +3131,10 @@
    "ptr": 38888,
    "form": "nul",
    "jp": "[雛/ひな]「[分解/ぶんかい]？！」",
-   "en": "",
+   "en": "Broken down?!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3144,10 +3144,10 @@
    "ptr": 38908,
    "form": "nul",
    "jp": "[雛/ひな]「……[死/し]んじゃうって[事/こと]ですか？<W10>」",
-   "en": "",
+   "en": "...You mean we'd die?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3157,10 +3157,10 @@
    "ptr": 38928,
    "form": "nul",
    "jp": "[雛/ひな]「[博士/はかせ]？！」",
-   "en": "",
+   "en": "Professor?!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,10 +3170,10 @@
    "ptr": 38948,
    "form": "nul",
    "jp": "[新道/しんどう]「そうかもね？」",
-   "en": "",
+   "en": "Who knows? We might.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3183,10 +3183,10 @@
    "ptr": 38988,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「[検出器/けんしゅつき]の[異常/いじょう]じゃないのか？」",
-   "en": "",
+   "en": "Isn't it just a detector malfunction?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3196,10 +3196,10 @@
    "ptr": 39008,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ｂ「いや、<TIP310>[磁力線/じりょくせん]</TIP>も[強烈/きょうれつ]にゆがんでいる」",
-   "en": "",
+   "en": "No, the <TIP310>magnetic field lines</TIP> are severely warped, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3209,10 +3209,10 @@
    "ptr": 39028,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「まさか、<TIP311>エルゴ[領域/りょういき]</TIP>が……」",
-   "en": "",
+   "en": "Don't tell me the <TIP311>ergosphere</TIP> is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,10 +3222,10 @@
    "ptr": 39048,
    "form": "nul",
    "jp": "[新道/しんどう]「どうした？」",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3235,10 +3235,10 @@
    "ptr": 39068,
    "form": "nul",
    "jp": "[甲斐/かい]「９[番/ばん]モニターに[分析/ぶんせき][結果/けっか]を[出/だ]してある。[見/み]て\\nくれ」",
-   "en": "",
+   "en": "I've put the analysis on monitor nine. Take a look.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,10 +3248,10 @@
    "ptr": 39088,
    "form": "nul",
    "jp": "[新道/しんどう]「これは？」",
-   "en": "",
+   "en": "What's this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3261,10 +3261,10 @@
    "ptr": 39108,
    "form": "nul",
    "jp": "[甲斐/かい]「<TIP439>[予備/よび][試験/しけん]</TIP>のバンチ[注入/ちゅうにゅう]に[対/たい]して[予測値/よそくち]を[超/こ]えるエネルギーが[発生/はっせい]している」",
-   "en": "",
+   "en": "The bunch injection in the <TIP439>preliminary test</TIP> is generating more energy than predicted.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3274,10 +3274,10 @@
    "ptr": 39128,
    "form": "nul",
    "jp": "[甲斐/かい]「[数値/すうち]から[見/み]ても、[反/はん][粒子/りゅうし]の[対消滅/ついしょうめつ]によるものだ」",
-   "en": "",
+   "en": "Going by the numbers, it's from antiparticle annihilation.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3287,10 +3287,10 @@
    "ptr": 39148,
    "form": "nul",
    "jp": "[新道/しんどう]「どうして、[反/はん][粒子/りゅうし]が？」",
-   "en": "",
+   "en": "Why would there be antiparticles?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,10 +3300,10 @@
    "ptr": 39168,
    "form": "nul",
    "jp": "[甲斐/かい]「[発生原因/はっせいげんいん]は[不明/ふめい]だ。しかし、[反/はん][粒子/りゅうし]の[発生/はっせい]は、\\n[指数/しすう][関数的/かんすうてき]に[増大/ぞうだい]している<W53>」",
-   "en": "",
+   "en": "The cause is unknown. But antiparticle production is increasing exponentially.<W53>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3313,10 +3313,10 @@
    "ptr": 39208,
    "form": "nul",
    "jp": "[新道/しんどう]「このままだとあと[数分/すうふん]で、[素粒子/そりゅうし]レベルの[対消滅/ついしょうめつ]じゃなくなるぞ」",
-   "en": "",
+   "en": "A few more minutes of this and the annihilation won't stay at the particle level.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3326,10 +3326,10 @@
    "ptr": 39228,
    "form": "nul",
    "jp": "[甲斐/かい]「あぁ<W15>」",
-   "en": "",
+   "en": "Yeah.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3339,10 +3339,10 @@
    "ptr": 39248,
    "form": "nul",
    "jp": "[甲斐/かい]「[連鎖対消滅/れんさついしょうめつ]が[始/はじ]まれば、その[爆発/ばくはつ][規模/きぼ]は……<W50>」",
-   "en": "",
+   "en": "Once chain annihilation begins, the scale of the explosion will be...<W50>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3352,10 +3352,10 @@
    "ptr": 39288,
    "form": "nul",
    "jp": "[新道/しんどう]「[試算/しさん]したのか？」",
-   "en": "",
+   "en": "You've run the numbers?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3365,10 +3365,10 @@
    "ptr": 39308,
    "form": "nul",
    "jp": "[甲斐/かい]「<TIP312>９エクサジュール</TIP>[以上/いじょう]だ」",
-   "en": "",
+   "en": "At least <TIP312>nine exajoules</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3378,10 +3378,10 @@
    "ptr": 39348,
    "form": "nul",
    "jp": "[新道/しんどう]「[半径/はんけい]５０キロ[以上/いじょう]……」",
-   "en": "",
+   "en": "A radius of 50 kilometers or more...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3391,10 +3391,10 @@
    "ptr": 39368,
    "form": "nul",
    "jp": "[新道/しんどう]「[関東/かんとう][平野/へいや]が[壊滅/かいめつ]するサイズか」",
-   "en": "",
+   "en": "Big enough to wipe out the Kanto Plain.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3404,10 +3404,10 @@
    "ptr": 39388,
    "form": "nul",
    "jp": "[甲斐/かい]「[急/きゅう]に[安定/あんてい]しだしたぞ……<WV90>[投下/とうか]した[中性子/ちゅうせいし]は[安定/あんてい]している<W15>」",
-   "en": "",
+   "en": "It's suddenly stabilizing... <WV90>The neutrons we dropped are stable.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3417,10 +3417,10 @@
    "ptr": 39408,
    "form": "nul",
    "jp": "[新道/しんどう]「[何/なに]？」",
-   "en": "",
+   "en": "What?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,10 +3430,10 @@
    "ptr": 39428,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「<TIP313>ホイーラーファインマンゲージ</TIP>、<TIP440>[反応/はんのう]あり</TIP>」",
-   "en": "",
+   "en": "<TIP313>Wheeler-Feynman gauge</TIP> <TIP440>is responding</TIP>!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3443,10 +3443,10 @@
    "ptr": 39448,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ｂ「<TIP314>[量子交流/りょうしこうりゅう]</TIP>の[波動/はどう]、[先進波/せんしんは]を[検知/けんち]！」",
-   "en": "",
+   "en": "<TIP314>Quantum transaction</TIP> waves... Advanced waves detected!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3456,10 +3456,10 @@
    "ptr": 39468,
    "form": "nul",
    "jp": "[甲斐/かい]「<WV39>[成功/せいこう]だ。<WV90>[実験/じっけん][成功/せいこう]だ<W15>」",
-   "en": "",
+   "en": "<WV39>It worked. <WV90>The experiment worked.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3469,10 +3469,10 @@
    "ptr": 44680,
    "form": "nul",
    "jp": "[甲斐/かい]「<TIP312>９エクサジュール</TIP>[以上/いじょう]だ」",
-   "en": "",
+   "en": "At least <TIP312>nine exajoules</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3482,10 +3482,10 @@
    "ptr": 44720,
    "form": "nul",
    "jp": "[新道/しんどう]「[半径/はんけい]５０キロ[以上/いじょう]……」",
-   "en": "",
+   "en": "A radius of 50 kilometers or more...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3495,10 +3495,10 @@
    "ptr": 44740,
    "form": "nul",
    "jp": "[新道/しんどう]「[関東/かんとう][平野/へいや]が[壊滅/かいめつ]するサイズか」",
-   "en": "",
+   "en": "Big enough to wipe out the Kanto Plain.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,10 +3508,10 @@
    "ptr": 45228,
    "form": "nul",
    "jp": "[甲斐/かい]「[急/きゅう]に[安定/あんてい]しだしたぞ……<WV90>[投下/とうか]した[中性子/ちゅうせいし]は[安定/あんてい]している<W15>」",
-   "en": "",
+   "en": "It's suddenly stabilizing... <WV90>The neutrons we dropped are stable.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3521,10 +3521,10 @@
    "ptr": 45248,
    "form": "nul",
    "jp": "[新道/しんどう]「[何/なに]？」",
-   "en": "",
+   "en": "What?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3534,10 +3534,10 @@
    "ptr": 45268,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ａ「<TIP313>ホイーラーファインマンゲージ</TIP>、<TIP440>[反応/はんのう]あり</TIP>」",
-   "en": "",
+   "en": "<TIP313>Wheeler-Feynman gauge</TIP> <TIP440>is responding</TIP>!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3547,10 +3547,10 @@
    "ptr": 45288,
    "form": "nul",
    "jp": "[研究員/けんきゅういん]Ｂ「<TIP314>[量子交流/りょうしこうりゅう]</TIP>の[波動/はどう]、[先進波/せんしんは]を[検知/けんち]！」",
-   "en": "",
+   "en": "<TIP314>Quantum transaction</TIP> waves... Advanced waves detected!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3560,10 +3560,10 @@
    "ptr": 45308,
    "form": "nul",
    "jp": "[甲斐/かい]「<WV39>[成功/せいこう]だ。<WV90>[実験/じっけん][成功/せいこう]だ<W15>」",
-   "en": "",
+   "en": "<WV39>It worked. <WV90>The experiment worked.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3573,10 +3573,10 @@
    "ptr": 46252,
    "form": "nul",
    "jp": "[新道/しんどう]「どうした？」",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3586,10 +3586,10 @@
    "ptr": 46272,
    "form": "nul",
    "jp": "[甲斐/かい]「９[番/ばん]モニターに[分析/ぶんせき][結果/けっか]を[出/だ]してある。[見/み]て\\nくれ」",
-   "en": "",
+   "en": "I've put the analysis on monitor nine. Take a look.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3599,10 +3599,10 @@
    "ptr": 46292,
    "form": "nul",
    "jp": "[新道/しんどう]「これは？」",
-   "en": "",
+   "en": "What's this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3612,10 +3612,10 @@
    "ptr": 46312,
    "form": "nul",
    "jp": "[甲斐/かい]「<TIP439>[予備/よび][試験/しけん]</TIP>のバンチ[注入/ちゅうにゅう]に[対/たい]して[予測値/よそくち]を[超/こ]えるエネルギーが[発生/はっせい]している」",
-   "en": "",
+   "en": "The bunch injection in the <TIP439>preliminary test</TIP> is generating more energy than predicted.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3625,10 +3625,10 @@
    "ptr": 46332,
    "form": "nul",
    "jp": "[甲斐/かい]「[数値/すうち]から[見/み]ても、[反/はん][粒子/りゅうし]の[対消滅/ついしょうめつ]によるものだ」",
-   "en": "",
+   "en": "Going by the numbers, it's from antiparticle annihilation.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3638,10 +3638,10 @@
    "ptr": 46352,
    "form": "nul",
    "jp": "[新道/しんどう]「どうして、[反/はん][粒子/りゅうし]が？」",
-   "en": "",
+   "en": "Why would there be antiparticles?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3651,10 +3651,10 @@
    "ptr": 46372,
    "form": "nul",
    "jp": "[甲斐/かい]「[発生原因/はっせいげんいん]は[不明/ふめい]だ。しかし、[反/はん][粒子/りゅうし]の[発生/はっせい]は、\\n[指数/しすう][関数的/かんすうてき]に[増大/ぞうだい]している<W53>」",
-   "en": "",
+   "en": "The cause is unknown. But antiparticle production is increasing exponentially.<W53>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3664,10 +3664,10 @@
    "ptr": 46412,
    "form": "nul",
    "jp": "[新道/しんどう]「このままだとあと[数分/すうふん]で、[素粒子/そりゅうし]レベルの[対消滅/ついしょうめつ]じゃなくなるぞ」",
-   "en": "",
+   "en": "A few more minutes of this and the annihilation won't stay at the particle level.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3677,10 +3677,10 @@
    "ptr": 46432,
    "form": "nul",
    "jp": "[甲斐/かい]「あぁ<W15>」",
-   "en": "",
+   "en": "Yeah.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,10 +3690,10 @@
    "ptr": 46452,
    "form": "nul",
    "jp": "[甲斐/かい]「[連鎖対消滅/れんさついしょうめつ]が[始/はじ]まれば、その[爆発/ばくはつ][規模/きぼ]は……<W50>」",
-   "en": "",
+   "en": "Once chain annihilation begins, the scale of the explosion will be...<W50>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3703,10 +3703,10 @@
    "ptr": 46492,
    "form": "nul",
    "jp": "[新道/しんどう]「[試算/しさん]したのか？」",
-   "en": "",
+   "en": "You've run the numbers?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3716,10 +3716,10 @@
    "ptr": 47880,
    "form": "nul",
    "jp": "[甲斐/かい]「この[子/こ]の[名前/なまえ]なんだけど、[美/うつく]しい[命/いのち]って[書/か]くのはどうかな？<W15>」",
-   "en": "",
+   "en": "About this child's name... How about we write it with the characters for \"beautiful\" and \"life\"?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3729,10 +3729,10 @@
    "ptr": 47900,
    "form": "nul",
    "jp": "[雛/ひな]「それでなんて[読/よ]むの？<W30>」",
-   "en": "",
+   "en": "And how would you read that?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3742,10 +3742,10 @@
    "ptr": 48276,
    "form": "nul",
    "jp": "[甲斐/かい]「[美/うつく]しい[命/いのち]って[書/か]いて……みこと。みことって\\n[読/よ]むんだ<W15>」",
-   "en": "",
+   "en": "\"Beautiful\" and \"life\" together make... Mikoto. You read it as Mikoto.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3755,10 +3755,10 @@
    "ptr": 48296,
    "form": "nul",
    "jp": "[雛/ひな]「<TIP411>[美命/みこと]</TIP>……[素敵/すてき]な[名前/なまえ]……<W15>」",
-   "en": "",
+   "en": "<TIP411>Mikoto</TIP>... What a lovely name...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3768,10 +3768,10 @@
    "ptr": 48776,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「”その[男/おとこ]が[気/き]になるのか？”」",
-   "en": "",
+   "en": "\"Does that man interest you?\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3781,10 +3781,10 @@
    "ptr": 48796,
    "form": "nul",
    "jp": "みこと「”[何/なに]、[戻/もど]ってきたの？”」",
-   "en": "",
+   "en": "\"What, you came back?\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3794,10 +3794,10 @@
    "ptr": 48816,
    "form": "nul",
    "jp": "みこと「え？！」",
-   "en": "",
+   "en": "Huh?!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3807,10 +3807,10 @@
    "ptr": 48836,
    "form": "nul",
    "jp": "みこと「”だ、[誰/だれ]？”」",
-   "en": "",
+   "en": "\"Wh-Who are you?\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3820,10 +3820,10 @@
    "ptr": 48856,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「はじめまして<W15>」",
-   "en": "",
+   "en": "Nice to meet you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3833,10 +3833,10 @@
    "ptr": 48876,
    "form": "nul",
    "jp": "みこと「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3846,10 +3846,10 @@
    "ptr": 48896,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「だから、はじめまして」",
-   "en": "",
+   "en": "I said, nice to meet you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3859,10 +3859,10 @@
    "ptr": 48916,
    "form": "nul",
    "jp": "みこと「は、はい。はじめまして」",
-   "en": "",
+   "en": "Y-Yes. Nice to meet you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3872,10 +3872,10 @@
    "ptr": 48936,
    "form": "nul",
    "jp": "[謎/なぞ]の[女/おんな]「[何/なに]が[第一印象/だいいちいんしょう]が[大事/だいじ]だ。あいつの[言/い]うこと\\nなんて[聞/き]くんじゃなかった」",
-   "en": "",
+   "en": "\"First impressions matter,\" indeed. I should never have taken that advice.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3885,10 +3885,10 @@
    "ptr": 48956,
    "form": "nul",
    "jp": "みこと「あのう……あなた、[誰/だれ]？」",
-   "en": "",
+   "en": "Um... Who are you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3898,10 +3898,10 @@
    "ptr": 48976,
    "form": "nul",
    "jp": "ピート「アービター・ペトロニウス……<W10>」",
-   "en": "",
+   "en": "Arbiter Petronius...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3911,10 +3911,10 @@
    "ptr": 48996,
    "form": "nul",
    "jp": "みこと「なんでそんなに<TIP363>[不満/ふまん]そう</TIP>に[言/い]うの？<W10>」",
-   "en": "",
+   "en": "Why do you sound <TIP363>so displeased</TIP> about it?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3924,10 +3924,10 @@
    "ptr": 49016,
    "form": "nul",
    "jp": "ピート「<TIP364>[猫/ねこ]の[名前/なまえ]</TIP>を[私/わたし]に[付/つ]けるからだ」",
-   "en": "",
+   "en": "Because you gave me <TIP364>a cat's name</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3937,10 +3937,10 @@
    "ptr": 49036,
    "form": "nul",
    "jp": "みこと「[私/わたし]が[付/つ]けたの？」",
-   "en": "",
+   "en": "I gave it to you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3950,10 +3950,10 @@
    "ptr": 49056,
    "form": "nul",
    "jp": "ピート「そう。[今/いま]から１８[年後/ねんご]、お[前/まえ]が[私/わたし]を[作/つく]る」",
-   "en": "",
+   "en": "Yes. 18 years from now, you will build me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3963,10 +3963,10 @@
    "ptr": 49076,
    "form": "nul",
    "jp": "みこと「[私/わたし]が？　あなたを[作/つく]る？」",
-   "en": "",
+   "en": "Me? Build you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3976,10 +3976,10 @@
    "ptr": 49096,
    "form": "nul",
    "jp": "ピート「あまり[手荒/てあら]に[扱/あつか]うな。ロストホールが[起/お]こるぞ」",
-   "en": "",
+   "en": "Do not handle that so roughly. You will cause a Lost Hole.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3989,10 +3989,10 @@
    "ptr": 49116,
    "form": "nul",
    "jp": "みこと「えっ？　ロストホール？<W10>」",
-   "en": "",
+   "en": "Huh? A Lost Hole?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4002,10 +4002,10 @@
    "ptr": 49136,
    "form": "nul",
    "jp": "ピート「さぁ[行/い]くぞ。[最後/さいご]のピースをはめに。[私/わたし]にとっては[最初/さいしょ]のピースだが……」",
-   "en": "",
+   "en": "Come, we are going. To fit the last piece into place. Though for me, it is the first piece...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4015,10 +4015,10 @@
    "ptr": 49156,
    "form": "nul",
    "jp": "みこと「もう、わけわかんない<W10>」",
-   "en": "",
+   "en": "Oh, come on, this makes no sense!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4028,10 +4028,10 @@
    "ptr": 50864,
    "form": "nul",
    "jp": "みこと「”[肩書/かたが]きはともかくルックスは……なーんかパッとしないわね”」",
-   "en": "",
+   "en": "\"Never mind his title, his looks are... kinda blah, aren't they?\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4041,10 +4041,10 @@
    "ptr": 50884,
    "form": "nul",
    "jp": "みことの[女友達/おんなともだち]「”そう？　[悪/わる]くないと[思/おも]うけど。[私/わたし]、[好/この]み”」",
-   "en": "",
+   "en": "\"You think? I'd say he's not bad. He's my type.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,10 +4054,10 @@
    "ptr": 50904,
    "form": "nul",
    "jp": "みこと「あ、なんでもないです。[次/つぎ]の[論文/ろんぶん]の[ＵＲＬ送/ユーアールエルおく]る\\nんで[読/よ]んでみてください」",
-   "en": "",
+   "en": "Oh, it's nothing. I'll send you the URL of my next paper, so please give it a read.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4067,10 +4067,10 @@
    "ptr": 50924,
    "form": "nul",
    "jp": "みこと「[帝都/ていと][大/だい]のレーザーリング・<TIP362>タイムマシン</TIP>が[別/べつ]の\\nタイムラインを[生/う]み[出/だ]してるんじゃないかって\\nいう[仮説/かせつ]なんですけど」",
-   "en": "",
+   "en": "It's a hypothesis that Teito University's laser ring <TIP362>time machine</TIP> may be creating a separate timeline.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4080,10 +4080,10 @@
    "ptr": 50944,
    "form": "nul",
    "jp": "みことの[女友達/おんなともだち]「”じゃあね<W15>”」",
-   "en": "",
+   "en": "\"See you!<W15>\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4093,10 +4093,10 @@
    "ptr": 51760,
    "form": "nul",
    "jp": "みこと「それじゃ[今度/こんど]こちらに[戻/もど]られた[時/とき]にゆっくりと。<WV120>\\n”<TIP441>[深瀬教授/ふかせきょうじゅ]</TIP>も[風邪/かぜ]とか[引/ひ]かないように”<W20>」",
-   "en": "",
+   "en": "Then let's take our time and talk when you're back. <WV120>\"And don't you catch a cold either,<TIP441>Professor Fukase</TIP>.\"<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4106,10 +4106,10 @@
    "ptr": 51780,
    "form": "nul",
    "jp": "みこと「……これで[論文/ろんぶん]もアップ、と<W20>」",
-   "en": "",
+   "en": "...And that's the paper uploaded.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4119,10 +4119,10 @@
    "ptr": 52256,
    "form": "nul",
    "jp": "みこと「いやぁ、[私/わたし]なんてまだまだただの[天才/てんさい]ですから」",
-   "en": "",
+   "en": "Oh, no, no. Me, I'm still nothing more than a mere genius.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4132,10 +4132,10 @@
    "ptr": 52276,
    "form": "nul",
    "jp": "みこと「[最低/さいてい]でも[天才/てんさい]を[超/こ]える[天才/てんさい]ぐらいにならないと、いばれないですし」",
-   "en": "",
+   "en": "Until I'm at least a genius who surpasses geniuses, I've got nothing to brag about.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4145,10 +4145,10 @@
    "ptr": 52828,
    "form": "nul",
    "jp": "[雛/ひな]「う……うぅ……<W10>」",
-   "en": "",
+   "en": "Ugh... Uugh...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4158,10 +4158,10 @@
    "ptr": 53048,
    "form": "nul",
    "jp": "＊……[私/わたし]、もう[疲/つか]れちゃった。",
-   "en": "",
+   "en": "...I'm just so tired now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4171,10 +4171,10 @@
    "ptr": 53068,
    "form": "nul",
    "jp": "＊……これでもいいんだよね？",
-   "en": "",
+   "en": "...This is okay, too, isn't it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4184,10 +4184,10 @@
    "ptr": 53088,
    "form": "nul",
    "jp": "＊どんな[結果/けっか]になったとしても……それが[私/わたし]の[出/だ]した[答/こた]えだから。",
-   "en": "",
+   "en": "Whatever the outcome... this is the answer I came to.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4197,10 +4197,10 @@
    "ptr": 53492,
    "form": "nul",
    "jp": "＊[鳥篭/とりかご]の[中/なか]の[鳥/とり]って[不幸/ふこう]なのかな？\\n<B>もし、[不幸/ふこう]だとしたら、それは[誰/だれ]が[決/き]めるんだろう？",
-   "en": "",
+   "en": "Are birds in a cage unhappy? <B>And if they are, who gets to decide that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4210,10 +4210,10 @@
    "ptr": 53512,
    "form": "nul",
    "jp": "＊[自由/じゆう]に<TIP360>[空/そら]を[舞/ま]う[鳥/とり]</TIP>は[幸/しあわ]せなのかな。\\n<B>もし、[幸/しあわ]せだとしたら、それは[誰/だれ]が[決/き]めるんだろう？",
-   "en": "",
+   "en": "Are free <TIP360>birds soaring in the sky</TIP> happy? <B>And if they are, who gets to decide that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

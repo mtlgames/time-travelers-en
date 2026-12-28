@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[通常/つうじょう]と[逆/ぎゃく]に[進/すす]む[波/なみ]、つまり[過去/かこ]に[戻/もど]っていくと[想定/そうてい]される[先進波/せんしんは]を[観測/かんそく]すること。しかし、[現在/げんざい]に[至/いた]るまで[観測/かんそく]に[成功/せいこう]したものはいない。[実用的/じつようてき]な[観点/かんてん]から、[通常科学/つうじょうかがく]では[先進波/せんしんは]を「[無/な]いもの」として、ほとんどの[場合/ばあい]は[未来/みらい]に[進/すす]む[遅延波/ちえんは]のみを[用/もち]いている。",
-   "en": "",
+   "en": "The observation of advanced waves, which are thought to travel in the opposite direction from normal, that is, back into the past. To this day, however, no one has succeeded in observing them. For practical purposes, science normally treats advanced waves as \"nonexistent,\" and in most cases uses only retarded waves, which travel into the future.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

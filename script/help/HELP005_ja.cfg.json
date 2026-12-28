@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[物語/ものがたり]の[途中/とちゅう]で、[主人公/しゅじんこう]を[直接/ちょくせつ][操作/そうさ]して、[直面/ちょくめん]\\nする[危機/きき]を[乗/の]り[越/こ]える[場面/ばめん]があります。これを\\n『ＰＣＥ（プレイングシネマイベント）』と[呼/よ]びます。\\n『ＰＣＥ』は、[画面/がめん]に[表示/ひょうじ]される[指示/しじ]の[通/とお]りに\\nボタンを[押/お]すことでクリアできます。",
-   "en": "",
+   "en": "At times you control a main character directly to overcome a crisis. This is called a 'PCE' (Playing Cinema Event). Clear a PCE by pressing the buttons as shown on the screen.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[入力内容/にゅうりょくないよう]は[制限/せいげん][時間/じかん][内/ない]にボタンを[連打/れんだ]したり、\\n[画面/がめん]に[表示/ひょうじ]されたタイミングに[合/あ]わせてボタンを\\n[押/お]すなど、[主人公/しゅじんこう]の[置/お]かれたシチュエーションに\\n[応/おう]じて[様々/さまざま]です。",
-   "en": "",
+   "en": "What you need to do depends on the main character's situation. You may have to press a button repeatedly within a time limit, or press buttons in time with the prompts on the screen.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

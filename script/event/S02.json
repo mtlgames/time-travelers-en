@@ -11,10 +11,10 @@
    "ptr": 312,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「わぁ……」",
-   "en": "",
+   "en": "Wooow...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 332,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「ん……？」",
-   "en": "",
+   "en": "Hm...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 636,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「お[父/とう]さん」",
-   "en": "",
+   "en": "Dad?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「お[父/とう]さんったら」",
-   "en": "",
+   "en": "Daaad, come on.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 676,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「どうして、[私/わたし]にお[母/かあ]さんはいないの？」",
-   "en": "",
+   "en": "How come I don't have a mom?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 696,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「みきちゃんもはるかちゃんも、みんなお[母/かあ]さんが[保育園/ほいくえん]に[迎/むか]えにくるんだよ」",
-   "en": "",
+   "en": "Miki-chan and Haruka-chan and everybody, their moms come to preschool to pick them up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 716,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]のお[母/かあ]さんは[死/し]んでしまったからだ」",
-   "en": "",
+   "en": "Because your mother is dead.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「どうして？　どうして？　[嫌/いや]だよ、そんなの[嫌/いや]\\nだよ」",
-   "en": "",
+   "en": "Why? Why? No! I don't want her to be!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 756,
    "form": "nul",
    "jp": "みこと（５[歳/さい]）「[会/あ]いたいよ。[会/あ]いたいよ。お[母/かあ]さんに[会/あ]い\\nたいよ」",
-   "en": "",
+   "en": "I wanna see her. I wanna see her. I wanna see my mom!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 776,
    "form": "nul",
    "jp": "[新道/しんどう]「これをやる。お[母/かあ]さんの[形見/かたみ]だ」",
-   "en": "",
+   "en": "Here. Take this. It was your mother's.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 1916,
    "form": "nul",
    "jp": "[新道/しんどう]「……[表/おもて]、[裏/うら]、<WV90>[裏/うら]、[表/おもて]、[裏/うら]、[表/おもて]……<W10>」",
-   "en": "",
+   "en": "...Heads, tails, <WV90>tails, heads, tails, heads...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 1936,
    "form": "nul",
    "jp": "[円城/えんじょう]「[言/い]い[残/のこ]すことはないか、[新道/しんどう]？」",
-   "en": "",
+   "en": "Any last words, Shindo?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 1976,
    "form": "nul",
    "jp": "[目崎/めざき]「[何/なに]をブツブツ[言/い]ってやがる！」",
-   "en": "",
+   "en": "What the hell are you mumbling about!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 2016,
    "form": "nul",
    "jp": "[目崎/めざき]「おい！　[聞/き]いてるのか、[新道/しんどう]！」",
-   "en": "",
+   "en": "Hey! Are you listening, Shindo!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 2056,
    "form": "nul",
    "jp": "[新道/しんどう]「いつも[言/い]っているだろ。[俺/おれ]のことは[博士/はかせ]と\\n[呼/よ]べ。<TIP378>[新道/しんどう][博士/はかせ]</TIP>だ」",
-   "en": "",
+   "en": "How many times must I say it? Call me Professor. <TIP378>Professor Shindo</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 2076,
    "form": "nul",
    "jp": "[目崎/めざき]「[何/なに]が[博士/はかせ]だ！　この[詐欺師/さぎし][野郎/やろう]が！」",
-   "en": "",
+   "en": "Professor, my ass! You're nothing but a goddamn con man!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 2096,
    "form": "nul",
    "jp": "[新道/しんどう]「[年寄/としよ]りは[気/き]が[短/みじか]くって[困/こま]る。[円城/えんじょう]、どうして、[結果/けっか]が[出/で]るまで[待/ま]てないんだ」",
-   "en": "",
+   "en": "Old men and their short tempers. Enjo, why can't you just wait for the results?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 2116,
    "form": "nul",
    "jp": "[円城/えんじょう]「そうやっていつまで[俺/おれ]からふんだくる[気/き]だ」",
-   "en": "",
+   "en": "And how long do you plan to keep fleecing me with that line?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 2136,
    "form": "nul",
    "jp": "[新道/しんどう]「やれやれ。[俺/おれ]はこれから[大事/だいじ]な[実験/じっけん]があるんだがな」",
-   "en": "",
+   "en": "Dear, dear. And here I have an important experiment to get to.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 2156,
    "form": "nul",
    "jp": "[円城/えんじょう]「そんな[実験/じっけん]、[俺/おれ]に[関係/かんけい]あるか」",
-   "en": "",
+   "en": "What's your experiment got to do with me?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 2176,
    "form": "nul",
    "jp": "[新道/しんどう]「[関係/かんけい]ないわけじゃないぞ。[俺/おれ]がシリンダーラボに[行/い]かないと[大変/たいへん]なことになる」",
-   "en": "",
+   "en": "More than you'd think. If I don't get to the Cylinder Lab, something terrible will happen.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 2196,
    "form": "nul",
    "jp": "[円城/えんじょう]「[大変/たいへん]なこと？　なんだ、それは？」",
-   "en": "",
+   "en": "Something terrible? And what's that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 2216,
    "form": "nul",
    "jp": "＊＊<TIP321>[新道/しんどう]</TIP>は[円城/えんじょう]の[問/と]いに[答/こた]えなかった。\\n<B>[深刻/しんこく]な[顔/かお]で[黙/だま]り[込/こ]んでしまう。",
-   "en": "",
+   "en": "<TIP321>Shindo</TIP> did not answer Enjo's question. <B>He fell silent, his face grave.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 2236,
    "form": "nul",
    "jp": "[円城/えんじょう]「[答/こた]えろ。[行/い]かないとどうなるんだ？」",
-   "en": "",
+   "en": "Answer me. What happens if you don't go?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 2256,
    "form": "nul",
    "jp": "[新道/しんどう]「……[今日/きょう]の２０[時/じ]で」",
-   "en": "",
+   "en": "...At eight o'clock tonight...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 2276,
    "form": "nul",
    "jp": "[新道/しんどう]「……この[世界/せかい]は[消/き]える」",
-   "en": "",
+   "en": "...this world disappears.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 2296,
    "form": "nul",
    "jp": "[円城/えんじょう]「[世界/せかい]が[消/き]える？」",
-   "en": "",
+   "en": "The world disappears?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 2356,
    "form": "nul",
    "jp": "＊＊[新道/しんどう]の[言葉/ことば]に[円城/えんじょう]は[大笑/おおわら]いをする。\\n<B>つられて[周/まわ]りにいる[男/おとこ]たちも[笑/わら]った。",
-   "en": "",
+   "en": "Enjo roared with laughter at Shindo's words. <B>The men around him joined in.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 2376,
    "form": "nul",
    "jp": "[新道/しんどう]「まぁ、[笑/わら]っていろ。どうせ、あと１０[分/ぷん]だ」",
-   "en": "",
+   "en": "Go on, laugh. It's only for another ten minutes.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 2396,
    "form": "nul",
    "jp": "[円城/えんじょう]「あと１０[分/ぷん]？」",
-   "en": "",
+   "en": "Another ten minutes?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 2416,
    "form": "nul",
    "jp": "[新道/しんどう]「あと１０[分/ぷん]で[俺/おれ]は[助/たす]かる。なぜなら、[俺/おれ]は[未来/みらい]を[知/し]っているからだ」",
-   "en": "",
+   "en": "In ten minutes, I'll be saved. How do I know? Because I know the future.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 2436,
    "form": "nul",
    "jp": "[円城/えんじょう]「この[期/ご]に[及/およ]んでまだそんなことを」",
-   "en": "",
+   "en": "Still spouting that, even now?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 2456,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、さっさと[始末/しまつ]してしまいましょう」",
-   "en": "",
+   "en": "Boss, let's just get rid of him and be done with it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 2476,
    "form": "nul",
    "jp": "[新道/しんどう]「[円城/えんじょう]、１０[分後/ぷんご]の[未来/みらい]、[気/き]にならないか？」",
-   "en": "",
+   "en": "Enjo, aren't you curious what the future holds, ten minutes from now?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 2496,
    "form": "nul",
    "jp": "[円城/えんじょう]「いいだろう。１０[分/ぷん][待/ま]ってやる。ただし、[代/か]わりに[暇/ひま]つぶしに[付/つ]き[合/あ]ってもらうぞ」",
-   "en": "",
+   "en": "Fine. I'll give you your ten minutes. But you're going to help me kill the time.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 2516,
    "form": "nul",
    "jp": "＊＊[円城/えんじょう]はポケットから５００[円玉/えんだま]を１[枚/まい][取/と]り[出/だ]した。",
-   "en": "",
+   "en": "Enjo took a single 500-yen coin from his pocket.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 2536,
    "form": "nul",
    "jp": "[円城/えんじょう]「コインの[裏表/うらおもて]を１０[回連続/かいれんぞく]で[当/あ]ててもらう。もし、[外/はず]れたら……その[度/たび]にお[前/まえ]の[指/ゆび]を[切/き]り[落/お]とす」",
-   "en": "",
+   "en": "Call a coin toss ten times in a row. Every time you miss... I cut off one of your fingers.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 2556,
    "form": "nul",
    "jp": "[新道/しんどう]「１０[回連続/かいれんぞく]……１０２４[分/ぶん]の１の[確率/かくりつ]か。ふむ。\\nギャンブルとしては[悪/わる]くない」",
-   "en": "",
+   "en": "Ten in a row... Odds of 1 in 1,024. Hmm. Not bad, as gambles go.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 2576,
    "form": "nul",
    "jp": "＊＊[円城/えんじょう]が[目配/めくば]せすると、[目崎/めざき]がナイフを[持/も]ってきた。\\n<B>[刃/は]の[大/おお]きい<TIP060>コンバットナイフ</TIP>だった。",
-   "en": "",
+   "en": "At a glance from Enjo, Mezaki brought out a knife. <B>It was a <TIP060>combat knife</TIP> with a broad blade.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 2596,
    "form": "nul",
    "jp": "[円城/えんじょう]「それじゃ、[始/はじ]めるか」",
-   "en": "",
+   "en": "All right. Shall we begin?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 2616,
    "form": "nul",
    "jp": "＊＊[円城/えんじょう]はコインを[放/ほう]って[左手/ひだりて]の[甲/こう]に[乗/の]せた。\\n<B>そして、すぐに[右手/みぎて]の[掌/てのひら]で[隠/かく]す。",
-   "en": "",
+   "en": "Enjo tossed the coin onto the back of his left hand. <B>At once his right palm covered it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 2636,
    "form": "nul",
    "jp": "[円城/えんじょう]「さぁ、どっちだ？」",
-   "en": "",
+   "en": "Well? Which is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 2656,
    "form": "nul",
    "jp": "[新道/しんどう]「[表/おもて]」",
-   "en": "",
+   "en": "Heads.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 2676,
    "form": "nul",
    "jp": "[新道/しんどう]「[表/おもて]……[正解/せいかい]だな」",
-   "en": "",
+   "en": "Heads... Correct, it seems.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 2696,
    "form": "nul",
    "jp": "[円城/えんじょう]「ふん。まだ１[回目/かいめ]だ」",
-   "en": "",
+   "en": "Hmph. That's only the first one.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 2716,
    "form": "nul",
    "jp": "[円城/えんじょう]「どっちだ？」",
-   "en": "",
+   "en": "Which is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 2736,
    "form": "nul",
    "jp": "[新道/しんどう]「[裏/うら]」",
-   "en": "",
+   "en": "Tails.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 2756,
    "form": "nul",
    "jp": "[円城/えんじょう]「いつまでそんな[顔/かお]でいられるかな」",
-   "en": "",
+   "en": "Let's see how long you can keep that look on your face.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 2776,
    "form": "nul",
    "jp": "[新道/しんどう]「[裏/うら]」",
-   "en": "",
+   "en": "Tails.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 2796,
    "form": "nul",
    "jp": "[円城/えんじょう]「チッ」",
-   "en": "",
+   "en": "Tch.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 2816,
    "form": "nul",
    "jp": "[新道/しんどう]「[表/おもて]」",
-   "en": "",
+   "en": "Heads.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 2836,
    "form": "nul",
    "jp": "[新道/しんどう]「[裏/うら]」",
-   "en": "",
+   "en": "Tails.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 2856,
    "form": "nul",
    "jp": "[円城/えんじょう]「くそ」",
-   "en": "",
+   "en": "Damn it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 2876,
    "form": "nul",
    "jp": "＊やれやれ。\\n<B>コインと[人生/じんせい]ってやつはよく[似/に]ているぜ。",
-   "en": "",
+   "en": "Dear, dear. <B>Coins and life really are a lot alike.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 2896,
    "form": "nul",
    "jp": "＊コインは[裏/うら]と[表/おもて]。\\n<B>[人生/じんせい]には[成功/せいこう]と[失敗/しっぱい]。",
-   "en": "",
+   "en": "A coin has heads and tails. <B>Life has success and failure.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 2916,
    "form": "nul",
    "jp": "＊[悪/わる]いが、[俺/おれ]はこんなところで[失敗/しっぱい]する[男/おとこ]じゃない。\\n<B>[俺/おれ]には、やるべきことと、[成/な]すべきことが[待/ま]っているんだ。",
-   "en": "",
+   "en": "Sorry, but I'm not one to fail in a place like this. <B>I have things to do, and things to achieve.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 2936,
    "form": "nul",
    "jp": "[円城/えんじょう]「さぁ？」",
-   "en": "",
+   "en": "Well?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 2956,
    "form": "nul",
    "jp": "[目崎/めざき]「[早/はや]く[言/い]え」",
-   "en": "",
+   "en": "Hurry up and call it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 7876,
    "form": "nul",
    "jp": "[円城/えんじょう]「はははは。<WV45>[考/かんが]えたからと[言/い]ってどうにかなるもんではないぞ<W20>」",
-   "en": "",
+   "en": "Ha ha ha ha! <WV45>Thinking it over isn't going to help you.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 8212,
    "form": "nul",
    "jp": "[新道/しんどう]「[表/おもて]」",
-   "en": "",
+   "en": "Heads.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 8232,
    "form": "nul",
    "jp": "＊６[回目/かいめ]も[正解/せいかい]だった。",
-   "en": "",
+   "en": "I got the sixth one right, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 8252,
    "form": "nul",
    "jp": "＊なんとか[切/き]り[抜/ぬ]けた。",
-   "en": "",
+   "en": "Somehow, I'd made it through.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 8272,
    "form": "nul",
    "jp": "[円城/えんじょう]「くそっ、[次/つぎ]だ」",
-   "en": "",
+   "en": "Damn it. Next!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 8292,
    "form": "nul",
    "jp": "[円城/えんじょう]「なっ？」",
-   "en": "",
+   "en": "What the--?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 8312,
    "form": "nul",
    "jp": "[新道/しんどう]「[言/い]っただろ。[俺/おれ]は[助/たす]かるって」",
-   "en": "",
+   "en": "I told you I'd be saved, didn't I?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 8332,
    "form": "nul",
    "jp": "[円城/えんじょう]「バカな。[全部/ぜんぶ]わかっていたのか？」",
-   "en": "",
+   "en": "Impossible. You knew all this would happen?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 8352,
    "form": "nul",
    "jp": "[新道/しんどう]「それより、さっさと[逃/に]げた[方/ほう]がいいんじゃ\\nないか？」",
-   "en": "",
+   "en": "Never mind that. Shouldn't you be making a run for it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 8372,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、[早/はや]く！」",
-   "en": "",
+   "en": "Boss, hurry!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 8392,
    "form": "nul",
    "jp": "＊＊[悔/くや]しそうな[円城/えんじょう]を[目崎/めざき]が[引/ひ]っ[張/ぱ]って[逃/に]げていった。\\n<B>あっという[間/ま]に[倉庫/そうこ]は[新道/しんどう][１人/ひとり]になった。",
-   "en": "",
+   "en": "Mezaki dragged the fuming Enjo off. <B>In no time, Shindo was alone in the warehouse.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 8412,
    "form": "nul",
    "jp": "[新道/しんどう]「……もういいぞ。[出/で]てこい」",
-   "en": "",
+   "en": "...All clear. You can come out now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 9500,
    "form": "nul",
    "jp": "みこと「お[父/とう]さーん。[無茶/むちゃ]させないでよー」",
-   "en": "",
+   "en": "Daaad! Don't make me do crazy stuff like that!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 9520,
    "form": "nul",
    "jp": "[新道/しんどう]「[無茶/むちゃ]？　[馬鹿/ばか][言/い]うな。[俺/おれ]の[計算/けいさん]に[狂/くる]いはない」",
-   "en": "",
+   "en": "Crazy? Don't be silly. My calculations are never off.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 9540,
    "form": "nul",
    "jp": "[新道/しんどう]「むっ。１０[分/ぷん]と１５[秒/びょう]。[誤差/ごさ]１５[秒/びょう]はお[前/まえ]の\\n[責任/せきにん]だ」",
-   "en": "",
+   "en": "Hm. Ten minutes and fifteen seconds. That fifteen-second error is your fault.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 9560,
    "form": "nul",
    "jp": "みこと「ひっどーい！　[慌/あわ]ててきたのに」",
-   "en": "",
+   "en": "You're so mean! I rushed all the way here!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 9580,
    "form": "nul",
    "jp": "[新道/しんどう]「まぁ、[指示/しじ][通/どお]りに[行動/こうどう]したことは[褒/ほ]めてやる」",
-   "en": "",
+   "en": "Well, I'll give you credit for following instructions.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 9600,
    "form": "nul",
    "jp": "みこと「[褒/ほ]めてやるって、[意味/いみ]わかんないよ。こんな\\nメールじゃ」",
-   "en": "",
+   "en": "Give me credit? How was I supposed to make sense of an email like this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 9620,
    "form": "nul",
    "jp": "＊みことが[突/つ]き[出/だ]した[携帯/けいたい]には、[俺/おれ]が[送/おく]ったメールが[表示/ひょうじ]されていた。",
-   "en": "",
+   "en": "On the phone Mikoto thrust at me was the email I'd sent her.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 9640,
    "form": "nul",
    "jp": "＊＊＜お[前/まえ]にやってもらいたいことがある＞\\n<B>＜[急/いそ]いで[家/いえ]に[帰/かえ]ってこい＞",
-   "en": "",
+   "en": "\"I have a job for you.\" <B>\"Hurry home at once.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 9660,
    "form": "nul",
    "jp": "＊＊＜[指示/しじ]は[手紙/てがみ]にまとめておいてある＞",
-   "en": "",
+   "en": "\"Your instructions are in a letter there.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 9680,
    "form": "nul",
    "jp": "＊＊＜ちゃんとやらないと[俺/おれ]が[死/し]ぬぞ＞",
-   "en": "",
+   "en": "\"Do it right, or I die.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 9700,
    "form": "nul",
    "jp": "みこと「で、[家/いえ]に[帰/かえ]ったら、[何/なに]、あの[手紙/てがみ]とパトランプは」",
-   "en": "",
+   "en": "So I get home, and what do I find? That letter and a police light!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 9720,
    "form": "nul",
    "jp": "[新道/しんどう]「うまく[行/い]っただろう？<W12>」",
-   "en": "",
+   "en": "It worked, didn't it?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 9740,
    "form": "nul",
    "jp": "みこと「<WV25>お[父/とう]さん、なんでこんなことになったの？<W15>」",
-   "en": "",
+   "en": "<WV25>Dad, how did you get into this mess?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 9760,
    "form": "nul",
    "jp": "[新道/しんどう]「たわいもないことだ……<W15>」",
-   "en": "",
+   "en": "Oh, it's a trifling matter...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 11344,
    "form": "nul",
    "jp": "[新道/しんどう]「[過去/かこ]と[未来/みらい]は[隔絶/かくぜつ]されていない。[俺/おれ]が[言/い]ってる\\nのはそういうことだ<W7>」",
-   "en": "",
+   "en": "The past and the future are not cut off from each other. That is what I'm telling you.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 11364,
    "form": "nul",
    "jp": "[円城/えんじょう]「ふむ。[本当/ほんとう]にタイムマシンを[作/つく]ることができる\\nのか？」",
-   "en": "",
+   "en": "Hmm. Can you really build a time machine?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 11384,
    "form": "nul",
    "jp": "[新道/しんどう]「<TIP076>ホイーラー</TIP>と<TIP077>ファインマン</TIP>って[学者/がくしゃ]が、[電磁波/でんじは]\\nには[時間/じかん]を[逆/ぎゃく]に[進/すす]む『<TIP078>[先進波/せんしんは]</TIP>』がある[可能性/かのうせい]を\\n[見出/みいだ]したって[言/い]っただろ？<W7>」",
-   "en": "",
+   "en": "I told you, <TIP076>Wheeler</TIP> and <TIP077>Feynman</TIP> saw that some electromagnetic waves may run back in time: '<TIP078>advanced waves</TIP>.'<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 11404,
    "form": "nul",
    "jp": "[新道/しんどう]「[光/ひかり]も[電磁波/でんじは]の[一種/いっしゅ]だ。つまり、[光/ひかり]も[過去/かこ]と[未来/みらい]を[行/い]ったりきたりしているかもしれない<W7>」",
-   "en": "",
+   "en": "Light is an electromagnetic wave, too. So light may be going back and forth between past and future.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 11424,
    "form": "nul",
    "jp": "[円城/えんじょう]「……むう。<WV40>やっぱり[話/はなし]が[難/むずか]しくてよくわからんのだが<W3>」",
-   "en": "",
+   "en": "...Hrm. <WV40>It's still too complicated for me.<W3>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 11444,
    "form": "nul",
    "jp": "[新道/しんどう]「もっとわかりやすく[言/い]うのなら[新幹線/しんかんせん]は１０[億分/おくぶん]の１[秒/びょう]の[未来/みらい]に[跳/と]べるタイムマシンってことだ<W7>」",
-   "en": "",
+   "en": "In simpler terms, the bullet train is a time machine that jumps one billionth of a second into the future.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 11464,
    "form": "nul",
    "jp": "[円城/えんじょう]「[新幹線/しんかんせん]が？」",
-   "en": "",
+   "en": "The bullet train is?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 11484,
    "form": "nul",
    "jp": "＊<TIP079>アインシュタイン</TIP>の[相対性理論/そうたいせいりろん]では、あるものが[光速/こうそく]に[近/ちか]づくほど、ローレンツ[変換/へんかん]によって[時間/じかん]と[空間/くうかん]は[収縮/しゅうしゅく]するとされる。",
-   "en": "",
+   "en": "<TIP079>Einstein</TIP>'s relativity: near light speed, time and space contract by the Lorentz transformation.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 11504,
    "form": "nul",
    "jp": "＊[新幹線/しんかんせん]もその[速度/そくど]の[分/ぶん]だけ、[時間/じかん]と[空間/くうかん]を[収縮/しゅうしゅく]させているということだ。",
-   "en": "",
+   "en": "The bullet train, too, contracts time and space in proportion to its speed.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 11524,
    "form": "nul",
    "jp": "＊[現在/げんざい]の[技術/ぎじゅつ]を[使/つか]えば、[量子/りょうし]レベルの[物質/ぶっしつ]ならば[加速器/かそくき]によって、[光速/こうそく]まで[近/ちか]づけることが[可能/かのう]になっている。",
-   "en": "",
+   "en": "Today, an accelerator can bring quantum-level matter close to the speed of light.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 11544,
    "form": "nul",
    "jp": "＊つまり、[光速/こうそく]に[近/ちか]いスピードの[乗/の]り[物/もの]さえ[作/つく]れれば、それこそが[未来/みらい]へと[向/む]かうタイムマシンと[呼/よ]べるのだ。",
-   "en": "",
+   "en": "So if you built a vehicle that fast, it would be nothing less than a time machine to the future.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 11564,
    "form": "nul",
    "jp": "[新道/しんどう]「[事実/じじつ]、<TIP080>マレット</TIP>という<TIP417>[学者/がくしゃ]</TIP>にいたっては、\\n<TIP081>あるタイムマシン[原理/げんり]の[特許/とっきょ]</TIP>を[持/も]っている」",
-   "en": "",
+   "en": "In fact, a <TIP417>scholar</TIP> by the name of <TIP080>Mallett</TIP> even holds <TIP081>a patent on a certain time machine principle</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 11584,
    "form": "nul",
    "jp": "[新道/しんどう]「これはつまり、タイムマシンが[現実/げんじつ]のものとなる[証拠/しょうこ]だ」",
-   "en": "",
+   "en": "Which is to say, there's your proof that time machines will become reality.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 11604,
    "form": "nul",
    "jp": "[円城/えんじょう]「ううむ」",
-   "en": "",
+   "en": "Hrmm.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 11624,
    "form": "nul",
    "jp": "[新道/しんどう]「タイムマシンがあればすごいぞ。たとえば、[競馬/けいば]や[株/かぶ]の[情報/じょうほう]を[過去/かこ]に[送/おく]れば……」",
-   "en": "",
+   "en": "A time machine is a marvelous thing. Say you sent horse racing or stock tips to the past...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 11644,
    "form": "nul",
    "jp": "[目崎/めざき]「どうなるんだ？<W5>」",
-   "en": "",
+   "en": "What would happen?<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 11664,
    "form": "nul",
    "jp": "[新道/しんどう]「そうすると[過去/かこ]が[変/か]わるから、[未来/みらい]も[書/か]き[換/か]わることになる」",
-   "en": "",
+   "en": "The past would change, and so the future would be rewritten as well.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 11684,
    "form": "nul",
    "jp": "[新道/しんどう]「つまり、[情報/じょうほう]を[送/おく]った[瞬間/しゅんかん]に、あんたの[銀行/ぎんこう][口座/こうざ]の[預金/よきん][額/がく]が[増/ふ]えるってわけだ」",
-   "en": "",
+   "en": "Which is to say, the instant you sent the information, the balance in your bank account would go up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1337,10 +1337,10 @@
    "ptr": 11704,
    "form": "nul",
    "jp": "[円城/えんじょう]「そんなことが？」",
-   "en": "",
+   "en": "That's possible?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 11724,
    "form": "nul",
    "jp": "[新道/しんどう]「それがタイムマシンを[手/て]にした[者/もの]の[特権/とっけん]だ」",
-   "en": "",
+   "en": "Such is the privilege of the man with a time machine.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 11744,
    "form": "nul",
    "jp": "[円城/えんじょう]「<WV30>３０００[万/まん]。どの[口座/こうざ]に[振/ふ]り[込/こ]めばいいんだ<W10>」",
-   "en": "",
+   "en": "<WV30>30 million. Which account do I wire it to?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 14984,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん、ひどい。それ[詐欺/さぎ]だよ」",
-   "en": "",
+   "en": "Dad, that's awful. That's fraud!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 15004,
    "form": "nul",
    "jp": "[新道/しんどう]「[詐欺/さぎ]？　[人聞/ひとぎ]きの[悪/わる]い」",
-   "en": "",
+   "en": "Fraud? What an ugly word.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 15024,
    "form": "nul",
    "jp": "みこと「お[父/とう]さんの[唱/とな]えるタイムトラベルって、\\n<TIP082>[時空/じくう][連続体/れんぞくたい]</TIP>を[閉/と]じて[因果律/いんがりつ]を[逆転/ぎゃくてん]させ\\nるってことでしょ？」",
-   "en": "",
+   "en": "Your theory of time travel is about closing the <TIP082>spacetime continuum</TIP> and reversing causality, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 15044,
    "form": "nul",
    "jp": "みこと「お[父/とう]さんの[唱/とな]えるタイムトラベルって、[重力/じゅうりょく]で[時空/じくう]を[歪曲/わいきょく]させてタイムラインを[閉/と]じるってことでしょ？」",
-   "en": "",
+   "en": "Your theory of time travel is about warping spacetime with gravity to close the timeline, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 15064,
    "form": "nul",
    "jp": "[新道/しんどう]「その[通/とお]りだ」",
-   "en": "",
+   "en": "Precisely.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 15084,
    "form": "nul",
    "jp": "みこと「だったら、[光速/こうそく]に[近/ちか]いスピードの[乗/の]り[物/もの]なんて[関係/かんけい]ないじゃない」",
-   "en": "",
+   "en": "Then a vehicle that goes near the speed of light has nothing to do with it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 15104,
    "form": "nul",
    "jp": "みこと「それは[未来/みらい]に[行/い]くっていうより、[相対的/そうたいてき]に[時間/じかん]のずれが[生/しょう]じるってことだけでしょ」",
-   "en": "",
+   "en": "That's not going to the future. It just means you get a relative time lag.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 15124,
    "form": "nul",
    "jp": "[新道/しんどう]「はははは。まぁ、[細/こま]かいことは[気/き]にするな」",
-   "en": "",
+   "en": "Ha ha ha ha! Oh, don't sweat the details.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 15144,
    "form": "nul",
    "jp": "みこと「そんなんだから、インチキ[科学者/かがくしゃ]って[言/い]われるんだよ」",
-   "en": "",
+   "en": "See, this is why people call you a quack scientist.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 15164,
    "form": "nul",
    "jp": "[新道/しんどう]「インチキ[結構/けっこう]。[元々/もともと][科学/かがく]ってのはな、すべてインチキから[始/はじ]まったんだ」",
-   "en": "",
+   "en": "Quack suits me fine. All of science started out as quackery, you know.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 15184,
    "form": "nul",
    "jp": "みこと「……[強/つよ]がっちゃって」",
-   "en": "",
+   "en": "...Always acting tough.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 15204,
    "form": "nul",
    "jp": "みこと「<TIP379>[吸/す]いすぎ</TIP>は[体/からだ]によくないよ」",
-   "en": "",
+   "en": "<TIP379>Smoking too much</TIP> is bad for you, you know.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 15224,
    "form": "nul",
    "jp": "[新道/しんどう]「<WV90>ふむ……<WV133>ところでお[前/まえ]はここまでどうやって\\nきた？<W20>」",
-   "en": "",
+   "en": "<WV90>Hmm... <WV133>By the way, how did you get here?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 15244,
    "form": "nul",
    "jp": "みこと「アインシュタインだけど<W20>」",
-   "en": "",
+   "en": "On Einstein. Why?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 16952,
    "form": "nul",
    "jp": "[新道/しんどう]「おお！　[我/わ]が[愛/いと]しのアインシュタイン！　<WV78>\\nそれじゃ、シリンダーラボまで[飛/と]ばすぞ<W20>」",
-   "en": "",
+   "en": "Ohh! My beloved Einstein! <WV78>Right, full speed to the Cylinder Lab!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 16972,
    "form": "nul",
    "jp": "みこと「[飛/と]ばすって、[２人/ふたり][乗/の]りで？<W10>」",
-   "en": "",
+   "en": "Full speed? With two of us on it?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 16992,
    "form": "nul",
    "jp": "[新道/しんどう]「じゃ、[１人/ひとり]で[歩/ある]いて[帰/かえ]るか？<W15>」",
-   "en": "",
+   "en": "Would you rather walk home alone?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 17524,
    "form": "nul",
    "jp": "トリプルＥ[社員/しゃいん]Ａ「あっ、あいつ！<W8>」",
-   "en": "",
+   "en": "Hey, it's him!<W8>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 17544,
    "form": "nul",
    "jp": "トリプルＥ[社員/しゃいん]Ｂ「<W3>[待/ま]ちやがれ！<W13>」",
-   "en": "",
+   "en": "<W3>Get back here!<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 17880,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん、[早/はや]く[早/はや]く！」",
-   "en": "",
+   "en": "Dad, hurry, hurry!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 17900,
    "form": "nul",
    "jp": "[新道/しんどう]「ちっ。こんなに[早/はや]く[見/み]つかるのは[計算外/けいさんがい]だ」",
-   "en": "",
+   "en": "Tch. I didn't count on being found this soon.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 17940,
    "form": "nul",
    "jp": "＊くそっ。\\n<B>[俺/おれ]は、ここで[捕/つか]まるわけにはいかない。",
-   "en": "",
+   "en": "Damn it. <B>I can't let myself be caught here.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 17960,
    "form": "nul",
    "jp": "＊[捕/つか]まるわけにはいかないのだ。",
-   "en": "",
+   "en": "I simply cannot be caught.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 18468,
    "form": "nul",
    "jp": "＊[政府/せいふ]の[間抜/まぬ]けな[役人/やくにん]どもは、ことの[重大性/じゅうだいせい]に[全/まった]く[気付/きづ]いてない。",
-   "en": "",
+   "en": "Those blockheads in the government have no idea how serious this is.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 18488,
    "form": "nul",
    "jp": "＊[今日/きょう]、[間違/まちが]いなくあれが[起/お]こるなら、[絶対/ぜったい]に[俺/おれ]が[行/い]かなければならない。",
-   "en": "",
+   "en": "If that really is going to happen today, then I have to be there, no matter what.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 18508,
    "form": "nul",
    "jp": "＊もう[一度/いちど]、あのシリンダーラボに。",
-   "en": "",
+   "en": "Back at the Cylinder Lab, one more time.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 19052,
    "form": "nul",
    "jp": "＊＊[新道/しんどう]は[思/おも]い[切/き]りペダルを[踏/ふ]んだ。\\n<B>しかし、<TIP097>[２人/ふたり][乗/の]り</TIP>なのであまりスピードが[上/あ]がらない。",
-   "en": "",
+   "en": "Shindo stomped on the pedals. <B>But with <TIP097>two people on one bike</TIP>, they hardly picked up speed.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 19072,
    "form": "nul",
    "jp": "＊＊[社員/しゃいん]たちはぐんぐんと[迫/せま]ってくる。",
-   "en": "",
+   "en": "The employees were closing in fast.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 19092,
    "form": "nul",
    "jp": "[新道/しんどう]「[２人/ふたり][乗/の]りの[自転車/じてんしゃ]の[時速/じそく]は[約/やく]３０キロ。[奴/やつ]らの\\n[走/はし]る[速/はや]さは[約/やく][時速/じそく]２０キロというところか<W15>」",
-   "en": "",
+   "en": "Two on a bicycle: about 30 kilometers an hour. Those fellows on foot: about 20, I'd say.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 19112,
    "form": "nul",
    "jp": "みこと「それなら[追/お]いつけるわけないね！<W10>」",
-   "en": "",
+   "en": "Then there's no way they can catch us!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 19132,
    "form": "nul",
    "jp": "[新道/しんどう]「いや、そんな[単純/たんじゅん]な[話/はなし]じゃない。[２人/ふたり][乗/の]りである[以上/いじょう]、[俺/おれ]がいずれ[疲/つか]れる。そもそもお[前/まえ]が[重/おも]い<W15>」",
-   "en": "",
+   "en": "It's not that simple. With two of us on, I'll tire sooner or later. And you're heavy to begin with.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 19152,
    "form": "nul",
    "jp": "みこと「し、[失礼/しつれい]なっ！<W10>」",
-   "en": "",
+   "en": "H-How rude!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 19172,
    "form": "nul",
    "jp": "[新道/しんどう]「[時速/じそく]３０キロで[走/はし]っている[自転車/じてんしゃ]が、[一定/いってい]の[割合/わりあい]で[減速/げんそく]し、[約/やく]３０[秒後/びょうご]には[時速/じそく]２０キロまで[減速/げんそく]していた<W15>」",
-   "en": "",
+   "en": "A bicycle going 30 kilometers an hour slows at a constant rate. About 30 seconds later, it is down to 20.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 19192,
    "form": "nul",
    "jp": "[新道/しんどう]「そのときまで[進/すす]んでいた[距離/きょり]はっ？　\\n<TIP098>[等加速度直線運動/とうかそくどちょくせんうんどう]</TIP>についての[問題/もんだい]だ」",
-   "en": "",
+   "en": "How far has it gone by then? This is a problem in <TIP098>uniformly accelerated motion</TIP>!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 19212,
    "form": "nul",
    "jp": "みこと「えっ？　えっ？　[等加速度直線運動/とうかそくどちょくせんうんどう]の[公式/こうしき]は……」",
-   "en": "",
+   "en": "Huh? Huh? The formula for uniformly accelerated motion is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 19232,
    "form": "nul",
    "jp": "[新道/しんどう]「それがわかればどの[辺/あた]りまで[逃/に]げられるか\\nわかる」",
-   "en": "",
+   "en": "Solve that, and we'll know how far we can get.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 20888,
    "form": "nul",
    "jp": "[新道/しんどう]「……パンクだ」",
-   "en": "",
+   "en": "...A flat tire.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 20908,
    "form": "nul",
    "jp": "みこと「[計算/けいさん]の[意味/いみ]ないじゃん、お[父/とう]さん」",
-   "en": "",
+   "en": "So much for the math, Dad.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 20928,
    "form": "nul",
    "jp": "[新道/しんどう]「パンクは[想定外/そうていがい]だ」",
-   "en": "",
+   "en": "I did not foresee a flat.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1883,10 +1883,10 @@
    "ptr": 20948,
    "form": "nul",
    "jp": "[円城/えんじょう]「はははは。<WV45>こんな[未来/みらい]もわかっていたのか？<W10>」",
-   "en": "",
+   "en": "Ha ha ha ha! <WV45>Did you know about this future, too?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1896,10 +1896,10 @@
    "ptr": 20968,
    "form": "nul",
    "jp": "[新道/しんどう]「[円城/えんじょう]、ここは[見逃/みのが]せ。[俺/おれ]はどうしてもシリンダーラボに[行/い]かなくてはならないんだ」",
-   "en": "",
+   "en": "Enjo, let me go this once. I must get to the Cylinder Lab, whatever it takes.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,10 +1909,10 @@
    "ptr": 20988,
    "form": "nul",
    "jp": "[円城/えんじょう]「[世界/せかい]が[消/き]えるって[話/はなし]か？」",
-   "en": "",
+   "en": "That story about the world disappearing?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1922,10 +1922,10 @@
    "ptr": 21008,
    "form": "nul",
    "jp": "[新道/しんどう]「そうだ」",
-   "en": "",
+   "en": "That's right.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,10 +1935,10 @@
    "ptr": 21028,
    "form": "nul",
    "jp": "みこと「きゃっ！<W10>」",
-   "en": "",
+   "en": "Eek!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,10 +1948,10 @@
    "ptr": 21048,
    "form": "nul",
    "jp": "[円城/えんじょう]「お[前/まえ]は[世界/せかい]よりも[娘/むすめ]のことを[心配/しんぱい]しろ」",
-   "en": "",
+   "en": "Forget the world. Worry about your daughter.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,10 +1961,10 @@
    "ptr": 21088,
    "form": "nul",
    "jp": "[円城/えんじょう]「１７[時/じ]までだ。３０００[万円/まんえん]、[耳/みみ]を[揃/そろ]えて[返/かえ]せ」",
-   "en": "",
+   "en": "You have until five o'clock. 30 million yen, every last bit of it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,10 +1974,10 @@
    "ptr": 21108,
    "form": "nul",
    "jp": "[円城/えんじょう]「[大事/だいじ]な[研究/けんきゅう]に[行/い]きたければ[行/い]けばいい。[代/が]わりに[大事/だいじ]な[娘/むすめ]がビルの[土台/どだい]になるだけだ<W20>」",
-   "en": "",
+   "en": "Go to your precious research if you like. Your precious daughter goes into a building's foundation, that's all.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,10 +1987,10 @@
    "ptr": 21128,
    "form": "nul",
    "jp": "[円城/えんじょう]「[研究/けんきゅう]と[娘/むすめ]。<WV57>[考/かんが]えるまでもないだろう<W15>」",
-   "en": "",
+   "en": "Your research or your daughter. <WV57>Not much to think about, is there?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,10 +2000,10 @@
    "ptr": 21148,
    "form": "nul",
    "jp": "[新道/しんどう]「<WV25>……わかった<W15>」",
-   "en": "",
+   "en": "<WV25>...Very well.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,10 +2013,10 @@
    "ptr": 22580,
    "form": "nul",
    "jp": "＊[円城/えんじょう]、[長/なが]い[付/つ]き[合/あ]いだというのに、いまだにお[前/まえ]は[俺/おれ]のことをわかってないな。",
-   "en": "",
+   "en": "Enjo, all these years, and you still don't understand me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2026,10 +2026,10 @@
    "ptr": 22600,
    "form": "nul",
    "jp": "＊[研究/けんきゅう]と[娘/むすめ]？\\n<B>[考/かんが]えるまでもない。",
-   "en": "",
+   "en": "My research or my daughter? <B>There's nothing to think about.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,10 +2039,10 @@
    "ptr": 22620,
    "form": "nul",
    "jp": "＊[当然/とうぜん]、[研究/けんきゅう]だ。",
-   "en": "",
+   "en": "My research, of course.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,10 +2052,10 @@
    "ptr": 23068,
    "form": "nul",
    "jp": "みこと「えーと、えーと……わかった！」",
-   "en": "",
+   "en": "Um, um... Got it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,10 +2065,10 @@
    "ptr": 23324,
    "form": "nul",
    "jp": "[新道/しんどう]「[裏/うら]<W10>」",
-   "en": "",
+   "en": "Tails.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2078,10 +2078,10 @@
    "ptr": 23344,
    "form": "nul",
    "jp": "[新道/しんどう]「……ほら[見/み]ろ、[表/おもて]だ」",
-   "en": "",
+   "en": "...There, you see? Heads.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,10 +2091,10 @@
    "ptr": 23364,
    "form": "nul",
    "jp": "[目崎/めざき]「てめぇ、[裏/うら]と[言/い]ったろうが！」",
-   "en": "",
+   "en": "You said tails, you bastard!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2104,10 +2104,10 @@
    "ptr": 23384,
    "form": "nul",
    "jp": "[新道/しんどう]「あ……そうだっけ？　[仕方/しかた]ない。やり[直/なお]しだな」",
-   "en": "",
+   "en": "Oh... did I? Can't be helped. We'll have to redo it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2117,10 +2117,10 @@
    "ptr": 23404,
    "form": "nul",
    "jp": "[目崎/めざき]「なめてんのか、てめぇ！」",
-   "en": "",
+   "en": "Are you screwing with us, you bastard!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,10 +2130,10 @@
    "ptr": 23424,
    "form": "nul",
    "jp": "[円城/えんじょう]「[新道/しんどう]、お[前/まえ]がルールを[守/まも]らんなら、この[勝負/しょうぶ]はチャラだ」",
-   "en": "",
+   "en": "Shindo, if you won't play by the rules, this game is off.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,10 +2143,10 @@
    "ptr": 23444,
    "form": "nul",
    "jp": "[新道/しんどう]「まあ、そう[焦/あせ]るなって。たしか、[表/おもて]、[裏/うら]、[裏/うら]、[表/おもて]、[裏/うら]、[表/おもて]だったよな。<WV240>[表/おもて]、[裏/うら]、[裏/うら]、[表/おもて]、[裏/うら]……<W15>」",
-   "en": "",
+   "en": "Now, now, no rush. Heads, tails, tails, heads, tails, heads, wasn't it? <WV240>Heads, tails, tails, heads, tails...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,10 +2156,10 @@
    "ptr": 24372,
    "form": "nul",
    "jp": "みこと「えーと、えーと……」",
-   "en": "",
+   "en": "Um, um...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2169,10 +2169,10 @@
    "ptr": 24392,
    "form": "nul",
    "jp": "[新道/しんどう]「[誰/だれ]だ！？　こんなときに」",
-   "en": "",
+   "en": "Who is it!? At a time like this!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,10 +2182,10 @@
    "ptr": 24412,
    "form": "nul",
    "jp": "みこと「[何/なん]で[私/わたし]からかかってきてるの？」",
-   "en": "",
+   "en": "Why am I getting a call from me?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2195,10 +2195,10 @@
    "ptr": 24432,
    "form": "nul",
    "jp": "みこと「[私/わたし]の[携帯/けいたい]ここにあるよ！　[何/なん]で！？　\\nちょっと[貸/か]して！」",
-   "en": "",
+   "en": "My phone's right here! How!? Give me that a second!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2208,10 +2208,10 @@
    "ptr": 24452,
    "form": "nul",
    "jp": "[新道/しんどう]「おい！　ちょっと[待/ま]て！　[事情/じじょう]はあとで……あっ！」",
-   "en": "",
+   "en": "Hey! Hold on! I'll explain lat-- Ah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2221,10 +2221,10 @@
    "ptr": 24532,
    "form": "nul",
    "jp": "＊[何/なん]てこった……。",
-   "en": "",
+   "en": "Oh, for heaven's sake...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,10 +2234,10 @@
    "ptr": 24552,
    "form": "nul",
    "jp": "＊[立/た]て[込/こ]んでるのはわかってるだろうに。\\n<B>あいつは、[何/なん]でこんなときに[電話/でんわ]なんか。",
-   "en": "",
+   "en": "They know I've got my hands full. <B>Why call me now of all times?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,10 +2247,10 @@
    "ptr": 24572,
    "form": "nul",
    "jp": "＊ダメだ……[体/からだ]がまったく[動/うご]かん……。",
-   "en": "",
+   "en": "It's no use... I can't move a muscle...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,10 +2260,10 @@
    "ptr": 24592,
    "form": "nul",
    "jp": "＊[世界/せかい]が[終/お]わるのを、[俺/おれ]はこのまま[指/ゆび]をくわえて[見/み]ているしかないのか……？",
-   "en": "",
+   "en": "Is there nothing I can do but lie here and watch the world end...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

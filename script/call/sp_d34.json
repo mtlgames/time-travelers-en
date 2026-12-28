@@ -9,10 +9,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ねぇねぇ？\nさっき[短冊/たんざく]にどんな[願/ねが]いごと[書/か]いたの？",
-   "en": "",
+   "en": "Hey, hey. What did you write on your wish strip earlier?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "キミとのこと",
-   "en": "",
+   "en": "Something about you and me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[出世/しゅっせ]しますように……",
-   "en": "",
+   "en": "To get ahead at work...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "えっ？\n……。\nそれは……[叶/かな]うと……いいね。",
-   "en": "",
+   "en": "Huh? ... I hope... that one... comes true.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ふぅん……。\nま、[向上心/こうじょうしん]があるのはいいかもしれないけどさ。",
-   "en": "",
+   "en": "Hmmm... Well, I guess it's good that you want to better yourself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "あーあ。[誘導尋問/ゆうどうじんもん]には引っかからないか……。",
-   "en": "",
+   "en": "Aww. You didn't fall for my leading question...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "[誘導尋問/ゆうどうじんもん]って？",
-   "en": "",
+   "en": "What leading question?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "そういう[自分/じぶん]は[何/なに]を[書/か]いたの？",
-   "en": "",
+   "en": "What did you write, then?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ううん。こっちの[話/はなし]。\nそれよりさ、[私/わたし]は[何/なに][書/か]いたと[思/おも]う？",
-   "en": "",
+   "en": "Oh, nothing. Just talking to myself. Anyway, what do you think I wrote?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "うーん……。\nそれはね……[内緒/ないしょ]",
-   "en": "",
+   "en": "Hmmm... Well, that's... a secret",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "[教/おし]えてよ",
-   "en": "",
+   "en": "Come on, tell me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "ケチ！",
-   "en": "",
+   "en": "Meanie!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "えっ、私？",
-   "en": "",
+   "en": "Huh? Me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "うーん……。\nそれはね……[内緒/ないしょ]",
-   "en": "",
+   "en": "Hmmm... Well, that's... a secret",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "[教/おし]えてよ",
-   "en": "",
+   "en": "Come on, tell me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "ケチ！",
-   "en": "",
+   "en": "Meanie!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "秘密ってわけね。\nじゃあさ、私は何書いたと思う？",
-   "en": "",
+   "en": "So it's a secret. Then what do you think I wrote?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "うーん……。\nそれはね……[内緒/ないしょ]",
-   "en": "",
+   "en": "Hmmm... Well, that's... a secret",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "[教/おし]えてよ",
-   "en": "",
+   "en": "Come on, tell me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "ケチ！",
-   "en": "",
+   "en": "Meanie!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "ん……",
-   "en": "",
+   "en": "Mm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "ごめん。やっぱ[内緒/ないしょ]。",
-   "en": "",
+   "en": "Sorry. On second thought, it's a secret.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "ふふーん。ケチですよーだ。",
-   "en": "",
+   "en": "Hmph. Yep, I'm a big ol' meanie.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "ちょっと！\nそんなムッとすることないじゃん。",
-   "en": "",
+   "en": "Hey! You don't have to get all huffy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "　　フェードアウト→駅前",
-   "en": "",
+   "en": "Fade out -> station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "じゃあ、ヒントだけ……",
-   "en": "",
+   "en": "Okay, just a hint...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "キミと[宇宙/うちゅう]に[関/かか]わることだよ。",
-   "en": "",
+   "en": "It has to do with you and space.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "……それじゃ、そろそろ[帰/かえ]ろ。",
-   "en": "",
+   "en": "...Well, let's head home.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→駅前",
-   "en": "",
+   "en": "Fade out (time passes) -> station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

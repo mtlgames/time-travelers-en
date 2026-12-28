@@ -9,10 +9,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "[逆/ぎゃく]に[宇宙/うちゅう]から[引/ひ]っ[張/ぱ]る[方法/ほうほう]はない？",
-   "en": "",
+   "en": "Pull it up from space?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "[逆/ぎゃく]に[宇宙/うちゅう]から[引/ひ]っ[張/ぱ]る[方法/ほうほう]はない？",
-   "en": "",
+   "en": "Pull it up from space?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[引/ひ]っ[張/ぱ]り[上/あ]げるって、\n[宇宙/うちゅう]エレベーターとか[使/つか]って？",
-   "en": "",
+   "en": "Pull it up? With a space elevator or something?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "そうそう",
-   "en": "",
+   "en": "Yeah, that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "[宇宙/うちゅう]エレベーターって？",
-   "en": "",
+   "en": "What's a space elevator?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "まぁ、[確/たし]かにそんなものが[存在/そんざい]するなら\n[私/わたし]がやろうとしている[実験/じっけん]も、\n[安/やす]くて[簡単/かんたん]にできるだろうけど。",
-   "en": "",
+   "en": "Well, sure, if one of those existed, my experiment would be cheap and easy to do.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "そっか。[宇宙/うちゅう]エレベーターなんて[知/し]らないよね。",
-   "en": "",
+   "en": "Oh, right. You wouldn't know about space elevators.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[宇宙/うちゅう]と[地球/ちきゅう]の[間/あいだ]に[長/なが]～いワイヤーを[垂/た]らして、\nそれをつたって[宇宙/うちゅう]に[進出/しんしゅつ]しようって[話/はなし]。",
-   "en": "",
+   "en": "You hang a looong wire between space and Earth, and climb it out into space.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[文字通/もじどお]り、[宇宙/うちゅう]に[物資/ぶっし]を[運/はこ]ぶ\nエレベーターってとこかな。",
-   "en": "",
+   "en": "Literally an elevator that carries supplies up into space, I guess.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "まぁ、[確/たし]かにそんなものが[存在/そんざい]するなら\n[私/わたし]がやろうとしている[実験/じっけん]も、\n[安/やす]くて[簡単/かんたん]にできるだろうけど。",
-   "en": "",
+   "en": "Well, sure, if one of those existed, my experiment would be cheap and easy to do.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "そもそもね、\n[宇宙/うちゅう]エレベーターを[作/つく]るにはワイヤーを\n[静止軌道/せいしきどう]から[垂/た]らさなきゃいけないんだ。",
-   "en": "",
+   "en": "To make a space elevator at all, you have to hang the wire from geostationary orbit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "さて、[問題/もんだい]です。\n[静止軌道/せいしきどう]の[高度/こうど]ってどれくらいでしょう。",
-   "en": "",
+   "en": "Now, pop quiz! What's the altitude of a geostationary orbit?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "３６０００キロ",
-   "en": "",
+   "en": "36,000 km",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "１０キロくらい？",
-   "en": "",
+   "en": "Around 10 km?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "おっ、よく[知/し]ってたね。\nそう。もう[少/すこ]し[正確/せいかく]にいうと、\n[赤道/せきどう]の３５８００キロメートル[上空/じょうくう]。",
-   "en": "",
+   "en": "Ooh, you knew that? Right. To be more precise, it's 35,800 km above the equator.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "んなわけないじゃん！",
-   "en": "",
+   "en": "As if!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[正解/せいかい]は[赤道上空/せきどうじょうくう]３５８００キロメートル。",
-   "en": "",
+   "en": "The answer is 35,800 km above the equator.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "あ、もしかして[静止軌道/せいしきどう]が[何/なに]かわからない？",
-   "en": "",
+   "en": "Oh, do you maybe not know what a geostationary orbit is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "えっとね。",
-   "en": "",
+   "en": "Let's see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[人工衛星/じんこうえいせい]が、[自転/じてん]してる[地球/ちきゅう]のまわりを\nぐるぐる[回/まわ]るのはわかるでしょ？",
-   "en": "",
+   "en": "You know how satellites go around and around the Earth while it spins, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[衛星/えいせい]が[赤道/せきどう]の３５８００キロ[上空/じょうくう]を、\n[秒速約/びょうそくやく]３キロで[東回/ひがしまわ]りに[回/まわ]ると……",
-   "en": "",
+   "en": "If one flies east at around 3 km a second, 35,800 km above the equator...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "その[軌道/きどう]は[地球/ちきゅう]の[自転/じてん]とぴったり[同期/どうき]して、\n[止/と]まってるように[見/み]えるんだ。",
-   "en": "",
+   "en": "Its orbit syncs up exactly with Earth's spin, so it looks like it's standing still.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "これが[静止軌道/せいしきどう]ね。",
-   "en": "",
+   "en": "That's a geostationary orbit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "つまり、[地球一周/ちきゅういっしゅう]するのと\nたいして[変/か]わらない[長/なが]さのワイヤーが\n[必要/ひつよう]ってわけ。",
-   "en": "",
+   "en": "So you'd need a wire nearly long enough to go all the way around the Earth.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "なんか、[途方/とほう]もない[話/はなし]になっちゃうよね。",
-   "en": "",
+   "en": "It all gets kinda mind-boggling, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

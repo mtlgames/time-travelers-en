@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[通信/つうしん]などを[妨害/ぼうがい]するために、[同/おな]じ[周波数/しゅうはすう]または[周波数帯/しゅうはすうたい]で[発信/はっしん]される[電波/でんぱ]のこと。[軍隊/ぐんたい]では[電子戦/でんしせん]と[呼/よ]ばれ、[敵/てき]の[周波数帯域/しゅうはすうたいいき]の[利用/りよう]を[円滑/えんかつ]に[行/おこな]えないようにすることで、[自軍/じぐん]の[作戦行動/さくせんこうどう]を[有利/ゆうり]にする[技術/ぎじゅつ]が[数多/かずおお]く[開発/かいはつ]されている。",
-   "en": "",
+   "en": "Radio waves transmitted on the same frequency or frequency band as a communication in order to disrupt it. The military calls this electronic warfare, and has developed many techniques that give its own operations the advantage by hampering the enemy's use of its frequency bands.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

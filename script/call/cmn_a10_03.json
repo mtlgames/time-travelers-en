@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもしぃ……。\nどうしたの？　もしかして[眠/ねむ]れないの？　\nだったら、[子守唄/こもりうた]でも[歌/うた]ってあげようか？",
-   "en": "",
+   "en": "Hellooo...? What's wrong? Can't you sleep? Then shall I sing you a lullaby?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[頼/たの]む",
-   "en": "",
+   "en": "Please do",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "いらない",
-   "en": "",
+   "en": "No thanks",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "なんちゃって。\nベッドに[入/はい]ってから[考/かんが]えごとしても\n[大抵/たいてい]はうまくまとまらないんだよ。",
-   "en": "",
+   "en": "Just kidding. Thinking things over in bed hardly ever gets you anywhere.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[悩/なや]みごとや[心配/しんぱい]があっても\n[寝/ね]るときは[諦/あきら]めて[寝/ね]るの。わかった？\nじゃあ、おやすみなさい。",
-   "en": "",
+   "en": "Whatever's worrying you, let it go at bedtime and just sleep. Got it? Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

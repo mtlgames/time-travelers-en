@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[悪/わる]いことなんてしてないのに\nお[巡/まわ]りさんを[見/み]たらドキッとするって\n[友/とも]だちが[言/い]うんだけど……",
-   "en": "",
+   "en": "My friend says cops make her nervous even when she's done nothing wrong...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "そんな[気持/きも]ちってわかる？\n[私/わたし]にはわかんないなぁ。",
-   "en": "",
+   "en": "Do you know that feeling? I don't get it at all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[本当/ほんとう]はやましいことあるんじゃない？\nって[思/おも]っちゃうよ。",
-   "en": "",
+   "en": "Makes me think, 'Are you sure you've got nothing to hide?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[全然普通/ぜんぜんふつう]",
-   "en": "",
+   "en": "Doesn't bother me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ドキッとする",
-   "en": "",
+   "en": "I get nervous",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "でしょ？",
-   "en": "",
+   "en": "Right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ダメじゃん！",
-   "en": "",
+   "en": "That's not good!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[何黙/なにだま]ってる[訳/わけ]？",
-   "en": "",
+   "en": "Why so quiet, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "まぁ、いいや……。",
-   "en": "",
+   "en": "Oh, whatever...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "また……ね。",
-   "en": "",
+   "en": "Talk to you... later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

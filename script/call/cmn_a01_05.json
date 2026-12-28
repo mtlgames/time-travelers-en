@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもし、おはよう。",
-   "en": "",
+   "en": "Hello? Good morning.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[今日/きょう]も[暑/あつ]いねぇ。\n[外/そと]に[行/い]くなら[熱中症/ねっちゅうしょう]に[気/き]をつけてね。\nこまめに[水分/すいぶん]の[補給/ほきゅう]した[方/ほう]がいいよ。",
-   "en": "",
+   "en": "Hot again, huh? Watch out for heatstroke if you go out. Drink water often, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か。じゃあ、またね！",
-   "en": "",
+   "en": "Oh, is that the time? Okay, talk to you later!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

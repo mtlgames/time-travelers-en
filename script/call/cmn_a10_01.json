@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "ふぁ～。",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもしぃ……。どうしたの？",
-   "en": "",
+   "en": "Hellooo...? What's wrong?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "ええーっ……。まだこんな[時間/じかん]じゃん……。\n[急用/きゅうよう]じゃないなら[切/き]るよ。おやすみ。",
-   "en": "",
+   "en": "Whaaat...? Look what time it is... If it's not urgent, I'm hanging up. Night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

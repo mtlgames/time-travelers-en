@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "ああ……キミか……。",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うう。\n[目/め]の[下/した]にクマが[出/で]きちゃった。\n[毎日/まいにち]ちゃんと[寝/ね]てるんだけどな。",
-   "en": "",
+   "en": "Ugh. I've got dark circles under my eyes. And I get enough sleep every night, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "もっと[早/はや]く[寝/ね]れば？",
-   "en": "",
+   "en": "Try going to bed earlier?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[見/み]えないよ？",
-   "en": "",
+   "en": "I don't see any",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[本当/ほんとう]！？",
-   "en": "",
+   "en": "Really!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ちぇ……。",
-   "en": "",
+   "en": "Aw, man...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "あーあ、もっと[話/はな]したかったな……\nでも、[寝/ね]なきゃね。",
-   "en": "",
+   "en": "Aww, I wanted to talk some more... But I've gotta sleep.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "おやすみ。[寝坊/ねぼう]しないようにね。",
-   "en": "",
+   "en": "Good night. Don't oversleep, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ネットカフェ[側/がわ]は、[敷金/しききん]を[払/はら]わない[利用者/りようしゃ]に[対/たい]し、[水/みず]でかなり[薄/うす]めたドリンクしか[飲/の]めなくしたり、カップ[麺用/めんよう]のポットのお[湯/ゆ]をぬるくするなど、[徹底抗戦/てっていこうせん]の[構/かま]えを[見/み]せている。",
-   "en": "",
+   "en": "Internet cafes are showing every sign of fighting to the bitter end against customers who refuse to pay the deposit. They serve them nothing but heavily watered-down drinks, and even keep the hot water for their cup noodles lukewarm.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

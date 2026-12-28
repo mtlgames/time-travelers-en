@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[友達/ともだち]が[携帯/けいたい]にストラップ２０[個位/こくらい]つけててさ。\nあの[美的/びてき]センスには[付/つ]いていけないなあ。\n[君/きみ]の[時代/じだい]でも[女子高生/じょしこうせい]はあんなことやってる？",
-   "en": "",
+   "en": "My friend has, like, 20 phone straps. Not my taste. Do high school girls still do that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "やってる[人/ひと]いるよ！",
-   "en": "",
+   "en": "Some people do!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あんまり[居/い]ないかな",
-   "en": "",
+   "en": "Not many, I think",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "マジ？",
-   "en": "",
+   "en": "Seriously?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "そっか……。",
-   "en": "",
+   "en": "I see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]？",
-   "en": "",
+   "en": "You okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ごめん。もう[眠/ねむ]いや。",
-   "en": "",
+   "en": "Sorry. I'm too sleepy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "おやすみ。",
-   "en": "",
+   "en": "Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

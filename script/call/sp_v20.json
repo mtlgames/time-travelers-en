@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[感動/かんどう]した！ サッカー！ [超楽/ちょうたの]しいね。\nロシアに[勝/か]っちゃうと[思/おも]わなかったよ。",
-   "en": "",
+   "en": "That was amazing! Soccer! It's super fun! I never thought we'd beat Russia.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[今日/きょう]、[日本代表/にほんだいひょう]の[祝勝会/しゅくしょうかい]を\nクラスのみんなでやるんだ。",
-   "en": "",
+   "en": "My whole class is having a victory party for Japan's team today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "ああっ！ [行/い]かなきゃ！\nじゃあ、まったねー。",
-   "en": "",
+   "en": "Oh! I've gotta go! Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

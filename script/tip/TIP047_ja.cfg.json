@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ある[人/ひと]には『クールで[知性的/ちせいてき]』と[言/い]われ、ある[人/ひと]には\\n『[地味/じみ]で[根暗/ねくら]』と[言/い]われる。[同/おな]じ[映画/えいが]を[観/み]ても、おの\\nおの[感想/かんそう]が[違/ちが]うのと[同/おな]じ。",
-   "en": "",
+   "en": "Some people call him 'cool and intellectual,' others call him 'drab and gloomy.' It is just like how everyone comes away from the same movie with a different impression.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

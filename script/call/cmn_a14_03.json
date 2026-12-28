@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "どう[思/おも]う？",
-   "en": "",
+   "en": "What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "だから、どう[思/おも]う？ [私/わたし]って[気/き]が[強/つよ]い？\nこの[前/まえ]、[友/とも]だちと\nバイトの[話/はなし]になったんだけど。",
-   "en": "",
+   "en": "I said, what do you think? Am I pushy? My friends and I were talking about jobs.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そうしたらみんな\n『みことは[気/き]が[強/つよ]すぎるから\n[接客業/せっきゃくぎょう]は[無理/むり]だ』って[言/い]うんだよ。",
-   "en": "",
+   "en": "And they all said, 'Mikoto, you're way too pushy to work with customers.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[失礼/しつれい]だと[思/おも]わない！？\n[接客/せっきゃく]なんて、[私余裕/わたしよゆう]だって！",
-   "en": "",
+   "en": "Isn't that rude!? I could handle customers, no sweat!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]、[出来/でき]るよ",
-   "en": "",
+   "en": "You'll do just fine",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "やめておいたほうがいい……",
-   "en": "",
+   "en": "Better not try it...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "うんっ。ありがと……。",
-   "en": "",
+   "en": "Yeah. Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もぉ！ [別/べつ]にいいじゃん！",
-   "en": "",
+   "en": "Geez! What's wrong with that!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[考/かんが]えてるの？",
-   "en": "",
+   "en": "Are you thinking about it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "じゃあ……ねっ。",
-   "en": "",
+   "en": "Okay... bye!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

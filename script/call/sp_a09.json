@@ -9,10 +9,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "あっ、そうだ。[私/わたし]の[方/ほう]から[報告/ほうこく]があったんだ。",
-   "en": "",
+   "en": "Oh, that's right. I've got some news for you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "この[前/まえ][設計/せっけい]したロックーン[気球/ききゅう]あったでしょ？",
-   "en": "",
+   "en": "You know that rockoon balloon I designed a while ago?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "うんうん",
-   "en": "",
+   "en": "Yeah, yeah",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "なんだっけ？",
-   "en": "",
+   "en": "What was that again?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "えーっ！ もう[忘/わす]れたの？",
-   "en": "",
+   "en": "Whaaat!? You forgot already?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[高高度気球/こうこうどききゅう]にモデルロケットを[設置/せっち]して\n[上空/じょうくう]からリフトオフするって[計画/けいかく]！",
-   "en": "",
+   "en": "My plan to hang a model rocket from a high-altitude balloon and launch it in midair!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[航空法/こうくうほう]に[抵触/ていしょく]するから\nダメになっちゃたんだけど……。",
-   "en": "",
+   "en": "It fell through because it was against the Aviation Act...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "それがね。",
-   "en": "",
+   "en": "Well, get this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "あれを[科学部/かがくぶ]の[先生/せんせい]が[見/み]て、\nすごく[気/き]に[入/い]ってくれてさ。",
-   "en": "",
+   "en": "The Science Club teacher saw it and really, really liked it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[北海道/ほっかいどう]の[宇宙技術関連ＮＰＯ/うちゅうぎじゅつかんれんエヌピーオー]に\n[話/はなし]をしてくれたの。",
-   "en": "",
+   "en": "And had a word with a space technology nonprofit in Hokkaido for me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "そしたら、さすがに[衛星軌道/えいせいきどう]まで\n[行/い]けるロケットは[無理/むり]だけど……。",
-   "en": "",
+   "en": "And, well, a rocket that can reach orbit is asking too much, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "その[ＮＰＯ/エヌピーオー]が[持/も]っている[実験場/じっけんじょう]で\nロックーン[実験/じっけん]をやっていいって。",
-   "en": "",
+   "en": "They said I can do a rockoon experiment at their own test site.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "でさ。いい[機会/きかい]だから、\n[気球/ききゅう]に[吊/つり][下/さ]げるロケットに[原子時計/げんしどけい]をいれて\n[確認/かくにん]してみようと[思/おも]うの。",
-   "en": "",
+   "en": "So, while I'm at it, I'm going to put an atomic clock in the rocket and test something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[相対性理論/そうたいせいりろん]の[言/い]う[時間/じかん]の[進/すす]み[方/かた]が[正/ただ]しいか。",
-   "en": "",
+   "en": "I'll see if time really passes the way relativity says it does.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "この[程度/ていど]の[規模/きぼ]の[実験/じっけん]じゃ、\n[何/なに]も[分/わ]からないと[思/おも]うけど。",
-   "en": "",
+   "en": "I don't think an experiment this small will tell us anything.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "でも、これが[君/きみ]との[時間間通信/じかんかんつうしん]を[解明/かいめい]する\n[第一歩/だいいっぽ]ってところかな。",
-   "en": "",
+   "en": "But call it the first step to figuring out our cross-time communication.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "インド[洋/よう]あたりでもっと[大掛/おおが]かりな[実験/じっけん]\nしてみたいんだけどね。",
-   "en": "",
+   "en": "I'd love to do a much bigger one, though, somewhere like the Indian Ocean.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "なんでまたインド[洋/よう]？",
-   "en": "",
+   "en": "Why the Indian Ocean?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "カレーが[好/す]きなのか？",
-   "en": "",
+   "en": "Do you like curry or what?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[地球/ちきゅう]の[自転/じてん]を[利用/りよう]して、[赤道上/せきどうじょう]からロケットを\n[衛星軌道上/えいせいきどうじょう]まで[打/う]ち[上/あ]げるには、インド[洋/よう]が\n[一番効率/いちばんこうりつ]がいいんだよ。",
-   "en": "",
+   "en": "To use Earth's spin and reach orbit from the equator, the Indian Ocean's the best spot.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "それにインドはロケット[打/う]ち[上/あ]げビジネスにも\n[力/ちから]をいれているし。",
-   "en": "",
+   "en": "Plus, India's putting a lot into the rocket launch business.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "カレーは[好/す]きだけど\n[私/わたし]は[欧風/おうふう]カレーがいいかな……。",
-   "en": "",
+   "en": "I do like curry, but I prefer the European style...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "ここはさ、なんでインド[洋/よう]なの？\nって[突/つ]っ[込/こ]んでほしいとこなんだけど。",
-   "en": "",
+   "en": "This is where you're supposed to jump in with, 'Why the Indian Ocean?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "[終/お]わったら[結果報告/けっかほうこく]するから\nつまらなくても[聞/き]いてよね！\nじゃあ、[準備/じゅんび]があるからそろそろ[切/き]るね。",
-   "en": "",
+   "en": "I'll report back, so listen even if it's dull! Okay, I've got to get ready. Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

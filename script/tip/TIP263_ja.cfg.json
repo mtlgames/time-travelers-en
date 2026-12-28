@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[有理/ゆうり]の[裸眼/らがん]の[視力/しりょく]は０．０５。マスクを[着/つ]けるために[眼鏡/めがね]をとった[場合/ばあい]、みことの[顔/かお]を５メートル[先/さき]からでも[判別/はんべつ]できないほど[視力/しりょく]が[悪/わる]い。[以前/いぜん]、[部室/ぶしつ]で[眼鏡/めがね]をとったとき、みことと[雅人/まさと]の[区別/くべつ]がつかず、みことに[呆/あき]れられたことがあった。",
-   "en": "",
+   "en": "Yuri's eyesight without glasses is 0.05. If he took them off to put on a mask, he would be too nearsighted to recognize Mikoto's face even from five meters away. He once took off his glasses in the clubroom and could not tell Mikoto from Masato, much to Mikoto's exasperation.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

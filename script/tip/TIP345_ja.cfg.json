@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "そんな[統計/とうけい]はありません。すみません。タイムトラベラーズの[企画/きかく]を[考/かんが]えていた[時/とき]に、[浮/う]かんだアイディアの１つです。でも[案外/あんがい][当/あ]たっているかも……と[思/おも]っています。【イシイ】",
-   "en": "",
+   "en": "There are no such statistics. I'm sorry. It's one of the ideas that came to me while I was planning Time Travelers. Still, I suspect it may be surprisingly close to the truth... -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

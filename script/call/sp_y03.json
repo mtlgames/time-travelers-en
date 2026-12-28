@@ -9,10 +9,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "立ちモーション確認用イベント３です。\nこれは全て立ちモーションです\nフェイシャルは全てデフォルトを使用",
-   "en": "",
+   "en": "Standing motion test event 3. All standing motions. All faces use the default.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "必ず背景が自宅以外であることを確認して下さい。\n再生箇所が自宅だった場合は正常に動作しません。\nそれでは再生が開始されます。",
-   "en": "",
+   "en": "Make sure the background is not home, or it will not work. Playback starts now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "驚く「再生準備」○で再生開始",
-   "en": "",
+   "en": "Surprised: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "No101驚く「再生中」",
-   "en": "",
+   "en": "No.101 Surprised: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "握りこぶしを作る（怒る）「再生準備」○で再生開始",
-   "en": "",
+   "en": "Clench fist (angry): Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "No.102握りこぶしを作る（怒る）「再生中」",
-   "en": "",
+   "en": "No.102 Clench fist (angry): Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "上に視線外し「再生準備」○で再生開始",
-   "en": "",
+   "en": "Look away upward: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "No.103上に視線外し「再生中」",
-   "en": "",
+   "en": "No.103 Look away upward: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "片手をうちわにして仰ぐ「再生準備」○で再生開始",
-   "en": "",
+   "en": "Fan self with one hand: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "No.104片手をうちわにして仰ぐ「再生中」",
-   "en": "",
+   "en": "No.104 Fan self with one hand: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "片手を口に当てて寒さを「再生準備」○で再生開始",
-   "en": "",
+   "en": "Hand to mouth against the cold: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "No.105片手を口に当てて寒さを「再生中」",
-   "en": "",
+   "en": "No.105 Hand to mouth against the cold: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "口を手に当ててあくびをする「再生準備」○で再生開始",
-   "en": "",
+   "en": "Yawn behind hand: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "No.106口を手に当ててあくびをする「再生中」",
-   "en": "",
+   "en": "No.106 Yawn behind hand: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "くしゃみ「再生準備」○で再生開始",
-   "en": "",
+   "en": "Sneeze: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "No.107くしゃみ「再生中」",
-   "en": "",
+   "en": "No.107 Sneeze: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "片手を上下に振る（怒る）「再生準備」○で再生開始",
-   "en": "",
+   "en": "Shake hand up and down (angry): Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "No.108片手を上下に振る（怒る）「再生中」",
-   "en": "",
+   "en": "No.108 Shake hand up and down (angry): Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "うつむいて首を左右に振る「再生準備」○で再生開始",
-   "en": "",
+   "en": "Look down and shake head: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "No.109うつむいて首を左右に振る「再生中」",
-   "en": "",
+   "en": "No.109 Look down and shake head: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "少し上をむいて深呼吸「再生準備」○で再生開始",
-   "en": "",
+   "en": "Look up a little, deep breath: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "No.110少し上をむいて深呼吸「再生中」",
-   "en": "",
+   "en": "No.110 Look up a little, deep breath: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "人差し指を点ててひらめいた感じ「再生準備」○で再生開始",
-   "en": "",
+   "en": "Raise finger, bright idea: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "No.111人差し指を点ててひらめいた感じ「再生中」",
-   "en": "",
+   "en": "No.111 Raise finger, bright idea: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "立ちモーション確認用イベント３終了",
-   "en": "",
+   "en": "End of standing motion test event 3",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

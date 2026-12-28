@@ -9,10 +9,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[今日/きょう]は[楽/たの]しかった。\nありがと。",
-   "en": "",
+   "en": "I had fun today. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "こっちは[楽/たの]しくなかった",
-   "en": "",
+   "en": "Well, I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "また、どこか[行/い]こうね。",
-   "en": "",
+   "en": "Let's go somewhere again, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "……そう。……[私/わたし]ばっかり\n[楽/たの]しんじゃったみたいだね……ごめん。",
-   "en": "",
+   "en": "...Oh. ...I guess I was the only one having fun... Sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "……じゃあ、[帰/かえ]るね。",
-   "en": "",
+   "en": "...Okay, I'm going home.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ちょっと……なんとか[言/い]ってよ。",
-   "en": "",
+   "en": "Hey... Say something, will you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "こっちは[楽/たの]しくなかった",
-   "en": "",
+   "en": "Well, I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "じゃあ、また。",
-   "en": "",
+   "en": "Okay, see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[家/いえ]まで[送/おく]るよ",
-   "en": "",
+   "en": "I'll see you home",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "バイバイ",
-   "en": "",
+   "en": "Bye-bye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "うん……[一緒/いっしょ]に[行/い]こ。",
-   "en": "",
+   "en": "Yeah... Let's go together.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "　　フェードアウト→自宅前",
-   "en": "",
+   "en": "Fade out, to the front of her house",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "うん。バイバイ。またね。",
-   "en": "",
+   "en": "Yeah. Bye-bye. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "そんな[顔/かお]しないでよ。\n[楽/たの]しかったデートの[締/し]めくくりなんだから。",
-   "en": "",
+   "en": "Don't make that face. This is the end of a really fun date.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "ほら……[笑/わら]って。",
-   "en": "",
+   "en": "Come on... Smile.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "そう、そう。じゃ、また[明日/あした]ね。",
-   "en": "",
+   "en": "There, that's it. Okay, see you tomorrow.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

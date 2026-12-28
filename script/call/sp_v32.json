@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もしもし？ [今日/きょう]、[本屋/ほんや]に[行/い]ったんだけどさ。",
-   "en": "",
+   "en": "Hello? So, I went to the bookstore today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[最近/さいきん]、１[冊/さつ]の[百科事典/ひゃっかじてん]を[細/こま]かく[分/わ]けて[毎週/まいしゅう]\n[買/か]って[集/あつ]めるみたいな[本/ほん]が[流行/はや]ってるみたい。",
-   "en": "",
+   "en": "It seems encyclopedias split into little parts you buy every week are popular now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[知/し]りたいことをすぐに[調/しら]べられないから\n[不便/ふべん]だと[思/おも]うんだけど……。",
-   "en": "",
+   "en": "I'd think it's a pain not being able to look things up right away...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[定期購読/ていきこうどく]してる[子/こ]は\n[少/すこ]しずつ[集/あつ]める[感覚/かんかく]が[楽/たの]しいんだって。",
-   "en": "",
+   "en": "Kids who subscribe say it's fun collecting it bit by bit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[今度/こんど]、[模型/もけい]のパーツが[入/はい]ってて、\n１００[冊/さつ][買/か]ってやっと[完成/かんせい]するシリーズも\n[出/で]るらしいけど。",
-   "en": "",
+   "en": "I hear there'll be one with model parts that takes 100 issues to finish.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[完成/かんせい]まで、そんなに[待/ま]てないよ。",
-   "en": "",
+   "en": "I can't wait that long for it to be done.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "まさか[未来/みらい]ではさらに\nバージョンアップして、[一生/いっしょう]かけて\n[集/あつ]める[本/ほん]とか[出/で]てないよね？",
-   "en": "",
+   "en": "Don't tell me the future's got books that take a whole lifetime to collect?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "さすがにそれはない",
-   "en": "",
+   "en": "No, nothing that extreme",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[一生/いっしょう]かけて[集/あつ]めるのが[普通/ふつう]",
-   "en": "",
+   "en": "A lifetime is the norm",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "まあ、そうだよね。\nみんなそこまで[気/き]が[長/なが]くないよね……。",
-   "en": "",
+   "en": "Well, I guess not. No one's that patient...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "まさか……[嘘/うそ]でしょ？\nそんなにひどい[時代/じだい]になってるわけ？",
-   "en": "",
+   "en": "No way... You're kidding, right? Have times gotten that bad?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[黙/だま]ってるってことは、もしかして……。",
-   "en": "",
+   "en": "If you're not saying anything, does that mean...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "……もうこれ[以上/いじょう]、[聞/き]くのはやめておく。\n[私/わたし]は[本/ほん]の[明/あか]るい[未来/みらい]を[願/ねが]うよ。",
-   "en": "",
+   "en": "...I won't ask any more. I'll just pray that books have a bright future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "じゃあ[今日/きょう]はもう[切/き]るね。\n……はぁ。",
-   "en": "",
+   "en": "Okay, I'm hanging up for today. ...*Sigh*.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

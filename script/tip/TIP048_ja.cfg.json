@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[有理/ゆうり]は[小学/しょうがく]５[年/ねん]の[頃/ころ]から、『[粋/いき]なジョーク』を[思/おも]いつくと、[忘/わす]れないようにひそかにノートに[書/か]き[留/と]めてきた。\\n『[粋/いき]なジョーク[集/しゅう]』と[銘打/めいう]たれたそのノートは、[有理/ゆうり]の[部屋/へや]の[本棚/ほんだな]で[大切/たいせつ]に[保管/ほかん]され、すでに１９[冊/さつ]めに[突入/とつにゅう]している。",
-   "en": "",
+   "en": "Ever since fifth grade, whenever Yuri has come up with a 'classy joke,' he has secretly written it down in a notebook so as not to forget it.\\nTitled 'The Classy Joke Collection,' these notebooks are carefully kept on the bookshelf in his room. He is already on volume 19.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

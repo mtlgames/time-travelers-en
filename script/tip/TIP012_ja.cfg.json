@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[平日/へいじつ]の[夜/よる]７[時/じ]から[放送/ほうそう]されている[報道番組/ほうどうばんぐみ]。テレビファイブが『[報道/ほうどう]のファイブ』と[呼/よ]ばれるのは、ゴールデン\\nタイムにこの[番組/ばんぐみ]が[放送/ほうそう]されていることが[大/おお]きい。",
-   "en": "",
+   "en": "A news program broadcast on weekdays from seven in the evening. Having it on in prime time is a big part of why TV Five is known as 'Five for News.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

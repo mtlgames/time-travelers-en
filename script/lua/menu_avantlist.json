@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "char",
    "jp": "アバンタイトル",
-   "en": "",
+   "en": "Avant-Title",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local text = "
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／１５：００",
-   "en": "",
+   "en": "15:00 Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／１６：００",
-   "en": "",
+   "en": "16:00 Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／１７：００",
-   "en": "",
+   "en": "17:00 Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／１８：００",
-   "en": "",
+   "en": "18:00 Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／１９：００",
-   "en": "",
+   "en": "19:00 Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[予告/よこく]／タイムトラベラー[編/へん]",
-   "en": "",
+   "en": "Time Traveler Preview",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

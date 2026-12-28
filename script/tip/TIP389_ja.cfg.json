@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "そうです。[運命/うんめい]はそこのあなたが[決定/けってい]しているのです。\\n【[北島/きたじま]】",
-   "en": "",
+   "en": "That's right. The one deciding their fate is you, right there. -- Kitajima",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

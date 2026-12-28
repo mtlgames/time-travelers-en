@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "やってしまいました……。[私/わたし]が[思/おも]った[通/とお]り、\\nあの[人/ひと]はコスプレして[街/まち]に[出/で]るのが[好/す]きな\\n[人/ひと]だったみたいです。<I>",
-   "en": "",
+   "en": "I've done it now... It looks like he really was just someone who enjoys going out in cosplay, as I thought.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "お[手数/てすう]ですが、[時間/じかん]を[巻/ま]き[戻/もど]して、[選択/せんたく]をやり[直/なお]していただけませんか？<I>",
-   "en": "",
+   "en": "I'm sorry to trouble you, but could you turn back time and choose again?<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

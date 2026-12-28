@@ -1,0 +1,62 @@
+"""Texture and archive writers. The archive tests need work/extract (tools/unpack.py)."""
+from pathlib import Path
+import struct
+import sys
+
+from PIL import Image, ImageChops, ImageDraw
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import level5
+
+MENU = ROOT / "work/extract/mem/psp/menu"
+needs_disc = pytest.mark.skipif(not MENU.is_dir(), reason="run tools/unpack.py first")
+
+
+def test_compress():
+    for data in (b"", b"abc", b"abc" * 5000, bytes(range(256)) * 40, bytes(20000)):
+        assert level5.decompress(level5.compress(data)) == data
+
+
+@needs_disc
+def test_repack_is_identical():
+    paths = sorted(p for p in MENU.glob("*.x[ac]"))[::6]
+    assert len(paths) > 8
+    for path in paths:
+        data = path.read_bytes()
+        assert level5.repack(data, {}) == data, path
+
+
+@needs_disc
+def test_encode():
+    data = dict(level5.xpck((MENU / "qte_telop01.xa").read_bytes()))["000.xi"]
+    before = level5.imgp(data)
+    assert ImageChops.difference(level5.imgp(level5.encode(data, before)), before).getbbox() is None
+    after = before.copy()
+    ImageDraw.Draw(after).rectangle((8, 4, 40, 20), fill=(255, 0, 0, 255))
+    made = level5.imgp(level5.encode(data, after))
+    assert ImageChops.difference(made, after).getbbox() is None
+
+
+def test_quantize_keeps_unchanged_pixels():
+    before = Image.new("RGBA", (64, 64), (10, 20, 30, 255))
+    after = before.copy()
+    for x in range(64):
+        for y in range(16):
+            after.putpixel((x, y), (x * 4, y * 16, (x * y) % 256, 255))
+    palette, pixels = level5.quantize(after, before)
+    colours = struct.unpack("<256I", palette)
+    assert all(colours[p] == 0xFF1E140A for p in pixels[16 * 64:])
+    error = [max(abs((colours[p] >> s & 255) - c) for s, c in zip((0, 8, 16), after.getpixel((i % 64, i // 64))))
+             for i, p in enumerate(pixels[:16 * 64])]
+    assert sum(error) / len(error) < 12
+
+
+@needs_disc
+def test_move():
+    data = (MENU / "qte_telop01.xa").read_bytes()
+    assert level5.sprites(data) == [("000.pbi", [(95, -4, 372, 40, -145, -36, 132, 8)])]
+    wide = level5.move(data, {("000.pbi", 0): (40, None, 430, None, -200, None, 190, None)})
+    assert level5.sprites(wide) == [("000.pbi", [(40, -4, 430, 40, -200, -36, 190, 8)])]
+    assert level5.move(data, {}).count(b"XPVB") == 1

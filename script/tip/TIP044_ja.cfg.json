@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":movie=#/mov/tip0410.moflex:pos=32,40:[電荷/でんか]を[帯/お]びた[粒子/りゅうし]である[荷電粒子/かでんりゅうし]を[加速/かそく]させるため\\nに[作/つく]られた[装置/そうち]。[世界最大/せかいさいだい]の[加速器/かそくき]は、[ＣＥＲＮ/セルン]の[直径約/ちょっけいやく]７ｋｍ[大型/おおがた]ハドロン[衝突/しょうとつ]\\n[型加速器/がたかそくき]（[ＬＨＣ/エルエイチシー]）だが、[素粒子実験/そりゅうしじっけん]や[医療/いりょう]のために[使用/しよう]されるコンパクトなものもある。",
-   "en": "",
+   "en": "A device built to accelerate charged particles, that is, particles carrying an electric charge. The largest accelerator in the world is CERN's Large Hadron Collider (LHC), about 7 km in diameter, but there are also compact ones used for particle experiments and medicine.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

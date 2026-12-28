@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[彼女/かのじょ]の[耳/みみ]が[少/すこ]し[欠/か]けているのは、ネズミにかじられたから。",
-   "en": "",
+   "en": "Her ear is slightly chipped because a mouse gnawed on it.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

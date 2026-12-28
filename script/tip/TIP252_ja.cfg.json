@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[新道/しんどう]が[独自/どくじ]に[作成/さくせい]した[統計/とうけい]によると、サングラスをかけることによって、[実際/じっさい]よりも[平均/へいきん]で１２８％セレブっぽく[見/み]えるのだという。だが、その[統計/とうけい]データのソースについては、[新道/しんどう]の[重要機密/じゅうようきみつ]であり、[決/けっ]して[他人/たにん]にはうかがい[知/し]ることはできない。",
-   "en": "",
+   "en": "According to statistics compiled by Shindo himself, wearing sunglasses makes you look on average 128% more like a celebrity than you really are. The source of those statistics, however, is one of Shindo's top secrets, and no one else can ever hope to learn it.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

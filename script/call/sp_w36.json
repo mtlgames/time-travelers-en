@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[東大/とうだい]の[小柴名誉教授/こしばめいよきょうじゅ]が\nニュートリノ[観測/かんそく]の[功績/こうせき]でノーベル[賞/しょう]を\n[受賞/じゅしょう]したんだよ！",
-   "en": "",
+   "en": "Professor Emeritus Koshiba of Tokyo U won the Nobel Prize for observing neutrinos!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "すっごいよねぇ。ノーベル[賞/しょう]かぁ。\n[私/わたし]もいつか……むふふふ。",
-   "en": "",
+   "en": "Isn't it amaaazing? The Nobel Prize, huh. Maybe someday I'll... heh heh heh.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "あっ！ ごめんごめん。\nいろいろと[妄想/もうそう]しちゃった。",
-   "en": "",
+   "en": "Oh! Sorry, sorry. I got lost in my daydreams.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "でも、[私/わたし]とキミとの[通信/つうしん]の[理論/りろん]を[解明/かいめい]したら\nノーベル[賞/しょう]だって[夢/ゆめ]じゃないよ。\nだから、キミもしっかり[協力/きょうりょく]してね。",
-   "en": "",
+   "en": "But if I crack how our calls work, I could even win a Nobel Prize. So help me out!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

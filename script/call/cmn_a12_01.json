@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もしもしぃ？",
-   "en": "",
+   "en": "Hellooo?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "ねぇねぇ、[聞/き]いて！\n[久/ひさ]しぶりに[体重計/たいじゅうはか]ったらさ……",
-   "en": "",
+   "en": "Hey, hey, listen! I got on the scale for the first time in ages, and...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うわっ。\n[私/わたし]、なんてこと[話/はな]そうとしてるの。\nあんまり[嬉/うれ]しくてつい。[危/あぶ]ない、[危/あぶ]ない。",
-   "en": "",
+   "en": "Whoa. What was I about to say!? I was so happy, it nearly slipped out. Close one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なし。\n[今/いま]のなしだから、[聞/き]かなかったことにして。",
-   "en": "",
+   "en": "Scratch that. I take it back, so pretend you never heard it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "わかった",
-   "en": "",
+   "en": "Got it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[無理/むり]",
-   "en": "",
+   "en": "No way",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ごめん、ごめん。",
-   "en": "",
+   "en": "Sorry, sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[女/おんな]の[子/こ]にそんなの[聞/き]かないでよ！",
-   "en": "",
+   "en": "Don't ask a girl that kind of thing!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

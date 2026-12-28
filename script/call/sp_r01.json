@@ -9,10 +9,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "もう[完成/かんせい]した？",
-   "en": "",
+   "en": "Is it finished yet?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "もう[完成/かんせい]した？",
-   "en": "",
+   "en": "Is it finished yet?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[簡単/かんたん]に[言/い]わないでよ。\nもし[地球周回軌道/ちきゅうしゅうかいきどう]まで[衛星/えいせい]をあげるとすれば\n[秒速約/びょうそくやく]８キロのスピードが[必要/ひつよう]なんだから。",
-   "en": "",
+   "en": "Easy for you to say. Getting a satellite into Earth orbit takes about 8 km a second.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[速/はや]いね",
-   "en": "",
+   "en": "That's fast",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[難/むずか]しいの？",
-   "en": "",
+   "en": "Is it hard?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[速/はや]いどころの[話/はなし]じゃないんだって。",
-   "en": "",
+   "en": "'Fast' doesn't even begin to cover it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[簡単/かんたん]なわけないでしょ？",
-   "en": "",
+   "en": "Of course it's not easy!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[話/はなし][振/ふ]っといて、[無視/むし]？",
-   "en": "",
+   "en": "You bring it up, and then you ignore me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "まぁ……",
-   "en": "",
+   "en": "Well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[実際は重力損出/じっさいじゅうりょくそんしゅつ]や[空気抵抗/くうきていこう]があるから\nもっと[必要/ひつよう]だし。",
-   "en": "",
+   "en": "In practice there's gravity loss and air resistance, so you need even more.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[重力/じゅうりょく]を[振/ふ]り[切/き]るにはものすごい[推進力/すいしんりょく]が[必要/ひつよう]で\nそれを[私/わたし][一人/ひとり]で[準備/じゅんび]するのは[大変/たいへん]なんだから！",
-   "en": "",
+   "en": "Breaking free of gravity takes incredible thrust, and it's hard to manage that all alone!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

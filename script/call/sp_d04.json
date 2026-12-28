@@ -9,10 +9,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "　時間経過演出→フェードイン。",
-   "en": "",
+   "en": "Time passes, then fade in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "はぁ……[久々/ひさびさ]に[人前/ひとまえ]で[歌/うた]ったよ。\n[緊張/きんちょう]して、ちょっと[間違/まちが]えちゃった。",
-   "en": "",
+   "en": "Phew... I haven't sung in front of anyone in ages. I got nervous and messed up a bit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "[拍手/はくしゅ]をする",
-   "en": "",
+   "en": "Applaud",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "[大/おお]げさにほめる",
-   "en": "",
+   "en": "Praise her to the skies",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "ありがと。",
-   "en": "",
+   "en": "Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "ちょっと……オーバーだよ。[恥/は]ずかしいって。",
-   "en": "",
+   "en": "Hey... That's way over the top. You're embarrassing me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "ありゃ？\nもしかして、[黙/だま]っちゃうくらい[感動/かんどう]した？",
-   "en": "",
+   "en": "Uh-oh. Were you so moved you're speechless?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[私/わたし]の[歌/うた]もなかなかなのかな？",
-   "en": "",
+   "en": "Maybe I'm not such a bad singer after all?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "カラオケもたまにはいいね。\nなんかスッとした[感/かん]じ。",
-   "en": "",
+   "en": "Karaoke's nice once in a while. I feel kinda refreshed.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[次/つぎ]はキミの[番/ばん]だよ。[何/なに]を[歌/うた]ってくれるの？",
-   "en": "",
+   "en": "You're up next. What are you going to sing for me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "[最新/さいしん]のポップス",
-   "en": "",
+   "en": "The latest pop song",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "[懐/なつ]かしめのバラード",
-   "en": "",
+   "en": "An old-school ballad",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "[何/なに]これ？　すごくいい[曲/きょく]！",
-   "en": "",
+   "en": "What is this? It's such a great song!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "こんなの[聞/き]いたことない。\nこれが[未来/みらい]の[曲/きょく]かあ。\n[未来/みらい]……あなどれないわ。",
-   "en": "",
+   "en": "I've never heard anything like it. So this is future music... The future's no joke.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "あっ！　さっすがツボ[抑/おさ]えてるね。",
-   "en": "",
+   "en": "Oh! You sure know how to pick 'em.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "この[曲/きょく]、みんな[好/す]きだよね。\nすっごい[流行/はや]ってるし。",
-   "en": "",
+   "en": "Everybody loves this song. It's a massive hit right now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "ん？　[黙/だま]ってごまかすつもり？",
-   "en": "",
+   "en": "Hm? Trying to get out of it by keeping quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "ダメだよ！　[絶対/ぜったい][歌/うた]ってもらうからね。",
-   "en": "",
+   "en": "No way! You're singing, and that's final.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "[最新/さいしん]のポップス",
-   "en": "",
+   "en": "The latest pop song",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "[懐/なつ]かしめのバラード",
-   "en": "",
+   "en": "An old-school ballad",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→フェードイン",
-   "en": "",
+   "en": "Fade out (time passes), then fade in",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "あ、そろそろ[時間/じかん]か。\nはぁ……[楽/たの]しかった！",
-   "en": "",
+   "en": "Oh, our time's almost up. Ahh... That was fun!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "カラオケってストレス[発散/はっさん]にいいよね。",
-   "en": "",
+   "en": "Karaoke's great for blowing off steam, isn't it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "ストレスたまってたの？",
-   "en": "",
+   "en": "Were you stressed out?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "ストレスなんてないんじゃ？",
-   "en": "",
+   "en": "You, stressed? Really?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "うーん……ちょっとね。\nでももう[全部/ぜんぶ][吹/ふ]き[飛/と]んだ。\nこれで[明日/あした]から[頑張/がんば]れる。",
-   "en": "",
+   "en": "Mmm... A little. But it's all blown away now. I'm ready to take on tomorrow.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "……むっ。[人/ひと]のことそんな[風/ふう]に[見/み]てるわけ？",
-   "en": "",
+   "en": "...Hmph. So that's how you see me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "なに？　その[目/め]。\nもう……[私/わたし]だってストレスぐらいありますよ。",
-   "en": "",
+   "en": "What? What's that look for? Geez... Even I get stressed, thank you very much.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "でも、そんな[深刻/しんこく]じゃないんだ。\n[私/わたし]は[進路/しんろ]がハッキリしてるし。",
-   "en": "",
+   "en": "It's nothing serious, though. I already know what I want to do with my life.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "[他/ほか]の[子/こ]たちよりは、\nストレス[少/すく]ない[方/ほう]じゃないかな。",
-   "en": "",
+   "en": "I probably get less stressed than most of my classmates.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "あ！　やばい。\n[時間/じかん]、[時間/じかん]！　[早/はや]く[出/で]よ！",
-   "en": "",
+   "en": "Oh no! Look at the time! Hurry, let's get out of here!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "　フェードアウト→駅前へ",
-   "en": "",
+   "en": "Fade out, to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

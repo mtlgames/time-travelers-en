@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[正式商品名/せいしきしょうひんめい]『ほっこり[手/て]ごね[肉/にく]まん』。２５[種類以上/しゅるいいじょう]の[香辛料/こうしんりょう]を[用/もち]いたファイブレベルンこだわりの[肉/にく]まん。[千里子/ちりこ]いわく、『[中国/ちゅうごく]で[食/た]べた[肉/にく]まんの[味/あじ]とそっくり』とのこと。[開発者/かいはつしゃ]いわく、『[日本人/にほんじん][向/む]けの[味付/あじつ]けにこだわった』とのこと。",
-   "en": "",
+   "en": "Officially called the 'Heartwarming Hand-Kneaded Pork Bun.' Five Leven's pride and joy, made with at least 25 different spices. According to Chiriko, 'They taste just like the pork buns I had in China.' According to the developer, 'We went to great lengths to season them for the Japanese palate.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

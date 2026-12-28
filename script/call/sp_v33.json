@@ -9,10 +9,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "もしもし？ これから\nクリスマスパーティアンド[忘年会/ぼうねんかい]なんだ。\n[参加者/さんかしゃ]は[弓道部/きゅうどうぶ]のメンバーだよ。",
-   "en": "",
+   "en": "Hello? I'm off to a Christmas and year-end party with the archery club.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "いいなぁ……",
-   "en": "",
+   "en": "Lucky you...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[男子部員/だんしぶいん]も[一緒/いっしょ]？",
-   "en": "",
+   "en": "Are the boys going too?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[本気/ほんき]？",
-   "en": "",
+   "en": "Are you serious?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[女子高生/じょしこうせい]の[集団/しゅうだん]にキミが[混/ま]ざったら、あまりの\n[騒/さわ]がしさに１５[分/ふん]もいられないと[思/おも]うよ。",
-   "en": "",
+   "en": "In a pack of high school girls, you wouldn't last 15 minutes with all the noise.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ううん、[女子/じょし]だけだよ。\nみんなでお[菓子/かし][食/た]べて、プレゼント[交換/こうかん]！\nすっごい[楽/たの]しみ。",
-   "en": "",
+   "en": "No, it's girls only. We'll all eat sweets and swap presents! I can't wait.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "あー……。",
-   "en": "",
+   "en": "Ahh...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[今年/ことし]は[友達/ともだち]と[約束/やくそく]しちゃったけど、\n[来年/らいねん]は[予定/よてい]……[空/あ]けておいてもいいよ。",
-   "en": "",
+   "en": "I promised my friends this year, but next year... I could keep my schedule open.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もちろん、[私/わたし]をその[気/き]に\nさせてくれたらだけど！",
-   "en": "",
+   "en": "Only if you can talk me into it, of course!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[今年/ことし]は[別々/べつべつ]だけど、[楽/たの]しいイブを[過/す]ごしてね。\n[私/わたし]もみんなと[楽/たの]しんでくるよ。",
-   "en": "",
+   "en": "We're apart this year, but have a fun Christmas Eve. I'll have fun with everyone too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[何/なに]～？ [寂/さみ]しいの？ [疎外感/そがいかん]？\nいい[子/こ]にしてたら[来年/らいねん]は[一緒/いっしょ]に\n[過/す]ごしてあげようかな。",
-   "en": "",
+   "en": "Whaaat? Lonely? Left out? Be good, and maybe I'll spend it with you next year.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "じゃ、[私/わたし]は[仲間/なかま]と[一緒/いっしょ]に\n[楽/たの]しいひとときを[過/す]ごしてくるよ。",
-   "en": "",
+   "en": "Okay, I'm off to have a great time with my friends.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "まぁ、[弓道部/きゅうどうぶ]とクリスマスって、\nちょっとミスマッチな[感/かん]じだけど、\n[今日/きょう]だけキューピット……みたいな[感/かん]じで。",
-   "en": "",
+   "en": "Archery club and Christmas don't quite match, but just for today, we're like... Cupids.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "じゃあ、そろそろ\nみんな[集/あつ]まる[頃/ころ]だから[行/い]くね。",
-   "en": "",
+   "en": "Okay, everyone should be getting there soon, so I'm off.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

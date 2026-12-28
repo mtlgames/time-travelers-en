@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[時空/じくう]とは[時間/じかん]を[空間/くうかん]として[扱/あつか]う[概念/がいねん]だが、アインシュタインの[相対性/そうたいせい][理論/りろん]によって、[重力/じゅうりょく]とは、この[時空/じくう]の[歪/ゆが]みであると[説明/せつめい]された。したがって、[甲斐/かい]はロストホールによって[何/なん]らかの[重力場/じゅうりょくば]が[発生/はっせい]したと[予測/よそく]しているのかもしれない。",
-   "en": "",
+   "en": "Spacetime is a concept that treats time as space, and Einstein's theory of relativity explained gravity as a distortion of this spacetime. Kai may therefore be predicting that the Lost Hole has given rise to some kind of gravitational field.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

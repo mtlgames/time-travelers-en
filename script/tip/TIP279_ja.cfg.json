@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[低線量放射線/ていせんりょうほうしゃせん]の[生体影響/せいたいえいきょう]に[関/かん]する[研究/けんきゅう]。[中性子線/ちゅうせいしせん]の[生体影響/せいたいえいきょう]や、[発/はつ]がんリスク[解析研究/かいせきけんきゅう]、[継世代影響/けいせだいえいきょう]など。",
-   "en": "",
+   "en": "Research on the biological effects of low-dose radiation. It covers the biological effects of neutron radiation, analysis of cancer risk, effects on later generations and more.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip2400.xc:pos=50,60:[新道/しんどう]が[愛用/あいよう]しているサングラスは、[映画/えいが]『バック・トゥ・ザ・フューチャー』のレプリカモデル。[元/もと]はタイムマシン[詐欺/さぎ]の[小道具/こどうぐ]として、ネット[通販/つうはん]で[購入/こうにゅう]したものだが、[篠原/しのはら]の[手/て]により[強力/きょうりょく]な[遮光/しゃこう][処理/しょり]が[施/ほどこ]された。",
-   "en": "",
+   "en": "Shindo's favorite sunglasses are a replica of the pair in the film 'Back to the Future.' He originally bought them online as a prop for his time machine scam, but Shinohara has since given them a powerful light-blocking treatment.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

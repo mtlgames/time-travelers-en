@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "char",
    "jp": "『タイムトラベラーズ』の[遊/あそ]び[方/かた]",
-   "en": "",
+   "en": "How to Play Time Travelers",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "char",
    "jp": "ＴＩＰＳとは？",
-   "en": "",
+   "en": "About TIPS",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[選択肢/せんたくし]とは？",
-   "en": "",
+   "en": "About Choices",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "char",
    "jp": "ＰＣＥとは？",
-   "en": "",
+   "en": "About PCEs",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムストップとは？",
-   "en": "",
+   "en": "About Time Stops",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[他/ほか]の[主人公/しゅじんこう]の[運命/うんめい]への[影響/えいきょう]",
-   "en": "",
+   "en": "Affecting Others' Fates",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムトラベルチャートとは？",
-   "en": "",
+   "en": "The Time Travel Chart",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "char",
    "jp": "ＴＩＰＳリストとは？",
-   "en": "",
+   "en": "The TIPS List",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "char",
    "jp": "オートセーブとは？",
-   "en": "",
+   "en": "About Auto Save",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "char",
    "jp": "オートプレイとは？",
-   "en": "",
+   "en": "About Auto Play",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "char",
    "jp": "スキッププレイとは？",
-   "en": "",
+   "en": "About Skip Play",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "char",
    "jp": "テキストログとは？",
-   "en": "",
+   "en": "The Text Log",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムトラベルチャート[開放/かいほう]",
-   "en": "",
+   "en": "Time Travel Chart Unlocked",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "char",
    "jp": "タイムロックとは？",
-   "en": "",
+   "en": "About Time Locks",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "char",
    "jp": "あらすじとは？",
-   "en": "",
+   "en": "About Story So Far",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_title01 = env:Text_CreateSet"
   },
   {

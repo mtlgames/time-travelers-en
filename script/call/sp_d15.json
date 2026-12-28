@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[友/とも]だちが[先生/せんせい]を[好/す]きになっちゃったみたい。",
-   "en": "",
+   "en": "I think my friend's fallen for a teacher.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[先生/せんせい]は[独身/どくしん]だし、[問題/もんだい]ないと[思/おも]うけど、\n[応援/おうえん]してあげていいのかな？",
-   "en": "",
+   "en": "The teacher's single, so I don't see a problem. But should I encourage my friend?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[応援/おうえん]してあげればいい",
-   "en": "",
+   "en": "You should encourage them",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[卒業/そつぎょう]まで[我慢/がまん]させないと",
-   "en": "",
+   "en": "Make them wait to graduate",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "そうだね。\n[私/わたし]も[応援/おうえん]してあげたいとは[思/おも]うんだ。\nただね……",
-   "en": "",
+   "en": "Yeah. I do want to support them. It's just...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うーん、そうだよね……。[友/とも]だちはともかく\n[先生/せんせい]の[立場/たちば]も[考/かんが]えてあげないとね。",
-   "en": "",
+   "en": "Mmm, you're right... I have to think about what this means for the teacher, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "まさか……うらやましいとか[思/おも]ってる？",
-   "en": "",
+   "en": "Don't tell me... you're jealous?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[応援/おうえん]してあげればいい",
-   "en": "",
+   "en": "You should encourage them",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[卒業/そつぎょう]まで[我慢/がまん]させないと",
-   "en": "",
+   "en": "Make them wait to graduate",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "……やっぱり、[教師/きょうし]と[生徒/せいと]の[恋愛/れんあい]は\n[慎重/しんちょう]に[考/かんが]えた[方/ほう]がいいと[思/おも]うんだ。\n[私/わたし]、[友達/ともだち]にそう[話/はな]してみる。",
-   "en": "",
+   "en": "...I think my friend should think twice about dating a teacher. I'll talk to them.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[背中/せなか]を[押/お]すだけが[応援/おうえん]じゃないもんね。\nアドバイス、ありがとね。",
-   "en": "",
+   "en": "Giving a push isn't the only way to support someone. Thanks for the advice.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

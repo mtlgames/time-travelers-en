@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "アメリカで[冬/ふゆ]のオリンピックが[始/はじ]まったよ。\n[普段/ふだん][見/み]かけないスポーツを[中継/ちゅうけい]するから\n[冬/ふゆ]のオリンピックは[結構/けっこう][好/す]きだよ。",
-   "en": "",
+   "en": "The Winter Olympics began in America. I like how they show sports you rarely see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "でも、[問題/もんだい]は[放送時間/ほうそうじかん]。\n[時差/じさ]があるから[仕方/しかた]ないけどね。",
-   "en": "",
+   "en": "The problem's the broadcast times. Can't be helped, with the time difference.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

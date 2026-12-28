@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "うーん……。",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[外務大臣/がいむだいじん]の[田中真紀子/たなかまきこ]さんが\n[辞/や]めさせられちゃったよ。",
-   "en": "",
+   "en": "Foreign Minister Makiko Tanaka-san got fired.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[小泉/こいずみ]さんとコンビで[活躍/かつやく]するのを\n[期待/きたい]してた[人/ひと]もいっぱいいたのにね。",
-   "en": "",
+   "en": "So many people were hoping she and Koizumi-san would make a great team, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ばいばい。",
-   "en": "",
+   "en": "Bye-bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

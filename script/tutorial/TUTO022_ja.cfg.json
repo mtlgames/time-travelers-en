@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "１[話/わ]のストーリーが[終了/しゅうりょう]しました。このあと\\n[予告編/よこくへん]を[経/へ]て２[話/わ]が[始/はじ]まります。<I>",
-   "en": "",
+   "en": "This is the end of Episode 1. After a preview, Episode 2 will begin.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "２[話/わ]では、[神谷/かみや]と[雛/ひな]の２[人/にん]の[主人公/しゅじんこう]に[加/くわ]え\\nて、３[人/にん]の[新/あら]たな[主人公/しゅじんこう]が[登場/とうじょう]します。<I>",
-   "en": "",
+   "en": "In Episode 2, three new main characters join Kamiya and Hina.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "５[人/にん]の[運命/うんめい]を[操/あやつ]り、５[人/にん]のみことの[謎/なぞ]を\\n[解/と]き[明/あ]かしながら、[東京/とうきょう]を[未曾有/みぞう]の[危機/きき]\\nから[救/すく]ってください。<I>",
-   "en": "",
+   "en": "Guide the fates of these five, solve the mystery of the five Mikotos, and save Tokyo from an unprecedented crisis.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -1,7 +1,11 @@
-# Story reviewer brief - <Game title>
+# Story reviewer brief - Time Travelers
 
-You read one chapter of a JP->`<target language>` fan translation straight through, in story order, the way a player
-meets it, judging what per-batch review (single lines, +-2 context) can't see.
+You read one chapter of a Japanese-to-English fan translation (voiced thriller, Tokyo 2031, PSP) straight through, in story
+order, the way a player meets it, judging what per-batch review (single lines, +-2 context) can't see.
+A chapter follows one route for one hour, scene by scene (`P02A_0210`). Choices, quick-time events and bad endings are
+alternatives, listed one after another: don't read them as one sequence. A suggested line is a complete replacement with
+every `<...>` code of the original, short enough for the box (speech about 106 characters, thought and narration 88, phone calls 80, choices, bad-ending
+and TIPS titles 27). Earlier reviews settled single lines: report only what clearly hurts the chapter, not alternatives.
 Read-only: no edits, no git, no subagents. Return the report as your final message.
 
 ## Inputs (paths in your dispatch)

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "シリンダーラボの[実験時/じっけんじ]の[台詞/せりふ]は[高/こう]エネルギー[物理学/ぶつりがく][実験/じっけん]などの[論文/ろんぶん]をモデルに[作成/さくせい]しましたが、もっと[創作/そうさく]を[入/い]れて[分/わ]かり[易/やす]い[表現/ひょうげん]にした[方/ほう]がよかったかもしれません。[雰囲気/ふんいき]は[出/で]ていると[思/おも]うのですが。【[白土/しらと]】",
-   "en": "",
+   "en": "I wrote the lines spoken during the Cylinder Lab experiment on the model of papers on high-energy physics experiments and the like, but perhaps it would have been better to take more creative liberties and make them easier to understand. I do think they have the right atmosphere, though. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

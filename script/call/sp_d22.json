@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[最近/さいきん][彼氏/かれし]ができた[友/とも]だちのこと\nなんだけど、デートになると[緊張/きんちょう]して\n[何/なに]も[話/はな]せなくなっちゃうんだって。",
-   "en": "",
+   "en": "My friend just got a boyfriend, but on dates she gets so nervous she can't talk.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[初々/ういうい]しくていいじゃんって\n[思/おも]うんだけど、[本人/ほんにん]は[悩/なや]んでるみたいで。",
-   "en": "",
+   "en": "I think it's sweet and innocent, but it's really bothering her.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "どうにかならないかな？",
-   "en": "",
+   "en": "Can't you do something?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そのうち[話/はな]せるようになるよ",
-   "en": "",
+   "en": "She'll talk in time",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そういうときは[筆談/ひつだん]だ",
-   "en": "",
+   "en": "Then she should write notes",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "なるほどね。\n[時間/じかん]が[解決/かいけつ]してくれるってことか。",
-   "en": "",
+   "en": "I see. So time will take care of it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[付/つ]きあいだした[頃/ころ]って\n[誰/だれ]でもそんな[感/かん]じなのかな？",
-   "en": "",
+   "en": "I wonder if everyone's like that when they first start going out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "えー！？\n[筆談/ひつだん]はさすがに[彼氏/かれし]も[引/ひ]かない？",
-   "en": "",
+   "en": "Whaaat!? Wouldn't passing notes creep her boyfriend out?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "その[子/こ]も[別/べつ]に[声/こえ]を[出/だ]したくない\nわけじゃないんだからさ。",
-   "en": "",
+   "en": "It's not like she doesn't want to talk, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そうそう、[友達/ともだち]もちょうどそんな[感/かん]じ\n……って、キミが[再現/さいげん]しなくていいから。",
-   "en": "",
+   "en": "Yeah, yeah, my friend's just like that... Hey, you don't have to act it out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "そのうち[話/はな]せるようになるよ",
-   "en": "",
+   "en": "She'll talk in time",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "そういうときは[筆談/ひつだん]だ",
-   "en": "",
+   "en": "Then she should write notes",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "まあ、なんたってその[子/こ]にとって\n[初/はじ]めてできた[彼氏/かれし]なわけだし、\n[緊張/きんちょう]するのも[当/あ]たり[前/まえ]だよね。",
-   "en": "",
+   "en": "Well, he is her very first boyfriend. Of course she's nervous.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "もう[少/すこ]し[慣/な]れてきたら、[気楽/きらく]に[話/はな]せるように\nなるかもよってアドバイスしてみるよ。",
-   "en": "",
+   "en": "I'll tell her that once she's a bit more used to it, she might be able to relax and talk.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ジョン・ホイーラーとリチャード・ファインマンが[導/みちび]き[出/だ]した[遅延波/ちえんは]と[先進波/せんしんは]に[基/もと]づき、ワシントン[大学/だいがく]の[物理/ぶつり][学者/がくしゃ]ジョン・クレイマーが[提唱/ていしょう]した[量子/りょうし][力学/りきがく]の[解釈/かいしゃく]のひとつ。[未来/みらい]に[伝播/でんぱ]する[遅延波/ちえんは]と[過去/かこ]に[伝播/でんぱ]する[先進波/せんしんは]が[重/かさ]ね[合/あ]わせられて[確定/かくてい]するという[見解/けんかい]を[取/と]る。",
-   "en": "",
+   "en": "One of the interpretations of quantum mechanics, proposed by John Cramer, a physicist at the University of Washington, on the basis of the retarded and advanced waves derived by John Wheeler and Richard Feynman. It takes the view that an event is settled when a retarded wave traveling into the future and an advanced wave traveling into the past are superposed.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

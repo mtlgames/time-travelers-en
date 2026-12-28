@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この[世界/せかい]では、[電波法/でんぱほう]の[改正/かいせい]などの[影響/えいきょう]で、[携帯/けいたい][電話/でんわ]などの[通信/つうしん][機器/きき][使用/しよう]を[制限/せいげん]させる[技術/ぎじゅつ]が[発展/はってん]している。シリンダーラボでも[敷地/しきち][内/ない]からの[通信/つうしん]を[妨害/ぼうがい]するため、あらゆる[周波数/しゅうはすう]に[妨害/ぼうがい][電波/でんぱ]を[発信/はっしん]することが[出来/でき]る。",
-   "en": "",
+   "en": "In this world, owing to revisions of the Radio Act and other factors, technology for restricting the use of mobile phones and other communication devices has advanced. The Cylinder Lab, too, can transmit jamming signals on every frequency to block communications from its grounds.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

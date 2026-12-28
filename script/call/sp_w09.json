@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[佐賀県/さがけん]の[神集島/かしわじま]ってところの[砂浜/すなはま]に\nリュウグウノツカイが\n[打/う]ち[上/あ]げられたんだって。",
-   "en": "",
+   "en": "An oarfish washed up on a beach in Saga, on an island called Kashiwajima.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "たしか[深海/しんかい]の[生/い]き[物/もの]？",
-   "en": "",
+   "en": "A deep-sea creature, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[竜宮城/りゅうぐうじょう]のカメのこと？",
-   "en": "",
+   "en": "The Dragon Palace turtle?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "そうそう。",
-   "en": "",
+   "en": "Yeah, that's it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[違/ちが]うってば。",
-   "en": "",
+   "en": "No, it's not.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "グロくて[長/なが]～い[深海/しんかい]の[生/い]き[物/もの]だよ。",
-   "en": "",
+   "en": "It's a gross, looong deep-sea creature.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[打/う]ち[上/あ]げられると[悪/わる]いことが[起/お]こるって\n[言/い]い[伝/つた]えがあるらしいんだけど\n[科学的根拠/かがくてきこんきょ]はあるのかな？",
-   "en": "",
+   "en": "They say it's a bad omen when one washes up. Is there any scientific basis for that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[今度/こんど][調/しら]べてみよっと。",
-   "en": "",
+   "en": "I think I'll look it up sometime.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

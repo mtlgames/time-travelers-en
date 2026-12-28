@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この[世界/せかい]では、[外部/がいぶ]の[人間/にんげん]が[読/よ]むことが[出来/でき]ないシステムを[施/ほどこ]した[電子/でんし][掲示板/けいじばん]のこと。ネット・アナキストやハッカーたちの[情報交換/じょうほうこうかん]の[場/ば]であるが、[内部/ないぶ]からの[仲介/ちゅうかい]が[無/な]いとなかなか[入/はい]ることが[出来/でき]ない。",
-   "en": "",
+   "en": "In this world, an electronic bulletin board with a system that keeps outsiders from reading it. Net anarchists and hackers trade information there, but it is quite hard to get in without an introduction from someone on the inside.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

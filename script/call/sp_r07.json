@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "どんなロケットが[好/す]きなの？",
-   "en": "",
+   "en": "What rockets do you like?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "どんなロケットが[好/す]きなの？",
-   "en": "",
+   "en": "What rockets do you like?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "もちろん、ロシアのソユーズシリーズ！",
-   "en": "",
+   "en": "Russia's Soyuz series, of course!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "『[地球/ちきゅう]は[人類/じんるい]のゆりかご』[発言/はつげん]で[有名/ゆうめい]な\nツィオルコフスキー[博士/はかせ]って[知/し]ってるでしょ？",
-   "en": "",
+   "en": "You know Dr. Tsiolkovsky, who famously said 'Earth is the cradle of humanity,' right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "その[博士/はかせ]が[発案/はつあん]した[多段式/ただんしき]を[受/う]け[継/つ]いだ\n[世界最高/せかいさいこう]のロケットだよ！",
-   "en": "",
+   "en": "It's the world's greatest rocket, built on the multistage design he came up with!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ちょっと？",
-   "en": "",
+   "en": "Um, excuse me?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ソユーズ－[２/ツー]も[捨/す]てがたいけど……。\nんー……やっぱりフォルムは、\nセミョールカが[一番/いちばん][好/す]き！",
-   "en": "",
+   "en": "Soyuz-2's hard to pass up, too... Mmm... But for looks, I love Semyorka the most!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あっ……ごめん。[熱/あつ]くなりすぎた……。",
-   "en": "",
+   "en": "Oh... Sorry. I got carried away...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

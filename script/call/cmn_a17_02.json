@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "あっ！ もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あのさ、あのさ。",
-   "en": "",
+   "en": "Hey, hey, guess what.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "たいやきの[店頭販売/てんとうはんばい]って[反則/はんそく]だよね。\nだって、あの[匂/にお]い。",
-   "en": "",
+   "en": "Selling fresh taiyaki right out front is playing dirty. I mean, that smell!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "あの[匂/にお]いにやられて、\n[気/き]が[付/つ]いたら２[個/こ]も[買/か]っちゃってたよ。",
-   "en": "",
+   "en": "That smell got me, and before I knew it, I'd bought two.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "１[個/こ]はキミにと[思/おも]って[買/か]ったんだけど、\n[電話/でんわ]の[向/む]こうじゃ[食/た]べられないもんね。\nだから、[私/わたし]が[食/た]べてあげる。[感謝/かんしゃ]してね。",
-   "en": "",
+   "en": "One was for you, but you can't eat it over the phone. So I'll eat it for you. Be grateful.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[郵送/ゆうそう]して！",
-   "en": "",
+   "en": "Mail it to me!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ずるいよ……",
-   "en": "",
+   "en": "No fair...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ダメだよ～。",
-   "en": "",
+   "en": "No can dooo.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ごめん、ごめん。",
-   "en": "",
+   "en": "Sorry, sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

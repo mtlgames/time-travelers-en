@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip0650.xa:pos=32,40:アインシュタインによって、\\n[時間/じかん]と[空間/くうかん]を[同列/どうれつ]に[扱/あつか]うこと\\nが[提唱/ていしょう]され、[両者/りょうしゃ]を[合/あ]わせた『[時空/じくう]』という[言葉/ことば]が[生/う]まれた。この『[時空/じくう]』を[局所/きょくしょ]\\n[座標系/ざひょうけい]として[関数/かんすう]で[表/あらわ]す[四次元多様体/よじげんたようたい]で[把握/はあく]しようとすることを[指/さ]す。",
-   "en": "",
+   "en": "When Einstein proposed treating time and space as equals, the word 'spacetime' was born to describe the two combined. This term refers to the attempt to understand that 'spacetime' as a four-dimensional manifold, expressed by functions in local coordinate systems.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

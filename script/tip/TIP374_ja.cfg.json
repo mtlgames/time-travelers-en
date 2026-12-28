@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "プロットの[段階/だんかい]では[科学部/かがくぶ]ではなくホラー[研/けん]でした。[内容/ないよう]も[学校/がっこう]の[怪談/かいだん]みたいなものを[考/かんが]えていて……ラボ\\nへと[侵入/しんにゅう]するあたりに、そのへんの[名残/なごり]があります。\\n【[北島/きたじま]】",
-   "en": "",
+   "en": "At the plot stage, it wasn't the Science Club but a Horror Club. The story I had in mind was something like a school ghost story, too... Traces of that remain around the part where they break into the lab. -- Kitajima",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

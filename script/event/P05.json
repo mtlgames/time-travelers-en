@@ -11,10 +11,10 @@
    "ptr": 420,
    "form": "nul",
    "jp": "＊きた。\\n<B>やっときたぞ。",
-   "en": "",
+   "en": "I made it. <B>I finally made it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 440,
    "form": "nul",
    "jp": "＊ここに[陽太/ようた]がいるのか。",
-   "en": "",
+   "en": "So Yota's in here.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 460,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV21>[陽太/ようた]！」",
-   "en": "",
+   "en": "<WV21>Yota!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[陽太/ようた]「<WV10>お[父/とう]さん！」",
-   "en": "",
+   "en": "<WV10>Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 500,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV40>なんだこれは……<W20>」",
-   "en": "",
+   "en": "<WV40>What the hell is this...?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 520,
    "form": "nul",
    "jp": "＊[待/ま]ってろ。\\n<B>[今/いま]すぐこの[妙/みょう]なものを[外/はず]してやる。",
-   "en": "",
+   "en": "Hang on. <B>I'll get this weird thing off you right now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 540,
    "form": "nul",
    "jp": "＊なんだ？\\n<B>ロックされているのか？",
-   "en": "",
+   "en": "What? <B>Is it locked?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 580,
    "form": "nul",
    "jp": "＊くそっ！\\n<B>はずれない！",
-   "en": "",
+   "en": "Damn it! <B>It won't come off!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 600,
    "form": "nul",
    "jp": "[沢木/さわき]「[神谷/かみや]、よくここまできた<W8>」",
-   "en": "",
+   "en": "Well done making it this far, Kamiya.<W8>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "＊[沢木/さわき]？",
-   "en": "",
+   "en": "Sawaki?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 660,
    "form": "nul",
    "jp": "[沢木/さわき]「お[前/まえ]がきたということは、すでに[俺/おれ]は[死/し]んでいるのだろう」",
-   "en": "",
+   "en": "If you are here, then I am most likely already dead.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 680,
    "form": "nul",
    "jp": "＊どういうことだ？\\n<B>これは、<TIP392>[事前/じぜん]に[撮/と]っておいた</TIP>[映像/えいぞう]なのか？",
-   "en": "",
+   "en": "What's going on? <B>Is this footage he <TIP392>recorded in advance</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 700,
    "form": "nul",
    "jp": "[沢木/さわき]「[俺/おれ]を[倒/たお]したことで、お[前/まえ]は[自分/じぶん]の[正義/せいぎ]を[確信/かくしん]しているはずだ」",
-   "en": "",
+   "en": "Now that you have beaten me, you must be certain of your own justice.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[沢木/さわき]「それは[別/べつ]に[構/かま]わない。[正義/せいぎ]とは[常/つね]に[勝者/しょうしゃ]の[側/がわ]に\\nあるからな」",
-   "en": "",
+   "en": "I do not mind that. Justice is always on the side of the victor.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 740,
    "form": "nul",
    "jp": "[沢木/さわき]「ならば[勝者/しょうしゃ]らしくお[前/まえ]の[正義/せいぎ]を[示/しめ]してくれ」",
-   "en": "",
+   "en": "Then show me your justice, as befits a victor.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 780,
    "form": "nul",
    "jp": "＊これは？",
-   "en": "",
+   "en": "What's this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "[沢木/さわき]「[神谷/かみや]、さぁ、[最後/さいご]の[選択/せんたく]だ」",
-   "en": "",
+   "en": "Now, Kamiya. Your final choice.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 2492,
    "form": "nul",
    "jp": "[陽太/ようた]「<WV25>お[父/とう]さん……<W7>」",
-   "en": "",
+   "en": "<WV25>Dad...<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 2512,
    "form": "nul",
    "jp": "[神谷/かみや]「[陽太/ようた]、[心配/しんぱい]するな。[父/とう]さんが[必/かなら]ず[助/たす]ける」",
-   "en": "",
+   "en": "Don't worry, Yota. Dad's going to save you, I swear.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 2532,
    "form": "nul",
    "jp": "[沢木/さわき]「その[椅子/いす]は１９[時/じ]になると[塩酸/えんさん]が[上/うえ]からこぼれる[仕組/しく]みだ」",
-   "en": "",
+   "en": "At 19:00, hydrochloric acid will pour down onto that chair from above.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 2552,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV40>[沢木/さわき]……<WV87>お[前/まえ]はどこまで……[俺/おれ]を……<W15>」",
-   "en": "",
+   "en": "<WV40>Sawaki...<WV87> How far will you go... to make me...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 2572,
    "form": "nul",
    "jp": "[沢木/さわき]「[神谷/かみや]、[正義/せいぎ]を[示/しめ]す[方法/ほうほう]は[簡単/かんたん]だ。そこのボタンを[押/お]せばいい」",
-   "en": "",
+   "en": "Kamiya, it is simple to show your justice. You need only press that button.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 2592,
    "form": "nul",
    "jp": "[沢木/さわき]「ただし、ボタンを[押/お]す[前/まえ]にもう１つのモニターを[見/み]ろ」",
-   "en": "",
+   "en": "However, before you press it, look at the other monitor.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 2612,
    "form": "nul",
    "jp": "＊このビルは……[全日本電力/ぜんにほんでんりょく]の[本社/ほんしゃ]ビルだ。",
-   "en": "",
+   "en": "That building... It's the All Japan Electric headquarters.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 2632,
    "form": "nul",
    "jp": "[沢木/さわき]「そのボタンは[陽太君/ようたくん]を[解放/かいほう]するボタンであり、\\nそのビルを[爆破/ばくは]するスイッチでもある」",
-   "en": "",
+   "en": "That button will release Yota-kun. It is also the switch that will blow up that building.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 2652,
    "form": "nul",
    "jp": "[神谷/かみや]「[何/なん]だと……？」",
-   "en": "",
+   "en": "What...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 2672,
    "form": "nul",
    "jp": "＊なんてことだ。\\n<B>ビルに[爆弾/ばくだん]を[仕掛/しか]けたっていうのか？",
-   "en": "",
+   "en": "My God. <B>He planted a bomb in the building?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 2692,
    "form": "nul",
    "jp": "[沢木/さわき]「お[前/まえ]がこの[映像/えいぞう]を[見/み]ているころ、そのビルには\\n５００[人/にん]ほどの[社員/しゃいん]がいるはずだ」",
-   "en": "",
+   "en": "Around the time you watch this, there should be some 500 employees in that building.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 2712,
    "form": "nul",
    "jp": "[沢木/さわき]「[陽太君/ようたくん]を[助/たす]ければ、その５００[人/にん]が[死/し]ぬ」",
-   "en": "",
+   "en": "Save Yota-kun, and those 500 people die.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 2732,
    "form": "nul",
    "jp": "[神谷/かみや]「ふざけるな！　なぜそこまでする！　<WV120>[俺/おれ]を……[俺/おれ]を[殺/ころ]すだけじゃ[駄目/だめ]なのか<W17>」",
-   "en": "",
+   "en": "Don't screw with me! Why go this far!?<WV120> Kill me... Why isn't killing me enough!?<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 2752,
    "form": "nul",
    "jp": "[沢木/さわき]「[神谷/かみや]、さぁどうする？　どちらを[選択/せんたく]する」",
-   "en": "",
+   "en": "Now, Kamiya, what will you do? Which one will you choose?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 4712,
    "form": "nul",
    "jp": "＊どうする……。\\n<B>[俺/おれ]はどうすれば……。",
-   "en": "",
+   "en": "What do I do...? <B>What am I supposed to do...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 4732,
    "form": "nul",
    "jp": "[神谷/かみや]「お、[俺/おれ]は……」",
-   "en": "",
+   "en": "I... I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 5040,
    "form": "nul",
    "jp": "＊[俺/おれ]にはどちらも[選/えら]べない。\\n<B>ならば、[俺/おれ]にできることは……。",
-   "en": "",
+   "en": "I can't choose either one. <B>Then the only thing I can do is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 5340,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん？」",
-   "en": "",
+   "en": "Dad?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 5360,
    "form": "nul",
    "jp": "[神谷/かみや]「[俺/おれ]はお[前/まえ]を[助/たす]ける。しかしボタンも[押/お]さない」",
-   "en": "",
+   "en": "I'm going to save you. And I'm not pressing that button.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 5380,
    "form": "nul",
    "jp": "[陽太/ようた]「えっ？<W7>」",
-   "en": "",
+   "en": "Huh?<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 5400,
    "form": "nul",
    "jp": "[神谷/かみや]「[大丈夫/だいじょうぶ]だ。[塩酸/えんさん]には[一滴/いってき]も[触/ふ]れさせない<W15>」",
-   "en": "",
+   "en": "It's okay. I won't let a single drop of that acid touch you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 5952,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！　やめてよ！　お[父/とう]さんが[死/し]んじゃっ\\nたら、お[母/かあ]さんや[弟/おとうと]はどうするんだよ！」",
-   "en": "",
+   "en": "Dad! Stop it! If you die, what about Mom and my brother!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 5972,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 5992,
    "form": "nul",
    "jp": "＊……それじゃ、お[前/まえ]が[死/し]んだら……。\\n<B>お[前/まえ]が[死/し]んだら[父/とう]さんはどうしたらいいんだ。",
-   "en": "",
+   "en": "...And if you die... <B>If you die, what's your dad supposed to do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 6012,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV50>お[前/まえ]はなんにも[心配/しんぱい]するな<W15>」",
-   "en": "",
+   "en": "<WV50>Don't you worry about a thing.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 6032,
    "form": "nul",
    "jp": "[陽太/ようた]「やだよ！　お[父/とう]さん！<W15>」",
-   "en": "",
+   "en": "No! Dad!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 6052,
    "form": "nul",
    "jp": "＊……このことを[忘/わす]れてくれなければいい。\\n<B>[子供/こども]の[命/いのち]は[何/なに]があっても[親/おや]が[守/まも]る。",
-   "en": "",
+   "en": "...Just don't forget this. That's all I ask. <B>No matter what happens, a parent protects their child.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 6072,
    "form": "nul",
    "jp": "＊お[前/まえ]がいつか[親/おや]になったときに[思/おも]い[出/だ]してくれればそれでいい。",
-   "en": "",
+   "en": "If you remember that when you're a parent yourself someday, that's enough.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 6092,
    "form": "nul",
    "jp": "[沢木/さわき]「[俺/おれ]にはお[前/まえ]の[行動/こうどう]が[想像/そうぞう]つく。あくまで[自分/じぶん]の[正義/せいぎ]を[貫/つらぬ]き[通/とお]すんだろ？」",
-   "en": "",
+   "en": "I can imagine what you are doing. You mean to see your own justice through to the end, do you not?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 6112,
    "form": "nul",
    "jp": "[沢木/さわき]「お[前/まえ]の[目/め]にどう[映/うつ]っていたかはわからないが、\\n[俺/おれ]とお[前/まえ]は[根/ね]っ[子/こ]では[一緒/いっしょ]だと[思/おも]っている」",
-   "en": "",
+   "en": "I do not know how I looked in your eyes, but I believe that at the root, you and I are the same.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 6132,
    "form": "nul",
    "jp": "[沢木/さわき]「この[話/はなし]の[続/つづ]きは、あの[世/よ]でゆっくりと[２人/ふたり]きりでやろうじゃないか。それじゃあな、[神谷/かみや]」",
-   "en": "",
+   "en": "Let us continue this talk in the next world, just the two of us, at our leisure. Goodbye, Kamiya.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 7584,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！　お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad! Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 8020,
    "form": "nul",
    "jp": "[神谷/かみや]「ただ、[俺/おれ]からも１つ[頼/たの]みがある<W15>」",
-   "en": "",
+   "en": "But I've got a favor to ask, too.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 8040,
    "form": "nul",
    "jp": "みこと「[頼/たの]み？」",
-   "en": "",
+   "en": "A favor?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 8060,
    "form": "nul",
    "jp": "[神谷/かみや]「[陽太/ようた]を[頼/たの]む。[俺/おれ]の[家/いえ]まで[送/おく]り[届/とど]けてくれ<W15>」",
-   "en": "",
+   "en": "Look after Yota. Take him back to my house.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 8080,
    "form": "nul",
    "jp": "みこと「[１人/ひとり]で[行/い]くつもりですか？」",
-   "en": "",
+   "en": "You're going alone?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 8100,
    "form": "nul",
    "jp": "[神谷/かみや]「[２人/ふたり]で[戻/もど]っていたら[間/ま]に[合/あ]わなくなる<W10>」",
-   "en": "",
+   "en": "If we both go back, we won't make it in time.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 8140,
    "form": "nul",
    "jp": "みこと「わかりました<W12>」",
-   "en": "",
+   "en": "All right.<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 8160,
    "form": "nul",
    "jp": "[神谷/かみや]「ありがとう<W15>」",
-   "en": "",
+   "en": "Thank you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 8180,
    "form": "nul",
    "jp": "みこと「シリンダーラボのロックは[解除/かいじょ]されています。<WV100>\\n[今/いま]は[正面/しょうめん]ゲートからでも[侵入/しんにゅう]できます<W25>」",
-   "en": "",
+   "en": "The Cylinder Lab's locks are off.<WV100> You can even get in through the main gate now.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 8200,
    "form": "nul",
    "jp": "[神谷/かみや]「わかった<W15>」",
-   "en": "",
+   "en": "Got it.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 8220,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん、[死/し]んだりしないよね」",
-   "en": "",
+   "en": "Dad, you're not gonna die, are you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 8240,
    "form": "nul",
    "jp": "[神谷/かみや]「[当/あ]たり[前/まえ]だ。お[父/とう]さんが[何/なん]て[呼/よ]ばれてるか[知/し]っているだろ？」",
-   "en": "",
+   "en": "Of course not. You know what they call your dad, don't you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 8260,
    "form": "nul",
    "jp": "[陽太/ようた]「うん。[不死身/ふじみ]の[男/おとこ]、だよね<W15>」",
-   "en": "",
+   "en": "Yeah. The immortal man, right?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 8280,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV75>[家/いえ]で[母/かあ]さんと[待/ま]っていてくれ<W20>」",
-   "en": "",
+   "en": "<WV75>Wait for me at home with your mom.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 8320,
    "form": "nul",
    "jp": "みこと「これ……」",
-   "en": "",
+   "en": "Here...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 8340,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV100>あぁ、ありがとう<W20>」",
-   "en": "",
+   "en": "<WV100>Ah, thanks.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 8360,
    "form": "nul",
    "jp": "[神谷/かみや]「[不思議/ふしぎ]だな。こうして[改/あらた]めて[見/み]てみると……」",
-   "en": "",
+   "en": "It's strange. Now that I take another look at you...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 8380,
    "form": "nul",
    "jp": "みこと「[改/あらた]めて[見/み]てみると？<W15>」",
-   "en": "",
+   "en": "Now that you take another look?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 8400,
    "form": "nul",
    "jp": "[神谷/かみや]「[君/きみ]とは[何度/なんど]も[会/あ]っているような[気/き]がする<W15>」",
-   "en": "",
+   "en": "I feel like I've met you many times before.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 8420,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV40>そんなことあるわけないよな。[今日/きょう][初/はじ]めて[会/あ]ったわけだし<W25>」",
-   "en": "",
+   "en": "<WV40>That can't be right, though. We only met today.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 8460,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV25>それじゃ、[行/い]ってくる<W25>」",
-   "en": "",
+   "en": "<WV25>Well, I'm off.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 10540,
    "form": "nul",
    "jp": "[神谷/かみや]「やめろ！　[押/お]すな！<W15>」",
-   "en": "",
+   "en": "Stop! Don't press it!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 10580,
    "form": "nul",
    "jp": "[神谷/かみや]「やめろぉっ！」",
-   "en": "",
+   "en": "Stooop!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 10600,
    "form": "nul",
    "jp": "[神谷/かみや]「え……？<W15>」",
-   "en": "",
+   "en": "What...?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 10620,
    "form": "nul",
    "jp": "みこと「<WV45>[爆発/ばくはつ]しないって[知/し]っていたから<W7>」",
-   "en": "",
+   "en": "<WV45>I knew it wouldn't explode.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 10640,
    "form": "nul",
    "jp": "[神谷/かみや]「[知/し]っていた？　どうして？」",
-   "en": "",
+   "en": "You knew? How?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 10660,
    "form": "nul",
    "jp": "みこと「<WV55><TIP348>タイムトラベラーの[力/ちから]</TIP>、って[言/い]ったら[信/しん]じる？<W15>」",
-   "en": "",
+   "en": "<WV55>If I said it's <TIP348>a time traveler's power</TIP>, would you believe me?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 10740,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん……」",
-   "en": "",
+   "en": "Dad...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 10760,
    "form": "nul",
    "jp": "[神谷/かみや]「[陽太/ようた]！<W15>」",
-   "en": "",
+   "en": "Yota!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 10820,
    "form": "nul",
    "jp": "[神谷/かみや]「[陽太/ようた]、まだ[全/すべ]ては[終/お]わっていないんだ」",
-   "en": "",
+   "en": "Yota, it's not all over yet.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 10840,
    "form": "nul",
    "jp": "[陽太/ようた]「え？」",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 10860,
    "form": "nul",
    "jp": "[神谷/かみや]「そうなんだろ？<WV20>」",
-   "en": "",
+   "en": "Isn't that right?<WV20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 10900,
    "form": "nul",
    "jp": "[神谷/かみや]「このあと、[大変/たいへん]なことが[起/お]こる<W7>」",
-   "en": "",
+   "en": "Something terrible is about to happen.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 10920,
    "form": "nul",
    "jp": "[陽太/ようた]「[大変/たいへん]なこと？<W7>」",
-   "en": "",
+   "en": "Something terrible?<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 10940,
    "form": "nul",
    "jp": "[神谷/かみや]「お[前/まえ]や[母/かあ]さん……そして、お[前/まえ]の[弟/おとうと]の[命/いのち]を[守/まも]るためには、テロリストを[止/と]めなければならない\\nんだ」",
-   "en": "",
+   "en": "To protect you, your mom... and your brother, I have to stop the terrorists.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 10960,
    "form": "nul",
    "jp": "[陽太/ようた]「<WV10>でも<W10>」",
-   "en": "",
+   "en": "<WV10>But...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 10980,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV27>[大丈夫/だいじょうぶ]だ<W20>」",
-   "en": "",
+   "en": "<WV27>It'll be all right.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 11000,
    "form": "nul",
    "jp": "[神谷/かみや]「[待/ま]たせてすまなかった。ようやく[君/きみ]の[頼/たの]みを[聞/き]くことができる」",
-   "en": "",
+   "en": "Sorry to keep you waiting. I can finally do what you asked of me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 12848,
    "form": "nul",
    "jp": "[雅人/まさと]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 12868,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV55>こんなところで[何/なに]をしている？<W15>」",
-   "en": "",
+   "en": "<WV55>What are you doing in a place like this?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 12888,
    "form": "nul",
    "jp": "[雅人/まさと]「いや、その[友/とも]だちとはぐれちゃって……」",
-   "en": "",
+   "en": "Uh, well, I kinda got split up from my friends...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 12908,
    "form": "nul",
    "jp": "[神谷/かみや]「こんなところにいたら[危/あぶ]ない。[君/きみ]は[早/はや]くここから[出/で]ろ。いいな<W30>」",
-   "en": "",
+   "en": "It's dangerous here. Get out of this place, fast. Got it?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 12928,
    "form": "nul",
    "jp": "[雅人/まさと]「は、はい<W7>」",
-   "en": "",
+   "en": "Y-Yes, sir.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 12948,
    "form": "nul",
    "jp": "[神谷/かみや]「むっ？」",
-   "en": "",
+   "en": "Hm?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 12968,
    "form": "nul",
    "jp": "＊こいつ、[見覚/みおぼ]えが……。",
-   "en": "",
+   "en": "I've seen this one before...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 13008,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV30>いいな、[早/はや]く[出/で]るんだぞ<W30>」",
-   "en": "",
+   "en": "<WV30>Get out of here, fast. Got it?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 13028,
    "form": "nul",
    "jp": "[雅人/まさと]「はい」",
-   "en": "",
+   "en": "Yes, sir.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 13068,
    "form": "nul",
    "jp": "＊さっきのドクロ……たしか<TIP287>[本庁第一機動隊/ほんちょうだいいちきどうたい]</TIP>の[隊員/たいいん]だ。",
-   "en": "",
+   "en": "That skull just now... I'm sure he's from <TIP287>HQ's First Riot Unit</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 13088,
    "form": "nul",
    "jp": "＊これから[先/さき]は……その[道/みち]のプロが[待/ま]ち[構/かま]えているということか。",
-   "en": "",
+   "en": "So from here on... there'll be real professionals lying in wait.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 13108,
    "form": "nul",
    "jp": "＊だが、それでひるむわけにはいかない。",
-   "en": "",
+   "en": "But I can't let that scare me off.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 13128,
    "form": "nul",
    "jp": "＊[俺/おれ]は[陽太/ようた]と[約束/やくそく]したんだ。\\n<B>[東京消滅/とうきょうしょうめつ]を、この[手/て]で[必/かなら]ず[止/と]めてみせると……。",
-   "en": "",
+   "en": "I made Yota a promise. <B>I'll stop Tokyo's destruction with my own two hands...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 14680,
    "form": "nul",
    "jp": "＊５００[人/にん]の[命/いのち]の[重/おも]さを[思/おも]えば、このボタンを[押/お]すことはできない。",
-   "en": "",
+   "en": "When I think of the weight of 500 lives, I can't press this button.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 14700,
    "form": "nul",
    "jp": "＊[俺/おれ]は[警察官/けいさつかん]だ。\\n<B>[市民/しみん]の[命/いのち]を[守/まも]らなければならない。",
-   "en": "",
+   "en": "I'm a police officer. <B>It's my job to protect people's lives.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 14740,
    "form": "nul",
    "jp": "＊しかし、[警察官/けいさつかん]である[前/まえ]に[父親/ちちおや]だ。\\n<B>[陽太/ようた]の[命/いのち]も[犠牲/ぎせい]にはできない。",
-   "en": "",
+   "en": "But before I'm a police officer, I'm a father. <B>I can't sacrifice Yota's life either.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1337,10 +1337,10 @@
    "ptr": 15504,
    "form": "nul",
    "jp": "[陽太/ようた]「……お[父/とう]さん」",
-   "en": "",
+   "en": "...Dad.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 15524,
    "form": "nul",
    "jp": "＊[陽太/ようた]の[拘束具/こうそくぐ]を[外/はず]した[俺/おれ]は、そのまま[外/そと]に[向/む]かった。",
-   "en": "",
+   "en": "I took off Yota's restraints and headed straight outside.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 15932,
    "form": "nul",
    "jp": "＊[俺/おれ]は[陽太/ようた]のために、５００[人/にん]を[犠牲/ぎせい]にする。\\n<B>[警官/けいかん]として[許/ゆる]されない[決断/けつだん]だということはわかっている。",
-   "en": "",
+   "en": "For Yota, I'll sacrifice 500 people. <B>I know that's unforgivable for a cop.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 15952,
    "form": "nul",
    "jp": "＊しかし、[俺/おれ]だって[人間/にんげん]だ。",
-   "en": "",
+   "en": "But I'm only human.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 15972,
    "form": "nul",
    "jp": "＊[大切/たいせつ]な[家族/かぞく]のためなら、[信念/しんねん]も[曲/ま]げるし、[悪魔/あくま]にだって[魂/たましい]を[売/う]る。",
-   "en": "",
+   "en": "For my family, I'd betray everything I stand for. I'd even sell my soul to the devil.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 16012,
    "form": "nul",
    "jp": "[陽太/ようた]「<WV20>お[父/とう]さん！　ボタンを[押/お]しちゃ[駄目/だめ]だよ！<W7>」",
-   "en": "",
+   "en": "<WV20>Dad! You can't press the button!<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 16032,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 16052,
    "form": "nul",
    "jp": "[神谷/かみや]「……お[前/まえ]は[何/なに]も[心配/しんぱい]するな」",
-   "en": "",
+   "en": "...Don't you worry about a thing.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 16092,
    "form": "nul",
    "jp": "[沢木/さわき]「[俺/おれ]にはお[前/まえ]の[行動/こうどう]が[想像/そうぞう]つく。あくまで[自分/じぶん]の[正義/せいぎ]を[貫/つらぬ]き[通/とお]すのだろ？」",
-   "en": "",
+   "en": "I can imagine what you are doing. You mean to see your own justice through to the end, do you not?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 16112,
    "form": "nul",
    "jp": "＊そうだ。\\n<B>お[前/まえ]の[言/い]う[通/とお]りだ。",
-   "en": "",
+   "en": "That's right. <B>It's just like you say.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 16132,
    "form": "nul",
    "jp": "＊これは[俺/おれ]だけの[正義/せいぎ]だ。",
-   "en": "",
+   "en": "This is my justice, and mine alone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 16152,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん、やめて！」",
-   "en": "",
+   "en": "Dad, stop!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 17432,
    "form": "nul",
    "jp": "＊ビルの[中/なか]の５００[人/にん]は[何/なに]も[知/し]らずに[死/し]んでいった。\\n<B>[死/し]に[抗/あらが]うこともできずに……。",
-   "en": "",
+   "en": "The 500 in that building died without knowing a thing. <B>Without a chance to fight it...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 17452,
    "form": "nul",
    "jp": "＊だから、[俺/おれ]も[抗/あらが]わない。\\n<B>それが[俺/おれ]なりの[罪/つみ]の[清算/せいさん]だ。",
-   "en": "",
+   "en": "So I won't fight it either. <B>That's my own way of paying for my crime.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 17472,
    "form": "nul",
    "jp": "ドクロＡ「うひゃひゃひゃひゃひゃっ！」",
-   "en": "",
+   "en": "Hyah hah hah hah hah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 17492,
    "form": "nul",
    "jp": "ドクロＢ「[死/し]ねぇ！　みんな[死/し]にやがれぇっ！」",
-   "en": "",
+   "en": "Die! All of ya, drop deeead!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 17512,
    "form": "nul",
    "jp": "[神谷/かみや]「うぐっ！」",
-   "en": "",
+   "en": "Urgh!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 17552,
    "form": "nul",
    "jp": "＊……[不死身/ふじみ]っていうのは……[嘘/うそ]だな……。\\n<B>ちゃんと……[死/し]ねるじゃないか……[俺/おれ]……。",
-   "en": "",
+   "en": "...Immortal, huh...? What a lie... <B>I can... die just fine... after all...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 18324,
    "form": "nul",
    "jp": "＊くそっ。[俺/おれ]にはどちらも[選/えら]ぶことが……。",
-   "en": "",
+   "en": "Damn it. I can't choose... either one...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 18364,
    "form": "nul",
    "jp": "＊……[陽太/ようた]。\\n<B>[俺/おれ]は……<B>[俺/おれ]は……。",
-   "en": "",
+   "en": "...Yota. <B>I... <B>I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 18760,
    "form": "nul",
    "jp": "[神谷/かみや]「なっ！？」",
-   "en": "",
+   "en": "Wha--!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 18780,
    "form": "nul",
    "jp": "[神谷/かみや]「なぜだ……なぜ[爆発/ばくはつ]する……まだ[時間/じかん]じゃないのに……」",
-   "en": "",
+   "en": "Why...? Why is it exploding...? It's not time yet...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 18820,
    "form": "nul",
    "jp": "[人工/じんこう][音声/おんせい]「<TIP285>[ＩＰＳ/アイピーエス]</TIP>がサーバーに[対/たい]する[不正/ふせい]アクセスを[検知/けんち]。<TIP286>[ＩＰ/アイピー]アドレス</TIP>より[全日本電力/ぜんにほんでんりょく]ビル[地下/ちか]と[特定/とくてい]」",
-   "en": "",
+   "en": "<TIP285>IPS</TIP> has detected unauthorized server access. <TIP286>IP address</TIP> traced to All Japan Electric Building, basement.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 18840,
    "form": "nul",
    "jp": "[人工/じんこう][音声/おんせい]「[侵入警報/しんにゅうけいほう]を[発令/はつれい]し、[防護/ぼうご][処置/しょち]を[開始/かいし]」",
-   "en": "",
+   "en": "Issuing intrusion alert. Commencing protective measures.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 18860,
    "form": "nul",
    "jp": "[神谷/かみや]「まずい！　[塩酸/えんさん]が！」",
-   "en": "",
+   "en": "Oh no! The acid!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 18900,
    "form": "nul",
    "jp": "[神谷/かみや]「ぐあああああっ！」",
-   "en": "",
+   "en": "Gaaaaaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 18920,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 18940,
    "form": "nul",
    "jp": "[神谷/かみや]「がああああああっ！」",
-   "en": "",
+   "en": "Graaaaaaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 18960,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！　お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad! Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 18980,
    "form": "nul",
    "jp": "＊お[前/まえ]だけは[守/まも]れた……。\\n<B>[陽太/ようた]……[強/つよ]く[育/そだ]ってくれ……。",
-   "en": "",
+   "en": "At least I could protect you... <B>Yota... Grow up strong...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 20364,
    "form": "nul",
    "jp": "みこと「これは？」",
-   "en": "",
+   "en": "What's this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 20384,
    "form": "nul",
    "jp": "みこと「どうすれば……[何/なに]をどうすればいいの？」",
-   "en": "",
+   "en": "What do I do...? What am I supposed to do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 20404,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV55>[陽太/ようた]を……[頼/たの]む<W5>」",
-   "en": "",
+   "en": "<WV55>Take care of... Yota.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 20424,
    "form": "nul",
    "jp": "みこと「え？<W15>」",
-   "en": "",
+   "en": "What?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 20444,
    "form": "nul",
    "jp": "[神谷/かみや]「ぐあああああっ！」",
-   "en": "",
+   "en": "Gaaaaaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 20464,
    "form": "nul",
    "jp": "みこと「ああっ！」",
-   "en": "",
+   "en": "Aaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 20484,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 20504,
    "form": "nul",
    "jp": "[神谷/かみや]「がああああああっ！」",
-   "en": "",
+   "en": "Graaaaaaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 20524,
    "form": "nul",
    "jp": "[陽太/ようた]「お[父/とう]さん！　お[父/とう]さん！」",
-   "en": "",
+   "en": "Dad! Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 20544,
    "form": "nul",
    "jp": "みこと「やめてぇ！」",
-   "en": "",
+   "en": "Stooop!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 20564,
    "form": "nul",
    "jp": "＊……これでいい。\\n<B>これでいいんだ。",
-   "en": "",
+   "en": "...This is fine. <B>This is how it should be.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 20584,
    "form": "nul",
    "jp": "＊[陽太/ようた]……。\\n<B>[強/つよ]く[育/そだ]ってくれ……。",
-   "en": "",
+   "en": "Yota... <B>Grow up strong...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "さすがにクリスマスだからすごい[人/ひと]の[数/かず]だね。\nしかもカップルばっかり。",
-   "en": "",
+   "en": "Wow, it's packed. That's Christmas for you. And it's nothing but couples.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "[俺/おれ]たちもカップルでしょ",
-   "en": "",
+   "en": "We're a couple too, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "クリスマス[本来/ほんらい]の[目的/もくてき]を[忘/わす]れてる",
-   "en": "",
+   "en": "Christmas has lost its way",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "（はっと驚き、恥ずかしがりつつ）え？\nまあ、そう[言/い]えなくもない……かな。",
-   "en": "",
+   "en": "(startled, then bashful) Huh? Well, I guess... you could say that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "まあまあ。それはそうだけど、[大目/おおめ]にみなよ。",
-   "en": "",
+   "en": "Now, now. You're not wrong, but cut them some slack.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[何/なに]？　うらやましいわけ？",
-   "en": "",
+   "en": "What? Are you jealous?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "でも、これだけ[人/ひと]が[多/おお]いと、\n[気/き]をつけて[歩/ある]かないと。\n[携帯/けいたい][落/お]としたらキミとはぐれちゃうし。",
-   "en": "",
+   "en": "I'd better watch my step in this crowd, though. If I drop my phone, I'll lose you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "まことをタッチする（ＤＳとＶＩＴＡのみ）",
-   "en": "",
+   "en": "Touch Mikoto (DS/VITA)",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "タッチしない",
-   "en": "",
+   "en": "Don't touch",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "……な、[何/なに]？\nまさか[手/て]を[繋/つな]ごうと[思/おも]ってくれたとか？\nそんな、ムリだよ。",
-   "en": "",
+   "en": "...Wh-What? Don't tell me you wanted to hold hands? We can't do that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "……でも、その[気持/きも]ちは[嬉/うれ]しいな。\nありがと。",
-   "en": "",
+   "en": "...But I'm happy you'd want to. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "あっ、このお[店/みせ]だよ。",
-   "en": "",
+   "en": "Oh, this is the shop.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→フェードイン",
-   "en": "",
+   "en": "Fade out (time passes), then fade in",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "まず、[料理/りょうり]でしょ。\nそれと、ノンアルコールのシャンパン。\nケーキも[買/か]ったし、あとは……",
-   "en": "",
+   "en": "First, food. Then alcohol-free champagne. We've got the cake, so now...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "プレゼント！",
-   "en": "",
+   "en": "Presents!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "ついでに[年越/としこ]しの[準備/じゅんび]も……",
-   "en": "",
+   "en": "Stuff for New Year's, too...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "うん、そうだね。",
-   "en": "",
+   "en": "Yeah, that's right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "……けど、どうやって[渡/わた]せばいいのかな。",
-   "en": "",
+   "en": "...But how would we give them to each other?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "じゃあおソバでも[買/か]ってく？\n……って、まずはさぁ\nクリスマスをちゃんと[楽/たの]しもうよ。",
-   "en": "",
+   "en": "So, get some New Year's Eve soba too? ...Hey, let's enjoy Christmas properly first.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "あっ！\nプレゼントの[交換/こうかん]は[難/むずか]しいけど\nこういうのはどう？",
-   "en": "",
+   "en": "Oh! Swapping presents would be tricky, but how about this?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "お[互/たが]い、[普段/ふだん]は[着/き]ないような[衣装/いしょう]を\n[買/か]って、[自分/じぶん]をドレスアップするの！\nそれでパーティの[時/とき]に[見/み]せ[合/あ]おうよ。",
-   "en": "",
+   "en": "We each buy an outfit we don't normally wear, dress up, and show it off at the party!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "いつもと[雰囲気/ふんいき]も[変/か]わるし\nなによりパーティらしくてよくない？",
-   "en": "",
+   "en": "It'd be a change of pace, and best of all, it'd feel like a real party, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "よし[乗/の]った！",
-   "en": "",
+   "en": "All right, I'm in!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "[嫌/いや]だ。[面倒/めんどう]くさい",
-   "en": "",
+   "en": "No way. Too much hassle",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "[本当/ほんとう]！？",
-   "en": "",
+   "en": "Really!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "そっか。だったら、[仕方/しかた]ないか。\nいいアイデアだと[思/おも]ったんだけどな……。",
-   "en": "",
+   "en": "Oh. Well, I guess that's that. I thought it was a good idea, though...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "よし！　これで[買/か]い[忘/わす]れはないかな？\nじゃあ、[行/い]こ。",
-   "en": "",
+   "en": "Okay! Is that everything on the list? Then let's go.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "　　フェードアウト→駅プラットフォームへ",
-   "en": "",
+   "en": "Fade out -> to the station platform",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "どうかな？　ダメかな？",
-   "en": "",
+   "en": "What do you think? Is it a no?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "よし[乗/の]った！",
-   "en": "",
+   "en": "All right, I'm in!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "[嫌/いや]だ。[面倒/めんどう]くさい",
-   "en": "",
+   "en": "No way. Too much hassle",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "じゃあね……あっちの[方/ほう]にパーティグッズの\nお[店/みせ]があったから[行/い]ってみよ！",
-   "en": "",
+   "en": "Okay, then... There was a party store over that way, so let's go see!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1056,
    "form": "nul",
    "jp": "　　フェードアウト→街２へ",
-   "en": "",
+   "en": "Fade out -> to Town 2",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

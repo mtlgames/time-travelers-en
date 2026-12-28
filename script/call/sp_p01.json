@@ -9,10 +9,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "えっ……[実/じつ]は……[私/わたし]も\n[同/おな]じようなこと[思/おも]ってたりして……。",
-   "en": "",
+   "en": "Huh...? Actually... I was kinda thinking the same thing...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "な、なーんてね。\nじ、じゃあ……また[電話/でんわ]してね。",
-   "en": "",
+   "en": "J-Just kidding. O-Okay... call me again, all right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

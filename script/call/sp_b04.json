@@ -9,10 +9,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "いろいろ[調/しら]べたんだけどさ。\n[大真面目/おおまじめ]にタイムマシンの[研究/けんきゅう]をしてる\n[物理学者/ぶつりがくしゃ]って、[世界中/せかいじゅう]に[山/やま]ほどいるんだね。",
-   "en": "",
+   "en": "I did some digging. Loads of physicists worldwide are serious about time machines.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "でも、[現在/げんざい]トップを[走/はし]っているのは\n[間違/まちが]いなく[私/わたし]たちかな。[理論/りろん]は[後回/あとまわ]しにして、\n[実証/じっしょう]しちゃってるんだから。",
-   "en": "",
+   "en": "But we've got to be in the lead. We skipped the theory and went straight to proof.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 1408,
    "form": "nul",
    "jp": "たしかにそう[言/い]えるかも",
-   "en": "",
+   "en": "You could say that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 1424,
    "form": "nul",
    "jp": "それってズルじゃない？",
-   "en": "",
+   "en": "Isn't that cheating?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "まぁ……[偶発/ぐうはつ]した[事象/じしょう]だからね……\nだけど、[科学/かがく]ってそういうもんだよ。",
-   "en": "",
+   "en": "Well... it did happen by accident... But that's how science works.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "たまたま[体験/たいけん]した[現象/げんしょう]にどれだけの[疑問/ぎもん]を\n[抱/いだ]けて、いかに[紐解/ひもと]くかが[重要/じゅうよう]なの。",
-   "en": "",
+   "en": "What counts is how much you question what you stumble on, and how you unravel it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "あれ？ [聞/き]いてる？",
-   "en": "",
+   "en": "Huh? Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1456,
    "form": "nul",
    "jp": "そうだよね",
-   "en": "",
+   "en": "Yeah, you're right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 1472,
    "form": "nul",
    "jp": "ごめん。　なんだっけ？",
-   "en": "",
+   "en": "Sorry. What was that again?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "もう！ [本当/ほんとう]に[分/わ]かってるのかな。",
-   "en": "",
+   "en": "Geez! Do you really get it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "まぁ、いいや……。",
-   "en": "",
+   "en": "Oh, whatever...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "だからぁ！",
-   "en": "",
+   "en": "I'm saaaying!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "[偶然/ぐうぜん]でも、[別/べつ]の[時空/じくう]との[会話/かいわ]が\n[成/な]り[立/た]ってるってことで……",
-   "en": "",
+   "en": "Even if it's by chance, we're managing to talk across two spacetimes, so...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "[私/わたし]たちのタイムトラベル[研究/けんきゅう]が\n[一番進/いちばんすす]んでるって[話/はなし]！",
-   "en": "",
+   "en": "Our time travel research is the most advanced there is!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "もう、ちゃんと[聞/き]いてよ！",
-   "en": "",
+   "en": "Geez, listen to me, will you!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "[考/かんが]えてるの？",
-   "en": "",
+   "en": "Are you thinking about it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 1056,
    "form": "nul",
    "jp": "まぁ、[聞/き]いて。",
-   "en": "",
+   "en": "Well, hear me out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "[SF小説/エスエフしょうせつ]に[出/で]てくる[過去/かこ]への[通信/つうしん]も\n[一通/ひととお]り[読/よ]んでみたんだけど。",
-   "en": "",
+   "en": "I also read through a bunch of sci-fi novels about sending messages to the past.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "グレゴリー・ベンフォードって[作家/さっか]の[書/か]いた\n『タイムスケープ』って[小説/しょうせつ]が[面白/おもしろ]かったな。",
-   "en": "",
+   "en": "There was a fun one called 'Timescape,' by an author named Gregory Benford.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "この[小説/しょうせつ]では、タキオンと[先進波/せんしんは]で、\n[過去/かこ]へ[情報/じょうほう]を[送/おく]ろうとするの。",
-   "en": "",
+   "en": "In it, they try to send word to the past using tachyons and advanced waves.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "[先進波/せんしんは]っていうのは、\nマクスウェル[電磁方程式/でんじほうていしき]から[導/みちび]き[出/だ]される\n[普通/ふつう]とは……[逆/ぎゃく]に[進/すす]む[波/なみ]のこと。",
-   "en": "",
+   "en": "Advanced waves come from Maxwell's equations. They go... backward from normal.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "だけど、タキオンも[先進波/せんしんは]もどっちも\n[実際/じっさい]には[見/み]つかっていない。\n[君/きみ]の[世界/せかい]でも[発見/はっけん]されてないでしょ？",
-   "en": "",
+   "en": "But no one's found tachyons or advanced waves. Not in your world either, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1504,
    "form": "nul",
    "jp": "[発見/はっけん]されてない",
-   "en": "",
+   "en": "They haven't been found",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1520,
    "form": "nul",
    "jp": "[発見/はっけん]されてるよ",
-   "en": "",
+   "en": "They've been found",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "なんだぁ。",
-   "en": "",
+   "en": "Awww.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 1184,
    "form": "nul",
    "jp": "まあ、１０[年/ねん]くらいじゃ\n[発見/はっけん]されてなくて[当然/とうぜん]だよね。",
-   "en": "",
+   "en": "Well, it's only been ten years or so. Of course they haven't.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "ふーん……そうなんだ。",
-   "en": "",
+   "en": "Huh... I see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "……ってさ。[信/しん]じるわけないでしょ。",
-   "en": "",
+   "en": "...Yeah, right. As if I'd believe that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 1232,
    "form": "nul",
    "jp": "たった１０[年/ねん]で\nタキオンや[先進波/せんしんは]が[発見/はっけん]されて。",
-   "en": "",
+   "en": "Tachyons and advanced waves, discovered in just ten years?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "その[上/うえ]、[実用/じつよう]レベルになるなんて\nあり[得/え]ないって。",
-   "en": "",
+   "en": "And good enough for practical use, on top of that? No way.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "ん？ [難/むずか]しいかな？",
-   "en": "",
+   "en": "Hm? Is it too hard?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 1280,
    "form": "nul",
    "jp": "とにかく、[ＳＦ/エスエフ]で[描/えが]かれるような[時間/じかん]を[自由/じゆう]に\n[行/い]き[来/き]する[物質/ぶっしつ]はまだ[存在/そんざい]しないの。",
-   "en": "",
+   "en": "Anyway, there's still no matter that moves freely through time like in sci-fi.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 1296,
    "form": "nul",
    "jp": "だから、[私/わたし]からキミが[見/み]える[説明/せつめい]には\nならないんだよねぇ。",
-   "en": "",
+   "en": "So that doesn't explain why I can see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 1312,
    "form": "nul",
    "jp": "ま、[当/あ]たり[前/まえ]だけど、\nそんなにすぐ[結論/けつろん]は[出/で]ないか。",
-   "en": "",
+   "en": "Well, I guess it's only natural we won't get an answer that fast.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 1328,
    "form": "nul",
    "jp": "この[電話/でんわ]、[分解/ぶんかい]して[研究/けんきゅう]してみたくなるけど、\nそれから[元/もと]に[戻/もど]せるとは[到底/とうてい][思/おも]えないし……",
-   "en": "",
+   "en": "I'd love to take this phone apart and study it, but I'd never get it back together...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 1344,
    "form": "nul",
    "jp": "[今/いま]はとにかくキミと[議論/ぎろん]を[交/か]わしたり、\nいろいろ[話/はなし]を[聞/き]く[方/ほう]が[優先/ゆうせん]かな？",
-   "en": "",
+   "en": "For now, I guess I should talk things over with you and hear what you have to say.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 1376,
    "form": "nul",
    "jp": "じゃあ、[今日/きょう]はこの[辺/へん]にしておこうか？\nキミもそっちで[少/すこ]しは[調/しら]べてみてよ。\nじゃあ、またね。",
-   "en": "",
+   "en": "Shall we leave it there for today? Do a little digging on your end, too. Later!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

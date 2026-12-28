@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "１９９１[年/ねん]に[日本人/にほんじん]が[発見/はっけん]した[小惑星/しょうわくせい]の[名前/なまえ]が\n『たこやき』に[決/き]まったんだって。",
-   "en": "",
+   "en": "An asteroid someone from Japan found in 1991 has been named 'Takoyaki.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "たこやきって、[食/た]べ[物/もの]の？",
-   "en": "",
+   "en": "Takoyaki? Like the food?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[中/なか]にタコがいたの？",
-   "en": "",
+   "en": "Was there an octopus in it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "そうだよ。なんか[一般公募/いっぱんこうぼ]で[決/き]まったみたい。",
-   "en": "",
+   "en": "Yeah. It seems they picked it from names the public sent in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "いるわけないでしょ！\n[一般公募/いっぱんこうぼ]で[決/き]まったみたいだけど\n[見/み]た[目/め]が[似/に]てたのかな？",
-   "en": "",
+   "en": "Of course not! They picked a name someone sent in. Maybe it looked like takoyaki?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "あれ？ [面白/おもしろ]くなかった？",
-   "en": "",
+   "en": "Huh? Wasn't that funny?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "なかなかいいネーミングセンスだと[思/おも]わない？\n[私/わたし]、たこやき[大好/だいす]きなんだ。",
-   "en": "",
+   "en": "Don't you think that's a pretty great name? I love takoyaki.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

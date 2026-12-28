@@ -9,10 +9,10 @@
    "ptr": 28,
    "form": "nul",
    "jp": "[Ｈ－２/エイチツー]ロケット$[Ｈ－２/エイチツー]ロケット",
-   "en": "",
+   "en": "H-2 Rocket$\\nH-2 Rocket",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1936,
    "form": "nul",
    "jp": "[重量/じゅうりょう]２トン[級/きゅう]の[人工衛星/じんこうえいせい]を[静止軌道/せいしきどう]にも\n[打/う]ち[上/あ]げられる[純国産大型/じゅんこくさんおおがた]ロケット。\n１９９９[年/ねん]の８[号機打/ごうきう]ち[上/あ]げ[失敗後/しっぱいご]、\n[運用/うんよう]が[終了/しゅうりょう]している。",
-   "en": "",
+   "en": "A large rocket developed entirely in Japan, able to launch 2-ton class satellites even into geostationary orbit. Retired after the launch failure of Flight 8 in 1999.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1940,
    "form": "nul",
    "jp": "[第一段/だいいちだん]ロケットは、\n[新/あら]たに[開発/かいはつ]された[ＬＥ－７液体酸素/エルイーセブンえきたいさんそ]\n[液体水素/えきたいすいそ]エンジンを[使用/しよう]している。",
-   "en": "",
+   "en": "The first stage uses the newly developed LE-7 liquid oxygen and liquid hydrogen engine.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 60,
    "form": "nul",
    "jp": "２００３[年/ねん]、[Ｈ－２/エイチツー][Ａ/エー]ロケットの[記事/きじ]$[夢/ゆめ]を[乗/の]せたロケット[打/う]ち[上/あ]げ[成功/せいこう]",
-   "en": "",
+   "en": "H-2A Rocket Article, 2003$\\nDream-Laden Rocket Lifts Off",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 1944,
    "form": "nul",
    "jp": "２００３[年/ねん]３[月/がつ]２８[日/にち]。\n[帝都大学研究室/ていとだいがくけんきゅうしつ]が[開発/かいはつ]したキューブサットを\n[載/の]せた[Ｈ－２/エイチツー][Ａ/エー]ロケットが\n２８[日/にち]、[鹿児島県/かごしまけん]の[種子島/たねがしま][宇宙/うちゅう]センターから\n[打/う]ち[上/あ]げられた。",
-   "en": "",
+   "en": "March 28, 2003. An H-2A rocket carrying a CubeSat developed by a Teito University laboratory was launched on the 28th from the Tanegashima Space Center in Kagoshima Prefecture.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1948,
    "form": "nul",
    "jp": "[予定/よてい]の[高度/こうど]で[衛星/えいせい]を[切/き]り[離/はな]し、[所定/しょてい]の[軌道/きどう]に\n[投入/とうにゅう]され、[打/う]ち[上/あ]げは[成功/せいこう]した。\nキューブサットとは、[他/ほか]の[人工衛星/じんこうえいせい]に[相乗/あいの]り\nして[打/う]ち[上/あ]げられる、[教育/きょういく]などを[目的/もくてき]とした\n[小型/こがた]の[人工衛星/じんこうえいせい]プロジェクトで……",
-   "en": "",
+   "en": "The satellite separated at the planned altitude and entered its designated orbit, making the launch a success. A CubeSat is a small satellite, part of a project for education and other purposes, that hitches a ride on the launch of other satellites...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 1952,
    "form": "nul",
    "jp": "[同大学/どうだいがく]の[学生/がくせい]だけでなく、[全国/ぜんこく]から[選抜/せんばつ]\nされた、[高校生/こうこうせい]も[参加/さんか]していた。\n[日本/にっぽん]の[宇宙開発/うちゅうかいはつ]の[将来/しょうらい]を[担/にな]う、\n[若/わか]き[研究者/けんきゅうしゃ]たちの、[夢/ゆめ]への[第一歩/だいいっぽ]が、\nまさに[足跡/あしあと]として[刻/きざ]まれた[瞬間/しゅんかん]となった。",
-   "en": "",
+   "en": "Not only the university's own students but also high school students chosen from all over the country took part. It was the moment when the young researchers who will shape the future of Japanese space development left a very real footprint: their first step toward their dreams.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 92,
    "form": "nul",
    "jp": "%s[年/ねん]、[Ｈ－２/エイチツー][Ａ/エー]ロケットの[記事/きじ]$[学生/がくせい]らの[打/う]ち[上/あ]げた[衛星/えいせい]が[帰還/きかん]",
-   "en": "",
+   "en": "%s H-2A Rocket Article$\\nStudents' Satellite Returns",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 1956,
    "form": "nul",
    "jp": "%s\n[宇宙航空研究開発機構/うちゅうこうくうけんきゅうかいはつきこう]は、\n２００３[年/ねん]に[帝都大学研究室/ていとだいがくけんきゅうしつ]が[開発/かいはつ]し、\n[Ｈ－２Ａ/エイチツーエー]ロケット５[号機/ごうき]によって\n[打/う]ち[上/あ]げられた[小型衛星/こがたえいせい]が……",
-   "en": "",
+   "en": "%s The Japan Aerospace Exploration Agency announced that the small satellite developed by a Teito University laboratory in 2003 and launched on H-2A Rocket Flight 5...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1960,
    "form": "nul",
    "jp": "[日本時間/にっぽんじかん]の２２[時/じ]１５[分/ふん]ごろ、\n[大気圏/たいきけん]に[突入/とつにゅう]したと[発表/はっぴょう]した。\n[小型衛星/こがたえいせい]は、[大気圏突入時/たいきけんとつにゅうじ]の\n[摩擦熱/まさつねつ]により、[燃/も]え[尽/つ]きたと[見/み]られる。",
-   "en": "",
+   "en": "...entered the atmosphere at around 22:15 Japan time. The small satellite is believed to have burned up in the frictional heat of reentry.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 124,
    "form": "nul",
    "jp": "バタフライ[効果/こうか]$バタフライ[効果/こうか]とは？",
-   "en": "",
+   "en": "Butterfly Effect$\\nWhat Is the Butterfly Effect?",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1964,
    "form": "nul",
    "jp": "カオス[力学系/りきがくけい]において、\n[初期値/しょきち]のわずかなズレが[時間経過/じかんけいか]するうちに\n[無視/むし]できなくなる[大/おお]きさになる、[初期値/しょきち]に\n[対/たい]しての[鋭敏/えいびん]な[依存性/いぞんせい]を[指/さ]す。",
-   "en": "",
+   "en": "The sensitive dependence of chaotic dynamical systems on their initial values: a tiny difference at the start grows, as time passes, too large to ignore.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1968,
    "form": "nul",
    "jp": "１９７２[年/ねん]に[ＭＩＴ/エムアイティー]の[気象学者/きしょうがくしゃ]\nエドワード・ローレンツの『ブラジルでの\n[蝶/ちょう]の[羽/は]ばたきはテキサスでトルネードを\n[引/ひ]き[起/お]こすか』という[発言/はつげん]に[由来/ゆらい]する。",
-   "en": "",
+   "en": "The name comes from a 1972 remark by MIT meteorologist Edward Lorenz: 'Does the flap of a butterfly's wings in Brazil set off a tornado in Texas?'",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 1972,
    "form": "nul",
    "jp": "[ＳＦ作品/エスエフさくひん]においては、タイムトラベルした[者/もの]が\n[過去/かこ]で[起/お]こした[小/ちい]さな[行動/こうどう]であっても、\n[未来/みらい]に[予測/よそく]できない[変化/へんか]をもたらす\n[意味/いみ]で[用/もち]いられる。",
-   "en": "",
+   "en": "In science fiction, it is used to mean that even a small action taken in the past by someone who has traveled through time can bring unpredictable changes to the future.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 156,
    "form": "nul",
    "jp": "[伏見/ふしみ]みこと$[恒星学園/こうせいがくえん]１５[期生卒業名簿/きせいそつぎょうめいぼ]",
-   "en": "",
+   "en": "Mikoto Fushimi$\\nKosei Academy Class 15 List",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1976,
    "form": "nul",
    "jp": "２００３[年度卒業生/ねんどそつぎょうせい]　は[行/ぎょう]\n[姫川/ひめかわ][玲子/れいこ]（[普通科/ふつうか]）　　[藤岡貴文/ふじおかたかふみ]（[普通科/ふつうか]）\n[藤田/ふじた][歩夢/あゆむ]（[普通科/ふつうか]）　　[藤宮/ふじみや][詩織/しおり]（[普通科/ふつうか]）\n[伏見/ふしみ]みこと（[特進科/とくしんか]）　[布施/ふせ][則之/のりゆき]（[普通科/ふつうか]）\n[辺見/へんみ][皐月/さつき]（[普通科/ふつうか]）　　[細川敬重/ほそかわのりしげ]（[特進科/とくしんか]）",
-   "en": "",
+   "en": "Graduates of Academic Year 2003, H and F\\nReiko Himekawa (general course)\\nTakafumi Fujioka (general course)\\nAyumu Fujita (general course)\\nShiori Fujimiya (general course)\\nMikoto Fushimi (advanced course)\\nNoriyuki Fuse (general course)\\nSatsuki Henmi (general course)\\nNorishige Hosokawa (advanced course)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 188,
    "form": "nul",
    "jp": "[伏見/ふしみ]みこと$[女子/じょし][高生/こうせい]、トラックにはねられ[死亡/しぼう]",
-   "en": "",
+   "en": "Mikoto Fushimi$\\nSchoolgirl Hit, Killed by Truck",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 1980,
    "form": "nul",
    "jp": "%s[日/にち]17[時頃/じごろ]、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で、[高校生/こうこうせい]の[伏見/ふしみ]みことさん（１７）\nが[死亡/しぼう]したほか[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "At around 17:00 on day %s of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident killed high school student Mikoto Fushimi-san (17) and left five others, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 1984,
    "form": "nul",
    "jp": "[伏見/ふしみ]さんは、[事故直前/じこちょくぜん]に[何者/なにもの]かに[突/つ]き[飛/と]ばされ、\nそれが[一連/いちれん]の[事故/じこ]のきっかけになったとの\n[目撃証言/もくげきしょうげん]もあることから……",
-   "en": "",
+   "en": "Some witnesses say that someone pushed Fushimi-san right before the accident, and that this set off the whole chain of events...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1988,
    "form": "nul",
    "jp": "[警察/けいさつ]は、[事件/じけん]の[可能性/かのうせい]もあると[見/み]て、\n[以前/いぜん]から[伏見/ふしみ]さんに[対/たい]し、ストーカー[行為/こうい]を\n[繰/く]り[返/かえ]していたという、[自称/じしょう]・[投資会社社長/とうしがいしゃしゃちょう]の\n[男性/だんせい]（４６）から[詳/くわ]しい[事情/じじょう]を[聴/き]いている。",
-   "en": "",
+   "en": "...so police suspect possible foul play. They are questioning a self-proclaimed investment company president (46), who is said to have been stalking Fushimi-san for some time.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 220,
    "form": "nul",
    "jp": "[里見/さとみ]まこと$[女子/じょし][高生/こうせい]、トラックにはねられ[死亡/しぼう]",
-   "en": "",
+   "en": "Makoto Satomi$\\nSchoolgirl Hit, Killed by Truck",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1992,
    "form": "nul",
    "jp": "%s[日/にち]17[時頃/じごろ]、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で、[高校生/こうこうせい]の[里見/さとみ]まことさん（１７）\nが[死亡/しぼう]したほか[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "At around 17:00 on day %s of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident killed high school student Makoto Satomi-san (17) and left five others, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 252,
    "form": "nul",
    "jp": "[三鷲恒星学園高等学校/みわしこうせいがくえんこうとうがっこう]$[三鷲恒星学園高等学校/みわしこうせいがくえんこうとうがっこう]",
-   "en": "",
+   "en": "Miwashi Kosei Academy High$\\nMiwashi Kosei Academy High",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 1996,
    "form": "nul",
    "jp": "[偏差値/へんさち]７３。　[進学率/しんがくりつ]９２％。\n[三鷲/みわし]の[自然/しぜん]に[囲/かこ]まれた[緑豊/みどりゆた]かで[多彩/たさい]な[施設/しせつ]を\n[備/そな]えたキャンパスで、[駅/えき]からのアクセスも[良好/りょうこう]。\n[帝都/ていと][大学/だいがく]や[古都/こと][大学/だいがく]への[進学/しんがく]を[経/へ]て、\n[高級官僚/こうきゅうかんりょう]となった[卒業生/そつぎょうせい]も[数多/かずおお]く[輩出/はいしゅつ]している。",
-   "en": "",
+   "en": "Deviation score: 73. University enrollment rate: 92 percent. A lush green campus set in the natural beauty of Miwashi, with a wide range of facilities and easy access from the station. A great many of its graduates have gone on through Teito University or Koto University to become high-ranking government officials.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 284,
    "form": "nul",
    "jp": "[光/ひかり]の[速/はや]さ$[光速度/こうそくど]",
-   "en": "",
+   "en": "Speed of Light$\\nThe Speed of Light",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 2000,
    "form": "nul",
    "jp": "[光速度/こうそくど]は、[真空中/しんくうちゅう]で[光/ひかり]が[伝播/でんぱ]する\n[速/はや]さのことを[指/さ]す。\n\n[秒速/びょうそく]２９９７９２４５８メートル。",
-   "en": "",
+   "en": "The speed of light is the speed at which light travels through a vacuum. It is 299,792,458 meters per second.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 316,
    "form": "nul",
    "jp": "タキオン$タキオン",
-   "en": "",
+   "en": "Tachyon$\\nTachyon",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 2004,
    "form": "nul",
    "jp": "１９７４[年/ねん]アメリカの[物理/ぶつり][学者/がくしゃ]\nジェラルド・ファインパーグによって\n[発表/はっぴょう]された[理論上/りろんじょう]の[粒子/りゅうし]。",
-   "en": "",
+   "en": "A theoretical particle proposed in 1974 by the American physicist Gerald Feinberg.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 2008,
    "form": "nul",
    "jp": "[特殊相対性理論/とくしゅそうたいせいりろん]に[反/はん]することなく、\n[超光速/ちょうこうそく]で[動/うご]くと[仮定/かてい]されているが、\n[現在/げんざい]まで[確認/かくにん]されたことがない。",
-   "en": "",
+   "en": "It is hypothesized to move faster than light without violating the special theory of relativity, but to this day its existence has never been confirmed.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 348,
    "form": "nul",
    "jp": "[先進波/せんしんは]$[先進波/せんしんは]",
-   "en": "",
+   "en": "Advanced Wave$\\nAdvanced Wave",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 2012,
    "form": "nul",
    "jp": "マクスウェル[方程式/ほうていしき]から[導/みちび]き[出/だ]された\n[時間軸/じかんじく]とは[逆/ぎゃく]に[進/すす]む[波/なみ]。\nもし[先進波/せんしんは]が[存在/そんざい]するならば、\n[過去/かこ]に[向/む]かって[情報/じょうほう]を\n[伝達出来/でんたつでき]ると[言/い]われている。",
-   "en": "",
+   "en": "A wave, derived from Maxwell's equations, that travels backward along the time axis. It is said that if advanced waves exist, information could be sent to the past.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 380,
    "form": "nul",
    "jp": "[超光速/ちょうこうそく]$[光/ひかり]パルスの[伝播/でんぱ][実験/じっけん]に[成功/せいこう]",
-   "en": "",
+   "en": "Faster Than Light$\\nLight Pulse Test a Success",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 2016,
    "form": "nul",
    "jp": "２０００[年/ねん]７[月/がつ]１９[日/にち]。\n[北米/ほくべい]の[某研究所/ぼうけんきゅうじょ]の[発表/はっぴょう]によると\nセシウムガスを[充/じゅう]てんした[空間/くうかん]で、\n[光/ひかり]パルスの[伝播/でんぱ][実験/じっけん]をおこなった[結果/けっか]、\n[光/ひかり]パルスの[移動/いどう][速度/そくど]が[光速/こうそく]を[超/こ]えたという。",
-   "en": "",
+   "en": "July 19, 2000. According to an announcement by a certain laboratory in North America, an experiment that sent light pulses through a space filled with cesium gas found that the pulses traveled faster than the speed of light.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 2020,
    "form": "nul",
    "jp": "[実験/じっけん]の[結果/けっか]、[異常分散/いじょうぶんさん]という[手法/しゅほう]で[生成/せいせい]された\n[光/ひかり]パルスは、[光速/こうそく]を[超/こ]え、[場合/ばあい]によっては\nマイナスの[速度/そくど]を[持/も]つことがあるという。",
-   "en": "",
+   "en": "The experiment showed that light pulses generated by a technique called anomalous dispersion exceed the speed of light and can, in some cases, even have a negative velocity.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 2024,
    "form": "nul",
    "jp": "[将来/しょうらい]、ネットワーク[上/じょう]やコンピュータ[内/ない]での\n[情報伝達/じょうほうでんたつ]の[速度/そくど]を[飛躍/ひやく][的/てき]に[向上/こうじょう]させ、\n[過去/かこ]や[未来/みらい]に[情報/じょうほう]を[転送/てんそう]できるかも[知/し]れない。",
-   "en": "",
+   "en": "In the future, this may dramatically raise the speed at which information travels over networks and inside computers, and may even make it possible to transfer information to the past or the future.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 412,
    "form": "nul",
    "jp": "[相対性/そうたいせい][理論/りろん]は[間違/まちが]い？$[光速/こうそく][超/こ]えは[不可能/ふかのう]と[結論/けつろん]",
-   "en": "",
+   "en": "Is Relativity Wrong?$\\nFaster-Than-Light Ruled Out",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 2028,
    "form": "nul",
    "jp": "２０１１[年/ねん]７[月/がつ]２５[日/にち]。\n[香港/ほんこん][科技/かぎ][大学/だいがく]の[研究/けんきゅう]チームは\n[光/ひかり]の[量子/りょうし]である[光子/こうし]１[個/こ]の[移動/いどう][速度/そくど]が、\n[相対性/そうたいせい][理論/りろん]に[反/はん]することなく、[光速/こうそく]を[越/こ]えない\nことを[証明/しょうめい]したと[述/の]べている。",
-   "en": "",
+   "en": "July 25, 2011. A research team at the Hong Kong University of Science and Technology says it has proven that a single photon, the quantum of light, does not exceed the speed of light, in keeping with the theory of relativity.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 2032,
    "form": "nul",
    "jp": "[同大学/どうだいがく]は、アインシュタインの[理論/りろん]が[正/ただ]しい\nことを[証明/しょうめい]するため、[史上初/しじょうはじ]めて[光子/こうし]１[個/こ]の\n[最高/さいこう][速度/そくど]の[計測/けいそく]をおこなったところ、[光子/こうし]１[個/こ]は\n[光速/こうそく]を[超/こ]えることはできなかったとし……",
-   "en": "",
+   "en": "To prove that Einstein's theory is correct, the university made the first measurement in history of the top speed of a single photon, and says it found that a single photon could not exceed the speed of light...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 2036,
    "form": "nul",
    "jp": "あらためてアインシュタインの[因果律/いんがりつ]が\n[正/ただ]しかったことが[確認/かくにん]されたという。",
-   "en": "",
+   "en": "This is said to have confirmed once again that Einstein's causality holds true.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 444,
    "form": "nul",
    "jp": "[超光速/ちょうこうそく]$ニュートリノは[光/ひかり]より[速/はや]かった",
-   "en": "",
+   "en": "Faster Than Light$\\nNeutrinos Outran Light",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 2040,
    "form": "nul",
    "jp": "２０１１[年/ねん]９[月/がつ]２２[日/にち]。\n[国際共同実験/こくさいきょうどうじっけん]オペラの[研究/けんきゅう]グループは、\nニュートリノの[移動速度/いどうそくど]が[光速/こうそく]を[越/こ]える\n[可能性/かのうせい]があると[発表/はっぴょう]した。",
-   "en": "",
+   "en": "September 22, 2011. The research group of the international joint experiment OPERA announced that neutrinos may travel faster than the speed of light.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 2044,
    "form": "nul",
    "jp": "スイスの[欧州合同原子核研究機構/おうしゅうごうどうげんしかくけんきゅうきこう]（[ＣＥＲＮ/セルン]）\nから、７３０キロ[先/さき]にあるイタリアの\nグランサッソ[国立研究所（ＬＮＧＳ/こくりつけんきゅうじょエルエヌジーエス]）へ[向/む]け、\nニュートリノを[発射/はっしゃ]する[実験/じっけん]であったが……",
-   "en": "",
+   "en": "In the experiment, neutrinos were fired from the European Organization for Nuclear Research (CERN) in Switzerland toward the Gran Sasso National Laboratory (LNGS) in Italy, 730 kilometers away...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 2048,
    "form": "nul",
    "jp": "ニュートリノの[到達/とうたつ]は、\n[光/ひかり]よりも６０ナノ[秒早/びょうはや]い２．４３ミリ[秒/びょう]で\nあったというのである。",
-   "en": "",
+   "en": "The neutrinos are said to have arrived in 2.43 milliseconds, 60 nanoseconds sooner than light.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 476,
    "form": "nul",
    "jp": "ニュートリノ[観測/かんそく]は[間違/まちが]い？$ニュートリノ[観測/かんそく]は[時計/とけい]の[誤差/ごさ]？",
-   "en": "",
+   "en": "Neutrino Data Wrong?$\\nNeutrinos: A Clock Error?",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 2052,
    "form": "nul",
    "jp": "２０１１[年/ねん]９[月/がつ]に[国際共同実験/こくさいきょうどうじっけん]オペラの[研究/けんきゅう]\nグループの[実験/じっけん]によるニュートリノが[光速/こうそく]を\n[越/こ]えた[可能性/かのうせい]に[対/たい]して、コーネル[大学/だいがく]の\nカルロ・Ｃ・コンタルディ[氏/し]が[使用/しよう]した[時計/とけい]の\n[誤差/ごさ]にあるのではないかとする[論文/ろんぶん]を[発表/はっぴょう]した。",
-   "en": "",
+   "en": "In response to the September 2011 experiment by the international OPERA research group, which suggested that neutrinos may have exceeded the speed of light, Carlo C. Contaldi of Cornell University published a paper proposing that the cause may lie in an error in the clocks used.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 2056,
    "form": "nul",
    "jp": "ニュートリノの[発射地点/はっしゃちてん]と[検出地点/けんしゅつちてん]で[時間/じかん]を\n[計測/けいそく]する[時計/とけい]が、[同/おな]じ[衛星/えいせい]から[ＧＰＳ信号/ジーピーエスしんごう]で\n[同期/どうき]されていることが[問題/もんだい]ではないか\nというのである。",
-   "en": "",
+   "en": "The problem, he suggests, may be that the clocks timing the neutrinos at the launch point and the detection point are synchronized by GPS signals from the same satellite.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 2060,
    "form": "nul",
    "jp": "[論文/ろんぶん]によると、[二/ふた]つの[地点/ちてん]の[重力/じゅうりょく]の[違/ちが]いが\n[影響/えいきょう]し、[誤差/ごさ]が[生/しょう]じていたのではないか\nとしている。",
-   "en": "",
+   "en": "According to the paper, the difference in gravity between the two points may have had an influence and produced the error.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": 508,
    "form": "nul",
    "jp": "ニュートリノ$ニュートリノ",
-   "en": "",
+   "en": "Neutrino$\\nNeutrino",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": 2064,
    "form": "nul",
    "jp": "[素粒子/そりゅうし]の[中/なか]で[電荷/でんか]を[持/も]たないレプトンの[一/ひと]つ。\n[質量/しつりょう]が[小/ちい]さく、[重力相互作用/じゅうりょくそうごさよう]でも[反応/はんのう]が\n[小/ちい]さいため[観測/かんそく]が[難/むずか]しい。",
-   "en": "",
+   "en": "One of the leptons, a family of elementary particles, that carries no electric charge. Its mass is small, and even its gravitational interaction is weak, which makes it hard to observe.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -646,10 +646,10 @@
    "ptr": 540,
    "form": "nul",
    "jp": "タイムマシン$タイムマシンとの[接/せっ]し[方/かた]",
-   "en": "",
+   "en": "Time Machine$\\nHow to Treat a Time Machine",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,10 +659,10 @@
    "ptr": 2068,
    "form": "nul",
    "jp": "[第/だい]３[回/かい]となる[今回/こんかい]は、ある[日/ひ]\n[突然/とつぜん]、[目/め]の[前/まえ]にタイムマシンが\n[現/あらわ]れたときの[対処法/たいしょほう]を[考/かんが]えます。\nあなたならどうします？",
-   "en": "",
+   "en": "In this third installment, we consider what to do when, one day, a time machine suddenly appears right before your eyes. What would you do?",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,10 +672,10 @@
    "ptr": 2072,
    "form": "nul",
    "jp": "[写真/しゃしん]を[撮/と]る？ [分解/ぶんかい]してみる？\nいやいや、そんなことをしても\n[時間/じかん]のムダです。\nでは、[私/わたし]ならどうするか？\n[電化/でんか][製品/せいひん]を[買/か]った[時/とき]と[同/おな]じです。",
-   "en": "",
+   "en": "Take a picture? Try taking it apart? No, no, doing that would be a waste of time. So, what would I do? The same as when you buy a home appliance.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": 2076,
    "form": "nul",
    "jp": "まず[説明書/せつめいしょ]を[探/さが]しましょう（[笑/わら]）。\nえ、[無/な]いですか？ ……ならば\nまず[操作/そうさ]パネルをよく[見/み]るのです。\nそこを[見/み]れば、タイムマシンの[種類/しゅるい]が\nわかるかもしれません。",
-   "en": "",
+   "en": "First, look for the manual (LOL). Huh, there isn't one? ...In that case, start by taking a good look at the control panel. From that, you may be able to tell what type of time machine it is.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": 2080,
    "form": "nul",
    "jp": "[本来/ほんらい]は[不可逆的/ふかぎゃくてき]な[時間/じかん]を[旅行/りょこう]の[如/ごと]く[遡/さかのぼ]るのか？\nそれとも、[特異点/とくいてん]のような[空間/くうかん]に[飛/と]び[込/こ]んで\n[一気/いっき]に[時間/じかん]を[飛/と]び[越/こ]えるのか？",
-   "en": "",
+   "en": "Does it journey back through time, which should only run one way? Or does it dive into a space like a singularity and leap across time in one go?",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": 2084,
    "form": "nul",
    "jp": "[行/い]きたい[時間/じかん]を[設定/せってい]するのは、どれも[同/おな]じ\nかもしれませんが、『[過去/かこ]』と『[未来/みらい]』と[表示/ひょうじ]\nがあれば[時間/じかん]を[遡/さかのぼ]るタイプかもしれませんし、\nボタンを[押/お]すだけならば[特異点/とくいてん]に\n[飛/と]び[込/こ]むタイプかもしれません。",
-   "en": "",
+   "en": "Setting the time you want to go to may be the same on all of them, but if it is marked 'Past' and 'Future,' it may be the type that goes back through time, and if all you do is press a button, it may be the type that dives into a singularity.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": 2088,
    "form": "nul",
    "jp": "[果/は]たして[未来人/みらいじん]はどのような[時間旅行/じかんりょこう]を\n[選択/せんたく]したのか！？\nそれがわかるだけでも、[科学/かがく]にとっては、\n[偉大/いだい]な[進歩/しんぽ]となるはずです。",
-   "en": "",
+   "en": "Just what kind of time travel did the people of the future choose!? Learning that alone should be a giant step forward for science.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,10 +737,10 @@
    "ptr": 2092,
    "form": "nul",
    "jp": "[操作/そうさ]パネルをよく[見/み]ること！\nそれが、タイムマシン[解明/かいめい]への[第一歩/だいいっぽ]と\nなるはずです！\n\n……と、[筆者/ひっしゃ]は[信/しん]じてます。（[了/りょう]）",
-   "en": "",
+   "en": "Take a good look at the control panel! That should be the first step toward solving the mystery of the time machine! ...Or so your author believes. (End)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": 572,
    "form": "nul",
    "jp": "タイムトラベル$タイムトラベル[理論/りろん]",
-   "en": "",
+   "en": "Time Travel$\\nTheories of Time Travel",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": 2096,
    "form": "nul",
    "jp": "[基本的/きほんてき]にタイムトラベルは、[因果律/いんがりつ]に[矛盾/むじゅん]が\n[生/しょう]じるために[不可能/ふかのう]と[思/おも]われています。\nでも、そんな[中/なか]でもタイムマシン[研究/けんきゅう]が\nあとを[絶/た]たないのは、それだけ[魅力的/みりょくてき]な\nテーマだということです。",
-   "en": "",
+   "en": "Basically, time travel is thought to be impossible, because it creates contradictions in causality. But the fact that time machine research never dies out in spite of that shows just how fascinating a subject it is.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -776,10 +776,10 @@
    "ptr": 2100,
    "form": "nul",
    "jp": "[今日/きょう]はそんな[科学者/かがくしゃ]たちが、[思考/しこう][実験/じっけん]の[末/すえ]、\nひねりだした[理論/りろん]を[紹介/しょうかい]しましょう。\nと[言/い]っても、[私/わたし]も[ＳＦ/エスエフ]やゲームから[得/え]た[知識/ちしき]\nですけどね……",
-   "en": "",
+   "en": "Today, let me introduce some of the theories that these scientists have wrung out of their thought experiments. That said, I only know them from sci-fi and games myself...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,10 +789,10 @@
    "ptr": 2104,
    "form": "nul",
    "jp": "・ワームホールを[使/つか]う。\n・[宇宙/うちゅう]ひもを[利用/りよう]する。\n・[超高密度/ちょうこうみつど]の[巨大/きょだい]な[筒/つつ]を[超高速/ちょうこうそく]で[回転/かいてん]させる。\n・[量子/りょうし]コンピュータの[開発/かいはつ]。\n・[先進波/せんしんは]で[過去/かこ]に[情報/じょうほう]を[送/おく]る。",
-   "en": "",
+   "en": "- Use a wormhole.\\n- Make use of cosmic strings.\\n- Spin a giant, ultra-dense cylinder at ultra-high speed.\\n- Develop a quantum computer.\\n- Send information to the past with advanced waves.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,10 +802,10 @@
    "ptr": 2108,
    "form": "nul",
    "jp": "まだまだありますが、こんなところですかね？\nひとつずつ[説明/せつめい]なんて、[当然/とうぜん]できない\nですけど、こんなにあるなら、[一/ひと]つくらい\n[実現/じつげん]して[欲/ほ]しいものです。",
-   "en": "",
+   "en": "There are plenty more, but I suppose that will do? Naturally, I can't explain them one by one, but with this many, I'd like to see at least one of them come true.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,10 +815,10 @@
    "ptr": 604,
    "form": "nul",
    "jp": "タイムマシン[出品/しゅっぴん]$タイムマシン（[本物/ほんもの]）の[値段/ねだん]",
-   "en": "",
+   "en": "Time Machine for Sale$\\nPrice of a Time Machine (Real)",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,10 +828,10 @@
    "ptr": 2112,
    "form": "nul",
    "jp": "２０００[年/ねん]６[月/がつ]。\n[某/ぼう][大手/おおて]オークションサイトに、タイムマシンが\n[出品/しゅっぴん]された。[出品者/しゅっぴんしゃ]への[質問/しつもん]は３００にも\n[上/のぼ]った[後/のち]、[約/やく]４００[件/けん]の[入札/にゅうさつ]が[入/はい]り、\n９９[兆円/ちょうえん]の[落札/らくさつ][価格/かかく]を[付/つ]けて[終了/しゅうりょう]した。",
-   "en": "",
+   "en": "June 2000. A time machine was put up for sale on a certain major auction site. After as many as 300 questions to the seller, about 400 bids came in, and the auction closed with a winning price of 99 trillion yen.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,10 +841,10 @@
    "ptr": 2116,
    "form": "nul",
    "jp": "[冗談/じょうだん]のような[本当/ほんとう]の[話/はなし]だが、\n[落札者/らくさつしゃ]も[名乗/なの]り[出/で]ておらず、[運営側/うんえいがわ]が\n[中止/ちゅうし]したとの[噂/うわさ]もあることから、\nタイムマシンの[存在/そんざい]は[確認/かくにん]されていない。",
-   "en": "",
+   "en": "It sounds like a joke, but it is a true story. However, the winning bidder never came forward, and rumor has it that the site's management canceled the sale, so the existence of the time machine has not been confirmed.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,10 +854,10 @@
    "ptr": 636,
    "form": "nul",
    "jp": "ジョン・タイター$ジョン・タイター",
-   "en": "",
+   "en": "John Titor$\\nJohn Titor",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,10 +867,10 @@
    "ptr": 2120,
    "form": "nul",
    "jp": "２０００[年/ねん]１１[月/がつ]２[日/にち]。\n[米国/べいこく]の[大手/おおて]ネット[掲示板/けいじばん]に、ジョン・タイター\nと[名乗/なの]る[男/おとこ]の[書/か]き[込/こ]みが[掲載/けいさい]された。",
-   "en": "",
+   "en": "November 2, 2000. Posts by a man calling himself John Titor appeared on a major online message board in the US.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,10 +880,10 @@
    "ptr": 2124,
    "form": "nul",
    "jp": "[彼/かれ]は、２０３６[年/ねん]からのタイムトラベラーで\nあると[自称/じしょう]し、タイムトラベル[理論/りろん]や\n２０３６[年/ねん]の[世界情勢/せかいじょうせい]、[未来人/みらいじん]である\n[証拠写真/しょうこしゃしん]などをネット[上/じょう]に[公開/こうかい]する。",
-   "en": "",
+   "en": "He claimed to be a time traveler from 2036, and went on to publish online his theory of time travel, the state of the world in 2036, photos offered as proof that he was from the future, and more.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,10 +893,10 @@
    "ptr": 2128,
    "form": "nul",
    "jp": "２００１[年/ねん]の３[月/がつ]に、[予定/よてい]の[任務/にんむ]を[完了/かんりょう]したと\n[消息/しょうそく]を[絶/た]った。\nその[後/ご]、[母親/ははおや]を[名乗/なの]る[人物/じんぶつ]や、\n[彼女/かのじょ]からタイターに[関/かん]する[全資料/ぜんしりょう]を[受/う]け[取/と]った\n[弁護士/べんごし]なども[登場/とうじょう]するが、[真偽/しんぎ]は[定/さだ]かではない。",
-   "en": "",
+   "en": "In March 2001, he said that he had completed his planned mission, and vanished. Later, a person claiming to be his mother appeared, as did a lawyer who had received all the materials on Titor from her, but whether any of it is true remains unclear.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,10 +906,10 @@
    "ptr": 668,
    "form": "nul",
    "jp": "ブラックホール$[ＬＨＣ稼動！地球消滅/エルエイチシーかどうちきゅうしょうめつ]の[危機/きき]か！？",
-   "en": "",
+   "en": "Black Hole$\\nLHC Starts! Is Earth Doomed!?",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,10 +919,10 @@
    "ptr": 2132,
    "form": "nul",
    "jp": "２００８[年/ねん]９[月/がつ]１０[日/にち]。\n[本日、欧州原子核研究機構/ほんじつおうしゅうげんしかくけんきゅうきこう]は２７キロもの\n[外周/がいしゅう]を[持/も]つ、[世界/せかい][最大/さいだい]の[粒子/りゅうし][加速器/かそくき]となる\n[大型/おおがた]ハドロン[衝突型加速器/しょうとつがたかそくき]、『[ＬＨＣ/エルエイチシー]』を\n[用/もち]いた[実験/じっけん]を[開始/かいし]する。",
-   "en": "",
+   "en": "September 10, 2008. Today, the European Organization for Nuclear Research begins experiments using the Large Hadron Collider, or 'LHC,' the largest particle accelerator in the world, with a circumference of 27 kilometers.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,10 +932,10 @@
    "ptr": 2136,
    "form": "nul",
    "jp": "この[実験/じっけん]は、ビッグバンの[一兆分/いっちょうぶん]の[一秒後/いちびょうご]の\n[状態/じょうたい]を[再現/さいげん]し、[暗黒物質/あんこくぶっしつ]の[解明/かいめい]やヒッグス[粒子/りゅうし]\nの[発見/はっけん]を[目的/もくてき]とするが、[実験/じっけん][過程/かてい]では……",
-   "en": "",
+   "en": "The experiments aim to recreate the conditions one trillionth of a second after the Big Bang, in order to shed light on dark matter and discover the Higgs boson, but in the process...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,10 +945,10 @@
    "ptr": 2140,
    "form": "nul",
    "jp": "[極小/ごくしょう]のブラックホールが[生成/せいせい]される[可能性/かのうせい]が\nあり、このブラックホールが、[万一/まんいち]\nゴルフボール[大/だい]に[成長/せいちょう]すれば、[地球/ちきゅう]が\n[飲/の]み[込/こ]まれてしまう[可能性/かのうせい]もあるという。",
-   "en": "",
+   "en": "...microscopic black holes may be created. It is said that if one of these black holes were by some chance to grow to the size of a golf ball, the Earth could be swallowed up.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,10 +958,10 @@
    "ptr": 700,
    "form": "nul",
    "jp": "エキゾチック[物質/ぶっしつ]$エキゾチック[物質/ぶっしつ]",
-   "en": "",
+   "en": "Exotic Matter$\\nExotic Matter",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,10 +971,10 @@
    "ptr": 2144,
    "form": "nul",
    "jp": "エキゾチック[物質/ぶっしつ]とは、\n[現在/げんざい]の[物理学/ぶつりがく]の[法則/ほうそく]に[反/はん]するような\n[異端/いたん]の[性質/せいしつ]を[持/も]った[物質/ぶっしつ]を[指/さ]す。",
-   "en": "",
+   "en": "Exotic matter is matter with aberrant properties that go against the current laws of physics.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,10 +984,10 @@
    "ptr": 2148,
    "form": "nul",
    "jp": "ほとんどが[思考実験/しこうじっけん]や、[理論上/りろんじょう]でのみ\n[存在/そんざい]の[可能性/かのうせい]を[提唱/ていしょう]されている[物質/ぶっしつ]であるが、\n[極端/きょくたん]に[観測/かんそく]や[製作/せいさく]が[難/むずか]しい[物質/ぶっしつ]などを\n[指/さ]すこともある。",
-   "en": "",
+   "en": "Most of it is matter whose existence has only been proposed in theory or thought experiments, but the term may also refer to matter that is extremely difficult to observe or produce.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,10 +997,10 @@
    "ptr": 732,
    "form": "nul",
    "jp": "タイムパラドックス$タイムパラドックス",
-   "en": "",
+   "en": "Time Paradox$\\nTime Paradox",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1010,10 +1010,10 @@
    "ptr": 2152,
    "form": "nul",
    "jp": "[原因/げんいん]があり[結果/けっか]があるという[因果律/いんがりつ]が、\n[時間旅行/じかんりょこう]などで[改変/かいへん]されたために、\n[深刻/しんこく]な[矛盾/むじゅん]が[生/しょう]じること。\n[代表的/だいひょうてき]なものに、\n『[親殺/おやごろ]しのパラドックス』がある。",
-   "en": "",
+   "en": "A serious contradiction that arises when causality, by which every effect has its cause, is altered by time travel or the like. The best-known example is the 'grandfather paradox.'",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": 764,
    "form": "nul",
    "jp": "[多世界解釈/たせかいかいしゃく]$[多世界解釈/たせかいかいしゃく]",
-   "en": "",
+   "en": "Many-Worlds Interpretation$\\nMany-Worlds Interpretation",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": 2156,
    "form": "nul",
    "jp": "１９５７[年/ねん]、プリンストン[大学/だいがく]の[大学院生/だいがくいんせい]で\nあった、ヒュー・エヴェレットによって\n[提唱/ていしょう]された[量子力学/りょうしりきがく]の[解釈/かいしゃく]のひとつ。",
-   "en": "",
+   "en": "One of the interpretations of quantum mechanics, proposed in 1957 by Hugh Everett, then a graduate student at Princeton University.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,10 +1049,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "[世界/せかい]はいくつか[異/こと]なる[状態/じょうたい]の[重/かさ]ね[合/あ]わせの\n[多世界/たせかい]で[成/な]り[立/た]っているが、\n[観測者自身/かんそくしゃじしん]もそうした[世界/せかい]に[属/ぞく]しており、\n[自世界/じせかい]と[多世界/たせかい]の[区別/くべつ]を\n[認識/にんしき]できないという[解釈/かいしゃく]である。",
-   "en": "",
+   "en": "It holds that the world is made up of many worlds, a superposition of several different states, but that observers themselves belong to one of those worlds, and so cannot tell their own world from the others.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": 796,
    "form": "nul",
    "jp": "２００８[年/ねん]の[世界/せかい][経済/けいざい]$[金融/きんゆう]２００８",
-   "en": "",
+   "en": "World Economy in 2008$\\nFinance 2008",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": 2164,
    "form": "nul",
    "jp": "[世界的/せかいてき]な[金融/きんゆう][危機/きき]！\n２００７[年/ねん]に[起/お]こった、サブプライムローン\n[問題/もんだい]が[影響/えいきょう]し、アメリカ[第/だい]４[位/い]の[投資/とうし][銀行/ぎんこう]\nリーマンブラザーズが[破綻/はたん]しました。",
-   "en": "",
+   "en": "A worldwide financial crisis! Hit by the subprime mortgage problem of 2007, Lehman Brothers, the fourth-largest investment bank in the US, went bankrupt.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": 2168,
    "form": "nul",
    "jp": "これをきっかけに、[市場/しじょう]はパニック[売/う]り[相場/そうば]に\n[転/てん]じ、[世界中/せかいじゅう]が[大混乱/だいこんらん]におちいりました。",
-   "en": "",
+   "en": "This set off panic selling in the markets, and the whole world was thrown into turmoil.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": 828,
    "form": "nul",
    "jp": "ファンド$ファンド",
-   "en": "",
+   "en": "Fund$\\nFund",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,10 +1114,10 @@
    "ptr": 2172,
    "form": "nul",
    "jp": "[投資信託/とうししんたく]のような[形/かたち]で、[投資家/とうしか]などから[集/あつ]めた\n[運用/うんよう]を[前提/ぜんてい]にした[資金/しきん]のこと。",
-   "en": "",
+   "en": "Money gathered from investors and others in order to be invested, in a form such as an investment trust.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": 860,
    "form": "nul",
    "jp": "[既視感/きしかん]$[既視感/きしかん]",
-   "en": "",
+   "en": "Deja Vu$\\nDeja Vu",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": 2176,
    "form": "nul",
    "jp": "[実際/じっさい]には[体験/たいけん]していないことを、これまでに\nどこかで[体験/たいけん]したことのように[感/かん]じること。",
-   "en": "",
+   "en": "The feeling that you have already experienced something somewhere before, when in fact you never have.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": 2180,
    "form": "nul",
    "jp": "いまだ[謎/なぞ]の[多/おお]い、[精神/せいしん][科学/かがく]や[脳/のう][科学/かがく][分野/ぶんや]に\nおいて、[明確/めいかく]な[答/こた]えを[得/え]られず、\n[夢/ゆめ]で[見/み]たとの[証言/しょうげん]も[多/おお]いことから、\n[予知夢/よちむ]と[同列/どうれつ]としてオカルティックに[語/かた]られる\nことが[多/おお]い。",
-   "en": "",
+   "en": "Psychiatry and brain science, fields still full of mysteries, have yet to offer a clear answer. As many people say they saw it in a dream, it is often spoken of as something occult, on a par with prophetic dreams.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": 2184,
    "form": "nul",
    "jp": "ある[大学/だいがく]が[実施/じっし]した\n[調査/ちょうさ]によると\n[一般大学生/いっぱんだいがくせい]の７２％が\n[既視感/きしかん]を[経験/けいけん]しているという\n[調査/ちょうさ][結果/けっか]もある。",
-   "en": "",
+   "en": "According to a survey conducted by one university, 72 percent of ordinary college students have experienced deja vu.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1179,10 +1179,10 @@
    "ptr": 892,
    "form": "nul",
    "jp": "モデルロケット$モデルロケット",
-   "en": "",
+   "en": "Model Rocket$\\nModel Rocket",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1192,10 +1192,10 @@
    "ptr": 2188,
    "form": "nul",
    "jp": "プラスチック、[木/き]、[紙/かみ]などの[軽量/けいりょう]な[材質/ざいしつ]で\n[作/つく]られ、[火薬燃料/かやくねんりょう]を[推進薬/すいしんやく]として\n[打/う]ち[上/あ]げる[回収可能/かいしゅうかのう]なロケット。\n[到達/とうたつ][高度/こうど]は[数十/すうじゅう]メートルから、\n[百数十/ひゃくすうじゅっ]キロメートルに[達/たっ]するものもある。",
-   "en": "",
+   "en": "A recoverable rocket made of light materials such as plastic, wood and paper, and launched with gunpowder fuel as its propellant. The altitudes reached range from a few dozen meters to well over a hundred kilometers.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": 924,
    "form": "nul",
    "jp": "ソーラーセイル$ソーラーセイル",
-   "en": "",
+   "en": "Solar Sail$\\nSolar Sail",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": 2192,
    "form": "nul",
    "jp": "[宇宙/うちゅう]を[航行/こうこう]する[物体/ぶったい]に、[薄/うす]い[膜状/まくじょう]の\n[鏡/かがみ]を[取/と]り[付/つ]け、[帆/ほ]のように[広/ひろ]げ、\n[太陽/たいよう]などの[恒星/こうせい]から[発/はっ]せられる\n[光/ひかり]やイオンを[反射/はんしゃ]することで\n[推進力/すいしんりょく]に[変/か]える[器具/きぐ]。",
-   "en": "",
+   "en": "A device for objects traveling through space: a mirror of thin film, attached and spread like a sail, that reflects the light and ions given off by the Sun and other stars and turns them into thrust.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1231,10 +1231,10 @@
    "ptr": 956,
    "form": "nul",
    "jp": "バサード・ラムジェット$バサード・ラムジェット",
-   "en": "",
+   "en": "Bussard Ramjet$\\nBussard Ramjet",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1244,10 +1244,10 @@
    "ptr": 2196,
    "form": "nul",
    "jp": "[強力/きょうりょく]な[磁場/じば]を[利用/りよう]して、[宇宙空間/うちゅうくうかん]に\nただよっている[水素/すいそ][分子/ぶんし]などの\n[星間物質/せいかんぶっしつ]を[集/あつ]め、それらを[推進剤/すいしんざい]として\n[利用/りよう]しようという、[宇宙航行/うちゅうこうこう]のアイデア。\n[現在/げんざい]、[実現/じつげん]の[可能性/かのうせい]は[低/ひく]いと[言/い]われている。",
-   "en": "",
+   "en": "An idea for space travel: use powerful magnetic fields to gather interstellar matter, such as the hydrogen molecules drifting through space, and use it as propellant. At present, it is said to have little chance of being realized.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,10 +1257,10 @@
    "ptr": 988,
    "form": "nul",
    "jp": "ムカデ[砲/ほう]$[Ｖ３高圧/ブイスリー こうあつ]ポンプ[砲/ほう]",
-   "en": "",
+   "en": "Multi-Charge Gun$\\nV-3 High-Pressure Pump Gun",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1270,10 +1270,10 @@
    "ptr": 2200,
    "form": "nul",
    "jp": "[第二次世界大戦中/だいにじせかいたいせんちゅう]に、\nドイツで[開発/かいはつ]された[多薬室砲/たやくしつほう]。\n１５０メートルもの[長/なが]い[砲筒/ほうとう]の[左右/さゆう][側面/そくめん]に\n[合計/ごうけい]２８[個/こ]の[薬室/やくしつ]を[取/と]り[付/つ]け、\nその[見/み]た[目/め]から、ムカデ[砲/ほう]と[呼/よ]ばれていた。",
-   "en": "",
+   "en": "A multi-charge gun developed in Germany during World War II. The 28 chambers lining both sides of its 150-meter barrel earned it the nickname 'Centipede Gun.'",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,10 +1283,10 @@
    "ptr": 2204,
    "form": "nul",
    "jp": "[砲弾/ほうだん]が[通過/つうか]するタイミングで\n[薬室/やくしつ]を[一/ひと]つずつ[加圧/かあつ]し、\n[砲弾/ほうだん]の[加速度/かそくど]を[上/あ]げ、[射程/しゃてい][距離/きょり]を[伸/の]ばす。\nフランスから、ロンドンへの[直接砲撃/ちょくせつほうげき]を\n[目的/もくてき]とし、[射程/しゃてい]は１５２キロメートルもあった。",
-   "en": "",
+   "en": "The chambers were fired one by one, timed to the passing of the shell, to boost its acceleration and extend its range. Meant for shelling London directly from France, it had a range of 152 kilometers.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1296,10 +1296,10 @@
    "ptr": 1020,
    "form": "nul",
    "jp": "ローンチ・リング$ローンチ・リング",
-   "en": "",
+   "en": "Launch Ring$\\nLaunch Ring",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,10 +1309,10 @@
    "ptr": 2208,
    "form": "nul",
    "jp": "アメリカ[空軍/くうぐん]とローンチ・ポイント[社/しゃ]が\n[開発/かいはつ]を[進/すす]めている、[巨大/きょだい]な[円形/えんけい]のリング[内/ない]で、\n[物体/ぶったい]を[電磁誘導/でんじゆうどう]によって、\n[秒速/びょうそく]８キロ(マッハ２３)まで[加速/かそく]し、\n[衛星軌道上/えいせいきどうじょう]まで[打/う]ち[上/あ]げられる[技術/ぎじゅつ]。",
-   "en": "",
+   "en": "A technology under development by the US Air Force and LaunchPoint. Inside a giant circular ring, electromagnetic induction accelerates an object to 8 kilometers per second (Mach 23), enough to launch it all the way to satellite orbit.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1322,10 +1322,10 @@
    "ptr": 1052,
    "form": "nul",
    "jp": "スリンガトロン$スリンガトロン",
-   "en": "",
+   "en": "Slingatron$\\nSlingatron",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1335,10 +1335,10 @@
    "ptr": 2212,
    "form": "nul",
    "jp": "アメリカ[陸軍/りくぐん]が[研究/けんきゅう]している、\n[巨大/きょだい]なうずまき[状/じょう]のレーンを[回転/かいてん]させ、\n[徐々/じょじょ]に[物体/ぷったい]を[加速/かそく]させて[射出/しゃしゅつ]する、\nロケットを[使用/しよう]しない[打/う]ち[上/あ]げ[技術/ぎじゅつ]。",
-   "en": "",
+   "en": "A rocketless launch technology being researched by the US Army. A giant spiral track is rotated to accelerate an object little by little, then hurl it out.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,10 +1348,10 @@
    "ptr": 1084,
    "form": "nul",
    "jp": "[宇宙/うちゅう]エレベーター$[宇宙/うちゅう]エレベーター",
-   "en": "",
+   "en": "Space Elevator$\\nSpace Elevator",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1361,10 +1361,10 @@
    "ptr": 2216,
    "form": "nul",
    "jp": "[宇宙空間/うちゅうくうかん]への[移動/いどう]などを[目的/もくてき]にした、\n[地上/ちじょう]から[静止軌道上/せいしきどうじょう]まで[伸/の]びる\n[巨大/きょだい]なエレベーター。",
-   "en": "",
+   "en": "A giant elevator stretching from the ground up to geostationary orbit, intended for travel to outer space and other purposes.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1374,10 +1374,10 @@
    "ptr": 2220,
    "form": "nul",
    "jp": "ロケットに[比/くら]べて、[安価/あんか]でクリーンな\n[次世代/じせだい]の[宇宙進出手段/うちゅうしんしゅつしゅだん]として[構想/こうそう]されているが、\n[現在/げんざい]の[技術/ぎじゅつ]では[建造/けんぞう]が[困難/こんなん]とされている。",
-   "en": "",
+   "en": "It is envisioned as a next-generation way into space, cheaper and cleaner than rockets, but building one is considered difficult with current technology.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1387,10 +1387,10 @@
    "ptr": 1116,
    "form": "nul",
    "jp": "セミョールカ$[Ｒ－７/アールセブン]ロケット",
-   "en": "",
+   "en": "Semyorka$\\nR-7 Rocket",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,10 +1400,10 @@
    "ptr": 2224,
    "form": "nul",
    "jp": "ソビエト[連邦/れんぽう]が[開発/かいはつ]した\n[大陸間弾道/たいりくかんだんどう]ミサイル。\n[愛称/あいしょう]はセミョールカ。",
-   "en": "",
+   "en": "An intercontinental ballistic missile developed by the Soviet Union. Its nickname is Semyorka.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1413,10 +1413,10 @@
    "ptr": 2228,
    "form": "nul",
    "jp": "セミョールカとは、\nロシア[語/ご]で[数字/すうじ]の７を[意味/いみ]する。\n１９５７[年/ねん]にスプートニク１[号/ごう]を[打/う]ち[上/あ]げた\nスプートニク・ロケットは、\nこの[Ｒ－７/アールセブン]ロケットの[派生型/はせいがた]である。",
-   "en": "",
+   "en": "Semyorka is Russian for the number 7. The Sputnik rocket, which launched Sputnik 1 in 1957, was a variant of this R-7 rocket.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1426,10 +1426,10 @@
    "ptr": 1148,
    "form": "nul",
    "jp": "ロックーン$ロックーン",
-   "en": "",
+   "en": "Rockoon$\\nRockoon",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1439,10 +1439,10 @@
    "ptr": 2232,
    "form": "nul",
    "jp": "[気球/ききゅう]で[一定/いってい]の[高度/こうど]まで[浮上/ふじょう]させたロケットを、\n[空中/くうちゅう]で[発射/はっしゃ]することにより、[地球/ちきゅう]の[引力/いんりょく]や\n[空気/くうき][抵抗/ていこう]を[軽減/けいげん]し、[比較的/ひかくてき]、[低/てい]コストでの\n[打/う]ち[上/あ]げを[可能/かのう]にしたアイデア。\n[名称/めいしょう]はロケット＋バルーンに[由来/ゆらい]している。",
-   "en": "",
+   "en": "An idea that makes relatively low-cost launches possible. A rocket is lifted to a certain altitude by a balloon, then fired in midair, reducing the effects of Earth's gravity and air resistance. The name comes from rocket + balloon.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,10 +1452,10 @@
    "ptr": 1180,
    "form": "nul",
    "jp": "[上村貴彰/かみむらたかあき]$[平成/へいせい]、[珍豪傑百選/ちんごうけつひゃくせん]",
-   "en": "",
+   "en": "Takaaki Kamimura$\\n100 Oddball Heroes of Heisei",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1465,10 +1465,10 @@
    "ptr": 2236,
    "form": "nul",
    "jp": "[豪傑Ｎｏ/ごうけつナンバー].２０８\n[上村貴彰/かみむらたかあき]。\n[上村/かみむら]ファンド[代表/だいひょう]。\n[平成最強/へいせいさいきょう]の[預言者/よげんしゃ]と[呼/よ]ばれた[男/おとこ]。",
-   "en": "",
+   "en": "Hero No. 208: Takaaki Kamimura. Head of the Kamimura Fund. The man they called the mightiest prophet of the Heisei era.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1478,10 +1478,10 @@
    "ptr": 2240,
    "form": "nul",
    "jp": "１０[年後/ねんご]の[未来/みらい]から[来/き]た、タイムトラベラー\nであると[公言/こうげん]し、[資金/しきん]を[集/あつ]めようとするも\n[信/しん]じる[者/もの]がいなかったため、[刑事/けいじ][事件/じけん]には\n[発展/はってん]しなかった。",
-   "en": "",
+   "en": "He declared himself a time traveler from 10 years in the future and tried to raise funds, but as nobody believed him, it never developed into a criminal case.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1491,10 +1491,10 @@
    "ptr": 2244,
    "form": "nul",
    "jp": "[上村/かみむら]が[買/か]うと[暴落/ぼうらく]し、[空売/からうり]すると[暴騰/ぼうとう]。\nよくあることながら、その[奇跡的/きせきてき]な\n[逆的中率/ぎゃくてきちゅうりつ]は１００％に[達/たっ]し、[投資家/とうしか]たちは\n[上村/かみむら]の[逆/ぎゃく]の[売買/ばいばい]をおこない、[中/なか]には[記録的/きろくてき]な\n[利益/りえき]を[挙/あ]げた[者/もの]もいる。",
-   "en": "",
+   "en": "Whatever Kamimura bought crashed, and whatever he sold short soared. This happens to many people, but his miraculous record of getting it wrong reached 100 percent. Investors traded the opposite of Kamimura, and some of them made record profits.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1504,10 +1504,10 @@
    "ptr": 2248,
    "form": "nul",
    "jp": "[証券業界/しょうけんぎょうかい]では[最強/さいきょう]の[曲/ま]げ[師/し]\n（[予想/よそう]を[外/はず]し[続/つづ]ける[者/もの]）として\n[語/かた]り[継/つ]がれている。",
-   "en": "",
+   "en": "In the securities world, he lives on in legend as the ultimate jinx (one whose predictions never come true).",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1530,10 +1530,10 @@
    "ptr": 2252,
    "form": "nul",
    "jp": "Ｎｏｎ－Ｐｒｏｆｉｔ（[非営利/ひえいり]）\nＯｒｇａｎｉｚａｔｉｏｎ（[組織/そしき]）の[略/りゃく]で、\n[営利/えいり]を[目的/もくてき]とせず、[社会貢献活動/しゃかいこうけんかつどう]や\n[慈善/じぜん][活動/かつどう]をおこなう[市民/しみん][団体/だんたい]のことである。",
-   "en": "",
+   "en": "Short for Non-Profit Organization: a citizens' group that carries out community service or charity work, without profit as its goal.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,10 +1543,10 @@
    "ptr": 1244,
    "form": "nul",
    "jp": "[原子/げんし][時計/どけい]$[原子/げんし][時計/どけい]",
-   "en": "",
+   "en": "Atomic Clock$\\nAtomic Clock",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,10 +1556,10 @@
    "ptr": 2256,
    "form": "nul",
    "jp": "[共振器/きょうしんき]を[通/とお]ったセシウム[原子/げんし]にマイクロ[波/は]を\n[当/あ]て、その[時/とき]に[移動/いどう]する[原子/げんし]の[数/かず]を[測定/そくてい]\nすることで[時間/じかん]を[計測/けいそく]する。\n[高精度/こうせいど]のものは、[理論上/りろんじょう]１５０[万年/まんねん]に１[秒/びょう]\n[以下/いか]の[誤差/ごさ]しか[生/しょう]じない。",
-   "en": "",
+   "en": "Measures time by applying microwaves to cesium atoms that have passed through a resonator and counting the number of atoms that move as a result. In theory, a high-precision model is off by no more than 1 second in 1.5 million years.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1569,10 +1569,10 @@
    "ptr": 1276,
    "form": "nul",
    "jp": "キューブサット$キューブサット",
-   "en": "",
+   "en": "CubeSat$\\nCubeSat",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,10 +1582,10 @@
    "ptr": 2260,
    "form": "nul",
    "jp": "[主/おも]に[学生/がくせい]の[教育/きょういく]を[目的/もくてき]として[作/つく]られる、\n[打/う]ち[上/あ]げ[費用/ひよう]の[安/やす]い[小型人工衛星/こがたじんこうえいせい]。\n[一辺約/いっぺんやく]１０センチメートルのキューブ[状/じょう]で、\n[重/おも]さも１．３３キログラム\n[以下/いか]に[抑/おさ]えられている。",
-   "en": "",
+   "en": "A small satellite with a low launch cost, made mainly for educating students. It is a cube about 10 centimeters on a side, and its weight is also kept to 1.33 kilograms or less.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,10 +1595,10 @@
    "ptr": 2264,
    "form": "nul",
    "jp": "[別/べつ]の[目的/もくてき]で[打/う]ち[上/あ]げるロケットに[相乗/あいの]りしたり、\n[ＩＳＳ（[国際宇宙/アイエスエスこくさいうちゅう]ステーション）の\nアームから[放出/ほうしゅつ]されることもある。",
-   "en": "",
+   "en": "It may hitch a ride on a rocket launched for another purpose, or be released from the arm of the ISS (International Space Station).",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1608,10 +1608,10 @@
    "ptr": 1308,
    "form": "nul",
    "jp": "[三鷲市/みわしし][交通/こうつう][事故/じこ]$トラック[運転手/うんてんしゅ]、[居眠/いねむ]り[運転/うんてん]と[判明/はんめい]",
-   "en": "",
+   "en": "Miwashi Traffic Accident$\\nTruck Driver Fell Asleep",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1621,10 +1621,10 @@
    "ptr": 2268,
    "form": "nul",
    "jp": "<C#DE5218>%s[日発生/にちはっせい]</C>した、[三鷲市/みわしし]の[死亡/しぼう][事故/じこ]について、\n[警察/けいさつ]は、[事故/じこ][現場/げんば]に[急/きゅう]ブレーキや[急/きゅう]ハンドルの\n[形跡/けいせき]がないことから、[原因/げんいん]は[居眠/いねむ]り[運転/うんてん]に\nあったと[断定/だんてい]。　[運転手/うんてんしゅ]の[回復/かいふく]を[待/ま]ち、\n[詳/くわ]しい[事情/じじょう]を[聞/き]くことにしている。",
-   "en": "",
+   "en": "Regarding the fatal accident in Miwashi City that <C#DE5218>occurred on day %s</C> of this month, police have concluded that the cause was drowsy driving, as there were no signs of sudden braking or swerving at the scene. They will question the driver in detail once he has recovered.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1634,10 +1634,10 @@
    "ptr": 2272,
    "form": "nul",
    "jp": "また、[現場/げんば][付近/ふきん]の[防犯/ぼうはん]カメラの[映像/えいぞう]から、\n[伏見/ふしみ]さんが[突/つ]き[飛/と]ばされた[事実/じじつ]はなく、\n[証言/しょうげん]は、[見間違/みまちが]いであったことがわかった。\nこのことから、[伏見/ふしみ]さんの[死亡/しぼう]に、[事件性/じけんせい]は\nないと[判断/はんだん]した。",
-   "en": "",
+   "en": "Security camera footage from near the scene also showed that Fushimi-san was never pushed, and that the witnesses were mistaken. Based on this, police judged that there was no foul play in Fushimi-san's death.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,10 +1647,10 @@
    "ptr": 2276,
    "form": "nul",
    "jp": "[伏見/ふしみ]さんの[友人/ゆうじん]は「みことは、[好/す]きな[人/ひと]の[好/この]みの\n[洋服/ようふく]を[買/か]いに[行/い]く[途中/とちゅう]だった。\nそんなことは[初/はじ]めてだったし、\n[心/こころ]から[幸/しあわ]せを[願/ねが]っていたのに……」\nと、[涙/なみだ]ながらに[話/はな]した。",
-   "en": "",
+   "en": "A friend of Fushimi-san spoke through tears. \"Mikoto was on her way to buy clothes that the person she loved would like. She'd never done that before, and I was really hoping she'd be happy...\"",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1660,10 +1660,10 @@
    "ptr": 2280,
    "form": "nul",
    "jp": "[当初/とうしょ]、[事故/じこ]への[関与/かんよ]を[疑/うたが]われていた[男性/だんせい]は、\n[伏見/ふしみ]さんには[事故前日/じこぜんじつ]に[電話/でんわ]はしたものの、\n[当日/とうじつ]は[会/あ]っていないと[供述/きょうじゅつ]。　\n[事故当時/じことうじ]の[所在/しょざい]の[裏付/うらづ]けもとれたことから\n[容疑/ようぎ]は[晴/は]れており、すでに[釈放/しゃくほう]されている。",
-   "en": "",
+   "en": "The man first suspected of involvement in the accident stated that he had phoned Fushimi-san the day before, but did not meet her on the day itself. His whereabouts at the time of the accident were also confirmed, so he has been cleared of suspicion and already released.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1673,10 +1673,10 @@
    "ptr": 1340,
    "form": "nul",
    "jp": "[三鷲市/みわしし][交通/こうつう][事故/じこ]$トラック[運転手/うんてんしゅ]、[居眠/いねむ]り[運転/うんてん]と[判明/はんめい]",
-   "en": "",
+   "en": "Miwashi Traffic Accident$\\nTruck Driver Fell Asleep",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1686,10 +1686,10 @@
    "ptr": 2284,
    "form": "nul",
    "jp": "<C#DE5218>%s[日発生/にちはっせい]</C>した、[三鷲市/みわしし]の[死亡/しぼう][事故/じこ]に[関/かん]して、\n[警察/けいさつ]は[事故/じこ][現場/げんば]に[急/きゅう]ブレーキや[急/きゅう]ハンドルの\n[形跡/けいせき]がないことから、[原因/げんいん]は[居眠/いねむ]り[運転/うんてん]の\n[可能性/かのうせい]が[高/たか]いとし、[運転手/うんてんしゅ]の[回復/かいふく]を[待/ま]ち、\n[詳/くわ]しい[事情/じじょう]を[聞/き]くことにしている。",
-   "en": "",
+   "en": "Regarding the fatal accident in Miwashi City that <C#DE5218>occurred on day %s</C> of this month, police say it is highly likely that the cause was drowsy driving, as there were no signs of sudden braking or swerving at the scene. They will question the driver in detail once he has recovered.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1699,10 +1699,10 @@
    "ptr": 2288,
    "form": "nul",
    "jp": "また、[現場/げんば][付近/ふきん]の[防犯/ぼうはん]カメラの[映像/えいぞう]から、\n[伏見/ふしみ]さんが[突/つ]き[飛/と]ばされた[事実/じじつ]はなく、\n[証言/しょうげん]は、[見間違/みまちが]いであったことがわかった。\nこのことから、[伏見/ふしみ]さんの[死亡/しぼう]に、[事件性/じけんせい]は\nないと[判断/はんだん]した。",
-   "en": "",
+   "en": "Security camera footage from near the scene also showed that Fushimi-san was never pushed, and that the witnesses were mistaken. Based on this, police judged that there was no foul play in Fushimi-san's death.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1712,10 +1712,10 @@
    "ptr": 2292,
    "form": "nul",
    "jp": "[伏見/ふしみ]さんの[友人/ゆうじん]は「みことは、[好/す]きな[人/ひと]の[好/この]みの\n[洋服/ようふく]を[買/か]いに[行/い]く[途中/とちゅう]だった。\nそんなことは[初/はじ]めてだったし、\n[心/こころ]から[幸/しあわ]せを[願/ねが]っていたのに……」\nと、[涙/なみだ]ながらに[話/はな]した。",
-   "en": "",
+   "en": "A friend of Fushimi-san spoke through tears. \"Mikoto was on her way to buy clothes that the person she loved would like. She'd never done that before, and I was really hoping she'd be happy...\"",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1725,10 +1725,10 @@
    "ptr": 2296,
    "form": "nul",
    "jp": "[当初/とうしょ]、[事故/じこ]への[関与/かんよ]を[疑/うたが]われていた[男性/だんせい]は、\n[当日/とうじつ]、[伏見/ふしみ]さんと[待/ま]ち[合/あ]わせはしていたが、\n[会/あ]っていないと[供述/きょうじゅつ]。[待/ま]ち[合/あ]わせしていた\n[店/みせ]からも[裏付/うらづ]けがとれたことから[容疑/ようぎ]は\n[晴/は]れており、すでに[釈放/しゃくほう]されている。",
-   "en": "",
+   "en": "The man first suspected of involvement in the accident stated that he had arranged to meet Fushimi-san that day, but never saw her. This was also confirmed by the shop where they were to meet, so he has been cleared of suspicion and already released.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,10 +1738,10 @@
    "ptr": 1372,
    "form": "nul",
    "jp": "[三鷲市/みわしし][交通/こうつう][事故/じこ]$[歩道/ほどう]に[車/くるま]が[突/つ]っ[込/こ]み、[歩行者/ほこうしゃ]ら[重軽傷/じゅうけいしょう]",
-   "en": "",
+   "en": "Miwashi Traffic Accident$\\nTruck Jumps Curb, Five Hurt",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1751,10 +1751,10 @@
    "ptr": 2300,
    "form": "nul",
    "jp": "<C#DE5218>%s[日/にち]17[時頃/じごろ]</C>、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "<C#DE5218>At around 17:00 on day %s</C> of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident left five people, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1764,10 +1764,10 @@
    "ptr": 2304,
    "form": "nul",
    "jp": "[三鷲署/みわししょ]は、[運転/うんてん]していた[男性/だんせい]を\n[自動車運転過失傷害/じどうしゃうんてんかしつしょうがい]の[疑/うたが]いで[逮捕/たいほ]した。",
-   "en": "",
+   "en": "Miwashi Police have arrested the male driver on suspicion of negligent driving resulting in injury.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1777,10 +1777,10 @@
    "ptr": 1404,
    "form": "nul",
    "jp": "[量子/りょうし]コンピュータ$[量子/りょうし]コンピュータ",
-   "en": "",
+   "en": "Quantum Computer$\\nQuantum Computer",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1790,10 +1790,10 @@
    "ptr": 2308,
    "form": "nul",
    "jp": "[量子力学的/りょうしりきがくてき]な[重/かさ]ね[合/あ]わせを[用/もち]いて\n[超並列演算処理/ちょうへいれつえんざんしょり]ができる、\n[次世代/じせだい]のコンピュータ。",
-   "en": "",
+   "en": "A next-generation computer capable of massively parallel processing by means of quantum mechanical superposition.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1803,10 +1803,10 @@
    "ptr": 2312,
    "form": "nul",
    "jp": "３００[桁/けた]の[素因数/そいんすう][分解/ぶんかい]を、\n[数十秒/すうじゅうびょう]で[解/と]いてしまうほどの\n[性能/せいのう]と[言/い]われているが、\n[現在/げんざい]まで、[実用/じつよう][可能/かのう]なレベル\nでの[開発/かいはつ]は[実現/じつげん]していない。",
-   "en": "",
+   "en": "It is said to be powerful enough to factor a 300-digit number into primes in a matter of tens of seconds, but to date, none has been developed to a practical level.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1816,10 +1816,10 @@
    "ptr": 2316,
    "form": "nul",
    "jp": "その[驚異的/きょういてき]な[演算能力/えんざんのうりょく]から\n[ＳＦ作品/エスエフさくひん]では、[全人類規模/ぜんじんるいきぼ]のデータを[処理/しょり]させ\n[社会/しゃかい]をまるごとシミュレートするといった、\nもう[一/ひと]つの[世界/せかい]を、[量子/りょうし]コンピュータの[中/なか]に\n[存在/そんざい]させる[表現/ひょうげん]が[使/つか]われる。",
-   "en": "",
+   "en": "Because of its astounding processing power, sci-fi works depict it handling data on the scale of all humanity and simulating society as a whole, so that another world exists inside the quantum computer.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1829,10 +1829,10 @@
    "ptr": 1436,
    "form": "nul",
    "jp": "[ＳＥＴＩ/セチ][＠/アット][Ｈｏｍｅ/ホーム]$[ＳＥＴＩ/セチ][＠/アット][Ｈｏｍｅ/ホーム]とは？",
-   "en": "",
+   "en": "SETI@home$\\nWhat Is SETI@home?",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,10 +1842,10 @@
    "ptr": 2320,
    "form": "nul",
    "jp": "プエルトリコのアレシボ[天文台/てんもんだい]が[観測/かんそく]した、\n[宇宙空間/うちゅうくうかん]にただよう[電波/でんぱ]を……",
-   "en": "",
+   "en": "Radio waves drifting through space, observed by the Arecibo Observatory in Puerto Rico...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1855,10 +1855,10 @@
    "ptr": 2324,
    "form": "nul",
    "jp": "インターネットを[利用/りよう]し、[世界中/せかいじゅう]の[参加者/さんかしゃ]の\nコンピュータで[分散解析/ぶんさんかいせき]し、[地球外知的生命体/ちきゅうがいちてきせいめいたい]\nから[送信/そうしん]された[電波/でんぱ]の[存在/そんざい]を[探査/たんさ]する、\n[ＵＣ/ユーシー]バークレー[校/こう]が[運営/うんえい]するプロジェクト。",
-   "en": "",
+   "en": "...are analyzed over the Internet by the computers of participants all around the world, in a search for radio waves sent by extraterrestrial intelligence. The project is run by UC Berkeley.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1868,10 +1868,10 @@
    "ptr": 1468,
    "form": "nul",
    "jp": "[猫/ねこ]のピート$ピートくん[日記/にっき]",
-   "en": "",
+   "en": "Pete the Cat$\\nPete-kun's Diary",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,10 +1881,10 @@
    "ptr": 2328,
    "form": "nul",
    "jp": "[皆/みな]さん、はじめまして。\n[遊/あそ]びにきてくれてありがとう。\n[飼/か]い[主/ぬし]のダンです。\n[言/い]うまでもなく、[愛猫/あいびょう]ピートの[名/な]は\n『[夏/なつ]への[扉/とびら]』から[頂/いただ]きました。",
-   "en": "",
+   "en": "Hello, everyone, and nice to meet you. Thank you for coming to visit. I'm Dan, the owner. It goes without saying that my beloved cat Pete gets his name from 'The Door into Summer.'",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1894,10 +1894,10 @@
    "ptr": 2332,
    "form": "nul",
    "jp": "[知/し]ってます？\nハインライン[氏/し]の[書/か]いた\nタイムトラベルものの[ＳＦ名著/エスエフめいちょ]です。\n[未読/みどく]の[方/かた]にはぜひ[手/て]に[取/と]ってもらいたいです。",
-   "en": "",
+   "en": "Do you know it? It's a sci-fi masterpiece about time travel, written by Mr. Heinlein. If you haven't read it yet, I'd love for you to pick it up.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1907,10 +1907,10 @@
    "ptr": 2336,
    "form": "nul",
    "jp": "[私/わたし]はコールドスリープする[術/すべ]を[知/し]らないけど、\nそれでもきっと[全/すべ]てを[失/うしな]った[時/とき]に、[心/こころ]の[支/ささ]えに\nなってくれるのはピート[君/くん]だし、[火事/かじ]に\nなっても、[通帳/つうちょう]や[財布/さいふ]より[真/ま]っ[先/さき]に\nピート[君/くん]を[連/つ]れ[逃/に]げると[思/おも]います。",
-   "en": "",
+   "en": "I don't know how to go into cold sleep, but even so, if I ever lost everything, I'm sure Pete-kun would be the one to keep me going. And if there were a fire, I think I'd grab Pete-kun and run before my bankbook or my wallet.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1920,10 +1920,10 @@
    "ptr": 2340,
    "form": "nul",
    "jp": "そんな、[親/おや]バカ[全開/ぜんかい][野郎/やろう]の\n[愛猫日記/あいびょうにっき]ですが、[末永/すえなが]く\nお[付/つ]き[合/あ]い[願/ねが]います。",
-   "en": "",
+   "en": "So this is the cat diary of a guy who's a hopelessly doting parent, but I hope you'll stick with us for a long, long time.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1933,10 +1933,10 @@
    "ptr": 1500,
    "form": "nul",
    "jp": "トゥール・ビヨン$グルメサイトのタラフク!",
-   "en": "",
+   "en": "Tourbillon$\\nGourmet Site Tarafuku!",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,10 +1946,10 @@
    "ptr": 2344,
    "form": "nul",
    "jp": ">[東京都/とうきょうと]>カフェ\n[店名/てんめい]　カフェ・トゥール・ビヨン\n[所在地/しょざいち]　[東京都/とうきょうと][三鷲市/みわしし]\n[ＴＥＬ/でんわ]　４４－３２ｘｘ\n[予約/よやく][不可/ふか]",
-   "en": "",
+   "en": ">Tokyo >Cafes\\nName: Cafe Tourbillon\\nAddress: Miwashi City, Tokyo\\nTEL: 44-32xx\\nNo reservations",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1959,10 +1959,10 @@
    "ptr": 2348,
    "form": "nul",
    "jp": "[予算/よさん]　～１５００[円/えん]\n\nアンティークななごみの[空間/くうかん]で、\n[至福/しふく]の[時/とき]をお[過/す]ごしください。",
-   "en": "",
+   "en": "Budget: up to 1500 yen\\nPlease enjoy a blissful time in our antique, soothing space.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1972,10 +1972,10 @@
    "ptr": 2352,
    "form": "nul",
    "jp": "クチコミ　[平均点/へいきんてん]★★★★\n[投稿者/とうこうしゃ]：shinya-kano\n★★★★★オムライスが[最高/さいこう]です！\n[投稿者/とうこうしゃ]：ミノノレ\n★[女/おんな]にだけサービスしすぎ！！",
-   "en": "",
+   "en": "Reviews: average ★★★★\\nPosted by: shinya-kano\\n★★★★★ The omurice is the best!\\nPosted by: Min0ru\\n★ Extra service for women only!!",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1985,10 +1985,10 @@
    "ptr": 2356,
    "form": "nul",
    "jp": "[投稿者/とうこうしゃ]：パーマー\n★★★★★[故郷/こきょう]を[思/おも]い[出/だ]します。\n[投稿者/とうこうしゃ]：みこと\n★★★★オムライスがオススメ",
-   "en": "",
+   "en": "Posted by: Palmer\\n★★★★★ Reminds me of my hometown.\\nPosted by: Mikoto\\n★★★★ I recommend the omurice",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1998,10 +1998,10 @@
    "ptr": 1532,
    "form": "nul",
    "jp": "パフェ２００２$みんなのレシピ、パッパクッド",
-   "en": "",
+   "en": "Parfait 2002$\\nRecipes for All, Pappacood",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2011,10 +2011,10 @@
    "ptr": 2360,
    "form": "nul",
    "jp": "『パフェ２００２』\nコメント：２００２[年/ねん]を[記念/きねん]して\nボリュームパフェを[作/つく]ったよ！",
-   "en": "",
+   "en": "'Parfait 2002'\\nComment: I made a big, hearty parfait to celebrate the year 2002!",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,10 +2024,10 @@
    "ptr": 2364,
    "form": "nul",
    "jp": "[材料/ざいりょう]１\nバニラアイス　[業務用/ぎょうむよう]１[箱/はこ]\nコーンフレーク　１／２[箱/はこ]\nブルーベリーヨーグルト　１[箱/はこ]\nフルーツ　[好/す]きなだけ",
-   "en": "",
+   "en": "Ingredients 1\\nVanilla ice cream: 1 commercial-size box\\nCorn flakes: 1/2 box\\nBlueberry yogurt: 1 box\\nFruit: as much as you like",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2037,10 +2037,10 @@
    "ptr": 2368,
    "form": "nul",
    "jp": "[材料/ざいりょう]２\nプリン　３カップ\nホイップクリーム　１[箱/はこ]\nウエハース　１２[枚/まい]\nチョコチップ　[適量/てきりょう]　ビアジョッキ（[大/だい]）",
-   "en": "",
+   "en": "Ingredients 2\\nCustard pudding: 3 cups\\nWhipped cream: 1 box\\nWafers: 12\\nChocolate chips: to taste\\nBeer mug (large)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2050,10 +2050,10 @@
    "ptr": 2372,
    "form": "nul",
    "jp": "１、ジョッキにコーンフレークを[敷/し]きつめ、\nバニラアイスを[乗/の]せます。\n\n２、チョコチップを[敷/し]きつめ\nヨーグルトを[流/なが]します。",
-   "en": "",
+   "en": "1. Line the mug with corn flakes and top with vanilla ice cream.\\n2. Spread a layer of chocolate chips and pour in the yogurt.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2063,10 +2063,10 @@
    "ptr": 2376,
    "form": "nul",
    "jp": "３、ウエハースでフタをしプリンを[乗/の]せます。\n\n４、１から３を３[段/だん][作/つく]り、クリームを\nしぼったらフルーツを[盛/も]り[付/つ]けましょう。",
-   "en": "",
+   "en": "3. Cover with wafers and place the custard pudding on top.\\n4. Repeat steps 1 to 3 to make three layers, then pipe on the whipped cream and arrange the fruit.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2076,10 +2076,10 @@
    "ptr": 1564,
    "form": "nul",
    "jp": "２００２[年/ねん]にみことが？$タイムトラベラーズフォン",
-   "en": "",
+   "en": "Mikoto, in 2002?$\\nTime Travelers Phone",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2089,10 +2089,10 @@
    "ptr": 2380,
    "form": "nul",
    "jp": "『タイムトラベラーズ』[本編/ほんぺん]クリア\nおめでとうございます。\nこれをご[覧頂/らんいただ]いていると[言/い]うことは\nあなたの[前/まえ]に、[再/ふたた]び[彼女/かのじょ]が[現/あらわ]れたのでは\nありませんか？",
-   "en": "",
+   "en": "Congratulations on clearing the main story of 'Time Travelers.' If you are reading this, has she not appeared before you once again?",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2102,10 +2102,10 @@
    "ptr": 2384,
    "form": "nul",
    "jp": "なぜ、[彼女/かのじょ]が２００２[年/ねん]にいるのか\nさぞや[不思議/ふしぎ]に[思/おも]われていることでしょう。\n\n[結論/けつろん]から[言/い]いますと、\nこちらのホームページに[答/こたえ]はありません。",
-   "en": "",
+   "en": "You must be wondering why on earth she is in the year 2002. To state the conclusion first, you will not find the answer on this website.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2115,10 +2115,10 @@
    "ptr": 2388,
    "form": "nul",
    "jp": "その[謎/なぞ]は……\nぜひ、あなた[自身/じしん]の[手/て]で\n[解/と]き[明/あ]かしてください。\nただご[覧/らん]の[通/とお]り、２００２[年/ねん]の[彼女/かのじょ]は\nあなたのことを[疑/うたが]って[警戒/けいかい]しています。",
-   "en": "",
+   "en": "As for that mystery... by all means, please solve it with your own hands. However, as you can see, the girl of 2002 is suspicious of you and on her guard.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,10 +2128,10 @@
    "ptr": 2392,
    "form": "nul",
    "jp": "まずは[彼女/かのじょ]の[暇/ひま]そうな[時間/じかん]を[見計/みはか]らって、\n[繰/く]り[返/かえ]し[電話/でんわ]をかけてあげましょう。\n[初/はじ]めは、[忙/いそが]しかったり、[機嫌/きげん]が[悪/わる]かったりで\n[電話/でんわ]になかなか[出/で]ないかもしれません。",
-   "en": "",
+   "en": "Start by picking times when she seems to be free, and call her again and again. At first, she may be busy or in a bad mood, and may not answer the phone very readily.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2141,10 +2141,10 @@
    "ptr": 2396,
    "form": "nul",
    "jp": "でも、[毎日繰/まいにちく]り[返/かえ]し[話/はなし]をするうちに、\n[彼女/かのじょ]の[心/こころ]も[少/すこ]しずつ\n[解/と]きほぐれていくはずです。\nもし[打/う]ち[解/と]けられれば、\n[親友/しんゆう]や[恋人/こいびと]のように[親/した]しくなれるでしょう。",
-   "en": "",
+   "en": "But as you talk with her day after day, her heart should open up to you little by little. If she comes to feel at ease with you, the two of you may grow as close as best friends or sweethearts.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2154,10 +2154,10 @@
    "ptr": 2400,
    "form": "nul",
    "jp": "[彼女/かのじょ]とあなただけの[時間間通信/タイムトラベルつうしん]を\nぜひお[楽/たの]しみください。\nさて……\nもうすぐ[電話/でんわ]がかかってくるはずです。\n[彼女/かのじょ]の[言葉/ことば]に[耳/みみ]を[傾/かたむ]けてあげてください。",
-   "en": "",
+   "en": "Please enjoy cross-time communication, a kind of time travel that belongs to her and you alone. Now then... The phone should ring any moment now. Please lend an ear to what she has to say.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,10 +2167,10 @@
    "ptr": 1596,
    "form": "nul",
    "jp": "タイムトラベラーズフォン$オンラインマニュアル・１",
-   "en": "",
+   "en": "Time Travelers Phone$\\nOnline Manual 1",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2180,10 +2180,10 @@
    "ptr": 2404,
    "form": "nul",
    "jp": "『[目次/もくじ]』\n３ページ……[免責事項/めんせきじこう]\n４ページ……[時刻表示機能/じこくひょうじきのう]\n５ページ……[通信先状態表示機能/つうしんさきじょうたいひょうじきのう]\n５ページ……[時差調整機能/じさちょうせいきのう]",
-   "en": "",
+   "en": "'Contents'\\nPage 3... Disclaimer\\nPage 4... Clock Display\\nPage 5... Contact Status Display\\nPage 5... Time Gap Adjustment",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2193,10 +2193,10 @@
    "ptr": 2408,
    "form": "nul",
    "jp": "『バージョン[情報/じょうほう]』\n\nＬ５ｔｕPhoneOS_ver１．２．４．３３６",
-   "en": "",
+   "en": "'Version Information'\\nL5tuPhoneOS_ver1.2.4.336",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2206,10 +2206,10 @@
    "ptr": 2412,
    "form": "nul",
    "jp": "『[免責事項/めんせきじこう]』\n[当通話機/とうつうわき]で[知/し]りえた[情報/じょうほう]により[発生/はっせい]した\nいかなる[損害/そんがい]（タイムパラドックスなど）に\n[関/かん]して、[当方/とうほう]は[一切責任/いっさいせきにん]を[負/お]いません。",
-   "en": "",
+   "en": "'Disclaimer'\\nWe accept no responsibility whatsoever for any damages (time paradoxes, etc.) arising from information learned through this phone.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2219,10 +2219,10 @@
    "ptr": 2416,
    "form": "nul",
    "jp": "『[時刻表示機能/じこくひょうじきのう]』\n・[通信元時刻表示/つうしんもとじこくひょうじ]……お[客様/きゃくさま]の[現在時刻/げんざいじこく]を\n[表示/ひょうじ]します。\n・[通信先時刻表示/つうしんさきじこくひょうじ]……[電話/でんわ]がつながるお[相手様/あいてさま]\nの[時刻/じこく]を[表示/ひょうじ]します。",
-   "en": "",
+   "en": "'Clock Display'\\n- Caller's clock... Shows your current time.\\n- Contact's clock... Shows the time for the person you are calling.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2232,10 +2232,10 @@
    "ptr": 2420,
    "form": "nul",
    "jp": "『[通信先状態表示機能/つうしんさきじょうたいひょうじきのう]』\nお[相手様/あいてさま]が、[現在/げんざい]どのような\n[状況/じょうきょう]にあるのかをお[知/し]らせします。\n『[時差調整機能/じさちょうせいきのう]』\nお[相手様/あいてさま]との[時差/じさ]を[調節/ちょうせつ]する[機能/きのう]です。",
-   "en": "",
+   "en": "'Contact Status Display'\\nTells you what the other person is doing at the moment.\\n'Time Gap Adjustment'\\nAdjusts the time gap between you and the other person.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2245,10 +2245,10 @@
    "ptr": 2424,
    "form": "nul",
    "jp": "[一回/いっかい]の[時間/じかん]スキップ[機能/きのう]で[飛/と]ばせる[時間/じかん]は、\n[最短/さいたん]で４[時間/じかん]からです。\nお[相手様/あいてさま]が[睡眠中/すいみんちゅう]など、[次/つぎ]の[行動/こうどう]まで\n[時間/じかん]がかかる[場合/ばあい]は、[一度/いちど]の[時間/じかん]スキップで\n４[時間以上/じかんいじょう][飛/と]ぶ[場合/ばあい]もございます。",
-   "en": "",
+   "en": "One use of the Time Skip function jumps ahead by at least 4 hours. If it will be a while until the other person's next action, such as when they are asleep, a single Time Skip may jump more than 4 hours.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2258,10 +2258,10 @@
    "ptr": 2428,
    "form": "nul",
    "jp": "ウェイト[機能/きのう]は、お[相手様/あいてさま]の[日/ひ]／[時/じ]／[分/ふん]／[秒/びょう]\nが、お[客様/きゃくさま]の[時刻/じこく]に[追/お]いつくまで\nお[相手様/あいてさま]の[時間/じかん]の[流/なが]れを[停止/ていし]する[機能/きのう]です。",
-   "en": "",
+   "en": "The Wait function stops the flow of time for the other person until your time and theirs line up, down to the day, hour, minute and second.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2271,10 +2271,10 @@
    "ptr": 2432,
    "form": "nul",
    "jp": "もし[時差/じさ]が４８[時間/じかん]に[達/たっ]した[場合/ばあい]は、\nウェイト[機能/きのう]をお[使/つか]いください。",
-   "en": "",
+   "en": "If the time gap reaches 48 hours, please use the Wait function.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2284,10 +2284,10 @@
    "ptr": 2436,
    "form": "nul",
    "jp": "Ｑｕｉｔで[当通話機/とうつうわき]の[電話/でんわ]を\nＯＦＦにした[場合/ばあい]も、ウェイト[機能/きのう]を\n[使/つか]った[場合/ばあい]と[同/おな]じように\nお[相手様/あいてさま]の[時間/じかん]の[流/なが]れは[停止/ていし]しています。",
-   "en": "",
+   "en": "When you turn this phone off with Quit, the flow of time also stops for the other person, just as when you use the Wait function.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2297,10 +2297,10 @@
    "ptr": 1628,
    "form": "nul",
    "jp": "[伏見/ふしみ]みこと・２$[女子/じょし][高生/こうせい]、トラックにはねられ[死亡/しぼう]",
-   "en": "",
+   "en": "Mikoto Fushimi 2$\\nSchoolgirl Hit, Killed by Truck",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,10 +2310,10 @@
    "ptr": 2440,
    "form": "nul",
    "jp": "<C#DE5218>%s[日/にち]17[時頃/じごろ]</C>、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で、[高校生/こうこうせい]の[伏見/ふしみ]みことさん（１７）\nが[死亡/しぼう]したほか[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "<C#DE5218>At around 17:00 on day %s</C> of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident killed high school student Mikoto Fushimi-san (17) and left five others, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2323,10 +2323,10 @@
    "ptr": 1660,
    "form": "nul",
    "jp": "＆＃[見/み]＊こと・２$[女子/じょし][高生/こうせい]、トラックにはねられ[死亡/しぼう]",
-   "en": "",
+   "en": "M*koto &#mi 2$\\nSchoolgirl Hit, Killed by Truck",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2336,10 +2336,10 @@
    "ptr": 2444,
    "form": "nul",
    "jp": "<C#DE5218>%s[日/にち]17[時頃/じごろ]</C>、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で、[高校生/こうこうせい]の<C#DE5218>＆＃[見/み]＄＊こと</C>さん（１７）\nが[死亡/しぼう]したほか[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "<C#DE5218>At around 17:00 on day %s</C> of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident killed high school student <C#DE5218>*=koto &#mi</C>-san (17) and left five others, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2349,10 +2349,10 @@
    "ptr": 2448,
    "form": "nul",
    "jp": "<C#DE5218>％＋[見/み]</C>さんは、[事故直前/じこちょくぜん]に[何者/なにもの]かに[突/つ]き[飛/と]ばされ、\nそれが[一連/いちれん]の[事故/じこ]のきっかけになったとの\n[目撃証言/もくげきしょうげん]もあることから……",
-   "en": "",
+   "en": "Some witnesses say that someone pushed <C#DE5218>&+mi</C>-san right before the accident, and that this set off the whole chain of events...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2362,10 +2362,10 @@
    "ptr": 2452,
    "form": "nul",
    "jp": "[警察/けいさつ]は、[事件/じけん]の[可能性/かのうせい]もあると[見/み]て、\n[以前/いぜん]から<C#DE5218>？＠[見/み]</C>さんに[対/たい]し、ストーカー[行為/こうい]を\n[繰/く]り[返/かえ]していたという、[自称/じしょう]・[投資会社社長/とうしがいしゃしゃちょう]の\n[男性/だんせい]（４６）から[詳/くわ]しい[事情/じじょう]を[聴/き]いている。",
-   "en": "",
+   "en": "...so police see possible foul play. They are questioning in detail a self-proclaimed investment company president (46), a man said to have been stalking <C#DE5218>?@mi</C>-san for some time.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2375,10 +2375,10 @@
    "ptr": 1692,
    "form": "nul",
    "jp": "[里見/さとみ]まこと・２$[女子/じょし][高生/こうせい]、トラックにはねられ[死亡/しぼう]",
-   "en": "",
+   "en": "Makoto Satomi 2$\\nSchoolgirl Hit, Killed by Truck",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2388,10 +2388,10 @@
    "ptr": 2456,
    "form": "nul",
    "jp": "<C#DE5218>%s[日/にち]17[時頃/じごろ]</C>、[東京都/とうきょうと][三鷲市/みわしし][牛礼/ぎゅれ]２[丁目/ちょうめ]の\n[国道/こくどう]２０[号線/ごうせん]で、トラックが[歩道/ほどう]に[乗/の]り[上/あ]げ、\n[歩行者/ほこうしゃ]を[次々/つぎつぎ]にはねるという[事故/じこ]が[発生/はっせい]した。\nこの[事故/じこ]で、[高校生/こうこうせい]の<C#DE5218>[里見/さとみ]まこと</C>さん（１７）\nが[死亡/しぼう]したほか[歩行者/ほこうしゃ]ら５[名/めい]が[重軽傷/じゅうけいしょう]を[負/お]った。",
-   "en": "",
+   "en": "<C#DE5218>At around 17:00 on day %s</C> of this month, a truck mounted the sidewalk on National Route 20 in Gyure 2-chome, Miwashi City, Tokyo, and struck one pedestrian after another. The accident killed high school student <C#DE5218>Makoto Satomi</C>-san (17) and left five others, including pedestrians, with minor to serious injuries.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2401,10 +2401,10 @@
    "ptr": 2460,
    "form": "nul",
    "jp": "<C#DE5218>[里見/さとみ]</C>さんは、[事故直前/じこちょくぜん]に[何者/なにもの]かに[突/つ]き[飛/と]ばされ、\nそれが[一連/いちれん]の[事故/じこ]のきっかけになったとの\n[目撃証言/もくげきしょうげん]もあることから……",
-   "en": "",
+   "en": "Some witnesses say that someone pushed <C#DE5218>Satomi</C>-san right before the accident, and that this set off the whole chain of events...",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2414,10 +2414,10 @@
    "ptr": 2464,
    "form": "nul",
    "jp": "[警察/けいさつ]は、[事件/じけん]の[可能性/かのうせい]もあると[見/み]て、\n[以前/いぜん]から<C#DE5218>[里見/さとみ]</C>さんに[対/たい]し、ストーカー[行為/こうい]を\n[繰/く]り[返/かえ]していたという、[自称/じしょう]・[投資会社社長/とうしがいしゃしゃちょう]の\n[男性/だんせい]（４６）から[詳/くわ]しい[事情/じじょう]を[聴/き]いている。",
-   "en": "",
+   "en": "...so police see possible foul play. They are questioning in detail a self-proclaimed investment company president (46), a man said to have been stalking <C#DE5218>Satomi</C>-san for some time.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2427,10 +2427,10 @@
    "ptr": 1724,
    "form": "nul",
    "jp": "[里見/さとみ]まこと$[恒星学園/こうせいがくえん]１５[期生卒業名簿/きせいそつぎょうめいぼ]",
-   "en": "",
+   "en": "Makoto Satomi$\\nKosei Academy Class 15 List",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2440,10 +2440,10 @@
    "ptr": 2468,
    "form": "nul",
    "jp": "２００３[年度卒業生/ねんどそつぎょうせい]　は[行/ぎょう]\n[姫川/ひめかわ][玲子/れいこ]（[普通科/ふつうか]）　　[藤岡貴文/ふじおかたかふみ]（[普通科/ふつうか]）\n[藤田/ふじた][歩夢/あゆむ]（[普通科/ふつうか]）　　[藤宮/ふじみや][詩織/しおり]（[普通科/ふつうか]）\n[布施/ふせ][則之/のりゆき]（[普通科/ふつうか]）　　[辺見/へんみ][皐月/さつき]（[普通科/ふつうか]）\n[細川敬重/ほそかわのりしげ]（[特進科/とくしんか]）",
-   "en": "",
+   "en": "Graduates of Academic Year 2003, H and F\\nReiko Himekawa (general course)\\nTakafumi Fujioka (general course)\\nAyumu Fujita (general course)\\nShiori Fujimiya (general course)\\nNoriyuki Fuse (general course)\\nSatsuki Henmi (general course)\\nNorishige Hosokawa (advanced course)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2453,10 +2453,10 @@
    "ptr": 2472,
    "form": "nul",
    "jp": "[不幸/ふこう]な[事故/じこ]で[亡/な]くなった[私/わたし]たちの[大切/たいせつ]な[友達/ともだち]、\n<C#DE5218>[里見/さとみ]まこと</C>さん（[特進科/とくしんか]）を[偲/しの]ぶ。",
-   "en": "",
+   "en": "In memory of <C#DE5218>Makoto Satomi</C>-san (advanced course), our dear friend, who died in a tragic accident.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2466,10 +2466,10 @@
    "ptr": 1756,
    "form": "nul",
    "jp": "[伏見/ふしみ]みこと$[恒星学園/こうせいがくえん]１５[期生卒業名簿/きせいそつぎょうめいぼ]",
-   "en": "",
+   "en": "Mikoto Fushimi$\\nKosei Academy Class 15 List",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2479,10 +2479,10 @@
    "ptr": 2476,
    "form": "nul",
    "jp": "２００３[年度卒業生/ねんどそつぎょうせい]　は[行/ぎょう]\n[姫川/ひめかわ][玲子/れいこ]（[普通科/ふつうか]）　　[藤岡貴文/ふじおかたかふみ]（[普通科/ふつうか]）\n[藤田/ふじた][歩夢/あゆむ]（[普通科/ふつうか]）　　[藤宮/ふじみや][詩織/しおり]（[普通科/ふつうか]）\n[布施/ふせ][則之/のりゆき]（[普通科/ふつうか]）　　[辺見/へんみ][皐月/さつき]（[普通科/ふつうか]）\n[細川敬重/ほそかわのりしげ]（[特進科/とくしんか]）",
-   "en": "",
+   "en": "Graduates of Academic Year 2003, H and F\\nReiko Himekawa (general course)\\nTakafumi Fujioka (general course)\\nAyumu Fujita (general course)\\nShiori Fujimiya (general course)\\nNoriyuki Fuse (general course)\\nSatsuki Henmi (general course)\\nNorishige Hosokawa (advanced course)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2492,10 +2492,10 @@
    "ptr": 2480,
    "form": "nul",
    "jp": "[不幸/ふこう]な[事故/じこ]で[亡/な]くなった[私/わたし]たちの[大切/たいせつ]な[友達/ともだち]、\n[伏見/ふしみ]みことさん（[特進科/とくしんか]）を[偲/しの]ぶ。",
-   "en": "",
+   "en": "In memory of Mikoto Fushimi-san (advanced course), our dear friend, who died in a tragic accident.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2505,10 +2505,10 @@
    "ptr": 1788,
    "form": "nul",
    "jp": "＆＃[見/み]＊こと$[恒星学園/こうせいがくえん]１５[期生卒業名簿/きせいそつぎょうめいぼ]",
-   "en": "",
+   "en": "M*koto &#mi$\\nKosei Academy Class 15 List",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2518,10 +2518,10 @@
    "ptr": 2484,
    "form": "nul",
    "jp": "２００３[年度卒業生/ねんどそつぎょうせい]　は[行/ぎょう]\n[姫川/ひめかわ][玲子/れいこ]（[普通科/ふつうか]）　　[藤岡貴文/ふじおかたかふみ]（[普通科/ふつうか]）\n[藤田/ふじた][歩夢/あゆむ]（[普通科/ふつうか]）　　[藤宮/ふじみや][詩織/しおり]（[普通科/ふつうか]）\n[布施/ふせ][則之/のりゆき]（[普通科/ふつうか]）　　[辺見/へんみ][皐月/さつき]（[普通科/ふつうか]）\n[細川敬重/ほそかわのりしげ]（[特進科/とくしんか]）",
-   "en": "",
+   "en": "Graduates of Academic Year 2003, H and F\\nReiko Himekawa (general course)\\nTakafumi Fujioka (general course)\\nAyumu Fujita (general course)\\nShiori Fujimiya (general course)\\nNoriyuki Fuse (general course)\\nSatsuki Henmi (general course)\\nNorishige Hosokawa (advanced course)",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2531,10 +2531,10 @@
    "ptr": 2488,
    "form": "nul",
    "jp": "[不幸/ふこう]な[事故/じこ]で[亡/な]くなった[私/わたし]たちの[大切/たいせつ]な[友達/ともだち]、\n<C#DE5218>￥＃[見/み]＊：こと</C>さん（[特進科/とくしんか]）を[偲/しの]ぶ。",
-   "en": "",
+   "en": "In memory of <C#DE5218>*:koto =#mi</C>-san (advanced course), our dear friend, who died in a tragic accident.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2544,10 +2544,10 @@
    "ptr": 1820,
    "form": "nul",
    "jp": "[三鷲市/みわしし][交通/こうつう][事故/じこ]$トラック[運転手/うんてんしゅ]、[居眠/いねむ]り[運転/うんてん]と[判明/はんめい]",
-   "en": "",
+   "en": "Miwashi Traffic Accident$\\nTruck Driver Fell Asleep",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2557,10 +2557,10 @@
    "ptr": 2492,
    "form": "nul",
    "jp": "<C#DE5218>%s[日発生/にちはっせい]</C>した、[三鷲市/みわしし]の[死亡/しぼう][事故/じこ]について、\n[警察/けいさつ]は、[事故/じこ][現場/げんば]に[急/きゅう]ブレーキや[急/きゅう]ハンドルの\n[形跡/けいせき]がないことから、[原因/げんいん]は[居眠/いねむ]り[運転/うんてん]に\nあったと[断定/だんてい]。　[運転手/うんてんしゅ]の[回復/かいふく]を[待/ま]ち、\n[詳/くわ]しい[事情/じじょう]を[聞/き]くことにしている。",
-   "en": "",
+   "en": "Regarding the fatal accident in Miwashi City that <C#DE5218>occurred on day %s</C> of this month, police have concluded that the cause was drowsy driving, as there were no signs of sudden braking or swerving at the scene. They will question the driver in detail once he has recovered.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2570,10 +2570,10 @@
    "ptr": 2496,
    "form": "nul",
    "jp": "また、[現場/げんば][付近/ふきん]の[防犯/ぼうはん]カメラの[映像/えいぞう]から、\n<C#DE5218>＊＄[見/み]</C>さんが[突/つ]き[飛/と]ばされた[事実/じじつ]はなく、\n[証言/しょうげん]は、[見間違/みまちが]いであったことがわかった。\nこのことから、<C#DE5218>＃＄[見/み]</C>さんの[死亡/しぼう]に、[事件性/じけんせい]は\nないと[判断/はんだん]した。",
-   "en": "",
+   "en": "Security camera footage from near the scene also showed that <C#DE5218>*&mi</C>-san was never pushed, and that the witnesses were mistaken. Based on this, police judged that there was no foul play in the death of <C#DE5218>#&mi</C>-san.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2583,10 +2583,10 @@
    "ptr": 2500,
    "form": "nul",
    "jp": "[当初/とうしょ]、[事故/じこ]への[関与/かんよ]を[疑/うたが]われていた[男性/だんせい]は、\n<C#DE5218>￥＊[見/み]</C>さんには[事故前日/じこぜんじつ]に[電話/でんわ]はしたものの、\n[当日/とうじつ]は[会/あ]っていないと[供述/きょうじゅつ]。　\n[事故当時/じことうじ]の[所在/しょざい]の[裏付/うらづ]けもとれたことから\n[容疑/ようぎ]は[晴/は]れており、すでに[釈放/しゃくほう]されている。",
-   "en": "",
+   "en": "The man first suspected of involvement in the accident stated that he had phoned <C#DE5218>=*mi</C>-san the day before, but did not meet her on the day itself. His whereabouts at the time of the accident were also confirmed, so he has been cleared of suspicion and already released.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2596,10 +2596,10 @@
    "ptr": 1852,
    "form": "nul",
    "jp": "[三鷲市/みわしし][交通/こうつう][事故/じこ]$トラック[運転手/うんてんしゅ]、[居眠/いねむ]り[運転/うんてん]と[判明/はんめい]",
-   "en": "",
+   "en": "Miwashi Traffic Accident$\\nTruck Driver Fell Asleep",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2609,10 +2609,10 @@
    "ptr": 2504,
    "form": "nul",
    "jp": "<C#DE5218>%s[日発生/にちはっせい]</C>した、[三鷲市/みわしし]の[死亡/しぼう][事故/じこ]について、\n[警察/けいさつ]は、[事故/じこ][現場/げんば]に[急/きゅう]ブレーキや[急/きゅう]ハンドルの\n[形跡/けいせき]がないことから、[原因/げんいん]は[居眠/いねむ]り[運転/うんてん]に\nあったと[断定/だんてい]。　[運転手/うんてんしゅ]の[回復/かいふく]を[待/ま]ち、\n[詳/くわ]しい[事情/じじょう]を[聞/き]くことにしている。",
-   "en": "",
+   "en": "Regarding the fatal accident in Miwashi City that <C#DE5218>occurred on day %s</C> of this month, police have concluded that the cause was drowsy driving, as there were no signs of sudden braking or swerving at the scene. They will question the driver in detail once he has recovered.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,10 +2622,10 @@
    "ptr": 2508,
    "form": "nul",
    "jp": "また、[現場/げんば][付近/ふきん]の[防犯/ぼうはん]カメラの[映像/えいぞう]から、\n<C#DE5218>[里見/さとみ]</C>さんが[突/つ]き[飛/と]ばされた[事実/じじつ]はなく、\n[証言/しょうげん]は、[見間違/みまちが]いであったことがわかった。\nこのことから、<C#DE5218>[里見/さとみ]</C>さんの[死亡/しぼう]に、[事件性/じけんせい]は\nないと[判断/はんだん]した。",
-   "en": "",
+   "en": "Security camera footage from near the scene also showed that <C#DE5218>Satomi</C>-san was never pushed, and that the witnesses were mistaken. Based on this, police judged that there was no foul play in the death of <C#DE5218>Satomi</C>-san.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2635,10 +2635,10 @@
    "ptr": 2512,
    "form": "nul",
    "jp": "[当初/とうしょ]、[事故/じこ]への[関与/かんよ]を[疑/うたが]われていた[男性/だんせい]は、\n<C#DE5218>[里見/さとみ]</C>さんには[事故前日/じこぜんじつ]に[電話/でんわ]はしたものの、\n[当日/とうじつ]は[会/あ]っていないと[供述/きょうじゅつ]。　\n[事故当時/じことうじ]の[所在/しょざい]の[裏付/うらづ]けもとれたことから\n[容疑/ようぎ]は[晴/は]れており、すでに[釈放/しゃくほう]されている。",
-   "en": "",
+   "en": "The man first suspected of involvement in the accident stated that he had phoned <C#DE5218>Satomi</C>-san the day before, but did not meet her on the day itself. His whereabouts at the time of the accident were also confirmed, so he has been cleared of suspicion and already released.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2648,10 +2648,10 @@
    "ptr": 1884,
    "form": "nul",
    "jp": "[伏見/ふしみ]みこと・２$[女子高生/じょしこうせい]、[夢/ゆめ]のロケット[打/う]ち[上/あ]げ",
-   "en": "",
+   "en": "Mikoto Fushimi 2$\\nGirl Launches Dream Rocket",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2661,10 +2661,10 @@
    "ptr": 2516,
    "form": "nul",
    "jp": "「５、４、３、２、１……」\nカウントゼロとともに、[管制/かんせい]センターに、\n[女子高生/じょしこうせい]の[歓声/かんせい]が[響/ひび]いた。\n[声/こえ]の[主/ぬし]は[伏見/ふしみ]みことさん（１７）だ。",
-   "en": "",
+   "en": "\"5, 4, 3, 2, 1...\" As the countdown hit zero, a high school girl's cheer rang through the control center. The voice belonged to Mikoto Fushimi-san (17).",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2674,10 +2674,10 @@
    "ptr": 2520,
    "form": "nul",
    "jp": "[現在/げんざい]、[三鷲恒星学園高校/みわしこうせいがくえんこうこう]１[年生/ねんせい]の[伏見/ふしみ]さんは、\n[全国高校生科学/ぜんこくこうこうせいかがく]コンクールに[出/だ]した[研究論文/けんきゅうろんぶん]が\n[最優秀賞/さいゆうしゅうしょう]を[受賞/じゅしょう]。\n[小型人工衛星打/こがたじんこうえいせいう]ち[上/あ]げプロジェクトに[参加/さんか]し、\n[宇宙/うちゅう]で[実験/じっけん]を[行/おこな]う[権利/けんり]を[得/え]たのだ。",
-   "en": "",
+   "en": "A first-year at Miwashi Kosei Academy High School, Fushimi-san won the grand prize at the national high school science contest with her paper. That earned her a place in a small satellite launch project and the right to run an experiment in space.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2687,10 +2687,10 @@
    "ptr": 2524,
    "form": "nul",
    "jp": "そんな[天才科学少女/てんさいかがくしょうじょ]に[将来/しょうらい]の[夢/ゆめ]を[聞/き]いた。\nいずれは[海外/かいがい]の[大学/だいがく]に[留学/りゅうがく]して、\nタイムトラベル[原理/げんり]を[研究/けんきゅう]してみたい。\nそう[語/かた]った[伏見/ふしみ]さんの[目/め]は、キラキラ[輝/かがや]いていた。",
-   "en": "",
+   "en": "We asked this girl genius about her dream. One day, she wants to study at a university abroad and research the principles of time travel. As she told us, Fushimi-san's eyes sparkled.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2700,10 +2700,10 @@
    "ptr": 2528,
    "form": "nul",
    "jp": "[科学者/かがくしゃ]の[卵/たまご]の[大/おお]きな[夢/ゆめ]を[乗/の]せ、\nロケットは[大空/おおぞら]へと[一直線/いっちょくせん]に[昇/のぼ]っていった。",
-   "en": "",
+   "en": "Carrying the big dream of a budding scientist, the rocket rose straight up into the open sky.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2713,10 +2713,10 @@
    "ptr": 1916,
    "form": "nul",
    "jp": "メール[機能/きのう]$オンラインマニュアル・２",
-   "en": "",
+   "en": "Mail Function$Online Manual 2",
    "max": null,
    "box": "phone_tips_title",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2726,10 +2726,10 @@
    "ptr": 2532,
    "form": "nul",
    "jp": "メール[機能/きのう]では、お[相手様/あいてさま]から[届/とど]いたメールに\n[時空/じくう]を[超/こ]えて[返信/へんしん]を[送/おく]ることができます。",
-   "en": "",
+   "en": "With the Mail function, you can send replies across spacetime to the mail you receive from your partner.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2739,10 +2739,10 @@
    "ptr": 2536,
    "form": "nul",
    "jp": "お[客様/きゃくさま]の[送信/そうしん]したメールは、[時間間通信/じかんかんつうしん]により\nお[相手様/あいてさま]の[送信直後/そうしんちょくご]の[時間/じかん]に[届/とど]きます。\nお[客様/きゃくさま]の[返信/へんしん]がうっかり[遅/おく]れてしまった[場合/ばあい]も、\n[安心/あんしん]してお[送/おく]りいただけます。",
-   "en": "",
+   "en": "Through cross-time communication, your mail arrives just after your partner sent theirs. Even if you forget and reply late, there is no need to worry.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2752,10 +2752,10 @@
    "ptr": 2540,
    "form": "nul",
    "jp": "ただし、 [返信/へんしん]をお[届/とど]けできるのは、\nお[相手様/あいてさま]からの[最新/さいしん]１[通/つう]に[対/たい]してのみです。\n[以前/いぜん]、[届/とど]いたメールに[返信/へんしん]を[送/おく]られても、\nお[相手様/あいてさま]には[届/とど]きません。\nあらかじめ、ご[了承/りょうしょう]ください。",
-   "en": "",
+   "en": "Please note, however, that only a reply to your partner's single most recent mail can be delivered. Replies to earlier mail will not reach them. Thank you for understanding.",
    "max": null,
    "box": "phone_tips",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

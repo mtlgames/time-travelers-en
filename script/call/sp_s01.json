@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "なぐさめて",
-   "en": "",
+   "en": "Comfort me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[応援/おうえん]して",
-   "en": "",
+   "en": "Cheer me on",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[叱/しか]って",
-   "en": "",
+   "en": "Scold me",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[今度/こんど]の[週末/しゅうまつ]デートして",
-   "en": "",
+   "en": "Go out with me this weekend",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[無理/むり]。ちょっと[忙/いそが]しいから[切/き]るね。じゃ……。",
-   "en": "",
+   "en": "Can't. I'm kinda busy, so I'm hanging up. Bye...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ヤだ。じゃあね。",
-   "en": "",
+   "en": "No way. Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "なんで[私/わたし]が！？\nちょっと、[今日/きょう]のキミ[怖/こわ]いよ。\nもう[切/き]るね。バイバイ。",
-   "en": "",
+   "en": "Why should I!? Hey, you're scaring me today. I'm hanging up now. Bye-bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[何黙/なにだま]ってる[訳/わけ]？",
-   "en": "",
+   "en": "Why so quiet, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

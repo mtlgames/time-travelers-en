@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもーし。\n[長/なが]かった[夏休/なつやす]みも[終/お]わって\nとうとう２[学期/がっき]がはじまっちゃった。",
-   "en": "",
+   "en": "Hellooo. Our long summer break's over, and second term has finally started.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[夏休/なつやす]み[終/お]わって[残念/ざんねん]だね",
-   "en": "",
+   "en": "Too bad summer's over",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ずっと[夏休/なつやす]みならいいのに",
-   "en": "",
+   "en": "Summer break all year long!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "そうかな？",
-   "en": "",
+   "en": "You think so?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[私/わたし]、どっちかって[言/い]うと\n２[学期/がっき][始/はじ]まるのが[待/ま]ち[遠/どお]しかったけどな。",
-   "en": "",
+   "en": "If anything, I couldn't wait for second term to start.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "だって……",
-   "en": "",
+   "en": "I mean...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[勉強/べんきょう]は[学校/がっこう][行/い]かなくても\n[自分/じぶん]でできるからいいけどさあ。\nそんな[季節感/きせつかん]のない[日本/にほん]、[嫌/いや]だよ。",
-   "en": "",
+   "en": "I can study without school, so that's fine. But a Japan with no seasons? No thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "それにさぁ……",
-   "en": "",
+   "en": "And besides...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[海外旅行/かいがいりょこう]で[真/ま]っ[黒/くろ]に[日焼/ひや]けした[子/こ]とか、\n[夏休/なつやす]みで[急/きゅう]にキャラ[変/か]わっちゃう\n２[学期/がっき]デビュー[君/くん]とかいたり。",
-   "en": "",
+   "en": "Some come back super tanned from trips abroad. Or as Mr. New Term, New Me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そんなんで、２[学期/がっき]の[始業式/しぎょうしき]って\n[結構楽/けっこうたの]しいんだよね。",
-   "en": "",
+   "en": "So second term's opening ceremony is actually pretty fun.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ま、[私/わたし]は[何/なに]も[変/か]わらないけどね？\nあっ、そろそろ[行/い]かなきゃ！\nじゃあ、またねー。",
-   "en": "",
+   "en": "Well, I haven't changed a bit, okay? Oh, I've gotta go! Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

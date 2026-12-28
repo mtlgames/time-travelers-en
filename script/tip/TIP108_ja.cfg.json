@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[様々/さまざま]な[脅威/きょうい]に[対処/たいしょ]するため、ネットワークの[接続/せつぞく][部分/ぶぶん]で\\n[複数/ふくすう]のセキュリティ[機能/きのう]を[担/にな]うシステム・[機器/きき]。[統合/とうごう]\\n[脅威/きょうい][管理/かんり]に[特化/とっか]しており、[効率的/こうりつてき]で[運用/うんよう]コストを[低/ひく]く\\n[抑/おさ]えることが[出来/でき]るため、この[時代/じだい]では[広/ひろ]く[普及/ふきゅう]して\\nいる。",
-   "en": "",
+   "en": "A system or device that performs several security functions at the point where networks connect, in order to deal with a variety of threats. It specializes in unified threat management. As it is efficient and keeps operating costs low, it is in widespread use in this era.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

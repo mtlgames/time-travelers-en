@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ねぇ、なんだかおかしいよ！\nキミ、[返事/へんじ]してよ！ お[願/ねが]い！",
-   "en": "",
+   "en": "Hey, something's wrong! Answer me! Please!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "……[嘘/うそ]でしょ。\nまさか……これでお[別/わか]れなの？",
-   "en": "",
+   "en": "...You're kidding. Don't tell me... this is goodbye?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "やだよ！ こんなの[急/きゅう]すぎるよ！",
-   "en": "",
+   "en": "No! This is way too sudden!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ねぇ、[返事/へんじ]して！ お[願/ねが]いだから、[返事/へんじ]して！",
-   "en": "",
+   "en": "Hey, answer me! I'm begging you, answer me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "……ごめん",
-   "en": "",
+   "en": "...I'm sorry",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[本当/ほんとう]のことを[話/はな]すよ",
-   "en": "",
+   "en": "I'll tell you the truth",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "どうして！？ どうしてお[別/わか]れなの！？",
-   "en": "",
+   "en": "Why!? Why does it have to be goodbye!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "……[本当/ほんとう]のこと？",
-   "en": "",
+   "en": "...The truth?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "……いや、やっぱりなんでもない",
-   "en": "",
+   "en": "...No. Never mind",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "キミはもう[死/し]んでいるんだ",
-   "en": "",
+   "en": "You're already dead",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[黙/だま]ってないでなんとか[言/い]ってよ！\nこんな[形/かたち]でキミと[別/わか]れたくない！",
-   "en": "",
+   "en": "Don't just go quiet, say something! I don't want to say goodbye like this!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "……さよなら",
-   "en": "",
+   "en": "...Goodbye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[今/いま]までありがとう",
-   "en": "",
+   "en": "Thank you for everything",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[何/なに]よ、[何/なに]が[言/い]いたいの！ ちゃんと[話/はな]してよ！\nこんなんでキミと[別/わか]れたくない！",
-   "en": "",
+   "en": "What? What are you trying to say!? Talk to me! I don't want to say goodbye like this!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[私/わたし]、キミに[伝/つた]えたいことがあるんだよ！",
-   "en": "",
+   "en": "There's something I want to tell you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "……[死/し]んでる？\n[私/わたし]が？",
-   "en": "",
+   "en": "...Dead? Me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "……ふざけないで。ふざけないでよ！\nだったら、こうやって[話/はな]してる[私/わたし]はなんなの！",
-   "en": "",
+   "en": "...That's not funny. That's not funny! Then what am I, talking to you right now!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "もういい！\n[私/わたし]と[話/はな]したくないなら、もういい！",
-   "en": "",
+   "en": "Fine! If you don't want to talk to me, then fine!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "そんな、[待/ま]って！",
-   "en": "",
+   "en": "No, wait!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1150.xc:pos=50,80:　　　　　　　　　　　　　　[絹/きぬ]のような[食感/しょっかん]からその[名/な]がついたケーキの[一種/いっしゅ]。『もっちり[生地/きじ]のこだわ\\nりシフォンケーキ』は[軽/かる]さが[売/う]りのシフォンケーキに[真逆/まぎゃく]の[発想/はっそう]を[取/と]り[入/い]れた、[話題/わだい]のスイーツである。",
-   "en": "",
+   "en": "A type of cake that takes its name from its silk-like texture. The 'Signature Chewy Chiffon Cake' is a much-talked-about dessert that takes the chiffon cake's selling point, its lightness, and turns it on its head.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

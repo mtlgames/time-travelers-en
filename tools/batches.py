@@ -19,6 +19,7 @@ import marker
 ROOT = core.ROOT
 SCRIPT = core.SCRIPT
 EACH = {"event", "narration", "tip", "tip_media", "help", "tutorial"}  # every row is translated in its own context
+PHONE_DIALOG = {"zan_define.lua:001ec5", "zan_define.lua:001f59", "zan_define.lua:003027"}  # drawn by dialog:init, 21 kanji wide
 HOURS = ("A01 P01 C01 P02 C02 H02 S02 R02 P03 C03 H03 S03 R03 P04 C04 H04 S04 R04 P05 C05 H05 S05 R05 "
          "P06 C06 H06 S06 R06 M07 I01 I02 I03 I04 I05 I06").split()
 ROUTES = {"A": "Prologue", "P": "Detective (Kamiya)", "C": "Newscaster (Hina)", "H": "Student (Yuri)",
@@ -36,6 +37,8 @@ def loaded():
             group = marker.group(raw)
             if not group or marker.unused(raw):
                 continue
+            if raw["id"] in PHONE_DIALOG:
+                group = "phone_dialog"
             seen = gametext.view(raw)
             entries.append({"id": raw["id"], "jp": seen["jp"], "en": raw["en"], "speaker": seen["speaker"],
                             "form": seen["form"], "box": group, "bytes": raw["max"], "notes": raw["notes"], "_row": raw})

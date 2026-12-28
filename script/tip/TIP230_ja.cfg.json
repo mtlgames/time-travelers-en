@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ある[素粒子/そりゅうし]と[比較/ひかく]し、[質量/しつりょう]とスピンが[同/おな]じだが、[反対/はんたい]の[電荷/でんか]をもつものを[指/さ]す。[例/たと]えば、[電子/でんし]にとって[陽電子/ようでんし]が、[陽子/ようし]にとっては[反陽子/はんようし]が[反/はん][粒子/りゅうし]となる。ただし、[反/はん][陽子/ようし]などはなかなか[地球/ちきゅう]では[存在/そんざい]せず、[加速器/かそくき]などで[生成/せいせい]するしかない。",
-   "en": "",
+   "en": "A particle with the same mass and spin as a given elementary particle, but with the opposite charge. For example, the antiparticle of the electron is the positron, and that of the proton is the antiproton. However, antiprotons and the like are hardly ever found on Earth, and can only be produced in accelerators and similar devices.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

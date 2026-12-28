@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "１８[時/じ]までは、[物語/ものがたり]を１５[分刻/ふんきざ]みまで[進/すす]めると、\\n[自動的/じどうてき]に[他/ほか]の[主人公/しゅじんこう]の[視点/してん]に[切/き]り[替/か]わっていました。\\nですが１８[時以降/じいこう]はこの[主人公/しゅじんこう]の[自動/じどう][切/き]り[替/か]えが\\n[一切/いっさい]なくなり、[自由/じゆう]な[順番/じゅんばん]で[物語/ものがたり]を[進/すす]められる\\nようになります。",
-   "en": "",
+   "en": "Until 18:00, the story switched to another main character automatically every 15 minutes. From 18:00 on, this no longer happens, and you can play in any order you like.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[好/す]きな[主人公/しゅじんこう]の[物語/ものがたり]から[先/さき]に[進/すす]めていくか、\\nそれともクリアへの[最短/さいたん]ルートを[探/さが]すか……。\\nここからの[運命/うんめい]の[道筋/みちすじ]は、すべてあなたに[委/ゆだ]ね\\nられます。",
-   "en": "",
+   "en": "Will you start with your favorite main character, or look for the shortest route to the end...? From here on, the path of fate is entirely up to you.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

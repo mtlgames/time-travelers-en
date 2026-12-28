@@ -9,10 +9,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "この[電話/でんわ]はどうして[通/つう]じるんだろう",
-   "en": "",
+   "en": "How is this call possible?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "この[電話/でんわ]はどうして[通/つう]じるんだろう",
-   "en": "",
+   "en": "How is this call possible?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "この[前/まえ]、タイムトラベルに\n[必要/ひつよう]なエネルギーの[話/はなし]をしたよね。",
-   "en": "",
+   "en": "We talked about the energy you'd need for time travel the other day, remember?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "そうだっけ？",
-   "en": "",
+   "en": "Did we?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "ツタンカーメンホールな",
-   "en": "",
+   "en": "The Tutankhamun hole, right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もう[忘/わす]れたの！？\nリング[特異点/とくいてん]を[発生/はっせい]させるには\n[家庭用電源位/かていようでんげんくらい]じゃ[無理/むり]って[話/はなし]ね。",
-   "en": "",
+   "en": "You forgot already!? Household power can't make a ring singularity, remember?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "それでね？",
-   "en": "",
+   "en": "So, get this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "カー＝ニューマン・ブラックホール！",
-   "en": "",
+   "en": "It's a KERR-NEWMAN black hole!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ハァ……。",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "それでね？",
-   "en": "",
+   "en": "So, get this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "ある[映画/えいが]では、[車/くるま]に[搭載/とうさい]された\nフラックス・キャパシターって[時元転送装置/じげんてんそうそうち]が\nでていたの。",
-   "en": "",
+   "en": "In a certain movie, a car had a time travel device called the flux capacitor.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "その[起動/きどう]に[必要/ひつよう]な[電力/でんりょく]が\n１．２１ギガワットだって。",
-   "en": "",
+   "en": "And to start it up, you needed 1.21 gigawatts of power.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "わかる？\n１．２１ギガワットってどれくらいの[電力/でんりょく]か。\nだいたい[発電所/はつでんしょ]の１[基分/きぶん]だよ。",
-   "en": "",
+   "en": "Do you know how much power 1.21 gigawatts is? About one whole power plant's worth.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "もし、タイムトラベルにそれぐらいの\nエネルギーが[本当/ほんとう]に[必要/ひつよう]なら、\n[私/わたし]とキミの[携帯/けいたい]はとっくに[吹/ふ]き[飛/と]んでるよね。",
-   "en": "",
+   "en": "If time travel really took that much energy, our phones would've blown up long ago.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

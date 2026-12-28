@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？　ごめん。[今/いま][駅/えき]なんだ。\nもう[電車/でんしゃ]きちゃうから……[切/き]るね。",
-   "en": "",
+   "en": "Hello? Sorry, I'm at the station. My train's almost here... so I'll hang up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

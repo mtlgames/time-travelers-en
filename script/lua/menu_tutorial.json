@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[初心者/しょしんしゃ]ガイドの[表示/ひょうじ]をやめますか？",
-   "en": "",
+   "en": "Stop showing the Beginner's Guide?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_cancel:Msg_SetString"
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_yes = env:Text_CreateSet"
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_no = env:Text_CreateSet"
   }
  ]

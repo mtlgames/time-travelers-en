@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもーし。[自称/じしょう][未来人/みらいじん]に[会/あ]ってきたよ。",
-   "en": "",
+   "en": "Hellooo. I went to meet the self-proclaimed man from the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ファンドの[人/ひと]？",
-   "en": "",
+   "en": "The investment fund guy?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[自称/じしょう][未来人/みらいじん]？",
-   "en": "",
+   "en": "Self-proclaimed what?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "そう。",
-   "en": "",
+   "en": "Right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[覚/おぼ]えてない？",
-   "en": "",
+   "en": "Don't you remember?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[未来/みらい]から[来/き]て[結果/けっか]を[知/し]っているからって\nファンドを[設立/せつりつ]した[人/ひと]。",
-   "en": "",
+   "en": "The guy who set up a fund, claiming he's from the future and knows the results.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "でも、もうガッカリ。あの[人/ひと]、[本当/ほんとう]に\nお[金儲/かねもう]けのことしか[考/かんが]えてなくて。",
-   "en": "",
+   "en": "But what a letdown. All that man thinks about is making money.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[未来/みらい]のこと[聞/き]いても、[銀行/ぎんこう]がとか\n[株/かぶ]が、[金/きん]がとかそればっかり！",
-   "en": "",
+   "en": "I ask him about the future, and it's all banks and stocks and gold!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[未来/みらい]からきた[理屈/りくつ]もなんにも[考/かんが]えてないの。\nあんまり[頭/あたま]にきたから、キミのこと[話/はな]して\n[完全/かんぜん][論破/ろんぱ]してやったよ。",
-   "en": "",
+   "en": "He has no theory of how he got here. I got mad, told him about you and crushed him.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "こんな[女子高生/じょしこうせい]に[見破/みやぶ]られるんだから\n[資金/しきん]が[集/あつ]まらないのも[無理/むり]ないって\n[相当/そうとう]ヘコんでたよ。",
-   "en": "",
+   "en": "He was so down. 'If a schoolgirl can see through me, no wonder nobody invests.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[以上/いじょう]、[結果報告/けっかほうこく]です。\nじゃ、これから[帰宅/きたく]しまーす。",
-   "en": "",
+   "en": "That concludes my report. Okay, I'm heading hooome.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

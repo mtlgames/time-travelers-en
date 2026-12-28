@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『アバンタイトル・[予告編/よこくへん]リスト』では、\\nアバンタイトルや[各時間/かくじかん]の[予告編/よこくへん]を[観直/みなお]す\\nことができます。<I>",
-   "en": "",
+   "en": "In the 'Avant-Title & Preview List', you can watch the Avant-Title and the preview for each hour again.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

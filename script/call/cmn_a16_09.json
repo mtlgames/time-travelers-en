@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもーし？",
-   "en": "",
+   "en": "Hellooo?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "キミから[電話来/でんわき]たら[言/い]おうと[思/おも]ってたんだけど……",
-   "en": "",
+   "en": "There's something I wanted to ask you next time you called...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "キミってゲームとかやる？",
-   "en": "",
+   "en": "Do you play games and stuff?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "クラスの[男子/だんし]が[休/やす]みがちだなーって[思/おも]ってたら\nネットゲームにハマリすぎて\n[出席日数足/しゅっせきにっすうた]りなくなったんだって。",
-   "en": "",
+   "en": "A boy in my class got so hooked on online games, he's missed too many days to pass.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そんなに[面白/おもしろ]いの？ ネットゲームって。",
-   "en": "",
+   "en": "Are they that much fun? Online games?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[面白/おもしろ]いよ！",
-   "en": "",
+   "en": "They're fun!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "やったこと[無/な]いや……",
-   "en": "",
+   "en": "I've never played one...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "へぇー！ そうなんだ？",
-   "en": "",
+   "en": "Ohhh! Is that right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そっか……。",
-   "en": "",
+   "en": "I see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あれ？ [分/わ]からなかった？",
-   "en": "",
+   "en": "Huh? Didn't you get that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[何/なに]？ ちょっと[待/ま]って！",
-   "en": "",
+   "en": "What? Hold on a sec!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ごめん。なんか[呼/よ]んでるからもう[切/き]るね。",
-   "en": "",
+   "en": "Sorry. Someone's calling me, so I'll hang up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "まったね。",
-   "en": "",
+   "en": "See ya later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

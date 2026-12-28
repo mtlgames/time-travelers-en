@@ -30,4 +30,7 @@ tools/*/
 evidence/private/
 !docs/release/
 !tools/asm/
+!tools/gfxgen/
 !tools/emu-config/
+# redrawn sheets hold the game's art
+gfx/out/

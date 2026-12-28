@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[全/すべ]て",
-   "en": "",
+   "en": "All",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku01 = env:Text_CreateSet"
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[新規/しんき]",
-   "en": "",
+   "en": "New",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku02 = env:Text_CreateSet"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "char",
    "jp": "キャラ",
-   "en": "",
+   "en": "Character",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku03 = env:Text_CreateSet"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[社会/しゃかい]",
-   "en": "",
+   "en": "Society",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku04 = env:Text_CreateSet"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[科学/かがく]",
-   "en": "",
+   "en": "Science",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku05 = env:Text_CreateSet"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[流行/りゅうこう]",
-   "en": "",
+   "en": "Trends",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku06 = env:Text_CreateSet"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[豆知識/まめちしき]",
-   "en": "",
+   "en": "Trivia",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku07 = env:Text_CreateSet"
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[裏話/うらばなし]",
-   "en": "",
+   "en": "Secrets",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_koumoku08 = env:Text_CreateSet"
   }
  ]

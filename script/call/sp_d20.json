@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "こないだキミに[相談/そうだん]した\nサトミとマユのことなんだけどさ。",
-   "en": "",
+   "en": "You know Satomi and Mayu, the two I asked you about the other day?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ぐずぐずしてるうちに\n[相手/あいて]の[男子/だんし]が[彼女/かのじょ]を[作/つく]っちゃったみたい。",
-   "en": "",
+   "en": "While they were dragging their feet, the boy went and got himself a girlfriend.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[２人/ふたり]は[仲違/なかたが]いせずに[済/す]んだけどね……",
-   "en": "",
+   "en": "At least the two of them didn't have a falling-out, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[私/わたし]、[毎日２人/まいにちふたり]に[交代交代/こうたいごうたい]で[彼女/かのじょ]になった[子/こ]の\n[悪口/わるぐち]ばっかり[聞/き]かされてるんだよ。",
-   "en": "",
+   "en": "Every day they take turns bad-mouthing his new girlfriend to me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "なーんか、[２人/ふたり]とも[痛々/いたいた]しい[感/かん]じがして……。\nなんとかしてあげた[方/ほう]がいいのかな？",
-   "en": "",
+   "en": "It's kinda painful to watch, both of them... Should I do something for them?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[今/いま]は[聞/き]いてやるしかないな",
-   "en": "",
+   "en": "All you can do now is listen",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[他/ほか]の[男/おとこ]を[探/さが]しなよと[言/い]えば？",
-   "en": "",
+   "en": "Tell them to find other guys",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "……うーん、そうだね。",
-   "en": "",
+   "en": "...Mmm, yeah.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[私/わたし]が[聞/き]いてあげてれば、そのうち\nふっ[切/き]れるかもしれないしね。",
-   "en": "",
+   "en": "If I keep listening, maybe they'll get over it eventually.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "それいいかも。\nたしかに[２人/ふたり]ともちょっと[惚/ほ]れっぽいし。",
-   "en": "",
+   "en": "That might work. They do both fall in love pretty easily.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[新/あたら]しく[誰/だれ]か[好/す]きになったら\n[前/まえ]の[男子/だんし]なんて[忘/わす]れちゃうよね、きっと。",
-   "en": "",
+   "en": "Once they like someone new, I'm sure they'll forget all about the last boy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "でも、[今度/こんど]は[同/おな]じ[人/ひと]\n[好/す]きにならないようにさせないと。",
-   "en": "",
+   "en": "But I'd better make sure they don't fall for the same guy this time.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もー。[黙/だま]ってないでなんか[言/い]ってよ。",
-   "en": "",
+   "en": "Geeez. Don't just sit there, say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[今/いま]は[聞/き]いてやるしかないな",
-   "en": "",
+   "en": "All you can do now is listen",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[他/ほか]の[男/おとこ]を[探/さが]しなよと[言/い]えば？",
-   "en": "",
+   "en": "Tell them to find other guys",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ありがと。\nちょっと[責任/せきにん][感/かん]じてたんだけど\nキミと[話/はな]して、[気/き]が[楽/らく]になった。",
-   "en": "",
+   "en": "Thanks. I was feeling kinda responsible, but talking to you took a load off my mind.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

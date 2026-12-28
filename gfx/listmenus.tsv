@@ -1,0 +1,101 @@
+# TIPS list, Time Stop list, Time Travel Chart. tipview has no Japanese outside the title logo: its opening bracket moves
+# 10 px left to give the category name 65 px.
+mem/psp/menu/tipview.xa	000	329,276,24,28	clear=from:339,276	-
+@head	-	-	font=sans-b size=15 min=13 fill=ff5a12 align=l clear=alpha	-
+@prompt	-	-	font=sans-s size=12 min=11 fill=808080 align=c clear=alpha	-
+
+# TIPS list: header, prompts, sort buttons, counter
+mem/psp/menu/tiplistmenu.xa	000	346,487,104,17	@head	TIPS List
+mem/psp/menu/tiplistmenu.xa	000	221,408,194,21	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	221,414,194,15	@prompt	Choose a category to view
+mem/psp/menu/tiplistmenu.xa	000	220,432,213,21	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	220,438,213,15	@prompt	Choose a TIPS entry to view
+@sort	-	-	font=sans-b size=13 min=11 fill=ffffff align=c clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	244,455,72,21	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	244,460,72,16	@sort	By Number
+mem/psp/menu/tiplistmenu.xa	000	387,455,82,22	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	387,460,82,16	@sort	By Name
+mem/psp/menu/tiplistmenu.xa	000	223,480,70,24	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	000	224,488,68,16	font=sans-b size=13 min=11 fill=808080 align=l clear=alpha	Collected
+# category tags: only the word between the brackets
+@cat	-	-	font=xcond-b size=13 min=12 fill=f9b1d0 align=c clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,0,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,9,48,16	@cat	All
+mem/psp/menu/tiplistmenu.xa	001	100,32,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,41,48,16	@cat	New
+mem/psp/menu/tiplistmenu.xa	001	100,64,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,73,48,16	@cat	Character
+mem/psp/menu/tiplistmenu.xa	001	100,96,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,105,48,16	@cat	Society
+mem/psp/menu/tiplistmenu.xa	001	100,128,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,137,48,16	@cat	Science
+mem/psp/menu/tiplistmenu.xa	001	100,160,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,169,48,16	@cat	Trends
+mem/psp/menu/tiplistmenu.xa	001	100,192,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,201,48,16	@cat	Trivia
+mem/psp/menu/tiplistmenu.xa	001	100,224,48,25	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	001	100,233,48,16	@cat	Secrets
+# help line for the highlighted category (drawn at 0.8 scale, hence the larger size)
+@tipdesc	-	-	font=sans-s size=15 min=13 fill=818181 align=c clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,4,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,14,298,18	@tipdesc	Show all the TIPS you have collected
+mem/psp/menu/tiplistmenu.xa	002	21,32,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,42,298,18	@tipdesc	Show your newly collected TIPS
+mem/psp/menu/tiplistmenu.xa	002	21,60,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,70,304,18	@tipdesc	Show "Character" TIPS
+mem/psp/menu/tiplistmenu.xa	002	21,88,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,98,304,18	@tipdesc	Show "Society" TIPS
+mem/psp/menu/tiplistmenu.xa	002	21,116,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,126,304,18	@tipdesc	Show "Science" TIPS
+mem/psp/menu/tiplistmenu.xa	002	21,144,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	21,154,304,18	@tipdesc	Show "Trends" TIPS
+mem/psp/menu/tiplistmenu.xa	002	13,176,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	14,186,318,18	@tipdesc	Show "Trivia" TIPS
+mem/psp/menu/tiplistmenu.xa	002	13,204,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	14,214,318,18	@tipdesc	Show "Secrets" TIPS
+mem/psp/menu/tiplistmenu.xa	002	13,232,319,28	clear=alpha	-
+mem/psp/menu/tiplistmenu.xa	002	14,242,318,18	@tipdesc	You have no TIPS in this category yet
+
+# Time Stop list: header, counter, route names (right-aligned, black)
+mem/psp/menu/timestoplistmenu.xa	000	286,340,178,23	@head	Time Stop List
+mem/psp/menu/timestoplistmenu.xa	000	345,364,60,22	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	346,372,60,16	font=sans-b size=13 min=11 fill=a0a0a0 align=l clear=alpha	Cleared
+@route	-	-	font=sans-b size=13 min=11 fill=000000 align=r clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	9,368,86,24	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	9,375,85,16	@route	Ressenti
+mem/psp/menu/timestoplistmenu.xa	000	11,392,84,24	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	11,399,83,16	@route	Student
+mem/psp/menu/timestoplistmenu.xa	000	11,416,84,24	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	11,423,83,16	@route	Con Artist
+mem/psp/menu/timestoplistmenu.xa	000	20,440,75,24	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	20,447,74,16	@route	Detective
+mem/psp/menu/timestoplistmenu.xa	000	1,464,94,24	clear=alpha	-
+mem/psp/menu/timestoplistmenu.xa	000	1,471,93,16	@route	Newscaster
+
+# Time Travel Chart header (slanted, on the black band)
+mem/psp/menu/timetravel_chart.xa	000	8,9,156,22	font=sans-bi size=15 fill=ff5a12 align=l pad=3 clear=from:250,9	Time Travel Chart
+
+# Chart texture: name plates keep their Latin names, the Japanese above them is cleared
+@jpname	-	-	clear=rows	-
+mem/psp/menu/timetravel_chart_tex.xi	-	23,99,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	153,99,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	266,99,113,16	clear=fill:9c9c9c	-
+mem/psp/menu/timetravel_chart_tex.xi	-	415,99,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	23,227,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	153,227,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	266,227,114,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	415,227,75,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	14,350,81,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	139,346,58,16	@jpname	-
+mem/psp/menu/timetravel_chart_tex.xi	-	242,346,58,16	@jpname	-
+@resdim	-	-	font=sans-b size=11 min=9 fill=303028 clear=rows	-
+mem/psp/menu/timetravel_chart_tex.xi	-	282,115,82,10	@resdim	Ressenti☆Man
+mem/psp/menu/timetravel_chart_tex.xi	-	282,243,82,10	@resdim fill=55502c	Ressenti☆Man
+# route names: the route's colour inside a white rim
+@tag	-	-	font=cond-b size=13 min=11 stroke=2:ffffff align=c clear=alpha	-
+mem/psp/menu/timetravel_chart_tex.xi	-	331,260,66,25	@tag fill=0a9947	Student
+mem/psp/menu/timetravel_chart_tex.xi	-	399,260,113,25	@tag fill=d01c1d	Time Traveler
+mem/psp/menu/timetravel_chart_tex.xi	-	331,289,91,25	@tag fill=f07d99	Newscaster
+mem/psp/menu/timetravel_chart_tex.xi	-	343,315,78,25	@tag fill=cda612	Ressenti
+mem/psp/menu/timetravel_chart_tex.xi	-	357,343,63,27	@tag fill=9d7ba5	Con Artist
+mem/psp/menu/timetravel_chart_tex.xi	-	153,449,46,24	@tag fill=089eea	Detective

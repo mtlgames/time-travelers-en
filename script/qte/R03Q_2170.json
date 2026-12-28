@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自警囚/じけいしゅう]",
-   "en": "",
+   "en": "self-sentenced squad",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自爆団/じばくだん]",
-   "en": "",
+   "en": "self-destruct squad",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自誉団/じほめだん]",
-   "en": "",
+   "en": "self-adoration squad",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自警団/じけいだん]",
-   "en": "",
+   "en": "self-defense squad",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   }
  ]

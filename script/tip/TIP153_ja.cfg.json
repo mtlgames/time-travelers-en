@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "インターネット[上/じょう]で「アナキスト」を[標榜/ひょうぼう]する[者/もの]の[総称/そうしょう]だが、[明確/めいかく]な[定義/ていぎ]があるわけではない。この[世界/せかい]では[反権/はんけん]\\n[力的/りょくてき]な[思想/しそう]を[持/も]ち、[政府機関/せいふきかん]などへのハッキングなどを[繰/く]り[返/かえ]し[行/おこな]うグループのことを[指/さ]していることが[多/おお]い。",
-   "en": "",
+   "en": "A general term for people who profess to be \"anarchists\" on the internet, though it has no clear definition. In this world, it most often refers to groups with anti-authority beliefs who repeatedly hack government agencies and the like.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

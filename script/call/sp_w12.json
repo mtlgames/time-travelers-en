@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "ブッシュ[大統領/だいとうりょう]が[来日/らいにち]してる[関係/かんけい]で\n[街中/まちじゅう]が[警察官/けいさつかん]だらけだったよ。\n[全国/ぜんこく]から[集/あつ]められてるんだって。",
-   "en": "",
+   "en": "President Bush is in Japan, so the city was full of police, brought in from all over.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "けど、こんな[時/とき]に[手薄/てうす]になった[地方/ちほう]で\n[事件/じけん]あったらどうするんだろ？[大丈夫/だいじょうぶ]かな？",
-   "en": "",
+   "en": "But what if something happens in the places left short on cops? Will it be okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

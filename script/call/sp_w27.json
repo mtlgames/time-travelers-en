@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ネットにアスキーアートで[書/か]かれた\n[猫/ねこ]のキャラクターって[知/し]ってる？",
-   "en": "",
+   "en": "Do you know that cat character online that's drawn in ASCII art?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そんなキャラもいたね",
-   "en": "",
+   "en": "Oh yeah, I remember that one",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "アスキーアートって？",
-   "en": "",
+   "en": "What's ASCII art?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ただの[記号/きごう]の[羅列/られつ]なのに\n[可愛/かわい]い[猫/ねこ]に[見/み]えちゃうんだから[不思議/ふしぎ]だよね？",
-   "en": "",
+   "en": "It's just a string of symbols, but it looks like a cute cat. Isn't that strange?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "コンピュータで[表示/ひょうじ]できる[記号/きごう]とか[文字/もじ]を\nアスキーコードって[言/い]うんだけど。",
-   "en": "",
+   "en": "The symbols and letters a computer can display are called ASCII code.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "その[組/く]み[合/あ]わせで[絵/え]を[描/か]いちゃう\n[器用/きよう]な[人/ひと]たちがいるんだよ。",
-   "en": "",
+   "en": "And some people are clever enough to draw pictures by combining them.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[知/し]らない？　[記号/きごう]とか[文字/もじ]を\n[組/く]み[合/あ]わせて[描/か]いた[猫/ねこ]なんだけど……。",
-   "en": "",
+   "en": "You don't know it? It's a cat drawn by combining symbols and letters...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ある[会社/かいしゃ]がそのキャラを\n[勝手/かって]に[商品化/しょうひんか]して\nネットで[騒/さわ]ぎになってたんだって。",
-   "en": "",
+   "en": "A company made it into merchandise without asking, and the net was in an uproar.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "で、とうとう[企業側/きぎょうがわ]が[登録出願/とうろくしゅつがん]を\n[取/と]り[消/け]したみたい。",
-   "en": "",
+   "en": "And now the company's finally withdrawn its trademark application.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "アスキーアートって[結構昔/けっこうむかし]からあったんだけど\nメジャーになったもんだね。",
-   "en": "",
+   "en": "ASCII art's been around for ages, but it's really gone mainstream, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "……[雪/ゆき]が[降/ふ]らなくて[残念/ざんねん]だね。",
-   "en": "",
+   "en": "...It's a shame it isn't snowing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ホワイトクリスマスなんて[稀/まれ]だ",
-   "en": "",
+   "en": "White Christmases are rare",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[歩/ある]きにくいし、[降/ふ]らなくて[良/よ]かった",
-   "en": "",
+   "en": "Good. Snow's hard to walk in",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "まぁ……そうだけど。",
-   "en": "",
+   "en": "Well... that's true, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "せっかくのクリスマスなんだし、\n[神様/かみさま]も[気/き]を[利/き]かせてくれればいいのにな。",
-   "en": "",
+   "en": "It's Christmas, after all. You'd think God could be a little more thoughtful.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ふぅん。なんかつまんない[言/い]い[方/かた]。",
-   "en": "",
+   "en": "Hmmm. What a boring way to put it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ん？　もしかして、そっちでは……。\nあっ、ううん、なんでもない。",
-   "en": "",
+   "en": "Hm? Wait, over there, is it... Oh, no, never mind.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "でも[雪/ゆき]が[降/ふ]らなくても、\nクリスマスはクリスマスだもんね。",
-   "en": "",
+   "en": "But even with no snow, Christmas is still Christmas, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あっ！　[電車/でんしゃ][来/く]るよ。\nじゃ、[帰/かえ]ろっか。",
-   "en": "",
+   "en": "Oh! The train's coming. Okay, let's go home.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→まことの部屋へ",
-   "en": "",
+   "en": "Fade out (time passes) -> to Makoto's room",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

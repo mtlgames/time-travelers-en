@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ねぇねぇ[聞/き]いて！",
-   "en": "",
+   "en": "Hey, hey, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[今日/きょう]、すっごくかわいい\nバンドエイド[見/み]つけたんだ。",
-   "en": "",
+   "en": "I found the cutest Band-Aids today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[別/べつ]にケガとかしてないんだけど[買/か]っちゃった。\nどうせ、すぐに[転/ころ]ぶかもしれないし。",
-   "en": "",
+   "en": "I'm not hurt or anything, but I bought them. I'll probably trip and fall soon anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[気/き]をつけてね",
-   "en": "",
+   "en": "Be careful",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[良/よ]かったね！",
-   "en": "",
+   "en": "Good for you!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "うんっ。ありがと。",
-   "en": "",
+   "en": "Yeah. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うんっ！",
-   "en": "",
+   "en": "Yeah!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "もしもーし！",
-   "en": "",
+   "en": "Hellooo!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

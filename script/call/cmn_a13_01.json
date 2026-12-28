@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "ああ、キミか……。",
-   "en": "",
+   "en": "Oh, it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "なんかさぁ……",
-   "en": "",
+   "en": "You know...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うちのお[母/かあ]さんってたまに[酔/よ]うと\n[昔/むかし]はテレビの[女子/じょし]アナだったって[言/い]うの。",
-   "en": "",
+   "en": "When Mom gets drunk, she sometimes says she used to be an announcer on TV.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "まぁ、[若/わか]い[頃/ころ]はキレイだったんだろうとは\n[思/おも]うけど……。",
-   "en": "",
+   "en": "Well, I'm sure she was pretty when she was young, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[女子/じょし]アナはないと[思/おも]うんだよねえ。\nだいたい[誰/だれ]に[聞/き]いても[伏見雛/ふしみひな]なんて\n[女子/じょし]アナは[知/し]らないっていうし。",
-   "en": "",
+   "en": "An announcer, though? No way. Nobody I ask has ever heard of a Hina Fushimi.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "キミだって[知/し]らないでしょ？\nって、もっと[知/し]るわけないか。\n[未来/みらい]のキミに[聞/き]いても。",
-   "en": "",
+   "en": "You don't know her either, right? Well, of course not. You're in the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ごめんごめん。",
-   "en": "",
+   "en": "Sorry, sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "じゃあね。[早/はや]く[寝/ね]なよね？",
-   "en": "",
+   "en": "See ya. Get to bed early, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

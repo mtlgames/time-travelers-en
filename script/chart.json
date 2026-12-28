@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[誘拐/ゆうかい]された[妻子/さいし]",
-   "en": "",
+   "en": "Wife and Son, Kidnapped",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0000"
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[交差点/こうさてん]に[立/た]つ[少女/しょうじょ]",
-   "en": "",
+   "en": "The Girl at the Crossing",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0010"
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[少女/しょうじょ]とカバン",
-   "en": "",
+   "en": "The Girl and the Bag",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0010_SEL_P01A_00"
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１　[迷惑防止条例違反/めいわくぼうしじょうれいいはん]",
-   "en": "",
+   "en": "Public Nuisance Violation",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_001"
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_0100b_CHECK"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ただ、[悲/かな]しかったんです",
-   "en": "",
+   "en": "I Was Just So Sad",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0000"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[今日/きょう]からキャスターです",
-   "en": "",
+   "en": "Starting Today, I'm a Newscaster!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0020"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "プレゼントの[中身/なかみ]",
-   "en": "",
+   "en": "What's in the Present",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0020_SEL_C01A_00"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_0050_CHECK"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[爆発/ばくはつ]３０[秒前/びょうまえ]",
-   "en": "",
+   "en": "30 Seconds to Detonation",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1000"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[時限爆弾/じげんばくだん]を[解除/かいじょ]せよ！",
-   "en": "",
+   "en": "Disarm the Time Bomb!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01Q_1000"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1008_CHECK"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[突然/とつぜん]のクラクション",
-   "en": "",
+   "en": "A Horn Blares",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_1050"
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２　[交通事故/こうつうじこ]",
-   "en": "",
+   "en": "Traffic Accident",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_002"
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "パートナー[誕生/たんじょう]です",
-   "en": "",
+   "en": "A Partnership Is Born!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1020"
   },
   {
@@ -230,10 +230,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ドクロを[追跡/ついせき]です",
-   "en": "",
+   "en": "On the Trail of the Skull!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1120"
   },
   {
@@ -243,10 +243,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[交差点/こうさてん]の[飛/と]び[出/だ]し",
-   "en": "",
+   "en": "Darting into the Crossing",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1123_SEL_C01A_10"
   },
   {
@@ -256,10 +256,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３　[蔵元/くらもと]の[人身事故/じんしんじこ]",
-   "en": "",
+   "en": "Kuramoto Hits a Pedestrian",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_003"
   },
   {
@@ -269,10 +269,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1125a_CHECK"
   },
   {
@@ -295,10 +295,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[野中/のなか]の[忠告/ちゅうこく]",
-   "en": "",
+   "en": "Nonaka's Warning",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1050"
   },
   {
@@ -308,10 +308,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[野中/のなか]の[説得/せっとく]",
-   "en": "",
+   "en": "Nonaka's Plea",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1100_SEL_P01A_10"
   },
   {
@@ -321,10 +321,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４　[神谷射殺/かみやしゃさつ]",
-   "en": "",
+   "en": "Kamiya Shot Dead",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_004"
   },
   {
@@ -334,10 +334,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[仕組/しく]まれた[脱走/だっそう]",
-   "en": "",
+   "en": "A Staged Escape",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1250"
   },
   {
@@ -347,10 +347,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "パトカーを[襲撃/しゅうげき]され……",
-   "en": "",
+   "en": "Patrol Car Under Attack...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1250_SEL_P01A_20"
   },
   {
@@ -360,10 +360,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_1320a_CHECK"
   },
   {
@@ -386,10 +386,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[不気味/ぶきみ]なマスクです",
-   "en": "",
+   "en": "What a Creepy Mask!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1130"
   },
   {
@@ -399,10 +399,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "こんなところにドクロの[怪人/かいじん]！？",
-   "en": "",
+   "en": "The Phantom Skull, Here of All Places!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1130_SEL_C01A_20"
   },
   {
@@ -412,10 +412,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５　[置/お]いてけぼり",
-   "en": "",
+   "en": "Left Behind",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_005"
   },
   {
@@ -425,10 +425,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_1200_CHECK"
   },
   {
@@ -451,10 +451,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "バス[暴走/ぼうそう]",
-   "en": "",
+   "en": "Runaway Bus",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2000"
   },
   {
@@ -464,10 +464,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2020a_CHECK"
   },
   {
@@ -490,10 +490,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "バスジャックに[遭遇/そうぐう]です",
-   "en": "",
+   "en": "We've Run into a Bus Hijacking!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_2000"
   },
   {
@@ -503,10 +503,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "バスの[中/なか]に[電話/でんわ][取材/しゅざい]です",
-   "en": "",
+   "en": "A Phone Interview with the Bus!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_2010"
   },
   {
@@ -516,10 +516,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_2010_CHECK"
   },
   {
@@ -529,10 +529,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６　テレビファイブ[炎上/えんじょう]",
-   "en": "",
+   "en": "TV Five in Flames",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_006"
   },
   {
@@ -542,10 +542,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "マスコミの[接触/せっしょく]",
-   "en": "",
+   "en": "Contact from the Press",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2130"
   },
   {
@@ -555,10 +555,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[車外/しゃがい]への[電話/でんわ]",
-   "en": "",
+   "en": "A Call to the Outside",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2130_SEL_P01A_30"
   },
   {
@@ -568,10 +568,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[爆破/ばくは]テロ[計画/けいかく]",
-   "en": "",
+   "en": "The Bombing Plan",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_2200"
   },
   {
@@ -581,10 +581,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．７　テロ[阻止失敗/そししっぱい]",
-   "en": "",
+   "en": "Failed to Stop the Attack",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_007"
   },
   {
@@ -594,10 +594,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "テロリストの[思惑/おもわく]",
-   "en": "",
+   "en": "What the Terrorists Want",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2200"
   },
   {
@@ -607,10 +607,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_2200_CHECK"
   },
   {
@@ -633,10 +633,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[車/くるま]を[止/と]めろ！",
-   "en": "",
+   "en": "Stop the Van!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01Q_2100"
   },
   {
@@ -646,10 +646,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．８　お[前/まえ]の[方/ほう]がテロリスト",
-   "en": "",
+   "en": "You're the Real Terrorist",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01B_BadEnd_008"
   },
   {
@@ -659,10 +659,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_2200_CHECK"
   },
   {
@@ -685,10 +685,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[眼前/がんぜん]の[爆破/ばくは]テロ",
-   "en": "",
+   "en": "A Bombing Before His Eyes",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3000"
   },
   {
@@ -698,10 +698,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[仲間割/なかまわ]れの[間/あいだ]に……",
-   "en": "",
+   "en": "While They're Fighting...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3000_SEL_P01A_40"
   },
   {
@@ -711,10 +711,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．９　[爆弾作動/ばくだんさどう]",
-   "en": "",
+   "en": "Bomb Activated",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_009"
   },
   {
@@ -724,10 +724,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１０　[身代/みが]わり",
-   "en": "",
+   "en": "In His Place",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_010"
   },
   {
@@ -737,10 +737,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "テレビファイブ[突入/とつにゅう]",
-   "en": "",
+   "en": "Crashing into TV Five",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3110"
   },
   {
@@ -750,10 +750,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ハンドルを[奪/うば]え！",
-   "en": "",
+   "en": "Grab the Wheel!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01Q_3110"
   },
   {
@@ -763,10 +763,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１１　[大惨事/だいさんじ]",
-   "en": "",
+   "en": "Catastrophe",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01B_BadEnd_011"
   },
   {
@@ -776,10 +776,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P01A_3210b_CHECK"
   },
   {
@@ -815,10 +815,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "スクープの[匂/にお]いです",
-   "en": "",
+   "en": "I Smell a Scoop!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C01A_3000"
   },
   {
@@ -841,10 +841,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[突然/とつぜん]、キスなんて……",
-   "en": "",
+   "en": "A Kiss, Out of Nowhere...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0000"
   },
   {
@@ -854,10 +854,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キスする？",
-   "en": "",
+   "en": "Kiss Her?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0040_SEL_H02A_00"
   },
   {
@@ -867,10 +867,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[科学部/かがくぶ]の[仲間/なかま]たちと……",
-   "en": "",
+   "en": "With My Science Club Friends...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0120"
   },
   {
@@ -880,10 +880,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[中/なか]に[入/はい]る[方法/ほうほう]はある？",
-   "en": "",
+   "en": "Is There a Way In?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0120_SEL_H02A_10"
   },
   {
@@ -893,10 +893,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_0240a_CHECK"
   },
   {
@@ -919,10 +919,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[僕/ぼく]はリアルライフヒーロー",
-   "en": "",
+   "en": "I'm a Real Life Hero",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0000"
   },
   {
@@ -932,10 +932,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "お[金/かね]が、どえぇーーー！？",
-   "en": "",
+   "en": "My Money's... Whaaaaat!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0005"
   },
   {
@@ -945,10 +945,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[残金/ざんきん]１２[円/えん]のワケ",
-   "en": "",
+   "en": "Why There's Only 12 Yen Left",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0010_SEL_R02A_00"
   },
   {
@@ -958,10 +958,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_0110_CHECK"
   },
   {
@@ -984,10 +984,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]とみことの[思/おも]い[出/で]",
-   "en": "",
+   "en": "My Memories with Mikoto",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0000"
   },
   {
@@ -997,10 +997,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]は[未来/みらい]を[知/し]っている",
-   "en": "",
+   "en": "I Know the Future",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0010"
   },
   {
@@ -1010,10 +1010,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "６[回目/かいめ]の[表裏/おもてうら]",
-   "en": "",
+   "en": "The Sixth Coin Toss",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0010_SEL_S02A_00"
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１２　[表/おもて]、[裏/うら]、[裏/うら]、[表/おもて]、[裏/うら]、[表/おもて]",
-   "en": "",
+   "en": "H, T, T, H, T, H",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_012"
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_0100_CHECK"
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[謎/なぞ]のビデオテープ",
-   "en": "",
+   "en": "The Mysterious Videotape",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0000"
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[秘蔵/ひぞう]のビデオテープ",
-   "en": "",
+   "en": "The Treasured Videotape",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0000_SEL_P02A_00"
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１３　[未成年/みせいねん]は[見/み]ちゃダメ",
-   "en": "",
+   "en": "No Minors Allowed",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_013"
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[隙/すき]をついて……",
-   "en": "",
+   "en": "While Her Guard Is Down...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0140_SEL_P02A_10"
   },
   {
@@ -1114,10 +1114,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[背信/はいしん]の[沢木/さわき]",
-   "en": "",
+   "en": "Sawaki's Betrayal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0210"
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[沢木/さわき]の[銃撃/じゅうげき]をかわせ！",
-   "en": "",
+   "en": "Dodge Sawaki's Gunfire!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02Q_0210"
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_01"
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_02"
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１４　[不死身/ふじみ]の[最期/さいご]",
-   "en": "",
+   "en": "Death of the Immortal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_014_03"
   },
   {
@@ -1179,10 +1179,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_0310_CHECK"
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ナパは[努力家/どりょくか]ネ",
-   "en": "",
+   "en": "Napa Is Hard Worker, Yes?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1000"
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "デート[資金/しきん]はどうする？",
-   "en": "",
+   "en": "How Do I Pay for the Date?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1000_SEL_R02A_10"
   },
   {
@@ -1231,10 +1231,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "チンピラ、[待/ま]てぃ！",
-   "en": "",
+   "en": "Halt, Thug!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1120"
   },
   {
@@ -1244,10 +1244,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[本間君/ほんまくん]、また[会/あ]えるよね！",
-   "en": "",
+   "en": "We'll Meet Again, Right, Honma-kun?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1210"
   },
   {
@@ -1257,10 +1257,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_1220_CHECK"
   },
   {
@@ -1283,10 +1283,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[計算/けいさん]に[狂/くる]いはない",
-   "en": "",
+   "en": "My Calculations Are Never Off",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_1000"
   },
   {
@@ -1296,10 +1296,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]のアインシュタイン",
-   "en": "",
+   "en": "My Einstein",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_1030"
   },
   {
@@ -1309,10 +1309,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_1040b_CHECK"
   },
   {
@@ -1335,10 +1335,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "あの[日/ひ]、[世界/せかい]は[変/か]わったんです",
-   "en": "",
+   "en": "That Was the Day the World Changed",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1000"
   },
   {
@@ -1348,10 +1348,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[糸山/いとやま]にどう[返/かえ]す？",
-   "en": "",
+   "en": "How Should I Answer Itoyama?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1030_SEL_C02A_00"
   },
   {
@@ -1361,10 +1361,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[成果/せいか]なしでは[帰/かえ]れないんです",
-   "en": "",
+   "en": "I Can't Go Home Empty-Handed!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1110"
   },
   {
@@ -1374,10 +1374,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1110_CHECK"
   },
   {
@@ -1387,10 +1387,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ドクロの[謎/なぞ]、[解明/かいめい]です",
-   "en": "",
+   "en": "The Skull Mystery, Solved!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_1200a"
   },
   {
@@ -1400,10 +1400,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１５　ロクロの[怪人/かいじん]",
-   "en": "",
+   "en": "Phantom of the Potter's Wheel",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_015"
   },
   {
@@ -1413,10 +1413,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "まるで[子供/こども]みたいに……",
-   "en": "",
+   "en": "Just Like a Kid...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1000"
   },
   {
@@ -1426,10 +1426,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[取材/しゅざい]を[観/み]に[行/い]ったみこと",
-   "en": "",
+   "en": "Mikoto's Off to See the TV Crew",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1000_SEL_H02A_20"
   },
   {
@@ -1439,10 +1439,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_1110_CHECK"
   },
   {
@@ -1465,10 +1465,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1200_CHECK"
   },
   {
@@ -1478,10 +1478,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[新/あら]たな[手/て]がかり[発見/はっけん]です",
-   "en": "",
+   "en": "I've Found a New Clue!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1230"
   },
   {
@@ -1491,10 +1491,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_1230_CHECK"
   },
   {
@@ -1517,10 +1517,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[主犯/しゅはん]・[神谷壮馬/かみやそうま]",
-   "en": "",
+   "en": "Mastermind: Soma Kamiya",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2000"
   },
   {
@@ -1530,10 +1530,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2000_CHECK"
   },
   {
@@ -1543,10 +1543,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[沢木/さわき]との[電話中/でんわちゅう]に",
-   "en": "",
+   "en": "On the Phone with Sawaki",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_2110"
   },
   {
@@ -1556,10 +1556,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１６　[指名手配犯逮捕/しめいてはいはんたいほ]",
-   "en": "",
+   "en": "Wanted Man Arrested",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_016"
   },
   {
@@ -1569,10 +1569,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "なにこれ？　[臨時/りんじ]ニュース",
-   "en": "",
+   "en": "What's This? Breaking News",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2000"
   },
   {
@@ -1582,10 +1582,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[気/き]になるニュース",
-   "en": "",
+   "en": "News I Can't Ignore",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2000_SEL_R02A_20"
   },
   {
@@ -1595,10 +1595,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "やったよ！　[僕/ぼく]はヒーロー",
-   "en": "",
+   "en": "I Did It! I'm a Hero",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_2120"
   },
   {
@@ -1608,10 +1608,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１７　[着信拒否/ちゃくしんきょひ]",
-   "en": "",
+   "en": "Call Blocked",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_BadEnd_017"
   },
   {
@@ -1621,10 +1621,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "はっ！　[誰/だれ]かいる",
-   "en": "",
+   "en": "Gasp! Someone's There",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2110"
   },
   {
@@ -1634,10 +1634,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_2110_CHECK"
   },
   {
@@ -1660,10 +1660,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[沢木/さわき]からの[電話/でんわ]",
-   "en": "",
+   "en": "A Call from Sawaki",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2100"
   },
   {
@@ -1673,10 +1673,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "テロリストたちの[狙/ねら]いは……",
-   "en": "",
+   "en": "What the Terrorists Are After...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2100_SEL_P02A_20"
   },
   {
@@ -1686,10 +1686,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_2230_CHECK"
   },
   {
@@ -1712,10 +1712,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "おめでとう、[僕/ぼく]ぅ～",
-   "en": "",
+   "en": "Happy Birthday to Meee!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3000"
   },
   {
@@ -1725,10 +1725,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[結婚/けっこん]したら……",
-   "en": "",
+   "en": "If We Got Married...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3000_SEL_R02A_30"
   },
   {
@@ -1738,10 +1738,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[号泣/ごうきゅう]、うおおおん！",
-   "en": "",
+   "en": "Bawling My Eyes Out, Waaaah!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3120"
   },
   {
@@ -1751,10 +1751,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[泣/な]いて[気/き]が[済/す]んだ？",
-   "en": "",
+   "en": "Did Crying Help?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3120_SEL_R02A_40"
   },
   {
@@ -1764,10 +1764,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ダダをこねろ！",
-   "en": "",
+   "en": "Throw a Tantrum!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02Q_3200"
   },
   {
@@ -1777,10 +1777,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[泣/な]いて[気/き]が[済/す]んだ？",
-   "en": "",
+   "en": "Did Crying Help?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02B_3250_SEL_R02B_00"
   },
   {
@@ -1790,10 +1790,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "そうか！　[悪/あく]の[秘密/ひみつ][結社/けっしゃ]だ",
-   "en": "",
+   "en": "That's It! An Evil Secret Society",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3300"
   },
   {
@@ -1803,10 +1803,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R02A_3300_CHECK"
   },
   {
@@ -1842,10 +1842,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[等加速度直線運動/とうかそくどちょくせんうんどう]",
-   "en": "",
+   "en": "My Uniformly Accelerated Motion",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_3000"
   },
   {
@@ -1855,10 +1855,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_3000_CHECK"
   },
   {
@@ -1868,10 +1868,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１８　みことからの[電話/でんわ]",
-   "en": "",
+   "en": "A Call from Mikoto",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02B_BadEnd_018"
   },
   {
@@ -1881,10 +1881,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ここで[笑/わら]えなんて……",
-   "en": "",
+   "en": "She Wants Me to Laugh Now...?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3000"
   },
   {
@@ -1894,10 +1894,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[笑顔/えがお]の[練習/れんしゅう]？",
-   "en": "",
+   "en": "Smile Practice?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3000_SEL_H02A_30"
   },
   {
@@ -1907,10 +1907,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "リズミカルに[笑/わら]え！",
-   "en": "",
+   "en": "Laugh to the Rhythm!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02Q_3100"
   },
   {
@@ -1920,10 +1920,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．１９　アニョハセヨ",
-   "en": "",
+   "en": "Annyeonghaseyo",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_019"
   },
   {
@@ -1933,10 +1933,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことに[糸山/いとやま]のことを[報/しら]せる？",
-   "en": "",
+   "en": "Warn Mikoto About Itoyama?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3110_SEL_H02A_40"
   },
   {
@@ -1946,10 +1946,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3210_CHECK"
   },
   {
@@ -1972,10 +1972,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[想定/そうてい][外/がい]の[状況/じょうきょう]",
-   "en": "",
+   "en": "Not Part of My Plan",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_3100"
   },
   {
@@ -1985,10 +1985,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S02A_3100b_CHECK"
   },
   {
@@ -2024,10 +2024,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ラボの[侵入方法/しんにゅうほうほう]は……",
-   "en": "",
+   "en": "How to Break Into the Lab...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3220"
   },
   {
@@ -2037,10 +2037,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[侵入/しんにゅう]する[方法/ほうほう]は？",
-   "en": "",
+   "en": "How Do We Break In?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3220_SEL_H02A_50"
   },
   {
@@ -2050,10 +2050,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[好/す]きな[人/ひと]はいない……",
-   "en": "",
+   "en": "There's No One I Like...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3330"
   },
   {
@@ -2063,10 +2063,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "サッカーゴールをかわせ！",
-   "en": "",
+   "en": "Dodge the Soccer Goal!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02Q_3330"
   },
   {
@@ -2076,10 +2076,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２０　[謎/なぞ]の[人影/ひとかげ]",
-   "en": "",
+   "en": "The Mysterious Figure",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02B_BadEnd_020"
   },
   {
@@ -2089,10 +2089,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H02A_3400_CHECK"
   },
   {
@@ -2128,10 +2128,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ネットリークスを[取材/しゅざい]です",
-   "en": "",
+   "en": "We're Interviewing Netleaks!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_3000"
   },
   {
@@ -2141,10 +2141,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[男/おとこ]の[攻撃/こうげき]をかわせ！",
-   "en": "",
+   "en": "Dodge the Man's Attacks!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02Q_3000"
   },
   {
@@ -2154,10 +2154,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_01"
   },
   {
@@ -2167,10 +2167,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_02"
   },
   {
@@ -2180,10 +2180,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２１　[巨漢/きょかん]の[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Giant",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02B_BadEnd_021_03"
   },
   {
@@ -2193,10 +2193,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C02A_3100_CHECK"
   },
   {
@@ -2232,10 +2232,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[駐車場/ちゅうしゃじょう]の[罠/わな]",
-   "en": "",
+   "en": "Trap in the Parking Garage",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3000"
   },
   {
@@ -2245,10 +2245,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[謎/なぞ]の[美女/びじょ]が[現/あらわ]れて……",
-   "en": "",
+   "en": "A Mysterious Beauty Appears...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3000_SEL_P02A_30"
   },
   {
@@ -2258,10 +2258,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２２　オオカミさん[感電死/かんでんし]",
-   "en": "",
+   "en": "Big Bad Wolf Electrocuted",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02B_BadEnd_022"
   },
   {
@@ -2271,10 +2271,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[強運/きょううん]への[違和感/いわかん]",
-   "en": "",
+   "en": "Too Lucky to Be True",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P02A_3130"
   },
   {
@@ -2297,10 +2297,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[恐/おそ]るべし！　アイドルマニア",
-   "en": "",
+   "en": "Fear the Idol Maniac!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0000"
   },
   {
@@ -2310,10 +2310,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "アイドル[雑誌/ざっし]を[見/み]せられて",
-   "en": "",
+   "en": "Out Come the Idol Magazines",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0000_SEL_R03A_00"
   },
   {
@@ -2323,10 +2323,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２３　フルボッコ",
-   "en": "",
+   "en": "Beaten to a Pulp",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_023"
   },
   {
@@ -2336,10 +2336,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0110_CHECK"
   },
   {
@@ -2362,10 +2362,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "さらなる[罠/わな]への[誘/いざな]い",
-   "en": "",
+   "en": "An Invitation to Another Trap",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0000"
   },
   {
@@ -2375,10 +2375,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[沢木/さわき]の[仲間/なかま]が[現/あらわ]れる[前/まえ]に",
-   "en": "",
+   "en": "Before Sawaki's Men Show Up",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0000_SEL_P03A_00"
   },
   {
@@ -2388,10 +2388,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２４　かくれんぼ",
-   "en": "",
+   "en": "Hide-and-Seek",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_024"
   },
   {
@@ -2401,10 +2401,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２５　[美女/びじょ]と[美少女/びしょうじょ]と[野獣/やじゅう]",
-   "en": "",
+   "en": "Two Beauties and the Beast",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_025"
   },
   {
@@ -2414,10 +2414,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[ＳＰ/エスピー]の[男/おとこ]たち",
-   "en": "",
+   "en": "The SP Officers",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0110"
   },
   {
@@ -2427,10 +2427,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_0110_CHECK"
   },
   {
@@ -2453,10 +2453,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "んふ①　[愛/いと]しの[非実在美少女/ひじつざいびしょうじょ]",
-   "en": "",
+   "en": "Heheh① My Beloved Unreal Beauty",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0120"
   },
   {
@@ -2466,10 +2466,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ラヴマックスをやる？",
-   "en": "",
+   "en": "Play LoveMax?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0120_SEL_R03A_10"
   },
   {
@@ -2479,10 +2479,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２６　もみもみ",
-   "en": "",
+   "en": "Squeezy Squeezy",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_026"
   },
   {
@@ -2492,10 +2492,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0230_CHECK"
   },
   {
@@ -2518,10 +2518,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[買/か]い[出/だ]しを[命/めい]じられて……",
-   "en": "",
+   "en": "Sent Out on a Shopping Run...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0000"
   },
   {
@@ -2531,10 +2531,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[奇妙/きみょう]な[一致/いっち]を……",
-   "en": "",
+   "en": "A Strange Coincidence...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0000_SEL_H03A_00"
   },
   {
@@ -2544,10 +2544,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[修一郎/しゅういちろう]の[想/おも]いに……",
-   "en": "",
+   "en": "Shuichiro's Feelings...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0110"
   },
   {
@@ -2557,10 +2557,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_0140_CHECK"
   },
   {
@@ -2583,10 +2583,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "よし！　この[仕事/しごと]に[決/き]めた",
-   "en": "",
+   "en": "Right! This Is the Job for Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0320"
   },
   {
@@ -2596,10 +2596,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[就職/しゅうしょく]の[応募/おうぼ][先/さき]は？",
-   "en": "",
+   "en": "Where Do I Apply?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0320_SEL_R03A_20"
   },
   {
@@ -2609,10 +2609,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_0410_CHECK"
   },
   {
@@ -2635,10 +2635,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[取材車/しゅざいしゃ]の[中/なか]でケンカです",
-   "en": "",
+   "en": "A Quarrel in the News Van!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_0000"
   },
   {
@@ -2648,10 +2648,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_0000_CHECK"
   },
   {
@@ -2661,10 +2661,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[只野/ただの]さんを[徹底追及/てっていついきゅう]です",
-   "en": "",
+   "en": "Giving Tadano-san the Third Degree!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_0120"
   },
   {
@@ -2674,10 +2674,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２７　[迷/めい][探偵/たんてい]・[雛/ひな]",
-   "en": "",
+   "en": "Hina, Defective Detective",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_027"
   },
   {
@@ -2687,10 +2687,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]に[職務質問/しょくむしつもん]",
-   "en": "",
+   "en": "Stopped by the Police",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0000"
   },
   {
@@ -2700,10 +2700,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[刑事/けいじ]の[職質/しょくしつ]に[対/たい]し",
-   "en": "",
+   "en": "Answering the Detective",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0000_SEL_S03A_00"
   },
   {
@@ -2713,10 +2713,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_0120_CHECK"
   },
   {
@@ -2739,10 +2739,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[極秘情報/ごくひじょうほう]のリークです",
-   "en": "",
+   "en": "A Top-Secret Leak!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_0100"
   },
   {
@@ -2752,10 +2752,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_0100_CHECK"
   },
   {
@@ -2778,10 +2778,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[家族/かぞく]になった[日/ひ]",
-   "en": "",
+   "en": "The Day We Became a Family",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_1000"
   },
   {
@@ -2791,10 +2791,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_1170_CHECK"
   },
   {
@@ -2817,10 +2817,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[決死/けっし]の[潜入取材/せんにゅうしゅざい]です",
-   "en": "",
+   "en": "Risking My Life Undercover!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1000"
   },
   {
@@ -2830,10 +2830,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "スクープを[目前/もくぜん]にして",
-   "en": "",
+   "en": "A Scoop Within Reach",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1000_SEL_C03A_00"
   },
   {
@@ -2843,10 +2843,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "１つだけの[質問/しつもん]",
-   "en": "",
+   "en": "Just One Question",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1100_SEL_C03A_10"
   },
   {
@@ -2856,10 +2856,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_1210d_CHECK"
   },
   {
@@ -2882,10 +2882,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[美人助手/びじんじょしゅ]",
-   "en": "",
+   "en": "My Beautiful Assistant",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1000"
   },
   {
@@ -2895,10 +2895,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[篠原/しのはら]の[通帳/つうちょう]を……",
-   "en": "",
+   "en": "Shinohara's Bankbook...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1020_SEL_S03A_10"
   },
   {
@@ -2908,10 +2908,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２８　[愛/あい]の[逃避行/とうひこう]",
-   "en": "",
+   "en": "Lovers on the Run",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_028"
   },
   {
@@ -2921,10 +2921,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[言/い]う[通/とお]り[金/かね]を[貸/か]せ",
-   "en": "",
+   "en": "Do as I Say and Lend Me Money",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1120"
   },
   {
@@ -2934,10 +2934,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_1120b_CHECK"
   },
   {
@@ -2960,10 +2960,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[同情/どうじょう]なんかじゃなくて……",
-   "en": "",
+   "en": "This Isn't Pity...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1000"
   },
   {
@@ -2973,10 +2973,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "３つめの[買/か]い[物/もの]",
-   "en": "",
+   "en": "The Third Item",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1030_SEL_H03A_10"
   },
   {
@@ -2986,10 +2986,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[妙/みょう]なメールだけど……",
-   "en": "",
+   "en": "It's a Strange Email, But...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1120"
   },
   {
@@ -2999,10 +2999,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[何者/なにもの]かに[待/ま]ちぶせされて……",
-   "en": "",
+   "en": "Someone Was Lying in Wait...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1130"
   },
   {
@@ -3012,10 +3012,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ドクロの[攻撃/こうげき]をかわせ！",
-   "en": "",
+   "en": "Dodge the Skulls' Attacks!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03Q_1130"
   },
   {
@@ -3025,10 +3025,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．２９　ドクロたちの[襲撃/しゅうげき]",
-   "en": "",
+   "en": "Attack of the Skulls",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_029"
   },
   {
@@ -3038,10 +3038,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_1200_CHECK"
   },
   {
@@ -3064,10 +3064,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "えっ！？　[謎/なぞ]の[美少女出現/びしょうじょしゅつげん]",
-   "en": "",
+   "en": "Huh!? A Mysterious Beauty Appears",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2000"
   },
   {
@@ -3077,10 +3077,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[子/こ]はなぜ[僕/ぼく]を[見/み]てる？",
-   "en": "",
+   "en": "Why Is This Girl Looking at Me?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2000_SEL_R03A_30"
   },
   {
@@ -3090,10 +3090,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[怖/こわ]いよ！　[圧迫面接/あっぱくめんせつ]",
-   "en": "",
+   "en": "Scary! The High-Pressure Interview",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2120"
   },
   {
@@ -3103,10 +3103,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[圧迫面接/あっぱくめんせつ]を[耐/た]えぬけ！",
-   "en": "",
+   "en": "Survive the High-Pressure Interview!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03Q_2120"
   },
   {
@@ -3116,10 +3116,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３０　[非現実/アンリアル]へようこそ",
-   "en": "",
+   "en": "Welcome to the Unreal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03B_BadEnd_030"
   },
   {
@@ -3129,10 +3129,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "あれ！？　[何/なん]でちーちゃんが？",
-   "en": "",
+   "en": "Huh!? What's Chi-chan Doing Here?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2350"
   },
   {
@@ -3142,10 +3142,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[気/き]まずい[状況/じょうきょう]で[自己紹介/じこしょうかい]",
-   "en": "",
+   "en": "An Awkward Introduction",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2350_SEL_R03A_40"
   },
   {
@@ -3155,10 +3155,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_2510d_CHECK"
   },
   {
@@ -3181,10 +3181,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[助手/じょしゅ]からセクシービーム",
-   "en": "",
+   "en": "My Assistant Fires a Sexy Beam",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3000"
   },
   {
@@ -3194,10 +3194,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "セクシービームの[指示/しじ]を[出/だ]せ！",
-   "en": "",
+   "en": "Direct the Sexy Beam!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03Q_3000"
   },
   {
@@ -3207,10 +3207,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３１　[女子/じょし]トイレ[籠城/ろうじょう]",
-   "en": "",
+   "en": "Holed Up in the Ladies' Room",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_031"
   },
   {
@@ -3220,10 +3220,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]が[犯罪者/はんざいしゃ]になろうとも",
-   "en": "",
+   "en": "Even If It Makes Me a Criminal",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3110"
   },
   {
@@ -3233,10 +3233,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3110_CHECK"
   },
   {
@@ -3246,10 +3246,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３２　あいつは[何番目/なんばんめ]？",
-   "en": "",
+   "en": "What Number Is This One?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03B_BadEnd_032"
   },
   {
@@ -3259,10 +3259,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[真実/しんじつ]より[重/おも]いものです",
-   "en": "",
+   "en": "Something Weighs More Than Truth",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3000"
   },
   {
@@ -3272,10 +3272,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[今/いま]のはお[父/とう]さんの[言葉/ことば]です",
-   "en": "",
+   "en": "Those Were My Dad's Words!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3020"
   },
   {
@@ -3285,10 +3285,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[蔵元/くらもと]か[着/き]ぐるみか？",
-   "en": "",
+   "en": "Kuramoto or the Cat Costume?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3020_SEL_C03A_30"
   },
   {
@@ -3298,10 +3298,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ここが[近道/ちかみち]のはずです",
-   "en": "",
+   "en": "This Should Be a Shortcut!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_3110"
   },
   {
@@ -3311,10 +3311,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３３　[嵐/あらし]の[始/はじ]まり",
-   "en": "",
+   "en": "The Storm Begins",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03B_BadEnd_033"
   },
   {
@@ -3324,10 +3324,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3120_CHECK"
   },
   {
@@ -3350,10 +3350,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3200_CHECK"
   },
   {
@@ -3376,10 +3376,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ビデオテープはあそこです",
-   "en": "",
+   "en": "I Know Where the Videotape Is!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3140"
   },
   {
@@ -3389,10 +3389,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C03A_3240d_CHECK"
   },
   {
@@ -3428,10 +3428,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[苛/さいな]まれ[続/つづ]ける[理由/わけ]は……",
-   "en": "",
+   "en": "The Reason I'm Still Tormented...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3000"
   },
   {
@@ -3441,10 +3441,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3000_CHECK"
   },
   {
@@ -3454,10 +3454,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[守衛/しゅえい]システムがあるから……",
-   "en": "",
+   "en": "There's a Security System, So...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3240"
   },
   {
@@ -3467,10 +3467,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことを[止/と]める？",
-   "en": "",
+   "en": "Stop Mikoto?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3240_SEL_H03A_20"
   },
   {
@@ -3480,10 +3480,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "まさかの[遭遇/そうぐう]をして……",
-   "en": "",
+   "en": "An Unlikely Encounter...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3320"
   },
   {
@@ -3493,10 +3493,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[糸山/いとやま]に[弁解/べんかい]するため……",
-   "en": "",
+   "en": "Explaining Ourselves to Itoyama...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3320_SEL_H03A_30"
   },
   {
@@ -3506,10 +3506,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３４　[糸/いと]ちゃんの[逆鱗/げきりん]",
-   "en": "",
+   "en": "Ito-chan's Wrath",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03B_BadEnd_034"
   },
   {
@@ -3519,10 +3519,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H03A_3420e_CHECK"
   },
   {
@@ -3558,10 +3558,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]にはうまく[言/い]えない",
-   "en": "",
+   "en": "I Can't Put It into Words",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3210"
   },
   {
@@ -3571,10 +3571,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S03A_3230_CHECK"
   },
   {
@@ -3610,10 +3610,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "よくも、ちーちゃんを[騙/だま]したな！",
-   "en": "",
+   "en": "How Dare You Trick Chi-chan!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_3000"
   },
   {
@@ -3623,10 +3623,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "えっ？　[何/なに]が[起/お]こったの！？",
-   "en": "",
+   "en": "Huh? What Just Happened!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_3220"
   },
   {
@@ -3636,10 +3636,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R03A_3220d_CHECK"
   },
   {
@@ -3675,10 +3675,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[衝撃/しょうげき]の[中身/なかみ]",
-   "en": "",
+   "en": "Shocking Contents",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_3000"
   },
   {
@@ -3688,10 +3688,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[首相/しゅしょう]への[要求/ようきゅう]",
-   "en": "",
+   "en": "Demands on the Prime Minister",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_3005"
   },
   {
@@ -3701,10 +3701,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "３つ[目/め]の[要求/ようきゅう]",
-   "en": "",
+   "en": "The Third Demand",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03A_3020"
   },
   {
@@ -3714,10 +3714,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[晴美/はるみ]と[陽太/ようた]を[救/すく]え！",
-   "en": "",
+   "en": "Save Harumi and Yota!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03Q_3020"
   },
   {
@@ -3727,10 +3727,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３５　タイムオーバー",
-   "en": "",
+   "en": "Time Over",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P03B_BadEnd_035"
   },
   {
@@ -3753,10 +3753,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[何/なに]が[起/お]こってるんだよ！",
-   "en": "",
+   "en": "What's Going On Here!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0000"
   },
   {
@@ -3766,10 +3766,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[鈴川/すずかわ]をどうする？",
-   "en": "",
+   "en": "What to Do With Suzukawa?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0020_SEL_R04A_00"
   },
   {
@@ -3779,10 +3779,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[鈴川/すずかわ]の[顔/かお]にラクガキしろ！",
-   "en": "",
+   "en": "Scribble on Suzukawa's Face!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04Q_0150"
   },
   {
@@ -3792,10 +3792,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0120_CHECK"
   },
   {
@@ -3818,10 +3818,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0120_1_CHECK"
   },
   {
@@ -3844,10 +3844,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0120_2_CHECK"
   },
   {
@@ -3870,10 +3870,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0120_3_CHECK"
   },
   {
@@ -3896,10 +3896,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[局内/きょくない]が[緊急事態/きんきゅうじたい]です",
-   "en": "",
+   "en": "It's an Emergency at the Station!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0000"
   },
   {
@@ -3909,10 +3909,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[上/うえ]からの[指示/しじ]に……",
-   "en": "",
+   "en": "An Order from Above...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0000_SEL_C04A_00"
   },
   {
@@ -3922,10 +3922,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[取材先/しゅざいさき]で[出会/であ]ったのです",
-   "en": "",
+   "en": "We Met While I Was on a Story!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0120"
   },
   {
@@ -3935,10 +3935,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[私/わたし]の[出/だ]した[結論/けつろん]です",
-   "en": "",
+   "en": "Here Is My Conclusion!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0240"
   },
   {
@@ -3948,10 +3948,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_0240_CHECK"
   },
   {
@@ -3974,10 +3974,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[炎上/えんじょう]する[街/まち]を……",
-   "en": "",
+   "en": "The City in Flames...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_0000"
   },
   {
@@ -3987,10 +3987,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "シャッターに[飛/と]び[込/こ]め！",
-   "en": "",
+   "en": "Dive Under the Shutter!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04Q_0010"
   },
   {
@@ -4000,10 +4000,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３６　[閉/と]じられた[道/みち]",
-   "en": "",
+   "en": "The Closed Path",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04B_BadEnd_036"
   },
   {
@@ -4013,10 +4013,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_0130_CHECK"
   },
   {
@@ -4039,10 +4039,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]からの[交換条件/こうかんじょうけん]",
-   "en": "",
+   "en": "My Counteroffer",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0000"
   },
   {
@@ -4052,10 +4052,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[賭/か]けるものは……",
-   "en": "",
+   "en": "My Stake Is...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0000_SEL_S04A_00"
   },
   {
@@ -4065,10 +4065,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３７　ヨークシャテリア",
-   "en": "",
+   "en": "Yorkshire Terrier",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_037"
   },
   {
@@ -4078,10 +4078,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]と[円城/えんじょう]のギャンブル[勝負/しょうぶ]",
-   "en": "",
+   "en": "My Gambling Duel with Enjo",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0110"
   },
   {
@@ -4091,10 +4091,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[親/おや]と[子/こ]、どちらが[有利/ゆうり]？",
-   "en": "",
+   "en": "Dealer or Player: Who Has the Edge?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0110_SEL_S04A_10"
   },
   {
@@ -4104,10 +4104,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[最初/さいしょ]の[手/て]は",
-   "en": "",
+   "en": "My Opening Move",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0210"
   },
   {
@@ -4117,10 +4117,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_0210_CHECK"
   },
   {
@@ -4143,10 +4143,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[瓦礫/がれき]の[中/なか]に",
-   "en": "",
+   "en": "In the Rubble",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0000"
   },
   {
@@ -4156,10 +4156,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[資材/しざい]をどけろ！",
-   "en": "",
+   "en": "Clear the Building Materials!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04Q_0010"
   },
   {
@@ -4169,10 +4169,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[崩落/ほうらく]に[巻/ま]き[込/こ]まれ",
-   "en": "",
+   "en": "Caught in the Collapse",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0110"
   },
   {
@@ -4182,10 +4182,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0110_CHECK"
   },
   {
@@ -4195,10 +4195,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３８　[建設資材/けんせつしざい]の[下敷/したじ]き",
-   "en": "",
+   "en": "Crushed by Building Materials",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_038"
   },
   {
@@ -4208,10 +4208,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "お[願/ねが]い！　[誰/だれ]か[助/たす]けて！",
-   "en": "",
+   "en": "Please! Somebody, Help!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0130"
   },
   {
@@ -4221,10 +4221,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[立/た]ち[去/さ]ろうとする[野中/のなか]を……",
-   "en": "",
+   "en": "Nonaka Is About to Leave...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0130_SEL_R04A_10"
   },
   {
@@ -4234,10 +4234,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0210a_CHECK"
   },
   {
@@ -4260,10 +4260,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[堪/こら]え[難/がた]き[現実/げんじつ]",
-   "en": "",
+   "en": "An Unbearable Reality",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0120"
   },
   {
@@ -4273,10 +4273,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[野中/のなか]に[説得/せっとく]され……",
-   "en": "",
+   "en": "Nonaka Talks Him Down...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0120_SEL_P04A_00"
   },
   {
@@ -4286,10 +4286,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことを[連/つ]れて[行/い]く？",
-   "en": "",
+   "en": "Take Mikoto Along?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0220_SEL_P04A_10"
   },
   {
@@ -4299,10 +4299,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_0310_CHECK"
   },
   {
@@ -4325,10 +4325,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[僕/ぼく]の……[新/あら]たな[力/ちから]！？",
-   "en": "",
+   "en": "Is This... My New Power!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0220"
   },
   {
@@ -4338,10 +4338,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことを[渡/わた]せと[言/い]われ……",
-   "en": "",
+   "en": "Told to Hand Over Mikoto...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0220_SEL_R04A_20"
   },
   {
@@ -4351,10 +4351,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ナパに[戦/たたか]いを[任/まか]せるか？",
-   "en": "",
+   "en": "Leave the Fight to Napa?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0310_SEL_R04A_30"
   },
   {
@@ -4364,10 +4364,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_0420_CHECK"
   },
   {
@@ -4390,10 +4390,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[蔵元/くらもと]さん、お[願/ねが]いです",
-   "en": "",
+   "en": "Kuramoto-san, I'm Begging You!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1000"
   },
   {
@@ -4403,10 +4403,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[蔵元/くらもと]に[頭/あたま]を[下/さ]げて……",
-   "en": "",
+   "en": "Bowing My Head to Kuramoto...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1000_SEL_C04A_10"
   },
   {
@@ -4416,10 +4416,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．３９　[決別/けつべつ]のお[小遣/こづか]い",
-   "en": "",
+   "en": "Parting Pocket Money",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04B_BadEnd_039"
   },
   {
@@ -4429,10 +4429,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[本当/ほんとう]のことを[伝/つた]えるんです",
-   "en": "",
+   "en": "We're Going to Tell the Truth!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1110"
   },
   {
@@ -4442,10 +4442,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_1110c_CHECK"
   },
   {
@@ -4468,10 +4468,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]と[奴/やつ]の[残/のこ]った[手札/てふだ]",
-   "en": "",
+   "en": "The Cards We Have Left",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_1000"
   },
   {
@@ -4481,10 +4481,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[円城/えんじょう]の[手/て]を[読/よ]み、カードを[出/だ]せ！",
-   "en": "",
+   "en": "Read Enjo's Moves and Play Your Card!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04Q_1000"
   },
   {
@@ -4494,10 +4494,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]と[愛玩犬/あいがんけん]",
-   "en": "",
+   "en": "The Lapdog and Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_1100"
   },
   {
@@ -4507,10 +4507,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４０　やっぱり[言/い]ったよな",
-   "en": "",
+   "en": "I Knew You Said It",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_040"
   },
   {
@@ -4520,10 +4520,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[完全勝利/かんぜんしょうり]",
-   "en": "",
+   "en": "My Total Victory",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_1100"
   },
   {
@@ -4533,10 +4533,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_1100b_CHECK"
   },
   {
@@ -4559,10 +4559,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[本間君/ほんまくん]……[復讐/ふくしゅう]なの？",
-   "en": "",
+   "en": "Honma-kun... Is This Revenge?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_2000"
   },
   {
@@ -4572,10 +4572,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[殺/ころ]したのか……ナパを",
-   "en": "",
+   "en": "Did You Kill... Napa?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_2020"
   },
   {
@@ -4585,10 +4585,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_2020_CHECK"
   },
   {
@@ -4598,10 +4598,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[助/たす]けて！　[誰/だれ]もいないよ！",
-   "en": "",
+   "en": "Help! There's Nobody Here!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_2130"
   },
   {
@@ -4611,10 +4611,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４１　[幼少期/ようしょうき]のトラウマ",
-   "en": "",
+   "en": "Childhood Trauma",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_041"
   },
   {
@@ -4624,10 +4624,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[避難/ひなん]しない[男/おとこ]たち",
-   "en": "",
+   "en": "The Men Who Won't Evacuate",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_2000"
   },
   {
@@ -4637,10 +4637,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[妙/みょう]な[２人/ふたり]に[遭遇/そうぐう]して……",
-   "en": "",
+   "en": "An Odd Pair Crosses His Path...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_2010_SEL_P04A_20"
   },
   {
@@ -4650,10 +4650,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４２　[避難/ひなん]、[間/ま]に[合/あ]わず",
-   "en": "",
+   "en": "Too Late to Evacuate",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_042"
   },
   {
@@ -4663,10 +4663,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_2110_CHECK"
   },
   {
@@ -4689,10 +4689,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[２人/ふたり]、[何/なん]て[間/ま]の[悪/わる]いときに！",
-   "en": "",
+   "en": "These Two! What Awful Timing!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_2100"
   },
   {
@@ -4702,10 +4702,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_2100a_CHECK"
   },
   {
@@ -4728,10 +4728,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "まだ[戻/もど]れない[理由/りゆう]が……",
-   "en": "",
+   "en": "Why I Can't Go Back Yet...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2000"
   },
   {
@@ -4741,10 +4741,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[涙/なみだ]ぐむみことを[見/み]て……",
-   "en": "",
+   "en": "Seeing Mikoto in Tears...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2000_SEL_H04A_00"
   },
   {
@@ -4754,10 +4754,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[罪悪感/ざいあくかん]は[消/き]えない……",
-   "en": "",
+   "en": "The Guilt Won't Go Away...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2120"
   },
   {
@@ -4767,10 +4767,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "メールにメッセージが……",
-   "en": "",
+   "en": "There Was a Message in an Email...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2210"
   },
   {
@@ -4780,10 +4780,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_2220_CHECK"
   },
   {
@@ -4806,10 +4806,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]は[何/なん]でも[言/い]い[当/あ]てる",
-   "en": "",
+   "en": "I Can Guess Anything",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_2000"
   },
   {
@@ -4819,10 +4819,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[答/こた]えを[読/よ]んでみろ",
-   "en": "",
+   "en": "Read My Answer Aloud",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_2010"
   },
   {
@@ -4832,10 +4832,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_2010_CHECK"
   },
   {
@@ -4858,10 +4858,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[言/い]っておくことなんて……",
-   "en": "",
+   "en": "Something to Tell You? Like What...?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3000"
   },
   {
@@ -4871,10 +4871,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことに[言/い]っておくこと",
-   "en": "",
+   "en": "Something to Tell Mikoto",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3000_SEL_H04A_10"
   },
   {
@@ -4884,10 +4884,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[聞/き]いておきたいことは……",
-   "en": "",
+   "en": "Something I Want to Ask...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3100"
   },
   {
@@ -4897,10 +4897,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[別/べつ]に[照/て]れてなんて……",
-   "en": "",
+   "en": "I'm Not Blushing or Anything...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3120"
   },
   {
@@ -4910,10 +4910,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H04A_3120_CHECK"
   },
   {
@@ -4949,10 +4949,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]とサングラス",
-   "en": "",
+   "en": "The Sunglasses and Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3000"
   },
   {
@@ -4962,10 +4962,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[渡/わた]されたサングラス",
-   "en": "",
+   "en": "The Sunglasses I Was Handed",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3000_SEL_S04A_20"
   },
   {
@@ -4975,10 +4975,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４３　サングラス",
-   "en": "",
+   "en": "Sunglasses",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04B_BadEnd_043"
   },
   {
@@ -4988,10 +4988,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]のトリックネタばらし",
-   "en": "",
+   "en": "My Trick Revealed",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3120"
   },
   {
@@ -5001,10 +5001,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]は[答/こた]えをお[前/まえ]に[聞/き]いた",
-   "en": "",
+   "en": "I Got the Answer from You",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3140"
   },
   {
@@ -5014,10 +5014,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S04A_3140b_CHECK"
   },
   {
@@ -5053,10 +5053,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[怒/いか]りの[銃撃/じゅうげき]",
-   "en": "",
+   "en": "Shots Fired in Anger",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_3000"
   },
   {
@@ -5066,10 +5066,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[沢木/さわき]を[撃/う]て！",
-   "en": "",
+   "en": "Shoot Sawaki!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04Q_3000"
   },
   {
@@ -5079,10 +5079,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[真逆/まぎゃく]ゆえの[愛憎/あいぞう]",
-   "en": "",
+   "en": "Love and Hate Between Opposites",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_3100"
   },
   {
@@ -5092,10 +5092,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４４　まるで[磁石/じしゃく]のように",
-   "en": "",
+   "en": "Just Like Magnets",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04B_BadEnd_044"
   },
   {
@@ -5105,10 +5105,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[相反/あいはん]する[正義/せいぎ]",
-   "en": "",
+   "en": "Justice Against Justice",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_3100"
   },
   {
@@ -5118,10 +5118,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P04A_3310_CHECK"
   },
   {
@@ -5157,10 +5157,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[僕/ぼく]の[人生/じんせい]はリアルじゃなかった",
-   "en": "",
+   "en": "Nothing About My Life Was Real",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3000"
   },
   {
@@ -5170,10 +5170,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "やり[直/なお]せるかな？",
-   "en": "",
+   "en": "Could We Start Over?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3100_SEL_R04A_40"
   },
   {
@@ -5183,10 +5183,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４５　[自分/じぶん]でまいたタネ",
-   "en": "",
+   "en": "You Reap What You Sow",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04B_BadEnd_045"
   },
   {
@@ -5196,10 +5196,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ちーちゃん、[僕/ぼく]は[考/かんが]えたんだ",
-   "en": "",
+   "en": "Chi-chan, I've Been Thinking",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3210"
   },
   {
@@ -5209,10 +5209,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "みことを[渡/わた]す？",
-   "en": "",
+   "en": "Hand Mikoto Over?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3210_SEL_R04A_50"
   },
   {
@@ -5222,10 +5222,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[何/なん]の[意味/いみ]があるんだよ",
-   "en": "",
+   "en": "What Good Does It Do?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3310"
   },
   {
@@ -5235,10 +5235,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R04A_3310_CHECK"
   },
   {
@@ -5274,10 +5274,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[街/まち]は[戦場/せんじょう]のようです",
-   "en": "",
+   "en": "The City Is Like a Battlefield!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3000"
   },
   {
@@ -5287,10 +5287,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[生放送/なまほうそう]、[開始/かいし]です",
-   "en": "",
+   "en": "Our Live Broadcast Begins!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3120"
   },
   {
@@ -5300,10 +5300,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "スケルトンの[誘/さそ]いに……",
-   "en": "",
+   "en": "An Invitation from Skeleton...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3120_SEL_C04A_20"
   },
   {
@@ -5313,10 +5313,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[望/のぞ]むところです",
-   "en": "",
+   "en": "Bring It On!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C04A_3320"
   },
   {
@@ -5339,10 +5339,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[過去/かこ]と[未来/みらい]、どっちが……",
-   "en": "",
+   "en": "The Past or the Future...?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0000"
   },
   {
@@ -5352,10 +5352,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[戻/もど]るべきか、[一緒/いっしょ]にいるべきか",
-   "en": "",
+   "en": "Should I Go Back, or Stay with Her?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0010_SEL_H05A_00"
   },
   {
@@ -5365,10 +5365,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４６　[後悔/こうかい]",
-   "en": "",
+   "en": "Regret",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_046"
   },
   {
@@ -5378,10 +5378,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[開/あ]けるわけには……",
-   "en": "",
+   "en": "I Can't Open This Door...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0100"
   },
   {
@@ -5391,10 +5391,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[地下/ちか]に[通/つう]じるゲートが……",
-   "en": "",
+   "en": "The Gate That Leads Underground...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_0120"
   },
   {
@@ -5404,10 +5404,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[襲撃者/しゅうげきしゃ]の[正体/しょうたい]は……",
-   "en": "",
+   "en": "The Attacker's Identity...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_2000"
   },
   {
@@ -5417,10 +5417,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[現実/げんじつ]はうまくいかない……",
-   "en": "",
+   "en": "Reality Never Goes Your Way...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_2020"
   },
   {
@@ -5430,10 +5430,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "あのゲートの[先/さき]には……",
-   "en": "",
+   "en": "What Lies Beyond That Gate...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_2050"
   },
   {
@@ -5443,10 +5443,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_2070_CHECK"
   },
   {
@@ -5469,10 +5469,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[助/たす]けに[来/き]た[者/もの]は……",
-   "en": "",
+   "en": "The One Who Came to Save Me...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3000"
   },
   {
@@ -5482,10 +5482,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[縛/しば]られていた[理由/りゆう]",
-   "en": "",
+   "en": "Why I Was Tied Up",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3000_SEL_H05A_10"
   },
   {
@@ -5495,10 +5495,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[２人/ふたり]でみことを[助/たす]けに……",
-   "en": "",
+   "en": "Off to Save Mikoto Together...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3110"
   },
   {
@@ -5508,10 +5508,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[雅人/まさと]の[申/もう]し[出/で]に……",
-   "en": "",
+   "en": "Masato's Offer...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3120_SEL_H05A_20"
   },
   {
@@ -5521,10 +5521,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[銃口/じゅうこう]を[向/む]けられて……",
-   "en": "",
+   "en": "At Gunpoint...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3210_SEL_H05A_30"
   },
   {
@@ -5534,10 +5534,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "やられる[前/まえ]に……",
-   "en": "",
+   "en": "Before She Gets Me...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_3300"
   },
   {
@@ -5547,10 +5547,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４７　[有理/ゆうり]、[射殺/しゃさつ]",
-   "en": "",
+   "en": "Yuri, Shot Dead",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05B_BadEnd_047"
   },
   {
@@ -5560,10 +5560,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[人/ひと]は[許/ゆる]せない……",
-   "en": "",
+   "en": "I Can't Forgive Her...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3310"
   },
   {
@@ -5573,10 +5573,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H05A_3310_CHECK"
   },
   {
@@ -5599,10 +5599,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[話/はなし]を[信/しん]じられないか？",
-   "en": "",
+   "en": "Can't Believe What I Say?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0000"
   },
   {
@@ -5612,10 +5612,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0000_CHECK"
   },
   {
@@ -5625,10 +5625,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "つまり[言/い]いたいことは？",
-   "en": "",
+   "en": "So What Am I Saying?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0020_SEL_S05A_00"
   },
   {
@@ -5638,10 +5638,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[男/おとこ]を[乗/の]せていく？",
-   "en": "",
+   "en": "Give This Man a Ride?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0120_SEL_S05A_10"
   },
   {
@@ -5651,10 +5651,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[目/め]の[前/まえ]で[起/お]こった[惨劇/さんげき]",
-   "en": "",
+   "en": "Tragedy Before My Eyes",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05B_0210"
   },
   {
@@ -5664,10 +5664,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[車/くるま]に[男/おとこ]は[乗/の]せない",
-   "en": "",
+   "en": "No Men in My Car",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0200"
   },
   {
@@ -5677,10 +5677,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]だけ[知/し]ってる[出生/しゅっせい]の[秘密/ひみつ]",
-   "en": "",
+   "en": "Only I Know the Secret of Her Birth",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_0220"
   },
   {
@@ -5690,10 +5690,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[実験装置起動/じっけんそうちきどう]",
-   "en": "",
+   "en": "My Test Apparatus Starts Up",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_1000"
   },
   {
@@ -5703,10 +5703,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]と[円城/えんじょう]の[最後/さいご]の[約束/やくそく]",
-   "en": "",
+   "en": "My Last Promise to Enjo",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_1010"
   },
   {
@@ -5716,10 +5716,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[身柄/みがら]を[買/か]った[奴/やつ]",
-   "en": "",
+   "en": "The One Who Bought Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_2000"
   },
   {
@@ -5729,10 +5729,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_2000b_CHECK"
   },
   {
@@ -5755,10 +5755,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]に[背/そむ]いた[理由/りゆう]",
-   "en": "",
+   "en": "Why She Turned on Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_2010"
   },
   {
@@ -5768,10 +5768,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]とスケルトンの[因縁/いんねん]",
-   "en": "",
+   "en": "The History Between Skeleton and Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_2060"
   },
   {
@@ -5781,10 +5781,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S05A_2060c_CHECK"
   },
   {
@@ -5807,10 +5807,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "なにが[街/まち]のヒーローだ",
-   "en": "",
+   "en": "Some City Hero I Am",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0000"
   },
   {
@@ -5820,10 +5820,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0000_CHECK"
   },
   {
@@ -5833,10 +5833,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "そんな[能力/のうりょく]、[本当/ほんとう]にあるなら……",
-   "en": "",
+   "en": "If I Really Had That Power...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_0100"
   },
   {
@@ -5846,10 +5846,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４８　[絶望/ぜつぼう]の[特攻/とっこう]",
-   "en": "",
+   "en": "A Charge Born of Despair",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_048"
   },
   {
@@ -5859,10 +5859,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "えっ？　まさか[君/きみ]は……",
-   "en": "",
+   "en": "Huh? Wait, Are You...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0100"
   },
   {
@@ -5872,10 +5872,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[目/め]が[覚/さ]めました",
-   "en": "",
+   "en": "I'm Awake Now",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0140_SEL_R05A_00"
   },
   {
@@ -5885,10 +5885,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "だって、[僕/ぼく]はヒーローだから",
-   "en": "",
+   "en": "Because I'm a Hero",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_0210"
   },
   {
@@ -5898,10 +5898,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "あれ？　[下水道/げすいどう]に[謎/なぞ]の[穴/あな]",
-   "en": "",
+   "en": "Huh? A Strange Hole in the Sewer",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1000"
   },
   {
@@ -5911,10 +5911,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1000_CHECK"
   },
   {
@@ -5924,10 +5924,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "へっ！？　いきなりの[爆発/ばくはつ]",
-   "en": "",
+   "en": "Huh!? A Sudden Explosion",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_1100"
   },
   {
@@ -5937,10 +5937,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．４９　[起爆/きばく]スイッチ[作動/さどう]",
-   "en": "",
+   "en": "Detonator Activated",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_049"
   },
   {
@@ -5950,10 +5950,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ええっ！　[爆弾解体/ばくだんかいたい]！？",
-   "en": "",
+   "en": "Whaaat!? Take Apart a Bomb!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1100"
   },
   {
@@ -5963,10 +5963,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[爆弾/ばくだん]を[解体/かいたい]せよ！",
-   "en": "",
+   "en": "Take Apart the Bomb!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05Q_1100"
   },
   {
@@ -5976,10 +5976,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５０　[手元/てもと]がくるって[大/だい][爆発/ばくはつ]",
-   "en": "",
+   "en": "One Slip and Kaboom",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_01"
   },
   {
@@ -5989,10 +5989,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５０　[手元/てもと]がくるって[大/だい][爆発/ばくはつ]",
-   "en": "",
+   "en": "One Slip and Kaboom",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_050_02"
   },
   {
@@ -6002,10 +6002,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ひっ！　ドクロの[連中/れんちゅう]がいるよ",
-   "en": "",
+   "en": "Eek! There Are Skulls Here",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1310"
   },
   {
@@ -6015,10 +6015,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[出/で]て[行/い]こうとする[田中/たなか]に[対/たい]し",
-   "en": "",
+   "en": "As Tanaka Tries to Head Out",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_1310_SEL_R05A_10"
   },
   {
@@ -6028,10 +6028,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５１　[無念/むねん]のダークヒーロー",
-   "en": "",
+   "en": "A Dark Hero's Regret",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_051"
   },
   {
@@ -6041,10 +6041,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "これ……あの[伏見雛/ふしみひな]さん！？",
-   "en": "",
+   "en": "Is This... Hina Fushimi-san!?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2000"
   },
   {
@@ -6054,10 +6054,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2005_CHECK"
   },
   {
@@ -6080,10 +6080,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[待/ま]てい！　ヒーロー[登場/とうじょう]",
-   "en": "",
+   "en": "Hold It! Enter the Hero",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2010"
   },
   {
@@ -6093,10 +6093,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[遅/おく]れたことを[指摘/してき]され",
-   "en": "",
+   "en": "Called Out for Being Late",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2040_SEL_R05A_20"
   },
   {
@@ -6106,10 +6106,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ヒーローの[拳/こぶし]は[誰/だれ]のために？",
-   "en": "",
+   "en": "Who Is a Hero's Fist For?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2110"
   },
   {
@@ -6119,10 +6119,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_2110d_CHECK"
   },
   {
@@ -6145,10 +6145,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "いくぞ！　[世紀/せいき]の[対決/たいけつ]",
-   "en": "",
+   "en": "Here I Come! Duel of the Century",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_3000"
   },
   {
@@ -6158,10 +6158,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "まだまだ……[勝負/しょうぶ]はこれからだ",
-   "en": "",
+   "en": "Not Yet... The Fight Starts Now",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05A_3010"
   },
   {
@@ -6171,10 +6171,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ビッグハンドを[倒/たお]せ！",
-   "en": "",
+   "en": "Defeat Big Hand!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05Q_3010"
   },
   {
@@ -6184,10 +6184,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５２　[最後/さいご]の[一撃/いちげき]",
-   "en": "",
+   "en": "The Final Blow",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R05B_BadEnd_052"
   },
   {
@@ -6210,10 +6210,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[最後/さいご]の[罠/わな]",
-   "en": "",
+   "en": "The Last Trap",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_0000"
   },
   {
@@ -6223,10 +6223,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[正義/せいぎ]を[示/しめ]す[方法/ほうほう]",
-   "en": "",
+   "en": "How to Show Your Justice",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1000"
   },
   {
@@ -6236,10 +6236,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[命/いのち]の[選択/せんたく]",
-   "en": "",
+   "en": "A Choice of Lives",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1100"
   },
   {
@@ -6249,10 +6249,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "５００[人/にん]の[命/いのち]か[陽太/ようた]の[命/いのち]か",
-   "en": "",
+   "en": "500 Lives or Yota's Life",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1100_SEL_P05A_00"
   },
   {
@@ -6262,10 +6262,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５３　５００[人/にん]の[命/いのち]の[代償/だいしょう]",
-   "en": "",
+   "en": "The Price of 500 Lives",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_053"
   },
   {
@@ -6275,10 +6275,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1195_CHECK"
   },
   {
@@ -6288,10 +6288,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５４　[不正/ふせい]アクセス[検知/けんち]",
-   "en": "",
+   "en": "Unauthorized Access Detected",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_054"
   },
   {
@@ -6301,10 +6301,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[窮地/きゅうち]に[現/あらわ]れたのは",
-   "en": "",
+   "en": "Who Appears in His Darkest Hour?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1290"
   },
   {
@@ -6314,10 +6314,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_1290_CHECK"
   },
   {
@@ -6327,10 +6327,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５５　[父/ちち]の[背中/せなか]",
-   "en": "",
+   "en": "A Father's Back",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05B_BadEnd_055"
   },
   {
@@ -6340,10 +6340,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "シリンダーラボ[侵入/しんにゅう]",
-   "en": "",
+   "en": "Into the Cylinder Lab",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_2000"
   },
   {
@@ -6353,10 +6353,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P05A_2000a_CHECK"
   },
   {
@@ -6379,10 +6379,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "インタビュー[開始/かいし]です",
-   "en": "",
+   "en": "The Interview Begins!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_0020"
   },
   {
@@ -6392,10 +6392,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[目的/もくてき]は[東京消滅/とうきょうしょうめつ]です",
-   "en": "",
+   "en": "The Goal Is the Destruction of Tokyo!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_0040"
   },
   {
@@ -6405,10 +6405,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[時間/じかん]いっぱいインタビューです",
-   "en": "",
+   "en": "We'll Interview Until Time Runs Out!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_0060"
   },
   {
@@ -6418,10 +6418,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[逆質問開始/ぎゃくしつもんかいし]です",
-   "en": "",
+   "en": "Now He's Asking the Questions!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1000"
   },
   {
@@ -6431,10 +6431,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[前向/まえむ]きな[理由/りゆう]は？",
-   "en": "",
+   "en": "Why So Forward-Looking?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1000_SEL_C05A_00"
   },
   {
@@ -6444,10 +6444,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "インタビューをやめるか[聞/き]かれ",
-   "en": "",
+   "en": "He Asks If I'm Ending the Interview",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1100_SEL_C05A_10"
   },
   {
@@ -6457,10 +6457,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[助/たす]けてもらった[命/いのち]なんです",
-   "en": "",
+   "en": "Someone Saved My Life!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1220"
   },
   {
@@ -6470,10 +6470,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1220_CHECK"
   },
   {
@@ -6496,10 +6496,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[蔵元/くらもと]さん、[駄目/だめ]です",
-   "en": "",
+   "en": "Kuramoto-san, I Can't!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_1300"
   },
   {
@@ -6509,10 +6509,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[何/なに]も[言葉/ことば]が[出/で]ないです",
-   "en": "",
+   "en": "I'm at a Loss for Words!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_2000"
   },
   {
@@ -6522,10 +6522,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "スケルトンの[告発/こくはつ]です",
-   "en": "",
+   "en": "Skeleton Makes an Accusation!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_2020"
   },
   {
@@ -6535,10 +6535,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[百合華/ゆりか]さんの[援護射撃/えんごしゃげき]です",
-   "en": "",
+   "en": "Covering Fire from Yurika-san!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_2080"
   },
   {
@@ -6548,10 +6548,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[核心/かくしん]に[迫/せま]る[質問/しつもん]です",
-   "en": "",
+   "en": "A Question That Cuts to the Core!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_3000"
   },
   {
@@ -6561,10 +6561,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_3000_CHECK"
   },
   {
@@ -6587,10 +6587,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "これが[私/わたし]の[選/えら]んだものです",
-   "en": "",
+   "en": "This Is What I Chose",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_3010"
   },
   {
@@ -6600,10 +6600,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C05A_3050_CHECK"
   },
   {
@@ -6626,10 +6626,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "タイムトラベラーなのに……",
-   "en": "",
+   "en": "Even Though He's a Time Traveler...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_2000"
   },
   {
@@ -6639,10 +6639,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_2000a_CHECK"
   },
   {
@@ -6665,10 +6665,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[巨大/きょだい]な[装置/そうち]の[前/まえ]で……",
-   "en": "",
+   "en": "Before the Giant Machine...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3000"
   },
   {
@@ -6678,10 +6678,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3000_CHECK"
   },
   {
@@ -6691,10 +6691,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[死/し]ぬわけにはいかないから……",
-   "en": "",
+   "en": "Because I Can't Afford to Die...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_3100"
   },
   {
@@ -6704,10 +6704,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６０　[果/は]たせぬ[思/おも]い（１）",
-   "en": "",
+   "en": "Unfulfilled Wish (1)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_060"
   },
   {
@@ -6717,10 +6717,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[銃/じゅう]を[構/かま]える[糸山/いとやま]",
-   "en": "",
+   "en": "Itoyama Takes Aim",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3100_SEL_H06A_00"
   },
   {
@@ -6730,10 +6730,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６１　[果/は]たせぬ[思/おも]い（２）",
-   "en": "",
+   "en": "Unfulfilled Wish (2)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_061"
   },
   {
@@ -6743,10 +6743,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[命/いのち]を[捨/す]てても……",
-   "en": "",
+   "en": "Even If It Costs Me My Life...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06A_3200"
   },
   {
@@ -6756,10 +6756,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６８　みことの[腕/うで]の[中/なか]で",
-   "en": "",
+   "en": "In Mikoto's Arms",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "H06B_BadEnd_068"
   },
   {
@@ -6769,10 +6769,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]が[開/あ]ける[最後/さいご]のゲート",
-   "en": "",
+   "en": "The Last Gate I'll Open",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06A_2000"
   },
   {
@@ -6782,10 +6782,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ゲートを[開/あ]けろと[脅迫/きょうはく]され",
-   "en": "",
+   "en": "Open the Gate or Else",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06A_2000_SEL_S06A_00"
   },
   {
@@ -6795,10 +6795,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[安全/あんぜん]を[保障/ほしょう]しろ",
-   "en": "",
+   "en": "Guarantee My Safety",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_2100"
   },
   {
@@ -6808,10 +6808,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]の[望/のぞ]みが[消/き]える[時/とき]",
-   "en": "",
+   "en": "When My Hopes Fade",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_3000"
   },
   {
@@ -6821,10 +6821,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_3000_CHECK"
   },
   {
@@ -6834,10 +6834,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６３　[止/と]められない[運命/うんめい]（２）",
-   "en": "",
+   "en": "Unstoppable Fate (2)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_063"
   },
   {
@@ -6847,10 +6847,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６２　[止/と]められない[運命/うんめい]（１）",
-   "en": "",
+   "en": "Unstoppable Fate (1)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_062"
   },
   {
@@ -6860,10 +6860,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[俺/おれ]に[脅/おど]しは[通用/つうよう]しない",
-   "en": "",
+   "en": "Threats Don't Work on Me",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06A_2100"
   },
   {
@@ -6873,10 +6873,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６９　[最後/さいご]の[大仕事/おおしごと]",
-   "en": "",
+   "en": "The Last Big Job",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "S06B_BadEnd_069"
   },
   {
@@ -6886,10 +6886,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[見/み]つからないよう、そーっと",
-   "en": "",
+   "en": "Nice and Quiet, So We're Not Seen",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0010"
   },
   {
@@ -6899,10 +6899,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "クレーンを[動/うご]かすのは？",
-   "en": "",
+   "en": "Who Operates the Crane?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0010_SEL_R06A_00"
   },
   {
@@ -6912,10 +6912,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５６　[突然/とつぜん]の[全滅/ぜんめつ]",
-   "en": "",
+   "en": "Suddenly Wiped Out",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_056"
   },
   {
@@ -6925,10 +6925,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[新道/しんどう]を[助/たす]ける？",
-   "en": "",
+   "en": "Save Shindo?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0110_SEL_R06A_10"
   },
   {
@@ -6938,10 +6938,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[雛/ひな]さん、いいから[行/い]こう！",
-   "en": "",
+   "en": "Hina-san, Let's Just Go!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_0200"
   },
   {
@@ -6951,10 +6951,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_0210_CHECK"
   },
   {
@@ -6977,10 +6977,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "よし！　[僕/ぼく]らも[先/さき]を[急/いそ]ごう",
-   "en": "",
+   "en": "Okay! Let's Hurry On, Too",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_1000"
   },
   {
@@ -6990,10 +6990,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "うん、[登/のぼ]るしかないか……",
-   "en": "",
+   "en": "Yeah, I Guess We'll Have to Climb...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_1010"
   },
   {
@@ -7003,10 +7003,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "この[先/さき]が[最深部/さいしんぶ]だね",
-   "en": "",
+   "en": "The Deepest Level Is Just Ahead",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_2000"
   },
   {
@@ -7016,10 +7016,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ここが[最深部/さいしんぶ]か……",
-   "en": "",
+   "en": "So This Is the Deepest Level...",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_3000"
   },
   {
@@ -7029,10 +7029,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５７　[女/おんな]の[銃撃/じゅうげき]",
-   "en": "",
+   "en": "The Woman Opens Fire",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_057"
   },
   {
@@ -7042,10 +7042,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[新道/しんどう]さんを[助/たす]けなきゃ！",
-   "en": "",
+   "en": "I Have to Save Shindo-san!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0200"
   },
   {
@@ -7055,10 +7055,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_0200c_1_CHECK"
   },
   {
@@ -7081,10 +7081,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ずっと[一緒/いっしょ]にいようね",
-   "en": "",
+   "en": "Let's Be Together Forever",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_1000"
   },
   {
@@ -7094,10 +7094,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "そうだ！　あれがあった",
-   "en": "",
+   "en": "That's It! I Still Have That",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06A_1020"
   },
   {
@@ -7107,10 +7107,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６６　なれたかな、[星/ほし]に",
-   "en": "",
+   "en": "Did I Become... a Star...?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "R06B_BadEnd_066"
   },
   {
@@ -7120,10 +7120,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[地下/ちか][倉庫/そうこ]への[潜入/せんにゅう]",
-   "en": "",
+   "en": "Infiltrating the Basement Storeroom",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_0000"
   },
   {
@@ -7133,10 +7133,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[窮地/きゅうち]の[銃声/じゅうせい]",
-   "en": "",
+   "en": "A Gunshot in the Nick of Time",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_1000"
   },
   {
@@ -7146,10 +7146,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[向/む]けられた[ＳＩＦ/シフ]の[銃口/じゅうこう]",
-   "en": "",
+   "en": "In the Sights of the SIF",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_1000_SEL_P06A_00"
   },
   {
@@ -7159,10 +7159,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[二度/にど]と[開/ひら]かないゲート",
-   "en": "",
+   "en": "The Gate That Never Opens Again",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_1100"
   },
   {
@@ -7172,10 +7172,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[最深部/さいしんぶ]への[道/みち]",
-   "en": "",
+   "en": "The Way to the Deepest Level",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_2000"
   },
   {
@@ -7185,10 +7185,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_2000_CHECK"
   },
   {
@@ -7211,10 +7211,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[光/ひかり]の[螺旋/らせん]",
-   "en": "",
+   "en": "Spiral of Light",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_3000"
   },
   {
@@ -7224,10 +7224,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_3000_CHECK"
   },
   {
@@ -7237,10 +7237,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５９　[果/は]たせぬ[約束/やくそく]（２）",
-   "en": "",
+   "en": "A Promise He Can't Keep (2)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_059"
   },
   {
@@ -7250,10 +7250,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．５８　[果/は]たせぬ[約束/やくそく]（１）",
-   "en": "",
+   "en": "A Promise He Can't Keep (1)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_058"
   },
   {
@@ -7263,10 +7263,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[救/すく]った[命/いのち]の[代償/だいしょう]",
-   "en": "",
+   "en": "The Price of a Life Saved",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06A_1100"
   },
   {
@@ -7276,10 +7276,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６７　[強/つよ]く[生/い]きてくれ",
-   "en": "",
+   "en": "Be Strong and Live",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "P06B_BadEnd_067"
   },
   {
@@ -7289,10 +7289,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[最深部/さいしんぶ]に[到達/とうたつ]です",
-   "en": "",
+   "en": "We've Reached the Deepest Level!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06A_3000"
   },
   {
@@ -7302,10 +7302,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06A_3000a_CHECK"
   },
   {
@@ -7315,10 +7315,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６４　[黒/くろ]い[光/ひかり]（１）",
-   "en": "",
+   "en": "Black Light (1)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_064"
   },
   {
@@ -7328,10 +7328,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06A_3100_CHECK"
   },
   {
@@ -7341,10 +7341,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[誰/だれ]かに[撃/う]たれたんです",
-   "en": "",
+   "en": "Someone's Been Shot!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_3200"
   },
   {
@@ -7354,10 +7354,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[世界/せかい]が[終/お]わるんです",
-   "en": "",
+   "en": "The World Is Ending!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_3220"
   },
   {
@@ -7367,10 +7367,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "Ｎｏ．６５　[黒/くろ]い[光/ひかり]（２）",
-   "en": "",
+   "en": "Black Light (2)",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06B_BadEnd_065"
   },
   {
@@ -7380,10 +7380,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[全/すべ]てを[聞/き]いたんです",
-   "en": "",
+   "en": "I've Heard Everything!",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06A_3200"
   },
   {
@@ -7393,10 +7393,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "自動分岐",
-   "en": "",
+   "en": "Auto Branch",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "C06A_3220i_1_CHECK"
   },
   {
@@ -7432,10 +7432,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "これで６[回目/かいめ]",
-   "en": "",
+   "en": "This Is the Sixth Time",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_0000"
   },
   {
@@ -7445,10 +7445,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[私/わたし]ができること",
-   "en": "",
+   "en": "What I Can Do",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_0010"
   },
   {
@@ -7458,10 +7458,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[繰/く]り[返/かえ]すのが[正/ただ]しいの？",
-   "en": "",
+   "en": "Is Repeating the Right Thing?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_1000"
   },
   {
@@ -7471,10 +7471,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[私/わたし]の[決/き]めたこと",
-   "en": "",
+   "en": "What I've Decided",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_2000"
   },
   {
@@ -7484,10 +7484,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キスしてもいい？",
-   "en": "",
+   "en": "Can I Kiss You?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_3000"
   },
   {
@@ -7497,10 +7497,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[怖/こわ]いものとかないの？",
-   "en": "",
+   "en": "Isn't There Anything You're Afraid Of?",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_3010"
   },
   {
@@ -7510,10 +7510,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[保管器/ほかんき]に[入/はい]るために",
-   "en": "",
+   "en": "To Enter the Storage Chamber",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4000"
   },
   {
@@ -7523,10 +7523,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[保管器/ほかんき]の[中/なか]で",
-   "en": "",
+   "en": "Inside the Storage Chamber",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4010"
   },
   {
@@ -7536,10 +7536,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[世界/せかい]の[運命/うんめい]を[手/て]にして",
-   "en": "",
+   "en": "The Fate of the World in Hand",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4010_SEL_M07A_00"
   },
   {
@@ -7549,10 +7549,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "どんな[結果/けっか]になったとしても",
-   "en": "",
+   "en": "Whatever the Outcome",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07B_4100"
   },
   {
@@ -7588,10 +7588,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[最後/さいご]のプレゼント",
-   "en": "",
+   "en": "The Last Present",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_4100"
   },
   {
@@ -7601,10 +7601,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "２０１３[年/ねん]４[月/がつ]２８[日/にち]",
-   "en": "",
+   "en": "April 28, 2013",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_5000"
   },
   {
@@ -7614,10 +7614,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "２０３１[年/ねん]４[月/がつ]２８[日/にち]",
-   "en": "",
+   "en": "April 28, 2031",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_5010"
   },
   {
@@ -7627,10 +7627,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "２０４９[年/ねん]４[月/がつ]２８[日/にち]",
-   "en": "",
+   "en": "April 28, 2049",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_6000"
   },
   {
@@ -7640,10 +7640,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "２０１３[年/ねん]４[月/がつ]２８[日/にち]",
-   "en": "",
+   "en": "April 28, 2013",
    "max": 91,
    "box": "chart",
-   "status": "todo",
+   "status": "done",
    "notes": "M07A_6010"
   },
   {

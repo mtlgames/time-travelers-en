@@ -24,10 +24,10 @@
    "ptr": 3224,
    "form": "nul",
    "jp": "スケルトン「お[前/まえ]は[何/なに]を[失/うしな]った？」",
-   "en": "",
+   "en": "What did you lose?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

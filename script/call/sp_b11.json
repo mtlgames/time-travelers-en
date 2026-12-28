@@ -9,10 +9,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "……そして、ここからが[重要/じゅうよう]な[話/はなし]だ。",
-   "en": "",
+   "en": "...Now, this is the important part.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "お[前/まえ]が[量子/りょうし]コンピュータに\nアクセスしていることで\nあるメールの[送信/そうしん]が[阻害/そがい]されている。",
-   "en": "",
+   "en": "Your access to the quantum computer is blocking the transmission of a certain mail.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そのメールは[世界/せかい]の[成/な]り[立/た]ちに[関/かか]わる\n[重要/じゅうよう]なパーツの１つだ。\n[必/かなら]ず[届/とど]けられなければならない……。",
-   "en": "",
+   "en": "That mail is a vital part of how the world came to be. It must be delivered...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "そのメールって[何/なに]？",
-   "en": "",
+   "en": "What is this mail?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[必/かなら]ず[送/おく]る？",
-   "en": "",
+   "en": "It must be sent?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "……２０４９[年/ねん]から２０１３[年/ねん]に[送/おく]るものだ。\n[送/おく]り[主/ぬし]は[甲斐美命/かいみこと]。[受取人/うけとりにん]は[深瀬有理/ふかせゆうり]。",
-   "en": "",
+   "en": "...It goes from 2049 to 2013. Sender, Mikoto Kai. Recipient, Yuri Fukase.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[内容/ないよう]は\n『[物質/ぶっしつ]と[情報/じょうほう]の[時間跳躍/じかんちょうやく]に[関/かん]する[考察/こうさつ]』\nという[論文/ろんぶん]だ。",
-   "en": "",
+   "en": "It holds a paper titled 'A Study on the Time Leap of Matter and Information.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "……このメールを[送/おく]ろうとしたときにちょうど\nお[前/まえ]が[量子/りょうし]コンピュータにアクセスした。",
-   "en": "",
+   "en": "...Just as this mail was to be sent, you accessed the quantum computer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "そのときに、みことの[情報/じょうほう]が\n２００２[年/ねん]のデータに[混濁/こんだく]してしまった。",
-   "en": "",
+   "en": "At that moment, Mikoto's information became mixed into the 2002 data.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[彼女/かのじょ]とみことのデータが\n[混/ま]じっていたのはそのためだ。",
-   "en": "",
+   "en": "That is why her data and Mikoto's were mingled.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[実際/じっさい]、[彼女/かのじょ]の[映像/えいぞう]データは、\nずっとみことの[姿/すがた]になっていた。",
-   "en": "",
+   "en": "In fact, the image you have seen of her was Mikoto's all along.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "また、[母親/ははおや]の[名前/なまえ]や[経歴/けいれき]も\nみことの[母親/ははおや]のものになっていた。",
-   "en": "",
+   "en": "Her mother's name and history had also become those of Mikoto's mother.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[今/いま]、[情報/じょうほう]の[混濁/こんだく]を[一部修正/いちぶしゅうせい]した。\nもう[一度/いちど]、ネットでまことのことを[調/しら]べてみろ。",
-   "en": "",
+   "en": "I have now partly corrected the mixed data. Look Makoto up online once more.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "いずれにしても、みことのメールは\nまだ２０４９[年/ねん]から[送信/そうしん]できていない。",
-   "en": "",
+   "en": "In any case, Mikoto's mail still has not been sent from 2049.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "もし、そのままメールが[届/とど]かなければ……\n[世界/せかい]は[今/いま]の[形/かたち]を[維持/いじ]できなくなる。",
-   "en": "",
+   "en": "If that mail never arrives... the world will not be able to keep its present form.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "だから、お[前/まえ]には[今/いま]すぐ[量子/りょうし]コンピュータへの\nアクセスをやめてもらいたい。",
-   "en": "",
+   "en": "Therefore, I want you to stop accessing the quantum computer immediately.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[世界/せかい]を[犠牲/ぎせい]にしても[彼女/かのじょ]を[守/まも]る",
-   "en": "",
+   "en": "I'd trade the world for her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[世界/せかい]のためにアクセスをやめる",
-   "en": "",
+   "en": "I'll stop, for the world",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "……お[前/まえ]がアクセスしているのは、\n２００２[年/ねん]のデータベースだ。",
-   "en": "",
+   "en": "...What you are accessing is a database of the year 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "このままアクセスを[続/つづ]けても、\n[延々/えんえん]と２００２[年/ねん]を[繰/く]り[返/かえ]すだけだぞ。\nそれでもいいのか？",
-   "en": "",
+   "en": "If you go on accessing it, you will only repeat 2002 forever. Do you accept that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "まことのためなら、それでもいい",
-   "en": "",
+   "en": "If it's for Makoto, yes",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "そんな[辛/つら]い[運命/うんめい]は[耐/た]えられない",
-   "en": "",
+   "en": "I couldn't bear such a fate",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "そうか……。\nもとより[強要/きょうよう]できることではないからな……。",
-   "en": "",
+   "en": "I see... It is not something I could force on you to begin with...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

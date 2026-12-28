@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[毎年発行/まいとしはっこう]される、おきゃん[女学院/じょがくいん]のメンバー[紹介用/しょうかいよう]オフィシャルムック。[全/ぜん]メンバーの[顔写真/かおじゃしん]とプロフィール、コメントの[他/ほか]、[前年/ぜんねん]に[行/おこな]ったライブやイベントの[写真/しゃしん]が[掲載/けいさい]されている。[販売/はんばい]は[紙媒体/かみばいたい]のみである。",
-   "en": "",
+   "en": "The official guide to the members of O-Kyan Girls' Academy, published every year. Along with photos, profiles and comments for every member, it contains pictures from the previous year's concerts and events. It is sold in print only.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

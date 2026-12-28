@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "はーい。",
-   "en": "",
+   "en": "Yeees?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[友/とも]だちに[借/か]りた[ＣＤ/シーディー]がすっごくよくてさ！\nそれまで[全然興味/ぜんぜんきょうみ]ないアーティストだったのに\n[思/おも]わず[新/あたら]しいアルバム[買/か]っちゃったよ。",
-   "en": "",
+   "en": "A friend lent me a CD by an artist I was never into, and wow! I bought the new album!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "それはバンドなの？",
-   "en": "",
+   "en": "Is it a band?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "メロディーがいいの？",
-   "en": "",
+   "en": "Is it the melodies?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うんっ！",
-   "en": "",
+   "en": "Yeah!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なぁんか[上/うわ]の[空/そら]って[感/かん]じ。",
-   "en": "",
+   "en": "You seem kinda out of it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "おやすみ。",
-   "en": "",
+   "en": "Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

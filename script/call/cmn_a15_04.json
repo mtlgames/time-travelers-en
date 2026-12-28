@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なんか、[枝毛/えだげ]が[増/ふ]えてる[気/き]がする。\nシャンプー[変/か]えたのがよくなかったのかな。",
-   "en": "",
+   "en": "I think I'm getting more split ends. Maybe I shouldn't have changed shampoos.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[枝毛/えだげ][見/み]えないから[大丈夫/だいじょうぶ]",
-   "en": "",
+   "en": "I can't see any. It's fine",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "シャンプー[変/か]えたの？",
-   "en": "",
+   "en": "You changed shampoos?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[本当/ほんとう]！？",
-   "en": "",
+   "en": "Really!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ありがと……。",
-   "en": "",
+   "en": "Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "うん……。",
-   "en": "",
+   "en": "Yeah...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "なぁんか[上/うわ]の[空/そら]って[感/かん]じ。",
-   "en": "",
+   "en": "You seem kinda out of it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ばいばい。",
-   "en": "",
+   "en": "Bye-bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

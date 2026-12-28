@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "あれ？ ねぇ？ キミ？ そこにいるの？",
-   "en": "",
+   "en": "Huh? Hey? Is that you? Are you there?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ちょっと？ [見/み]えないんだけど……。\nねぇってば！ [返事/へんじ]くらいしてよ！",
-   "en": "",
+   "en": "Hello? I can't see you... Hey, come on! At least answer me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "Ｉｎｔｒｕｓｉｏｎ　Ｐｒｅｖｅｎｔｉｏｎ　Ｓｙｓｔｅｍの[略/りゃく]。サーバやネットワークへの[不正侵入/ふせいしんにゅう]を[検知/けんち]し、それを[阻止/そし]するためのツール。[不審/ふしん]なパケットを[検知/けんち]すると、[自動的/じどうてき]な[廃棄/はいき]や[接続/せつぞく]の[切断/せつだん]などして、[自動的/じどうてき]に[防御/ぼうぎょ]を[行/おこな]う。",
-   "en": "",
+   "en": "Short for Intrusion Prevention System. A tool for detecting and stopping unauthorized intrusion into servers and networks. When it detects suspicious packets, it defends the system automatically by discarding them, cutting the connection and so on.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

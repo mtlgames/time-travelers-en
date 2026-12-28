@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[新道/しんどう]が[冷蔵庫/れいぞうこ]にキープしていたのは、ファイブレベルンの『[極限/きょくげん]のスイーツ・もやしチョコケーキ』。",
-   "en": "",
+   "en": "What Shindo had stashed in the refrigerator was Five Leven's 'Extreme Dessert: Bean Sprout Chocolate Cake.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

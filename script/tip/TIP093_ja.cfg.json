@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[化粧品/けしょうひん]の[一種/いっしゅ]で、まつげを[長/なが]く、[濃/こ]く[見/み]せるために[使/つか]われる。[水溶性/すいようせい]のため、[時間/じかん]の[経過/けいか]などでマスカラがにじみ、[目/め]の[周/まわ]りが[黒/くろ]くなることがある。その[状態/じょうたい]は[俗/ぞく]に\\n『パンダ[目/め]』と[呼/よ]ばれる。",
-   "en": "",
+   "en": "A type of cosmetic used to make the eyelashes look longer and darker. As it is water-soluble, it can run as time goes by, leaving the area around the eyes black. This condition is popularly known as 'panda eyes.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

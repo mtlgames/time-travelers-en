@@ -9,10 +9,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[何/なに]か[別/べつ]の[切/き]り[口/くち]はないの？",
-   "en": "",
+   "en": "Is there another angle?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[何/なに]か[別/べつ]の[切/き]り[口/くち]はないの？",
-   "en": "",
+   "en": "Is there another angle?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[一度/いちど][理論/りろん]から[離/はな]れて[考/かんが]えてみようか？\n[例/たと]えば[自然現象/しぜんげんしょう]……とか。",
-   "en": "",
+   "en": "Shall we step away from theory for a bit? Like, say... natural phenomena.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "[自然現象/しぜんげんしょう]ねぇ……",
-   "en": "",
+   "en": "Natural phenomena, huh...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[例/たと]えばどんな[現象/げんしょう]？",
-   "en": "",
+   "en": "What kind, for example?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "また[映画/えいが]の[話/はなし]になっちゃうけど\nある[映画/えいが]では、[異常気象/いじょうきしょう]で\n[発生/はっせい]しないはずの[地域/ちいき]にオーロラが[出/で]るの。",
-   "en": "",
+   "en": "Back to movies, but in one, freak weather puts an aurora where there shouldn't be one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そのオーロラが[出/で]ている[間/あいだ]だけ\nアマチュア[無線/むせん]が[過去/かこ]と[現在/げんざい]で\n[通信/つうしん]できるっていう[話/はなし]なんだけど……。",
-   "en": "",
+   "en": "And only while the aurora's out can people in the past and present talk by ham radio...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "こっちでオーロラは[出/で]てないから\n[関係/かんけい]ありそうな[異常気象/いじょうきしょう]っていったら、\nんー……[暖冬/だんとう]とか？",
-   "en": "",
+   "en": "There's no aurora here, so as for freak weather that might matter... a warm winter?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "なんか[暖冬/だんとう]ってオーロラより\nエネルギー[無/な]さそうだよね。\nそっちはどう？　[何/なに]か[思/おも]い[当/あ]たる？",
-   "en": "",
+   "en": "A warm winter seems to have less energy than an aurora. Anything on your end?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[思/おも]い[当/あ]たらない",
-   "en": "",
+   "en": "Nothing comes to mind",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "そう[言/い]えばこっちでは……",
-   "en": "",
+   "en": "Come to think of it, here...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "そっか……まぁ[思/おも]い[当/あ]たったとしても、\n[私/わたし]の[方/ほう]からじゃ[検証/けんしょう]のしようがないけどね。",
-   "en": "",
+   "en": "I see... Well, even if something did, I couldn't check it from here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "あっ、[待/ま]った！　やっぱりいいや。\nそれ[以上/いじょう]、[聞/き]くと\n[未来/みらい]に[影響/えいきょう]が[出/で]ちゃいそうな[気/き]がする。",
-   "en": "",
+   "en": "Oh, wait! Never mind. If I hear any more, I feel like it'll affect the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "そっか。パッと[思/おも]いつかないのなら、\nきっと[自然現象/しぜんげんしょう]は[関係/かんけい]ないね。",
-   "en": "",
+   "en": "I see. If nothing comes to mind right away, it's probably not a natural phenomenon.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[自然現象/しぜんげんしょう]から[考/かんが]えていくと、\n『[宇宙/うちゅう]ひも』みたいにスケールの[大/おお]きな[話/はなし]に\nなりそうだね。",
-   "en": "",
+   "en": "Start from natural phenomena and it all gets huge, like those 'cosmic strings.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[私/わたし]たちの[携帯/けいたい]とは[関係/かんけい]ないかなあ。",
-   "en": "",
+   "en": "I guess it's got nothing to do with our phones.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

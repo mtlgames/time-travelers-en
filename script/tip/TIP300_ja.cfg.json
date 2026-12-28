@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "アインシュタインとネイサン・ローゼンによって[数学的/すうがくてき]に[導/みちび]き[出/だ]された、[歪曲/わいきょく]した２つの[時空/じくう]を[結/むす]ぶ[虫食/むしく]い[穴/あな]のような[構造/こうぞう]のこと。ジョン・ホイーラーの[命名/めいめい]により、「ワームホール」と[呼/よ]ばれることもある。",
-   "en": "",
+   "en": "A structure, much like a hole eaten by a worm, that connects two warped regions of spacetime, derived mathematically by Einstein and Nathan Rosen. It is also called a \"wormhole,\" a name coined by John Wheeler.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『ムエタイトーキョー』という[小/ちい]さな[団体/だんたい]のチャンピオン。[戦績/せんせき]は２３[戦/せん]２１[勝/しょう]２[分/わけ]。うち[ＫＯ勝利/ケーオーしょうり]が１３[回/かい]。[得意/とくい][技/わざ]は[膝蹴/ひざげ]りとミドルキック。",
-   "en": "",
+   "en": "The champion of a small organization called 'Muay Thai Tokyo.' Her record stands at 23 fights, 21 wins and 2 draws, with 13 of the wins by knockout. Her best moves are the knee strike and the middle kick.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

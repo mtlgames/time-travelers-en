@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "あのさ、あのさ。",
-   "en": "",
+   "en": "Hey, hey, guess what.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]、[茶柱/ちゃばしら]っていうのを[初/はじ]めて[見/み]ちゃった。\nキミは[見/み]たことある？",
-   "en": "",
+   "en": "I saw a tea stalk floating upright in my cup today. My first ever! Have you seen one?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なんで[昔/むかし]の[人/ひと]はあれが[縁起/えんぎ]いいって\n[思/おも]ったんだろうね。",
-   "en": "",
+   "en": "I wonder why people in the old days thought that was good luck.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[珍/めずら]しいからじゃない？",
-   "en": "",
+   "en": "Because it's rare?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "なんでだろう",
-   "en": "",
+   "en": "I wonder why",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "そぉかな？",
-   "en": "",
+   "en": "You think so?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ばいばーい。",
-   "en": "",
+   "en": "Bye-byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

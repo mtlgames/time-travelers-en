@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この[世界/せかい]においては、[先進波/せんしんは]を[検出/けんしゅつ]する[装置/そうち]の[名称/めいしょう]。[甲斐/かい]と[新道/しんどう]が[共同/きょうどう]で[開発/かいはつ]したものだが、[数学的/すうがくてき]に[先進波/せんしんは]を[導/みちび]き[出/だ]したホイーラーとファインマンの[２人/ふたり]に[敬意/けいい]を[表/ひょう]して[名/な]づけられた。",
-   "en": "",
+   "en": "In this world, the name of a device that detects advanced waves. Kai and Shindo developed it together, and named it in honor of the two men who derived advanced waves mathematically, Wheeler and Feynman.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

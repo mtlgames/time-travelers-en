@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "コンビニ[界/かい]の[絶対/ぜったい][王者/おうじゃ]。[人気/にんき]の[秘密/ひみつ]は[独創的/どくそうてき]な[商品/しょうひん]。\\n[一番/いちばん][人気/にんき]のお[菓子/かし]は『ダンボールせんべい』。ちなみに\\nこの[時代/じだい]になぜか[名前/なまえ]にファイブがつく[会社/かいしゃ]が[多/おお]いの\\nは[偶然/ぐうぜん]である。",
-   "en": "",
+   "en": "The undisputed champion of convenience stores. The secret of its popularity is its original products.\\nIts best-selling snack is 'Cardboard Rice Crackers.' Incidentally, it is pure coincidence that so many companies of this era have \"Five\" in their names.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -1,0 +1,195 @@
+# Text drawn by hand in a scratch generator; one label per row
+# Button guide: grey labels tinted by the game; dimmed copies are faint
+@guide	-	-	font=sans-s size=12 min=9 fill=808080	-
+@guidedim	-	-	@guide fill=80808066	-
+sep/TTP/psp/ttp/menu/navi.xa	000	5,28,53,15	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	5,29,53,14	@guide clear=none	Cursor
+sep/TTP/psp/ttp/menu/navi.xa	000	60,21,27,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	60,26,27,16	@guide clear=none	Move
+sep/TTP/psp/ttp/menu/navi.xa	000	90,21,33,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	90,26,33,16	@guide clear=none	OK
+sep/TTP/psp/ttp/menu/navi.xa	000	124,21,30,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	124,26,30,16	@guide clear=none	Back
+sep/TTP/psp/ttp/menu/navi.xa	000	157,21,54,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	157,26,54,16	@guide clear=none	Controls
+sep/TTP/psp/ttp/menu/navi.xa	000	212,21,76,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	212,26,76,16	@guide clear=none	Camera Controls
+sep/TTP/psp/ttp/menu/navi.xa	000	2,46,142,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	2,51,142,14	@guide clear=none	Take Screenshot
+sep/TTP/psp/ttp/menu/navi.xa	000	147,46,32,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	147,51,32,14	@guide clear=none	Zoom
+sep/TTP/psp/ttp/menu/navi.xa	000	186,46,32,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	186,51,32,14	@guide clear=none	Play
+sep/TTP/psp/ttp/menu/navi.xa	000	226,46,41,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	226,51,41,14	@guide clear=none	Close
+sep/TTP/psp/ttp/menu/navi.xa	000	273,46,31,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	273,51,31,14	@guide clear=none	Reread
+sep/TTP/psp/ttp/menu/navi.xa	000	5,70,71,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	5,75,71,14	@guide clear=none	Rotate Model
+sep/TTP/psp/ttp/menu/navi.xa	000	81,69,69,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	81,74,69,15	@guide clear=none	Toggle Help
+sep/TTP/psp/ttp/menu/navi.xa	000	158,69,69,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	158,74,69,15	@guide clear=none	Turn Page
+sep/TTP/psp/ttp/menu/navi.xa	000	228,70,72,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	228,75,72,14	@guide clear=none	Switch TIPS
+sep/TTP/psp/ttp/menu/navi.xa	000	47,94,68,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	47,99,68,14	@guide clear=none	Change Sort
+sep/TTP/psp/ttp/menu/navi.xa	000	121,94,60,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	121,99,60,14	@guide clear=none	Pause
+sep/TTP/psp/ttp/menu/navi.xa	000	181,93,63,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	181,98,63,15	@guide clear=none	Settings
+sep/TTP/psp/ttp/menu/navi.xa	000	273,94,31,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	273,99,31,14	@guidedim clear=none	Reread
+sep/TTP/psp/ttp/menu/navi.xa	000	46,117,83,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	46,122,83,15	@guide clear=none	Show Hint
+sep/TTP/psp/ttp/menu/navi.xa	000	131,117,44,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	131,122,44,15	@guide clear=none	Previous
+sep/TTP/psp/ttp/menu/navi.xa	000	175,117,52,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	175,122,52,15	@guide clear=none	Next
+sep/TTP/psp/ttp/menu/navi.xa	000	231,117,32,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	231,122,32,15	@guide clear=none	Select
+sep/TTP/psp/ttp/menu/navi.xa	000	268,117,32,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	268,122,32,15	@guidedim clear=none	Select
+sep/TTP/psp/ttp/menu/navi.xa	000	46,142,80,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	46,147,80,14	@guide clear=none	Zoom In / Out
+sep/TTP/psp/ttp/menu/navi.xa	000	131,142,44,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	131,147,44,14	@guidedim clear=none	Previous
+sep/TTP/psp/ttp/menu/navi.xa	000	175,142,52,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	175,147,52,14	@guidedim clear=none	Next
+sep/TTP/psp/ttp/menu/navi.xa	000	227,142,74,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	227,147,74,14	@guidedim clear=none	Switch TIPS
+sep/TTP/psp/ttp/menu/navi.xa	000	163,165,148,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	163,170,148,14	@guide clear=none	Time Travel Chart
+sep/TTP/psp/ttp/menu/navi.xa	000	41,186,68,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	41,191,68,14	@guide clear=none	Move Camera
+sep/TTP/psp/ttp/menu/navi.xa	000	109,186,68,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	109,191,68,14	@guidedim clear=none	Move Camera
+sep/TTP/psp/ttp/menu/navi.xa	000	184,186,60,20	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	184,191,60,14	@guidedim clear=none	Settings
+sep/TTP/psp/ttp/menu/navi.xa	000	5,220,53,15	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	5,221,53,14	@guidedim clear=none	Cursor
+sep/TTP/psp/ttp/menu/navi.xa	000	60,213,27,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	60,218,27,16	@guidedim clear=none	Move
+sep/TTP/psp/ttp/menu/navi.xa	000	90,213,33,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	90,218,33,16	@guidedim clear=none	OK
+sep/TTP/psp/ttp/menu/navi.xa	000	134,213,64,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	134,218,64,16	@guide clear=none	Switch Item
+sep/TTP/psp/ttp/menu/navi.xa	000	199,213,40,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	000	199,218,40,16	@guide clear=none	Scene
+sep/TTP/psp/ttp/menu/navi.xa	001	4,5,61,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	4,10,61,16	@guide clear=none	Switch Item
+sep/TTP/psp/ttp/menu/navi.xa	001	68,5,61,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	68,10,61,16	@guidedim clear=none	Switch Item
+sep/TTP/psp/ttp/menu/navi.xa	001	130,5,47,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	130,10,47,16	@guide clear=none	Enter
+sep/TTP/psp/ttp/menu/navi.xa	001	179,5,47,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	179,10,47,16	@guidedim clear=none	Enter
+sep/TTP/psp/ttp/menu/navi.xa	001	227,5,29,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	227,10,29,16	@guide clear=none	Delete
+sep/TTP/psp/ttp/menu/navi.xa	001	0,33,30,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	0,38,30,16	@guidedim clear=none	Delete
+sep/TTP/psp/ttp/menu/navi.xa	001	32,33,56,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	32,38,56,16	@guide clear=none	Reply
+sep/TTP/psp/ttp/menu/navi.xa	001	92,33,56,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	92,38,56,16	@guidedim clear=none	Reply
+sep/TTP/psp/ttp/menu/navi.xa	001	155,33,34,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	155,38,34,16	@guide clear=none	Play
+sep/TTP/psp/ttp/menu/navi.xa	001	191,33,34,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	191,38,34,16	@guidedim clear=none	Play
+sep/TTP/psp/ttp/menu/navi.xa	001	0,57,32,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	0,62,32,16	@guide clear=none	Search
+sep/TTP/psp/ttp/menu/navi.xa	001	36,57,32,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	36,62,32,16	@guidedim clear=none	Search
+sep/TTP/psp/ttp/menu/navi.xa	001	72,57,28,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	72,62,28,16	@guide clear=none	Read
+sep/TTP/psp/ttp/menu/navi.xa	001	104,57,28,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	104,62,28,16	@guidedim clear=none	Read
+sep/TTP/psp/ttp/menu/navi.xa	001	136,57,46,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	136,62,46,16	@guide clear=none	To Quit
+sep/TTP/psp/ttp/menu/navi.xa	001	188,57,46,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	188,62,46,16	@guidedim clear=none	To Quit
+sep/TTP/psp/ttp/menu/navi.xa	001	0,81,30,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	0,86,30,16	@guidedim clear=none	Back
+sep/TTP/psp/ttp/menu/navi.xa	001	37,81,66,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	37,86,66,16	@guidedim clear=none	Settings
+sep/TTP/psp/ttp/menu/navi.xa	001	0,105,32,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	0,110,32,16	@guide clear=none	Rotate
+sep/TTP/psp/ttp/menu/navi.xa	001	35,106,66,22	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	35,111,66,16	@guide clear=none	Dress Up
+sep/TTP/psp/ttp/menu/navi.xa	001	106,105,69,21	clear=alpha	-
+sep/TTP/psp/ttp/menu/navi.xa	001	106,110,69,15	@guidedim clear=none	Turn Page
+# Menu descriptions under the English titles
+@desc	-	-	font=sans-m size=13 min=10 fill=b1e4ff align=l shadow=1,1:00000060 spacing=2	-
+sep/TTP/psp/ttp/menu/select.xa	000	24,53,200,62	@desc	Search websites\nfor keywords.
+sep/TTP/psp/ttp/menu/select.xa	000	256,53,200,62	@desc	Start the cross-time\ncommunication protocol.
+sep/TTP/psp/ttp/menu/select.xa	001	24,53,200,62	@desc	Save your TT Phone\nand quit.
+sep/TTP/psp/ttp/menu/select.xa	001	256,53,200,62	@desc	Change various\nsettings.
+sep/TTP/psp/ttp/menu/select.xa	000	23,180,201,62	@desc	Browse the diary files\non the memory card.
+sep/TTP/psp/ttp/menu/select.xa	000	256,180,200,62	@desc	Jump ahead to the next\nscheduled activity.
+sep/TTP/psp/ttp/menu/select.xa	001	24,180,200,62	@desc	Check your mail.
+sep/TTP/psp/ttp/menu/select.xa	001	256,180,200,62	@desc	Check your call log.
+sep/TTP/psp/ttp/menu/select.xa	000	24,307,200,60	@desc	Launch the password\nentry system.
+# Countdown bar: 'ato' (time left)
+sep/TTP/psp/ttp/menu/select.xa	001	12,304,26,13	font=sans-b size=11 fill=ffffff align=l clear=rows	In
+# Skip menu descriptions
+sep/TTP/psp/ttp/menu/skip.xa	000	200,168,224,64	@desc	Skips ahead in time until\nsomething changes.
+sep/TTP/psp/ttp/menu/skip.xa	000	0,240,224,64	@desc	Stops time in 2002 until\nthe date and time catch up.
+sep/TTP/psp/ttp/menu/skip.xa	000	232,240,224,64	@desc	Resumes the flow\nof time in 2002.
+# Settings rows: white and black (selected) copies
+@set	-	-	font=sans-s size=13 min=10 fill=ffffff align=l	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	0,264,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	1,270,119,22	@set clear=none	Voice-to-Text
+sep/TTP/psp/ttp/menu/cstm.xa	000	128,264,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	129,270,119,22	@set fill=000000 clear=none	Voice-to-Text
+sep/TTP/psp/ttp/menu/cstm.xa	000	256,264,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	257,270,119,22	@set clear=none	Custom Background
+sep/TTP/psp/ttp/menu/cstm.xa	000	384,264,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	385,270,119,22	@set fill=000000 clear=none	Custom Background
+sep/TTP/psp/ttp/menu/cstm.xa	000	0,304,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	1,310,119,22	@set clear=none	Time Display
+sep/TTP/psp/ttp/menu/cstm.xa	000	128,304,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	129,310,119,22	@set fill=000000 clear=none	Time Display
+sep/TTP/psp/ttp/menu/cstm.xa	000	256,304,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	264,310,112,22	@set clear=none	Finish Setup
+sep/TTP/psp/ttp/menu/cstm.xa	000	384,304,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	392,310,112,22	@set fill=000000 clear=none	Finish Setup
+sep/TTP/psp/ttp/menu/cstm.xa	000	0,344,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	1,350,119,22	@set clear=none	Gyro Sensor
+sep/TTP/psp/ttp/menu/cstm.xa	000	128,344,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	129,350,119,22	@set fill=000000 clear=none	Gyro Sensor
+sep/TTP/psp/ttp/menu/cstm.xa	000	256,344,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	257,350,119,22	@set clear=none	Delete Save Data
+sep/TTP/psp/ttp/menu/cstm.xa	000	384,344,120,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/cstm.xa	000	385,350,119,22	@set fill=000000 clear=none	Delete Save Data
+# Dress-up tabs: orange on a blue plate
+sep/TTP/psp/ttp/menu/dress.xa	000	18,119,108,23	font=sans-b size=13 fill=de5117 clear=rows	Wardrobe
+sep/TTP/psp/ttp/menu/dress.xa	000	18,143,108,23	font=sans-b size=13 fill=de5117 clear=rows	Hairstyle
+sep/TTP/psp/ttp/menu/dress.xa	000	18,167,108,23	font=sans-b size=13 fill=de5117 clear=rows	Hair Color
+sep/TTP/psp/ttp/menu/dress.xa	000	18,191,108,23	font=sans-b size=13 fill=de5117 clear=rows	Accessories
+# Diary tabs
+@tab	-	-	font=sans-b size=13 min=10 fill=de5117	-
+sep/TTP/psp/ttp/menu/diary.xa	000	390,80,76,28	@tab	Call History
+sep/TTP/psp/ttp/menu/diary.xa	000	390,111,76,29	@tab	Diary
+# Mail
+sep/TTP/psp/ttp/menu/mail.xa	000	296,0,184,56	font=sans-s size=30 min=20 fill=ffffff	Reply Sent
+sep/TTP/psp/ttp/menu/mail.xa	000	296,103,52,18	@tab	Mail
+# Birthday / password entry; the month and day characters follow the digits the player types
+@prompt	-	-	font=sans-s size=15 min=11 fill=808080	-
+sep/TTP/psp/ttp/menu/birthday.xa	000	0,0,208,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/birthday.xa	000	0,7,208,23	@prompt clear=none	Enter your birthday
+sep/TTP/psp/ttp/menu/birthday.xa	000	0,104,232,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/birthday.xa	000	0,111,232,23	@prompt clear=none	Enter the password
+sep/TTP/psp/ttp/menu/birthday.xa	000	208,0,24,32	clear=alpha	-
+sep/TTP/psp/ttp/menu/birthday.xa	000	208,7,24,23	@prompt clear=none	/
+sep/TTP/psp/ttp/menu/birthday.xa	000	232,0,24,32	clear=alpha	-
+# Call screens: pale letters with a blue glow
+@state	-	-	font=sans-b size=28 min=20 fill=c4d6fd glow=3:1a1ae0	-
+sep/TTP/psp/ttp/menu/call.xa	000	184,64,152,72	@state	Dialing
+sep/TTP/psp/ttp/menu/call.xa	000	336,64,152,72	@state	Incoming
+sep/TTP/psp/ttp/menu/call.xa	000	298,164,44,22	font=sans-b size=12 min=10 fill=02e5fe clear=rows	Answer
+@notice	-	-	font=sans-s size=21 min=15 fill=e8feff glow=3:1a1ae0	-
+sep/TTP/psp/ttp/menu/call.xa	000	18,277,232,39	clear=rows	-
+sep/TTP/psp/ttp/menu/call.xa	000	18,205,232,39	@notice clear=from:18,277	Couldn't connect
+sep/TTP/psp/ttp/menu/call.xa	000	18,277,232,39	@notice clear=none	Call ended
+# Caution card
+sep/TTP/psp/ttp/menu/couthion.xa	000	30,130,420,88	font=sans-s size=14 min=12 fill=000000 spacing=1 clear=fill:ffffff	The TT Phone does not support Auto Save.\nWhen you want to stop playing, choose the Quit menu,\nsave your game, and then exit.

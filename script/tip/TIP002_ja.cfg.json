@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[画面/がめん]の[後/うし]ろに[光源/こうげん]があり、[夜間/やかん]でも[見/み]やすい[宣伝用/せんでんよう]の\\n[大型/おおがた]ディスプレイ。この[時代/じだい]のデジタル・サイネージ\\n（デジタル[看板/かんばん]）は[大/おお]きな[発展/はってん]を[見/み]せ、[様々/さまざま]な[種類/しゅるい]の\\nものが[東京/とうきょう]のターミナル[駅周辺/えきしゅうへん]に[設置/せっち]されている。",
-   "en": "",
+   "en": "Large advertising displays, lit from behind the screen so that they are easy to see even at night. Digital signage has come a long way by this era, and many different types are installed around Tokyo's major railway stations.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

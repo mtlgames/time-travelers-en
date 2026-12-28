@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この[渋谷駅前/しぶやえきまえ]のスクランブル[交差点/こうさてん]は、１[回/かい]の[青信号/あおしんごう]の[間/あいだ]に[数千人/すうせんにん]、１[日/にち]で[数十万人/すうじゅうまんにん]もの[人/ひと]が[行/い]き[交/か]うといわれる。それだけの[人数/にんずう]が[互/たが]いにぶつからずに[通行/つうこう]できるのは、[外国人/がいこくじん]にとって[東洋/とうよう]の[神秘/しんぴ]にも[見/み]えるようで、[観光/かんこう]\\n[名所/めいしょ]にもなっている。",
-   "en": "",
+   "en": "It is said that several thousand people cross this scramble crossing in front of Shibuya Station on a single green light, and several hundred thousand in a single day. That so many people can pass without bumping into each other seems to strike foreigners as a mystery of the Orient, and the crossing has become a tourist attraction.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ダメだった……。",
-   "en": "",
+   "en": "I didn't make it...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あのさ……",
-   "en": "",
+   "en": "Hey, um...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "そんなに……",
-   "en": "",
+   "en": "Don't be so...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[私/わたし]なりに[頑張/がんば]ったんだけど、\n[予選通過/よせんつうか]できなかったよ……。\nちょっとごめん。[切/き]るね。",
-   "en": "",
+   "en": "I did my best, but I didn't get through the qualifiers... Sorry. I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

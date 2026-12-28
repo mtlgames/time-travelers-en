@@ -9,10 +9,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[海/うみ]に[行/い]くのって[久/ひさ]しぶり。",
-   "en": "",
+   "en": "I haven't been to the beach in a while.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "キミは？　[最近/さいきん]、[海/うみ][行/い]った？",
-   "en": "",
+   "en": "How about you? Been to the beach lately?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[何年/なんねん]も[行/い]ってないな",
-   "en": "",
+   "en": "I haven't been in years",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "うん、[行/い]ったよ",
-   "en": "",
+   "en": "Yeah, I have",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "そっか。じゃ、[久/ひさ]しぶり[同士/どうし]だね。",
-   "en": "",
+   "en": "I see. Then it's been a while for both of us.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "へー。そうなんだ。[海水浴/かいすいよく]しに？",
-   "en": "",
+   "en": "Ooh. Is that so? To go swimming?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "それとももしかして……ナンパ[目的/もくてき]とか？",
-   "en": "",
+   "en": "Or were you maybe... trying to pick someone up?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "……って、キミはそんなタイプじゃないか。",
-   "en": "",
+   "en": "...Nah, you're not the type.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "……そんな[考/かんが]えないと[思/おも]い[出/だ]せないの？",
-   "en": "",
+   "en": "...Do you have to think that hard to remember?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[海/うみ]が[好/す]きな[人/ひと]ってさ。\n[本当/ほんとう]に[毎日/まいにち]のように[行/い]くんだよね。",
-   "en": "",
+   "en": "People who love the sea, you know, they really do go practically every day.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ネット[上/じょう]の[友/とも]だちで\nハワイに[住/す]んでる[子/こ]がいるんだけど、\nサーフィンしない[日/ひ]はないって[言/い]ってた。",
-   "en": "",
+   "en": "I've got an online friend in Hawaii who says they surf every single day.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[日本/にほん]にも[海/うみ]の[近/ちか]くに[引/ひ]っ[越/こ]しちゃう[人/ひと]\n[結構/けっこう]いるしねぇ……。\nやっぱ[魅力/みりょく]があるんだろうね。",
-   "en": "",
+   "en": "Lots of people in Japan move near the sea, too... I guess it's got a real pull.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[海辺/うみべ]に[住/す]みたいの？",
-   "en": "",
+   "en": "Want to live by the sea?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "サーフィンやるの？",
-   "en": "",
+   "en": "Do you surf?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "うーん、[私/わたし]はこの[街/まち]がいいかな。",
-   "en": "",
+   "en": "Mmm, I think I like this town best.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[波/なみ]の[音/おと]がいつもあるって[言/い]うのは\n[憧/あこが]れるけどね。",
-   "en": "",
+   "en": "Always hearing the waves does sound like a dream, though.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "ちょっと[興味/きょうみ]はあるけど。",
-   "en": "",
+   "en": "I'm a little curious about it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "でも、どちらかと[言/い]うと\n[静/しず]かに[精神統一/せいしんとういつ]をして、[一瞬/いっしゅん]の[集中力/しゅうちゅうりょく]が\nモノを[言/い]うスポーツが[好/す]きかな。",
-   "en": "",
+   "en": "But I prefer sports where you calm your mind and one moment of focus decides it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "それで[学校/がっこう]でも[弓道部/きゅうどうぶ]に[入/はい]ったんだよね。",
-   "en": "",
+   "en": "That's why I joined the archery club at school.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "……もしかして、\n[私/わたし]の[話/はなし]、つまんない？",
-   "en": "",
+   "en": "...Am I boring you, by any chance?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "まあ、[私/わたし]は[海/うみ]には[夏/なつ]に[行/い]けたら、\nそれで[十分/じゅうぶん]かな。",
-   "en": "",
+   "en": "Well, for me, going to the beach in summer is plenty.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "さてとそろそろ[行/い]こっか。",
-   "en": "",
+   "en": "All right, shall we get going?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

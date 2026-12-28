@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip2630.xa:pos=32,40:[指/ゆび]や[掌/てのひら]などの[静脈/じょうみゃく]パターン\\nの[特徴/とくちょう]で[個人/こじん]を[認証/にんしょう]する[技術/ぎじゅつ]。[皮静脈/ひじょうみゃく]の[位置/いち]は[個人/こじん]によって[違/ちが]いがあり、[年/とし]を[経/へ]ても[変化/へんか]がないと[言/い]われるため、[指紋/しもん]などと[並/なら]び[信頼性/しんらいせい]が[高/たか]いとされる。",
-   "en": "",
+   "en": "Technology that identifies individuals by the distinctive pattern of the veins in their fingers, palms and so on. The position of the veins under the skin differs from person to person and is said not to change with age, so it is considered highly reliable, on a par with fingerprints.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

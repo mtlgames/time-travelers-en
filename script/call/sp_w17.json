@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "クラスの[女子/じょし]の[間/あいだ]でビーニーっていう\nクタクタのぬいぐるみがブームみたい。",
-   "en": "",
+   "en": "Floppy stuffed toys called Beanies seem to be a craze with the girls in my class.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "それぞれに[名前/なまえ]と[誕生日/たんじょうび]が[設定/せってい]されてて\nくぁわうぃ～とか[言/い]いながら\n[見/み]せ[合/あ]ってるんだ。",
-   "en": "",
+   "en": "Each one has a name and a birthday, and they show them off, going 'Sooo kyoooot!'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[欲/ほ]しいの？",
-   "en": "",
+   "en": "Do you want one?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "そんなにかわいいの？",
-   "en": "",
+   "en": "Are they that cute?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "うーん……[少/すく]なくとも[私/わたし]は\nそんな[欲/ほ]しいとは[思/おも]わないかなぁ……。",
-   "en": "",
+   "en": "Hmmm... Well, I don't really want one that much myself...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もしもし。\n[Ｈ－２Ａ/エイチツーエー]ロケットってわかる？",
-   "en": "",
+   "en": "Hello? Do you know what an H-2A rocket is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[分/わ]かる",
-   "en": "",
+   "en": "I do",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[分/わ]からない",
-   "en": "",
+   "en": "No idea",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "まぁ、[知/し]らないわけないよね。[失礼/しつれい]しました。",
-   "en": "",
+   "en": "Well, of course you do. My apologies.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[日本/にほん]が[誇/ほこ]る[衛星/えいせい][打/う]ち[上/あ]げ[用/よう]\n[液体燃料/えきたいねんりょう]ロケットのこと。",
-   "en": "",
+   "en": "It's a liquid-fuel rocket for launching satellites, the pride of Japan.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[愚問/ぐもん]だったね。ごめん。",
-   "en": "",
+   "en": "Silly question, huh? Sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[今日/きょう]、[試験/しけん]２[号機/ごうき]の[打/う]ち[上/あ]げがあるんだよ。\nはぁ……[見/み]に[行/い]きたいけど、\n[種子島/たねがしま]って[遠/とお]いしなあ。",
-   "en": "",
+   "en": "Test rocket no. 2 launches today. *Sigh*... I want to go, but Tanegashima's so far.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ニュースで[中継/ちゅうけい]されるかも[知/し]れないから\n[私/わたし]、ちょっとテレビ[見/み]てくるね。\nごめん。じゃあまたね。",
-   "en": "",
+   "en": "They might show it live on the news, so I'm gonna go watch TV. Sorry. Okay, see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

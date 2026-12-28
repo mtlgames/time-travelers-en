@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもーし。どうしたの？　こんな[遅/おそ]くに。\n[私/わたし]は[今/いま]、ネットサーフィン[中/ちゅう]なんだ。",
-   "en": "",
+   "en": "Hellooo. What's up? It's so late. I'm surfing the net right now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ネットサーフィン！？",
-   "en": "",
+   "en": "Surfing the net!?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "それ[死語/しご]だよ！",
-   "en": "",
+   "en": "Nobody says that anymore!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "……えっ？　\n[何/なに]、[私/わたし]なんかおかしいこと[言/い]った？",
-   "en": "",
+   "en": "...Huh? What, did I say something weird?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "ネットサーフィンの[何/なに]がおかしいの？\nまさか、[未来/みらい]ではネットサーフィンって\n[言/い]わないとか？",
-   "en": "",
+   "en": "What's so funny about surfing the net? Don't tell me nobody says that in the future?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "そもそもネットってどうなってるの？\n……うーん。\nいろいろ[気/き]になるけど、[今日/きょう]はもう[寝/ね]るよ。",
-   "en": "",
+   "en": "What's the net even like by then? ...Hmmm. I'm so curious, but it's bedtime for me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[明日/あした]も[早/はや]いしね。じゃ、またね。おやすみ。",
-   "en": "",
+   "en": "I've got an early start tomorrow. Okay, talk later. Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

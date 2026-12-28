@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[基本操作/きほんそうさ]",
-   "en": "",
+   "en": "Basic Controls",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "『タイムトラベラーズ』の[遊/あそ]び[方/かた]",
-   "en": "",
+   "en": "How to Play Time Travelers",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "ＴＩＰＳとは？",
-   "en": "",
+   "en": "About TIPS",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "[選択肢/せんたくし]とは？",
-   "en": "",
+   "en": "About Choices",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ＰＣＥとは？",
-   "en": "",
+   "en": "About PCEs",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 180,
    "form": "nul",
    "jp": "タイムストップとは？",
-   "en": "",
+   "en": "About Time Stops",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 200,
    "form": "nul",
    "jp": "[他/ほか]の[主人公/しゅじんこう]の[運命/うんめい]への[影響/えいきょう]",
-   "en": "",
+   "en": "Affecting Others' Fates",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 220,
    "form": "nul",
    "jp": "タイムトラベルチャートとは？",
-   "en": "",
+   "en": "The Time Travel Chart",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ＴＩＰＳリストとは？",
-   "en": "",
+   "en": "The TIPS List",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 260,
    "form": "nul",
    "jp": "オートセーブとは？",
-   "en": "",
+   "en": "About Auto Save",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 280,
    "form": "nul",
    "jp": "オートプレイとは？",
-   "en": "",
+   "en": "About Auto Play",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "テキストログとは？",
-   "en": "",
+   "en": "The Text Log",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 340,
    "form": "nul",
    "jp": "タイムトラベルチャート[開放/かいほう]",
-   "en": "",
+   "en": "Time Travel Chart Unlocked",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 360,
    "form": "nul",
    "jp": "タイムロックとは？",
-   "en": "",
+   "en": "About Time Locks",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 380,
    "form": "nul",
    "jp": "あらすじとは？",
-   "en": "",
+   "en": "About Story So Far",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "スキッププレイとは？",
-   "en": "",
+   "en": "About Skip Play",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

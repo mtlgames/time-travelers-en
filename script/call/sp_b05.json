@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ちょっと[聞/き]いて！ ビッグニュース！",
-   "en": "",
+   "en": "Hey, listen to this! Big news!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "なんか[未来/みらい]からきたって[人/ひと]がいて\nちょっと[話題/わだい]になってるんだ。",
-   "en": "",
+   "en": "Some guy says he came from the future, and people are kinda talking about it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "すっごい[偶然/ぐうぜん]なんだけど、その[人/ひと]も\n[%s年/みらい]からタイムスリップしたらしいの。",
-   "en": "",
+   "en": "It's a crazy coincidence, but he says he slipped through time from %s too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "２００８[年/ねん]に[世界的/せかいてき]なバブルが[訪/おとず]れるとか\n[言/い]ってファンドを[設立/せつりつ]したんだって！",
-   "en": "",
+   "en": "He says there'll be a worldwide bubble in 2008, and he's set up a fund!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "そりゃサギだ",
-   "en": "",
+   "en": "That's a scam",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "２００８[年/ねん]の[世界経済/せかいけいざい]は[最悪/さいあく]だよ",
-   "en": "",
+   "en": "World economy tanks in 2008",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "どんな[話/はなし]でもまず[検証/けんしょう]してみる。\nそれが[科学/かがく]ってもんよ！",
-   "en": "",
+   "en": "Whatever the story, you test it first. That's what science is!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[批判的/ひはんてき]な[視点/してん]は[持/も]っててもいい。\nでも、はじめからバカにして[調/しら]べないなんて\n[科学的/かがくてき]とは[言/い]えないよ。",
-   "en": "",
+   "en": "It's fine to be critical. But laughing it off without checking isn't scientific.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "……その[人/ひと]が[未来/みらい]からきたのは[嘘/うそ]ってことか。",
-   "en": "",
+   "en": "...So he's lying about being from the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "……あ！ でも、\n[多世界解釈/たせかいかいしゃく]みたいな[並行世界/へいこうせかい]があるなら、\nそんな[可能性/かのうせい]を[含/ふく]んだ[未来/みらい]もあるのかも。",
-   "en": "",
+   "en": "...Oh! But if the many-worlds interpretation is right, maybe there's a future like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ファンドって[聞/き]いて、[怪/あや]しんでる？",
-   "en": "",
+   "en": "Did the word 'fund' make you suspicious?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "まあ、[会/あ]える[機会/きかい]があれば\n[話聞/はなしき]いてみたいなぁ。",
-   "en": "",
+   "en": "Well, if I get the chance to meet him, I'd like to hear what he has to say.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "その[人/ひと]に[投資/とうし]しようとまでは[思/おも]わないけどね。\n[当/あ]たり[前/まえ]でしょ。\n[私/わたし]の[月/つき]のお[小遣/こづか]いいくらだって[思/おも]ってんの。",
-   "en": "",
+   "en": "Not that I'd invest with him. Obviously. How big do you think my allowance is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "うちのお[母/かあ]さん、お[金/かね]にはすごい\n[厳/きび]しいんだから……あ、それじゃ、\nもう[少/すこ]し[調/しら]べてみるから、またね。",
-   "en": "",
+   "en": "My mom's super strict about money... Oh, I'm gonna look into it some more. Later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

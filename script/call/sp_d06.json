@@ -9,10 +9,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "……そうなんだよ。",
-   "en": "",
+   "en": "...Yeah, exactly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "それからはもう[友/とも]だちみんな、\n[何/なに]かあったら[私/わたし]に[相談/そうだん]すればいいって\n[雰囲気/ふんいき]になっちゃって",
-   "en": "",
+   "en": "And ever since, all my friends act like I'm the one to go to if anything's up",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ちょっと[困/こま]っててね。",
-   "en": "",
+   "en": "It's kind of a problem.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "みことはしっかり[者/もの]だからな",
-   "en": "",
+   "en": "You're so dependable, Mikoto",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "[相談/そうだん]する[相手/あいて][間違/まちが]ってない？",
-   "en": "",
+   "en": "Are they asking the right girl?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "でもさ、[結局/けっきょく]みんな[解決/かいけつ]なんか[期待/きたい]してなくて\n[話/はなし]を[聞/き]いて[欲/ほ]しいだけだったりするんだよね。",
-   "en": "",
+   "en": "But, you know, nobody really expects an answer. They just want someone to listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "あっ、ひどーい。\nだったら、キミがなんか[困/こま]っても\n[絶対/ぜったい]に[相談/そうだん]に[乗/の]らないからね。",
-   "en": "",
+   "en": "Hey, that's mean! Then if you're ever in trouble, I'm not giving you any advice.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "もう！　ぼーっとしてたでしょ！",
-   "en": "",
+   "en": "Geez! You were spacing out, weren't you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "うん",
-   "en": "",
+   "en": "Yeah",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "そんな[事/こと]ない",
-   "en": "",
+   "en": "No, I wasn't",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "もう……[興味/きょうみ]ないなら、そう[言/い]ってよ。",
-   "en": "",
+   "en": "Geez... If you're not interested, just say so.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "……じゃ、そろそろ[帰/かえ]ろっか。",
-   "en": "",
+   "en": "...Okay, shall we head home?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "　　フェードアウト→駅前へ",
-   "en": "",
+   "en": "Fade out, to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "ほんとに？\nちゃんと[聞/き]いてくれてたならいいんだけど。",
-   "en": "",
+   "en": "Really? Well, as long as you were actually listening.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "そう[言/い]えばキミって[何気/なにげ]に[聞/き]き[上手/じょうず]だよね。",
-   "en": "",
+   "en": "Come to think of it, you're a pretty good listener, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "キミの[方/ほう]こそ[周/まわ]りの[人/ひと]にいろいろ[相談/そうだん]されたり\n[頼/たよ]られたりしてるんじゃない？",
-   "en": "",
+   "en": "I bet people come to you for advice and rely on you a lot too, don't they?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "[相談/そうだん]されることは[多/おお]い",
-   "en": "",
+   "en": "People do ask me a lot",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "[相談/そうだん]されるタイプじゃない",
-   "en": "",
+   "en": "I'm not the type people ask",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "やっぱりね。\nじゃあ……[私/わたし]も[相談/そうだん]しちゃおうかな。",
-   "en": "",
+   "en": "I knew it. Then... maybe I'll ask you for some advice too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "　　相談会話テーブルへ",
-   "en": "",
+   "en": "To the advice conversation table",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "そんなことないよ。もしそうなんだとしたら、\n[周/まわ]りの[人/ひと]の[見/み]る[目/め]がないんだと[思/おも]う。",
-   "en": "",
+   "en": "That's not true. And if it is, the people around you are bad judges of character.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "ああっ！　もうこんな[時間/じかん]か……。\nそろそろ[帰/かえ]ろっか。",
-   "en": "",
+   "en": "Oh! Is it that late already...? Shall we head home?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "フェードアウト（時間進行演出）→駅前へ",
-   "en": "",
+   "en": "Fade out (time passes), to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "ああっ！　もうこんな[時間/じかん]か……。\nそろそろ[帰/かえ]ろっか。",
-   "en": "",
+   "en": "Oh! Is it that late already...? Shall we head home?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→駅前へ",
-   "en": "",
+   "en": "Fade out (time passes), to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "　　相談、質問テーブルの会話が１つ終わると戻ってくる。\n　　フェードアウト→テロップ\n　　フェードイン",
-   "en": "",
+   "en": "Returns here after one advice or question table talk. Fade out, then caption fades in",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "ああっ！　もうこんな[時間/じかん]か……。\nそろそろ[帰/かえ]ろっか。",
-   "en": "",
+   "en": "Oh! Is it that late already...? Shall we head home?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→駅前へ",
-   "en": "",
+   "en": "Fade out (time passes), to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

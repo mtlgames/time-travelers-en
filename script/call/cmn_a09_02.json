@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もしもし？　ああ、キミか。\n[明日/あした]テストだから、ちょっと[勉強中/べんきょうちゅう]。",
-   "en": "",
+   "en": "Hello? Oh, it's you. I've got a test tomorrow, so I'm doing a bit of studying.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "ふぁ～。",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "がんばれ",
-   "en": "",
+   "en": "Good luck",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ほどほどにね",
-   "en": "",
+   "en": "Don't overdo it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うん。ありがと。",
-   "en": "",
+   "en": "Yeah. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うーん。",
-   "en": "",
+   "en": "Hmmm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ハァ……",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[学年/がくねん]で５[位/い][以内/いない]に[入/はい]っていないと、\nお[母/かあ]さんが[怒/おこ]るんだよね。",
-   "en": "",
+   "en": "Mom gets mad if I'm not in the top five in my year.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ま、５[位/い][以内/いない]なら[大丈夫/だいじょうぶ]だと[思/おも]うけど、\n[念/ねん]には[念/ねん]をいれて、もう[少/すこ]しやっとかないと。\nそういうことだから。じゃあね。",
-   "en": "",
+   "en": "Top five should be no problem, but I'll do a bit more to be safe. So, yeah. Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

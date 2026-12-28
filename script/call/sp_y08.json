@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "寝モーション確認用イベントです。\nこれは全て寝モーションです\nフェイシャルは全てデフォルトを使用",
-   "en": "",
+   "en": "Lying motion test event. All lying motions. All faces use the default.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "必ず背景がベッド内であることを確認して下さい。\n再生箇所がベッド内以外だった場合は正常に動作しません。\nそれでは再生が開始されます。",
-   "en": "",
+   "en": "Make sure the background is the bed, or it will not work. Playback starts now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "No.67椅子に座り、机に両肘をついている状態「再生中」",
-   "en": "",
+   "en": "No.67 Sitting in chair, both elbows on desk: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "会話（普通）「再生準備」○で再生開始",
-   "en": "",
+   "en": "Talk (normal): Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "No.68会話（普通）「再生中」",
-   "en": "",
+   "en": "No.68 Talk (normal): Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "片手を振る「再生準備」○で再生開始",
-   "en": "",
+   "en": "Wave one hand: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "No.70片手を振る「再生中」",
-   "en": "",
+   "en": "No.70 Wave one hand: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "電話を操作「再生準備」○で再生開始",
-   "en": "",
+   "en": "Use phone: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "No.71電話を操作「再生中」",
-   "en": "",
+   "en": "No.71 Use phone: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "視線を外す「再生準備」○で再生開始",
-   "en": "",
+   "en": "Look away: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "No.72視線を外す「再生中」",
-   "en": "",
+   "en": "No.72 Look away: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "あくび「再生準備」○で再生開始",
-   "en": "",
+   "en": "Yawn: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "No.73あくび「再生中」",
-   "en": "",
+   "en": "No.73 Yawn: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "寝入る「再生準備」○で再生開始",
-   "en": "",
+   "en": "Fall asleep: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "No.74寝入る「再生中」",
-   "en": "",
+   "en": "No.74 Fall asleep: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "怖がって耳を塞ぎながら怖がる「再生準備」○で再生開始",
-   "en": "",
+   "en": "Scared, covering ears: Ready. Circle to play",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "No.123怖がって耳を塞ぎながら怖がる「再生中」",
-   "en": "",
+   "en": "No.123 Scared, covering ears: Playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "寝モーション確認用イベント終了",
-   "en": "",
+   "en": "End of lying motion test event",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

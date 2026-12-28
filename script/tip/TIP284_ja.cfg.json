@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[電源/でんげん]を[落/お]としても[舞子/まいこ]タンたちはゲーム[機/き]の[中/なか]でちゃんと[生/い]きている。ケーキを[作/つく]ったり、[新/あたら]しい[服/ふく]を[買/か]ったりすると、その[画像/がぞう]を[現実/げんじつ][世界/せかい]のメールアドレスに[送/おく]ってくれるのだ。ただ、[放/ほう]っておくと[他/ほか]のプレーヤーに[言/い]い[寄/よ]られるというオンライン[機能/きのう]には[注意/ちゅうい]。",
-   "en": "",
+   "en": "'The time apart is what makes love grow.' Even with the power off, Maiko-tan and the other girls live on inside the game console. When they bake a cake or buy new clothes, they send a picture of it to your email address in the real world. Just beware of the online function: leave them alone too long, and other players will start hitting on them.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

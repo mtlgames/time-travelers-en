@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[磁場/じば]の[中/なか]で[結/むす]ばれる[仮想的/かそうてき]な[線/せん]のこと。[通常/つうじょう]は[磁石/じしゃく]のN[極/きょく]からS[極/きょく]を[結/むす]ぶ[形/かたち]で[描/か]かれ、[磁力/じりょく]が[強/つよ]ければ[磁力線/じりょくせん]の[数/かず]は[比例/ひれい]して[多/おお]くなる。",
-   "en": "",
+   "en": "Imaginary lines traced through a magnetic field. They are usually drawn as linking a magnet's north pole to its south pole, and their number increases in proportion to the strength of the magnetism.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

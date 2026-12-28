@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[芸能情報誌/げいのうじょうほうし]『[ＰＯＭ/ポム]！』に[連載/れんさい]されている[人気/にんき]コーナー。\\nアイドルグループ・おきゃん[女学院/じょがくいん]のメンバー・[綾小路/あやのこうじ]りんねが、[悩/なや]み[相談/そうだん]に[答/こた]えるという[読者参加企画/どくしゃさんかきかく]。[毎月/まいつき][多数/たすう]のメールが[届/とど]くため、[採用/さいよう]されるにはかなりの[運/うん]が[必要/ひつよう]。",
-   "en": "",
+   "en": "A popular column in the entertainment magazine 'POM!'\\nIt is a reader-participation feature in which Rinne Ayanokoji, a member of the idol group O-Kyan Girls' Academy, gives advice on readers' troubles. So many emails arrive each month that it takes considerable luck to be chosen.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

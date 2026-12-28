@@ -11,10 +11,10 @@
    "ptr": 1192,
    "form": "nul",
    "jp": "＊あいつらなんなんだ！",
-   "en": "",
+   "en": "What is with those guys!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 1212,
    "form": "nul",
    "jp": "＊まずい！\\n<B>あのビルにはちーちゃんが！",
-   "en": "",
+   "en": "Oh, no! <B>Chi-chan's in that building!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 1708,
    "form": "nul",
    "jp": "＊ちーちゃん！\\n<B>ちーちゃん！",
-   "en": "",
+   "en": "Chi-chan! <B>Chi-chan!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 1728,
    "form": "nul",
    "jp": "ルサンチ「はっ！」",
-   "en": "",
+   "en": "Ah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 1748,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん！　しっかり！<W15>」",
-   "en": "",
+   "en": "Chi-chan! Hang in there!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 1768,
    "form": "nul",
    "jp": "[千里子/ちりこ]「う、うーん」",
-   "en": "",
+   "en": "U-Uhhn...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 1788,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……ううっ」",
-   "en": "",
+   "en": "...Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 1808,
    "form": "nul",
    "jp": "＊＊ルサンチ☆マンは[憎/にく]しみのこもった[目/め]で[鈴川/すずかわ]を[見/み]た。",
-   "en": "",
+   "en": "Ressenti☆Man looked at Suzukawa with eyes full of hatred.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 2352,
    "form": "nul",
    "jp": "＊……こいつを、どうしよう。\\n<B>ちーちゃんを[馬鹿/ばか]にした、こいつのことを。",
-   "en": "",
+   "en": "...What do I do with this guy? <B>This guy who made a fool of Chi-chan.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 2620,
    "form": "nul",
    "jp": "＊……くっ。",
-   "en": "",
+   "en": "...Ngh.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 2640,
    "form": "nul",
    "jp": "＊……お[前/まえ]みたいな[奴/やつ]。\\n<B>……お[前/まえ]みたいな[奴/やつ]は[大嫌/だいきら]いだ。",
-   "en": "",
+   "en": "...People like you... <B>...I hate people like you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 2660,
    "form": "nul",
    "jp": "＊でも、どんな[人間/にんげん]であろうと[困/こま]っている[人/ひと]は[助/たす]ける。\\n<B>それがヒーローなんだ。",
-   "en": "",
+   "en": "But if someone's in trouble, you help them, no matter who they are. <B>That's what a hero is.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 3120,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……うう」",
-   "en": "",
+   "en": "...Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 3140,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]ける？<W15>」",
-   "en": "",
+   "en": "Can you walk?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 3160,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「あ、あんたは<W5>」",
-   "en": "",
+   "en": "Y-You're...<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 3180,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]けるなら[逃/に]げる<W15>」",
-   "en": "",
+   "en": "If you can walk, get out of here.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 3588,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……うう」",
-   "en": "",
+   "en": "...Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 3608,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]ける？<W15>」",
-   "en": "",
+   "en": "Can you walk?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 3628,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「あ、あんたは<W5>」",
-   "en": "",
+   "en": "Y-You're...<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 3648,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]けるなら[逃/に]げる<W15>」",
-   "en": "",
+   "en": "If you can walk, get out of here.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 4056,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……うう」",
-   "en": "",
+   "en": "...Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 4076,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]ける？<W15>」",
-   "en": "",
+   "en": "Can you walk?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 4096,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「あ、あんたは<W5>」",
-   "en": "",
+   "en": "Y-You're...<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 4116,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]けるなら[逃/に]げる<W15>」",
-   "en": "",
+   "en": "If you can walk, get out of here.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 4524,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……うう」",
-   "en": "",
+   "en": "...Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 4544,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]ける？<W15>」",
-   "en": "",
+   "en": "Can you walk?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 4564,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「あ、あんたは<W5>」",
-   "en": "",
+   "en": "Y-You're...<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 4584,
    "form": "nul",
    "jp": "ルサンチ「[歩/ある]けるなら[逃/に]げる<W15>」",
-   "en": "",
+   "en": "If you can walk, get out of here.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 4992,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あんたは？<W20>」",
-   "en": "",
+   "en": "...What about you?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 5012,
    "form": "nul",
    "jp": "ルサンチ「……[僕/ぼく]は[救助活動/きゅうじょかつどう]を[続/つづ]けなきゃならない<W15>」",
-   "en": "",
+   "en": "...I've got to keep rescuing people.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 5032,
    "form": "nul",
    "jp": "ルサンチ「この[女性/じょせい]のことはまかせたからね。[絶対/ぜったい]に[守/まも]ってやってよ<W7>」",
-   "en": "",
+   "en": "I'm leaving this woman in your hands. You protect her, no matter what.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 5052,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あ、あぁ<W15>」",
-   "en": "",
+   "en": "...Y-Yeah...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 5588,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あんたは？<W20>」",
-   "en": "",
+   "en": "...What about you?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 5608,
    "form": "nul",
    "jp": "ルサンチ「……[僕/ぼく]は[救助活動/きゅうじょかつどう]を[続/つづ]けなきゃならない<W15>」",
-   "en": "",
+   "en": "...I've got to keep rescuing people.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 5628,
    "form": "nul",
    "jp": "ルサンチ「この[女性/じょせい]のことはまかせたからね。[絶対/ぜったい]に[守/まも]ってやってよ<W7>」",
-   "en": "",
+   "en": "I'm leaving this woman in your hands. You protect her, no matter what.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 5648,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あ、あぁ<W15>」",
-   "en": "",
+   "en": "...Y-Yeah...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 6184,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あんたは？<W20>」",
-   "en": "",
+   "en": "...What about you?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 6204,
    "form": "nul",
    "jp": "ルサンチ「……[僕/ぼく]は[救助活動/きゅうじょかつどう]を[続/つづ]けなきゃならない<W15>」",
-   "en": "",
+   "en": "...I've got to keep rescuing people.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 6224,
    "form": "nul",
    "jp": "ルサンチ「この[女性/じょせい]のことはまかせたからね。[絶対/ぜったい]に[守/まも]ってやってよ<W7>」",
-   "en": "",
+   "en": "I'm leaving this woman in your hands. You protect her, no matter what.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 6244,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あ、あぁ<W15>」",
-   "en": "",
+   "en": "...Y-Yeah...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 6780,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あんたは？<W20>」",
-   "en": "",
+   "en": "...What about you?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 6800,
    "form": "nul",
    "jp": "ルサンチ「……[僕/ぼく]は[救助活動/きゅうじょかつどう]を[続/つづ]けなきゃならない<W15>」",
-   "en": "",
+   "en": "...I've got to keep rescuing people.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 6820,
    "form": "nul",
    "jp": "ルサンチ「この[女性/じょせい]のことはまかせたからね。[絶対/ぜったい]に[守/まも]ってやってよ<W7>」",
-   "en": "",
+   "en": "I'm leaving this woman in your hands. You protect her, no matter what.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 6840,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「……あ、あぁ<W15>」",
-   "en": "",
+   "en": "...Y-Yeah...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 7388,
    "form": "nul",
    "jp": "＊あんな[連中/れんちゅう]が[暴/あば]れてたら、[怪我人/けがにん]がたくさん[出/で]ているはずだ。\\n<B>[１人/ひとり]でも[多/おお]く[助/たす]けなきゃ。",
-   "en": "",
+   "en": "With that bunch on the rampage, lots of people must be hurt. <B>I've got to save as many as I can.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 7780,
    "form": "nul",
    "jp": "＊[僕/ぼく]だけでどうにかなる[感/かん]じじゃない。\\n<B>[動/うご]ける[人/ひと]には[手伝/てつだ]ってもらわないと。",
-   "en": "",
+   "en": "This is more than I can handle alone. <B>I need help from anyone who can move.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 7800,
    "form": "nul",
    "jp": "ルサンチ「<WV15>すみません！」",
-   "en": "",
+   "en": "<WV15>Excuse me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 7820,
    "form": "nul",
    "jp": "＊そうだ！\\n<B>この[車/くるま]で[怪我人/けがにん]を[病院/びょういん]に[運/はこ]んでもらえば……。",
-   "en": "",
+   "en": "That's it! <B>If I can get this car's driver to take the injured to a hospital...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 7840,
    "form": "nul",
    "jp": "ルサンチ「すみません！　[助/たす]けてください！」",
-   "en": "",
+   "en": "Excuse me! Please help!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 7860,
    "form": "nul",
    "jp": "[野中/のなか]「[警察/けいさつ]の[者/もの]だ。どうした」",
-   "en": "",
+   "en": "I'm with the police. What's wrong?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 7880,
    "form": "nul",
    "jp": "ルサンチ「[警察/けいさつ]の[人/ひと]？　よかった！　[怪我人/けがにん]の[救助/きゅうじょ]を[手伝/てつだ]ってください！」",
-   "en": "",
+   "en": "The police? Thank goodness! Please help me rescue the injured!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 7900,
    "form": "nul",
    "jp": "[野中/のなか]「それなら[救急/きゅうきゅう]と[消防/しょうぼう]にまかせるんだ」",
-   "en": "",
+   "en": "Leave that to the paramedics and the fire department.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 7920,
    "form": "nul",
    "jp": "ルサンチ「そ、それはそうですけど、[怪我/けが]をしている[人/ひと]は\\n[少/すこ]しでも[早/はや]く[助/たす]けないと……」",
-   "en": "",
+   "en": "W-Well, sure, but if people are hurt, we've got to help them as soon as we can...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 7940,
    "form": "nul",
    "jp": "[野中/のなか]「[君/きみ]も[安全/あんぜん]なところに[避難/ひなん]しろ。わかったな<W10>」",
-   "en": "",
+   "en": "You get yourself somewhere safe, too. Got it?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 7960,
    "form": "nul",
    "jp": "ルサンチ「ちょっと、[行/い]っちゃうんですか？<W10>」",
-   "en": "",
+   "en": "Wait, you're just going to leave?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 9300,
    "form": "nul",
    "jp": "＊この[現場/げんば]を[見/み]てさっさと[行/い]っちゃうなんて。\\n<B>この[警察/けいさつ]の[人/ひと]、ずいぶんと[急/いそ]いでいるみたいだ。",
-   "en": "",
+   "en": "He sees all this, and he's off just like that. <B>This policeman seems to be in an awful hurry.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 9320,
    "form": "nul",
    "jp": "＊でも、こっちはこっちで[大変/たいへん]だし……。\\n<B>どうしよう？",
-   "en": "",
+   "en": "But things are pretty bad on my end, too... <B>What do I do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 9760,
    "form": "nul",
    "jp": "ルサンチ「……わかりました。[行/い]ってください。こっちは[僕/ぼく]がなんとかします」",
-   "en": "",
+   "en": "...I understand. Please, go. I'll manage things here somehow.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 9780,
    "form": "nul",
    "jp": "[野中/のなか]「[君/きみ]も[無茶/むちゃ]をするなよ<W15>」",
-   "en": "",
+   "en": "Don't you do anything reckless, either.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 9800,
    "form": "nul",
    "jp": "ルサンチ「ありがとうございます<W15>」",
-   "en": "",
+   "en": "Thank you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 9820,
    "form": "nul",
    "jp": "＊あれ、あの[子/こ]は……。\\n<B>[芸能/げいのう][事務所/じむしょ]で[会/あ]った[子/こ]みたいだけど……。",
-   "en": "",
+   "en": "Huh? That girl... <B>She looks like the one I met at the talent agency...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 9840,
    "form": "nul",
    "jp": "ルサンチ「……[気/き]のせいだよね<W20>」",
-   "en": "",
+   "en": "...Must be my imagination.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 9860,
    "form": "nul",
    "jp": "＊さあ、[怪我人/けがにん]を[助/たす]けなきゃ。",
-   "en": "",
+   "en": "Right, I've got to help the injured.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 10744,
    "form": "nul",
    "jp": "ルサンチ「え！？　[着/き]ぐるみ？」",
-   "en": "",
+   "en": "What!? A mascot costume?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 10764,
    "form": "nul",
    "jp": "＊<TIP340>この[人/ひと]</TIP>、もしかして<TIP226>あの[伝説/でんせつ]の</TIP>……？",
-   "en": "",
+   "en": "Could <TIP340>this person</TIP> be... <TIP226>the one from the legend</TIP>...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 10784,
    "form": "nul",
    "jp": "＊あれは！",
-   "en": "",
+   "en": "Is that...!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 10804,
    "form": "nul",
    "jp": "ルサンチ「[大丈夫/だいじょうぶ]、[大丈夫/だいじょうぶ]ですか？！」",
-   "en": "",
+   "en": "Are you okay? Are you okay!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 10824,
    "form": "nul",
    "jp": "みこと「……[大丈夫/だいじょうぶ]」",
-   "en": "",
+   "en": "...I'm okay.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 10844,
    "form": "nul",
    "jp": "ルサンチ「あ、あれ？　[君/きみ]は？」",
-   "en": "",
+   "en": "H-Huh? You're...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 10864,
    "form": "nul",
    "jp": "＊やっぱり、さっき[車/くるま]に[乗/の]ってたのは[別人/べつじん]だったんだ。\\n<B>それにしても、よく[似/に]てたなぁ。",
-   "en": "",
+   "en": "So that was someone else in the car just now. <B>Boy, did they look alike, though.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 10884,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]だよ、[僕/ぼく]！」",
-   "en": "",
+   "en": "It's me, it's me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 10904,
    "form": "nul",
    "jp": "みこと「……えっ？」",
-   "en": "",
+   "en": "...Huh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 10924,
    "form": "nul",
    "jp": "ルサンチ「あ、そっか。マスクしてちゃわからないか」",
-   "en": "",
+   "en": "Oh, right. You can't tell with the mask on.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 10944,
    "form": "nul",
    "jp": "ルサンチ「……はい。これが[約束/やくそく]のものね」",
-   "en": "",
+   "en": "...Here. Just like I promised.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 10964,
    "form": "nul",
    "jp": "みこと「……えっ？　これは」",
-   "en": "",
+   "en": "...Huh? This is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 10984,
    "form": "nul",
    "jp": "ルサンチ「[次/つぎ]、[会/あ]ったときに[返/かえ]してって[言/い]ってたでしょ」",
-   "en": "",
+   "en": "You told me to give it back the next time we met, remember?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 11004,
    "form": "nul",
    "jp": "みこと「……[私/わたし]が[言/い]った？」",
-   "en": "",
+   "en": "...I told you that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 11024,
    "form": "nul",
    "jp": "ルサンチ「[確/たし]かに[渡/わた]したからね。お[礼/れい]なんて[要/い]らないよ。\\nなぜなら[僕/ぼく]は……」",
-   "en": "",
+   "en": "There, it's back in your hands. No need to thank me. Because I am...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 11044,
    "form": "nul",
    "jp": "ルサンチ「ルサンチ☆マン！　リアルライフヒーローだから！」",
-   "en": "",
+   "en": "Ressenti☆Man! I'm a Real Life Hero!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 11064,
    "form": "nul",
    "jp": "みこと「……あなたが……ヒーローなの？」",
-   "en": "",
+   "en": "...You're... a hero?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 11084,
    "form": "nul",
    "jp": "ルサンチ「そう。この[街/まち]のヒーローと[言/い]えば[僕/ぼく]のことさ」",
-   "en": "",
+   "en": "That's right. When people talk about this city's hero, they mean me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 11104,
    "form": "nul",
    "jp": "みこと「きゃっ！」",
-   "en": "",
+   "en": "Eek!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 11124,
    "form": "nul",
    "jp": "ルサンチ「うわっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 12732,
    "form": "nul",
    "jp": "ルサンチ「あれ？　[倒/たお]れてる。<WV75>これは[僕/ぼく]の……<TIP228>[新/あら]たな[力/ちから]</TIP>！？<W10>」",
-   "en": "",
+   "en": "Huh? They're down.<WV75> Is this... <TIP228>my new power</TIP>!?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 12752,
    "form": "nul",
    "jp": "みこと「……ううん。あの[人/ひと]のお[陰/かげ]」",
-   "en": "",
+   "en": "...Uh-uh. You can thank her over there.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 12772,
    "form": "nul",
    "jp": "ルサンチ「ナパ！」",
-   "en": "",
+   "en": "Napa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 12792,
    "form": "nul",
    "jp": "ナパ「ダイジョウブデスカ！<W15>」",
-   "en": "",
+   "en": "You are okay, yes!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 13692,
    "form": "nul",
    "jp": "みこと「すごい……」",
-   "en": "",
+   "en": "Amazing...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 13712,
    "form": "nul",
    "jp": "ルサンチ「やれ！　いいぞ！」",
-   "en": "",
+   "en": "Get 'em! That's it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 13732,
    "form": "nul",
    "jp": "＊ドクロのマスクは[瞬/またた]く[間/ま]に[全滅/ぜんめつ]した。",
-   "en": "",
+   "en": "In seconds, Napa took down every last thug in a skull mask.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 13752,
    "form": "nul",
    "jp": "＊[何事/なにごと]もなかったかのようにナパは[軽/かる]く[息/いき]を[吐/は]く。\\n<B>まるでウォーミングアップだったかのように。",
-   "en": "",
+   "en": "Napa let out a light breath, like nothing had happened. <B>Like it was only a warm-up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 13772,
    "form": "nul",
    "jp": "ナパ「<WV20>オワリ、デス<W15>」",
-   "en": "",
+   "en": "<WV20>Is finished, yes.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 14380,
    "form": "nul",
    "jp": "ルサンチ「よし、ナパ。これくらいで[許/ゆる]してやろうじゃな\\nいか」",
-   "en": "",
+   "en": "All right, Napa. I think we can let them off at that, don't you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 14400,
    "form": "nul",
    "jp": "ルサンチ「うわっ！？<W15>」",
-   "en": "",
+   "en": "Whoa!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 14728,
    "form": "nul",
    "jp": "ルサンチ「ほ、[本間君/ほんまくん]？」",
-   "en": "",
+   "en": "H-Honma-kun?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 14748,
    "form": "nul",
    "jp": "ビッグ「かける、その[女/おんな]を[渡/わた]せ」",
-   "en": "",
+   "en": "Kakeru. Hand over the woman.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 14768,
    "form": "nul",
    "jp": "ルサンチ「な、なんで、[銃/じゅう]なんか[持/も]っているんだよ<W10>」",
-   "en": "",
+   "en": "Wh-Why have you got a gun?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 14788,
    "form": "nul",
    "jp": "ビッグ「その[女/おんな]を[渡/わた]せと[言/い]った」",
-   "en": "",
+   "en": "I said, hand over the woman.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 14808,
    "form": "nul",
    "jp": "ルサンチ「ど、どうして？　この[子/こ]を？<W30>」",
-   "en": "",
+   "en": "Wh-Why? Why her?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 14828,
    "form": "nul",
    "jp": "ビッグ「[渡/わた]さないのなら、お[前/まえ]でも[殺/ころ]す<W13>」",
-   "en": "",
+   "en": "If you don't, I'll kill you. Even you.<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 15448,
    "form": "nul",
    "jp": "ルサンチ「な、なんだよお[前/まえ]ら！　や、や、やる[気/き]か！？」",
-   "en": "",
+   "en": "Wh-What do you want!? Y-Y-You wanna go!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 15468,
    "form": "nul",
    "jp": "ルサンチ「あっ！　くるな！　やめろ！　[考/かんが]え[直/なお]せ！」",
-   "en": "",
+   "en": "Ah! Stay back! Stop! Think this over!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 15508,
    "form": "nul",
    "jp": "＊……あれ？\\n<B>そろそろ[痛/いた]みがくるはずなのに……。",
-   "en": "",
+   "en": "...Huh? <B>It should be about time for the pain to hit...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 15528,
    "form": "nul",
    "jp": "＊なんにも[感/かん]じないってどういうこと？",
-   "en": "",
+   "en": "How come I don't feel a thing?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 16048,
    "form": "nul",
    "jp": "＊どうしよう……。\\n<B>どうすればいいんだ……。",
-   "en": "",
+   "en": "What do I do...? <B>What am I supposed to do...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 16280,
    "form": "nul",
    "jp": "ルサンチ「ちょっと[待/ま]ってよ……わけわからないって……[何/なに]がどうなってるんだよ<W15>」",
-   "en": "",
+   "en": "Hold on a minute... I don't get it... What the heck is going on here?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 16584,
    "form": "nul",
    "jp": "ルサンチ「ナパ！」",
-   "en": "",
+   "en": "Napa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 16604,
    "form": "nul",
    "jp": "ナパ「コイツモ、ワルモノ、デスネ？<W55>」",
-   "en": "",
+   "en": "This one, he is bad guy too, yes?<W55>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 16624,
    "form": "nul",
    "jp": "ルサンチ「いや、[悪者/わるもの]っていうか[友/とも]だちっていうか……<W20>」",
-   "en": "",
+   "en": "Well, not so much a bad guy as a friend...<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 16644,
    "form": "nul",
    "jp": "ナパ「ワルモノ、タオシ、マス！<W45>」",
-   "en": "",
+   "en": "Bad guy, I knock down!<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 17168,
    "form": "nul",
    "jp": "ビッグ「フンッ！」",
-   "en": "",
+   "en": "Hnh!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 17208,
    "form": "nul",
    "jp": "ビッグ「フンッ！」",
-   "en": "",
+   "en": "Hnh!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 17288,
    "form": "nul",
    "jp": "ナパ「アァ！」",
-   "en": "",
+   "en": "Aah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 17328,
    "form": "nul",
    "jp": "ナパ「アアァァ！」",
-   "en": "",
+   "en": "Aaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 17800,
    "form": "nul",
    "jp": "ルサンチ「ナ、ナパ！」",
-   "en": "",
+   "en": "N-Napa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 17820,
    "form": "nul",
    "jp": "ナパ「ニゲテクダサイ。ココハ、マカセテクダサイ<W30>」",
-   "en": "",
+   "en": "Please, you run. This place, leave to me.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 17840,
    "form": "nul",
    "jp": "ルサンチ「でも！」",
-   "en": "",
+   "en": "But!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 17860,
    "form": "nul",
    "jp": "ナパ「マカセテ、クダサイ！<W30>」",
-   "en": "",
+   "en": "Please, leave to me!<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 17880,
    "form": "nul",
    "jp": "ルサンチ「<WV33>……ナパ<W10>」",
-   "en": "",
+   "en": "<WV33>...Napa...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 17900,
    "form": "nul",
    "jp": "ナパ「フタリ、マモッテ、タタカエマセン。ワカッテクダサイ<W20>」",
-   "en": "",
+   "en": "I protect two people, I can not fight. Please, understand.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 17920,
    "form": "nul",
    "jp": "＊このままじゃナパが[本間君/ほんまくん]にやられちゃう！\\n<B>[僕/ぼく]はどうしたらいいんだ！",
-   "en": "",
+   "en": "At this rate, Honma-kun's going to beat Napa! <B>What am I supposed to do!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 18576,
    "form": "nul",
    "jp": "みこと「……この[人/ひと]はテロリスト。スケルトンの[仲間/なかま]よ」",
-   "en": "",
+   "en": "...This man is a terrorist. He's with Skeleton.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 18596,
    "form": "nul",
    "jp": "ルサンチ「テロリスト？」",
-   "en": "",
+   "en": "A terrorist?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 18616,
    "form": "nul",
    "jp": "ルサンチ「そ、そんな……」",
-   "en": "",
+   "en": "N-No way...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 18636,
    "form": "nul",
    "jp": "＊[本間君/ほんまくん]……[僕/ぼく]たちヒーローになろうって[約束/やくそく]したじゃないか。",
-   "en": "",
+   "en": "Honma-kun... we promised each other we'd become heroes.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 18656,
    "form": "nul",
    "jp": "＊それが、どうして？\\n<B>どうしてテロリストなんかに……。",
-   "en": "",
+   "en": "So why? <B>Why become a terrorist, of all things...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 18696,
    "form": "nul",
    "jp": "＊……まさか。\\n<B>まさか、まさか。",
-   "en": "",
+   "en": "...It can't be. <B>It can't be. It can't be.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 18716,
    "form": "nul",
    "jp": "ルサンチ「[本間君/ほんまくん]、[復讐/ふくしゅう]のつもりなの？<W25>」",
-   "en": "",
+   "en": "Honma-kun, is this your revenge?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 18736,
    "form": "nul",
    "jp": "みこと「えっ？<W25>」",
-   "en": "",
+   "en": "Huh?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 18756,
    "form": "nul",
    "jp": "ルサンチ「あのことの[復讐/ふくしゅう]のためにテロリストに？<W20>」",
-   "en": "",
+   "en": "You became a terrorist to take revenge for that?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 19744,
    "form": "nul",
    "jp": "＊……ナパを[信/しん]じよう。\\n<B>ナパの<TIP341>[熱/あつ]い[気持/きも]ち</TIP>を[無視/むし]できない。",
-   "en": "",
+   "en": "...I'll trust Napa. <B>I can't ignore Napa's <TIP341>burning heart</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 19764,
    "form": "nul",
    "jp": "ルサンチ「……わかったよ<W20>」",
-   "en": "",
+   "en": "...Okay.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 20196,
    "form": "nul",
    "jp": "ビッグ「お[前/まえ]、かけるの[友/とも]だちなのか？」",
-   "en": "",
+   "en": "Are you Kakeru's friend?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 20216,
    "form": "nul",
    "jp": "ナパ「……ソウ、ダヨ<W25>」",
-   "en": "",
+   "en": "...Yes. I am.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 20236,
    "form": "nul",
    "jp": "ビッグ「なら、[奴/やつ]の[代/か]わりに[死/し]ね<W25>」",
-   "en": "",
+   "en": "Then die in his place.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 20676,
    "form": "nul",
    "jp": "ナパ「イカセナイ！」",
-   "en": "",
+   "en": "I not let you go!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 20696,
    "form": "nul",
    "jp": "ナパ「ルサンチ☆マンハ、ボクノ、ニホンデノ、タッタ\\nヒトリノ、トモダチ、デス！<W15>」",
-   "en": "",
+   "en": "Ressenti☆Man, he is one and only friend I have in Japan!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 21100,
    "form": "nul",
    "jp": "ルサンチ「……ナパ？」",
-   "en": "",
+   "en": "...Napa?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 21440,
    "form": "nul",
    "jp": "ルサンチ「……ナパ……[無事/ぶじ]でいてくれ<W10>」",
-   "en": "",
+   "en": "...Napa... please be safe...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 21460,
    "form": "nul",
    "jp": "みこと「ごめんなさい……[私/わたし]のせいで……<W15>」",
-   "en": "",
+   "en": "I'm sorry... This is my fault...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 21500,
    "form": "nul",
    "jp": "ルサンチ「[君/きみ]はどうして[狙/ねら]われているんだ？」",
-   "en": "",
+   "en": "Why are they after you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 21520,
    "form": "nul",
    "jp": "みこと「……あいつらの[計画/けいかく]を[知/し]ってしまったから」",
-   "en": "",
+   "en": "...Because I found out their plan.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 21540,
    "form": "nul",
    "jp": "ルサンチ「[計画/けいかく]って……[本間君/ほんまくん]は[何/なに]をしようとしているの？」",
-   "en": "",
+   "en": "Their plan...? What is Honma-kun trying to do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1883,10 +1883,10 @@
    "ptr": 21560,
    "form": "nul",
    "jp": "みこと「あなたはさっきの[男/おとこ]と[知/し]り[合/あ]いなの？」",
-   "en": "",
+   "en": "Do you know that man from before?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1896,10 +1896,10 @@
    "ptr": 21580,
    "form": "nul",
    "jp": "ルサンチ「……うん。[友/とも]だちなんだ」",
-   "en": "",
+   "en": "...Yeah. He's my friend.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,10 +1909,10 @@
    "ptr": 21600,
    "form": "nul",
    "jp": "みこと「[復讐/ふくしゅう]って[言/い]ってたけど……どういうことなの？」",
-   "en": "",
+   "en": "You said something about revenge... What did you mean?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1922,10 +1922,10 @@
    "ptr": 21620,
    "form": "nul",
    "jp": "ルサンチ「[本間君/ほんまくん]の[家/いえ]は<TIP240>[酪農家/らくのうか]</TIP>で……[昔/むかし]、[被災/ひさい]したんだ」",
-   "en": "",
+   "en": "Honma-kun's family were <TIP240>dairy farmers</TIP>... and a long time ago, they were hit by the disaster.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,10 +1935,10 @@
    "ptr": 21640,
    "form": "nul",
    "jp": "みこと「[被災/ひさい]？<W13>」",
-   "en": "",
+   "en": "The disaster?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,10 +1948,10 @@
    "ptr": 21660,
    "form": "nul",
    "jp": "ルサンチ「ピンとこないよね。もう[随分昔/ずいぶんむかし]のことだから<W7>」",
-   "en": "",
+   "en": "It probably doesn't ring a bell. It was so long ago now.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,10 +1961,10 @@
    "ptr": 21680,
    "form": "nul",
    "jp": "＊……あの[震災/しんさい]はその[後/ご]、[食料/しょくりょう]の[汚染/おせん]も[引/ひ]き[起/お]こした。",
-   "en": "",
+   "en": "...After that great earthquake, food ended up contaminated, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,10 +1974,10 @@
    "ptr": 21700,
    "form": "nul",
    "jp": "＊[検査/けんさ]の[結果/けっか]、[本間君/ほんまくん]の[家/いえ]の[商品/しょうひん]は、[幸/さいわ]いにも[安全/あんぜん]な[数値/すうち]が[出/で]た。",
-   "en": "",
+   "en": "They ran tests, and luckily, the products from Honma-kun's family came out safe.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,10 +1987,10 @@
    "ptr": 21720,
    "form": "nul",
    "jp": "＊でも、たとえ[商品/しょうひん]は[汚染/おせん]されていなくても、[産地/さんち]が[被災地/ひさいち]というだけで[手/て]に[取/と]る[人/ひと]はいなかった。",
-   "en": "",
+   "en": "But safe or not, they came from the disaster area. For that alone, no one touched them.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,10 +2000,10 @@
    "ptr": 21740,
    "form": "nul",
    "jp": "＊……[本間君/ほんまくん]の[家/いえ]の[商品/しょうひん]は、[全/まった]く[売/う]れなくなってしまったんだ。",
-   "en": "",
+   "en": "...Honma-kun's family couldn't sell a single thing anymore.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,10 +2013,10 @@
    "ptr": 21760,
    "form": "nul",
    "jp": "みこと「それで？」",
-   "en": "",
+   "en": "And then?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2026,10 +2026,10 @@
    "ptr": 21780,
    "form": "nul",
    "jp": "みこと「それで？」",
-   "en": "",
+   "en": "And then?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,10 +2039,10 @@
    "ptr": 21800,
    "form": "nul",
    "jp": "ルサンチ「……[生活/せいかつ]ができなくなって……[本間君/ほんまくん]の[両親/りょうしん]は[自殺/じさつ]しちゃったんだ<W15>」",
-   "en": "",
+   "en": "...They had nothing to live on... and Honma-kun's parents killed themselves.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,10 +2052,10 @@
    "ptr": 21840,
    "form": "nul",
    "jp": "ビッグ「そんなこと、もう[誰/だれ]も[覚/おぼ]えていない<W15>」",
-   "en": "",
+   "en": "No one remembers that anymore.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,10 +2065,10 @@
    "ptr": 21900,
    "form": "nul",
    "jp": "ルサンチ「[本間君/ほんまくん]！<W15>」",
-   "en": "",
+   "en": "Honma-kun!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2078,10 +2078,10 @@
    "ptr": 24040,
    "form": "nul",
    "jp": "かける（１２[歳/さい]）「……[本間君/ほんまくん]」",
-   "en": "",
+   "en": "...Honma-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,10 +2091,10 @@
    "ptr": 24060,
    "form": "nul",
    "jp": "[本間/ほんま]（１２[歳/さい]）「[帰/かえ]ってくれ。[誰/だれ]とも[話/はなし]をしたくない」",
-   "en": "",
+   "en": "Go home. I don't want to talk to anybody.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2104,10 +2104,10 @@
    "ptr": 24080,
    "form": "nul",
    "jp": "[本間/ほんま]（１２[歳/さい]）「どうして[父/とう]さんや[母/かあ]さんが[死/し]ななきゃならなかったんだ？」",
-   "en": "",
+   "en": "Why did Dad and Mom have to die?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2117,10 +2117,10 @@
    "ptr": 24100,
    "form": "nul",
    "jp": "[本間/ほんま]（１２[歳/さい]）「[２人/ふたり]とも[真面目/まじめ]で[正/ただ]しかっただけなのに……」",
-   "en": "",
+   "en": "All they ever did was work hard and do what's right...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,10 +2130,10 @@
    "ptr": 24120,
    "form": "nul",
    "jp": "[本間/ほんま]（１２[歳/さい]）「この[世/よ]には[正義/せいぎ]なんてなければ、ヒーローだって\\nいないんだ。これから[先俺/さきおれ]はもう[何/なに]も[信/しん]じない」",
-   "en": "",
+   "en": "There's no justice in this world, and there are no heroes. I'll never believe in anything again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,10 +2143,10 @@
    "ptr": 24940,
    "form": "nul",
    "jp": "ビッグ「[禍々/まがまが]しいネオンにあふれたこの[街/まち]……[歪/いびつ]だと[思/おも]わないか？<W12>」",
-   "en": "",
+   "en": "This city, awash in hideous neon... Doesn't it look warped to you?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,10 +2156,10 @@
    "ptr": 24960,
    "form": "nul",
    "jp": "ルサンチ「[歪/いびつ]？<W12>」",
-   "en": "",
+   "en": "Warped?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2169,10 +2169,10 @@
    "ptr": 24980,
    "form": "nul",
    "jp": "ビッグ「[俺/おれ]たちのような[人間/にんげん]の[犠牲/ぎせい]を[忘/わす]れて、このクソ\\nみたいな[街/まち]は[成/な]り[立/た]っているんだ<W20>」",
-   "en": "",
+   "en": "This damn city only keeps going because everyone forgets what people like us lost.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,10 +2182,10 @@
    "ptr": 25000,
    "form": "nul",
    "jp": "ビッグ「みんな、[全/すべ]て[失/うしな]えばいい<W20>」",
-   "en": "",
+   "en": "Let them lose everything. All of them.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2195,10 +2195,10 @@
    "ptr": 25020,
    "form": "nul",
    "jp": "ルサンチ「……[本間君/ほんまくん]<W7>」",
-   "en": "",
+   "en": "...Honma-kun...<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2208,10 +2208,10 @@
    "ptr": 25060,
    "form": "nul",
    "jp": "ビッグ「さぁ、その[女/おんな]をよこせ。[断/ことわ]るならさっきの[外国/がいこく][人/じん]のようにお[前/まえ]も[殺/ころ]す<W20>」",
-   "en": "",
+   "en": "Now, give me the woman. Refuse, and I'll kill you too. Like that foreigner.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2221,10 +2221,10 @@
    "ptr": 25080,
    "form": "nul",
    "jp": "ルサンチ「……[殺/ころ]したのか……ナパを？<W10>」",
-   "en": "",
+   "en": "...Did you kill... Napa?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,10 +2234,10 @@
    "ptr": 25100,
    "form": "nul",
    "jp": "ビッグ「だったら、どうする？<W30>」",
-   "en": "",
+   "en": "And if I did, what then?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,10 +2247,10 @@
    "ptr": 25120,
    "form": "nul",
    "jp": "＊ナパが[死/し]んだ？",
-   "en": "",
+   "en": "Napa's dead?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,10 +2260,10 @@
    "ptr": 25140,
    "form": "nul",
    "jp": "＊[嘘/うそ]だ。\\n<B>ナパが[死/し]ぬわけない。",
-   "en": "",
+   "en": "That's a lie. <B>Napa can't be dead.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2273,10 +2273,10 @@
    "ptr": 25160,
    "form": "nul",
    "jp": "＊だってナパは[強/つよ]くて[優/やさ]しくて[親切/しんせつ]で……。",
-   "en": "",
+   "en": "I mean, Napa's strong, and gentle, and kind...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2286,10 +2286,10 @@
    "ptr": 25180,
    "form": "nul",
    "jp": "ルサンチ「<WV35>ナパ……、ナパは……<W10>」",
-   "en": "",
+   "en": "<WV35>Napa... Napa's...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,10 +2299,10 @@
    "ptr": 26376,
    "form": "nul",
    "jp": "＊どうしてわざわざ[逃/に]がしてくれるんだ？\\n<B>[本間君/ほんまくん]、[何/なに]を[考/かんが]えているんだ。",
-   "en": "",
+   "en": "Why would he go out of his way to let us escape? <B>Honma-kun, what are you thinking?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2312,10 +2312,10 @@
    "ptr": 26396,
    "form": "nul",
    "jp": "＊でも、チャンスなのは[間違/まちが]いない。\\n<B>[今/いま]のうちに[逃/に]げれるだけ[逃/に]げなきゃ……。",
-   "en": "",
+   "en": "But this is our chance, no doubt about it. <B>We've got to run as far as we can while we can...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2325,10 +2325,10 @@
    "ptr": 26892,
    "form": "nul",
    "jp": "[速水/はやみ]「あっ、[師匠/ししょう]」",
-   "en": "",
+   "en": "Ah, Master.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,10 +2338,10 @@
    "ptr": 26912,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]「ん？　なんだ。[女/おんな]の[子/こ]もいるぞ」",
-   "en": "",
+   "en": "Hm? What's this? He's got a girl with him.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2351,10 +2351,10 @@
    "ptr": 26932,
    "form": "nul",
    "jp": "ビッグ「チッ<W15>」",
-   "en": "",
+   "en": "Tch.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2364,10 +2364,10 @@
    "ptr": 26952,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]「なんだよお[前/まえ]、さっきまでちーちゃんちーちゃん[言/い]ってたクセに」",
-   "en": "",
+   "en": "What the heck, man? You were all 'Chi-chan, Chi-chan' up till a minute ago.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2377,10 +2377,10 @@
    "ptr": 26972,
    "form": "nul",
    "jp": "[速水/はやみ]「まったく、[人/ひと]としてどうかと[思/おも]いますがね」",
-   "en": "",
+   "en": "Honestly. One does have doubts about you as a human being.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2390,10 +2390,10 @@
    "ptr": 26992,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]「なに？」",
-   "en": "",
+   "en": "What?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2403,10 +2403,10 @@
    "ptr": 27012,
    "form": "nul",
    "jp": "[速水/はやみ]「……これはわたくしの[見間違/みまちが]いでしょうか<W10>」",
-   "en": "",
+   "en": "...Might my eyes be deceiving me?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2416,10 +2416,10 @@
    "ptr": 27032,
    "form": "nul",
    "jp": "[速水/はやみ]「ん？」",
-   "en": "",
+   "en": "Hm?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2429,10 +2429,10 @@
    "ptr": 27052,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]「なんだよ」",
-   "en": "",
+   "en": "What is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,10 +2442,10 @@
    "ptr": 27072,
    "form": "nul",
    "jp": "[速水/はやみ]「さて……そろそろ[日本脱出/にほんだっしゅつ]の[作業/さぎょう]を[再開/さいかい]せんと<W15>」",
-   "en": "",
+   "en": "Well, now... I really must get back to the business of fleeing Japan.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2455,10 +2455,10 @@
    "ptr": 27092,
    "form": "nul",
    "jp": "[鯉/こい][村/むら]「……[俺/おれ]もそろそろデートの[時間/じかん]だったな<W15>」",
-   "en": "",
+   "en": "...And I'm about due for my date.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2468,10 +2468,10 @@
    "ptr": 27112,
    "form": "nul",
    "jp": "ルサンチ「あぁ！　[待/ま]って！<W12>」",
-   "en": "",
+   "en": "Aah! Wait!<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2481,10 +2481,10 @@
    "ptr": 27132,
    "form": "nul",
    "jp": "ビッグ「お[前/まえ]も[逃/に]げていいんだぞ」",
-   "en": "",
+   "en": "You can run, too, you know.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2494,10 +2494,10 @@
    "ptr": 27152,
    "form": "nul",
    "jp": "ルサンチ「だれが[逃/に]げるもんか！　[僕/ぼく]はリアルライフ\\nヒーローだ！<W15>」",
-   "en": "",
+   "en": "Who's running!? I'm a Real Life Hero!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2507,10 +2507,10 @@
    "ptr": 27172,
    "form": "nul",
    "jp": "ビッグ「ヒーロー……まだ、そんなことを」",
-   "en": "",
+   "en": "Hero... You're still on about that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,10 +2520,10 @@
    "ptr": 27212,
    "form": "nul",
    "jp": "ルサンチ「[流/なが]した[涙/なみだ]はマスクで[隠/かく]し、[己/おのれ]の[正義/せいぎ]を……<W15>」",
-   "en": "",
+   "en": "My mask hides the tears I've shed as I see my own justice...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2533,10 +2533,10 @@
    "ptr": 27232,
    "form": "nul",
    "jp": "ルサンチ「わっ！<W15>」",
-   "en": "",
+   "en": "Wah!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2546,10 +2546,10 @@
    "ptr": 27252,
    "form": "nul",
    "jp": "ビッグ「[格好/かっこう]つけずに[逃/に]げたらどうだ？　この[銃口/じゅうこう]が[上/うえ]を[向/む]かないうちに」",
-   "en": "",
+   "en": "Drop the act and run. Before this muzzle comes up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2559,10 +2559,10 @@
    "ptr": 27292,
    "form": "nul",
    "jp": "ルサンチ「くっ<W15>」",
-   "en": "",
+   "en": "Ngh...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2572,10 +2572,10 @@
    "ptr": 28968,
    "form": "nul",
    "jp": "ルサンチ「[飲/の]み[物/もの]、[飲/の]み[物/もの]」",
-   "en": "",
+   "en": "A drink, a drink...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,10 +2585,10 @@
    "ptr": 28988,
    "form": "nul",
    "jp": "ルサンチ「あぁ、[大変/たいへん]だっ」",
-   "en": "",
+   "en": "Oh, this is bad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2598,10 +2598,10 @@
    "ptr": 29316,
    "form": "nul",
    "jp": "みこと「あぁっ！<W10>」",
-   "en": "",
+   "en": "Aah!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2611,10 +2611,10 @@
    "ptr": 29336,
    "form": "nul",
    "jp": "ルサンチ「[大丈夫/だいじょうぶ]？　ちょっと[休/やす]もう<W10>」",
-   "en": "",
+   "en": "Are you okay? Let's rest a bit.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2624,10 +2624,10 @@
    "ptr": 29356,
    "form": "nul",
    "jp": "みこと「ううん。[早/はや]くシリンダーラボに[行/い]かないと」",
-   "en": "",
+   "en": "No. I have to get to the Cylinder Lab, fast.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,10 +2637,10 @@
    "ptr": 29376,
    "form": "nul",
    "jp": "ルサンチ「[無理/むり]して[走/はし]った[方/ほう]がペースが[落/お]ちるって」",
-   "en": "",
+   "en": "If you push yourself to run, you'll only slow down.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2650,10 +2650,10 @@
    "ptr": 29396,
    "form": "nul",
    "jp": "みこと「でも……」",
-   "en": "",
+   "en": "But...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2663,10 +2663,10 @@
    "ptr": 29416,
    "form": "nul",
    "jp": "ルサンチ「ちょっと[待/ま]ってて。[何/なに]か[飲/の]み[物/もの]を[買/か]ってくる」",
-   "en": "",
+   "en": "Wait here a second. I'll go buy something to drink.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2676,10 +2676,10 @@
    "ptr": 30116,
    "form": "nul",
    "jp": "ルサンチ「あった！」",
-   "en": "",
+   "en": "Found one!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2689,10 +2689,10 @@
    "ptr": 30156,
    "form": "nul",
    "jp": "ルサンチ「……ちーちゃん<W25>」",
-   "en": "",
+   "en": "...Chi-chan.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,10 +2702,10 @@
    "ptr": 30176,
    "form": "nul",
    "jp": "ルサンチ「あの[男/おとこ]とは[一緒/いっしょ]じゃないの？」",
-   "en": "",
+   "en": "You're not with that man?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2715,10 +2715,10 @@
    "ptr": 30196,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[鈴川/すずかわ]さんのこと？　[一緒/いっしょ]じゃないけど<W20>」",
-   "en": "",
+   "en": "You mean Suzukawa-san? No, I'm not.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,10 +2728,10 @@
    "ptr": 30216,
    "form": "nul",
    "jp": "＊あいつ……。\\n<B>ちーちゃんを[置/お]いて[１人/ひとり]で[逃/に]げたのか。",
-   "en": "",
+   "en": "That guy... <B>He left Chi-chan behind and ran off by himself?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2741,10 +2741,10 @@
    "ptr": 30236,
    "form": "nul",
    "jp": "＊くそっ、なんて[奴/やつ]だ。",
-   "en": "",
+   "en": "Darn it, what a creep.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2754,10 +2754,10 @@
    "ptr": 30256,
    "form": "nul",
    "jp": "[千里子/ちりこ]「これ……[落/お]ちてたよ<W15>」",
-   "en": "",
+   "en": "This was... on the ground.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2767,10 +2767,10 @@
    "ptr": 30276,
    "form": "nul",
    "jp": "[千里子/ちりこ]「かける[君/くん]のスーツのボタン<W20>」",
-   "en": "",
+   "en": "It's a button from your suit, Kakeru-kun.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,10 +2780,10 @@
    "ptr": 30296,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん……<W15>」",
-   "en": "",
+   "en": "Chi-chan...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2793,10 +2793,10 @@
    "ptr": 30316,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]を[助/たす]けてくれたんだよね？<W10>」",
-   "en": "",
+   "en": "You saved me, didn't you?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2806,10 +2806,10 @@
    "ptr": 30336,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]、あんなにひどいこと[言/い]っちゃったのに……<W10>」",
-   "en": "",
+   "en": "Even after I said such awful things to you...<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2819,10 +2819,10 @@
    "ptr": 30356,
    "form": "nul",
    "jp": "ルサンチ「いや、ちーちゃんの[言/い]う[通/とお]りだよ<W5>」",
-   "en": "",
+   "en": "No, you were right, Chi-chan.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2832,10 +2832,10 @@
    "ptr": 30376,
    "form": "nul",
    "jp": "ルサンチ「リアルライフヒーローなんて[名前/なまえ]だけで、[僕/ぼく]の[人生/じんせい]は[全然/ぜんぜん]リアルじゃなかった<W10>」",
-   "en": "",
+   "en": "I was a Real Life Hero in name only. Nothing about my life was real.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2845,10 +2845,10 @@
    "ptr": 30396,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]のために[就職/しゅうしょく]しようとしてくれたじゃない」",
-   "en": "",
+   "en": "But you tried to find a job for my sake, didn't you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2858,10 +2858,10 @@
    "ptr": 30416,
    "form": "nul",
    "jp": "ルサンチ「ううん、[遅/おそ]いよ。もっと[早/はや]く[行動/こうどう]していれば、\\nちーちゃんを[悲/かな]しませなかった<W10>」",
-   "en": "",
+   "en": "No, it's too late. If I'd done something sooner, I wouldn't have made you sad, Chi-chan.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2871,10 +2871,10 @@
    "ptr": 30436,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]……[嬉/うれ]しかったんだよ<W10>」",
-   "en": "",
+   "en": "I... was happy, you know.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,10 +2884,10 @@
    "ptr": 30456,
    "form": "nul",
    "jp": "ルサンチ「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2897,10 +2897,10 @@
    "ptr": 30476,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]とのこと、[本気/ほんき]で[考/かんが]えてくれたんでしょ？」",
-   "en": "",
+   "en": "You thought seriously about the two of us, didn't you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2910,10 +2910,10 @@
    "ptr": 30496,
    "form": "nul",
    "jp": "ルサンチ「うん<W10>」",
-   "en": "",
+   "en": "Yeah.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2923,10 +2923,10 @@
    "ptr": 30516,
    "form": "nul",
    "jp": "[千里子/ちりこ]「……[私/わたし]たちやり[直/なお]せるかな<W23>」",
-   "en": "",
+   "en": "...Do you think we could start over?<W23>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2936,10 +2936,10 @@
    "ptr": 32332,
    "form": "nul",
    "jp": "＊ちーちゃん……[僕/ぼく]は……。",
-   "en": "",
+   "en": "Chi-chan... I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2949,10 +2949,10 @@
    "ptr": 32572,
    "form": "nul",
    "jp": "ルサンチ「やり[直/なお]すも[何/なに]も、[僕/ぼく]の[気持/きも]ちは[変/か]わってないよ<W20>」",
-   "en": "",
+   "en": "Start over? My feelings never changed.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,10 +2962,10 @@
    "ptr": 32592,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]だって[別/べつ]にかける[君/くん]のことを[嫌/きら]いで[別/わか]れようと[思/おも]ったわけじゃないよ<W30>」",
-   "en": "",
+   "en": "It's not like I wanted to break up because I hated you, Kakeru-kun.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2975,10 +2975,10 @@
    "ptr": 32612,
    "form": "nul",
    "jp": "ルサンチ「……でも、[鈴川/すずかわ]って[人/ひと]は？<W10>」",
-   "en": "",
+   "en": "...But what about that Suzukawa guy?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2988,10 +2988,10 @@
    "ptr": 32632,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[鈴川/すずかわ]さんはただの[先生/せんせい]よ。それ[以上/いじょう]でも[以下/いか]\\nでもないわ。[好/この]みじゃないし<W20>」",
-   "en": "",
+   "en": "Suzukawa-san is just my teacher. Nothing more, nothing less. He's not even my type.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3001,10 +3001,10 @@
    "ptr": 32652,
    "form": "nul",
    "jp": "ルサンチ「あいつ[悪/あく]の[秘密/ひみつ][組織/そしき]じゃなかったのか……<W5>」",
-   "en": "",
+   "en": "So he wasn't with an evil secret organization...<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3014,10 +3014,10 @@
    "ptr": 32672,
    "form": "nul",
    "jp": "[千里子/ちりこ]「えっ？<W20>」",
-   "en": "",
+   "en": "Huh?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3027,10 +3027,10 @@
    "ptr": 32692,
    "form": "nul",
    "jp": "ルサンチ「なんでもない。なんでもない<W15>」",
-   "en": "",
+   "en": "It's nothing. It's nothing.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3040,10 +3040,10 @@
    "ptr": 33708,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん、[聞/き]いて<W15>」",
-   "en": "",
+   "en": "Chi-chan, listen.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3053,10 +3053,10 @@
    "ptr": 33728,
    "form": "nul",
    "jp": "[千里子/ちりこ]「は、はい<W7>」",
-   "en": "",
+   "en": "Y-Yes?<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,10 +3066,10 @@
    "ptr": 33748,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃんに[別/わか]れると[言/い]われて、[僕/ぼく]はいろんな\\nことを[考/かんが]えたんだ。ちーちゃんへの[思/おも]いや[自分/じぶん]\\nの[生/い]き[方/かた]とか<W25>」",
-   "en": "",
+   "en": "When you said we were through, I thought about all kinds of things. How I feel about you, how I live my life...<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3079,10 +3079,10 @@
    "ptr": 33788,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん、[聞/き]いて<W15>」",
-   "en": "",
+   "en": "Chi-chan, listen.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3092,10 +3092,10 @@
    "ptr": 33808,
    "form": "nul",
    "jp": "[千里子/ちりこ]「は、はい。[聞/き]いてます」",
-   "en": "",
+   "en": "Y-Yes. I'm listening.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3105,10 +3105,10 @@
    "ptr": 33828,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]は[絶対/ぜったい]にちゃんと[就職/しゅうしょく]してみせる。[親/おや]のスネはもうかじらない。そしたら、[僕/ぼく]と[結婚/けっこん]してもらえますか？」",
-   "en": "",
+   "en": "I'm going to get a proper job, I swear. No more sponging off my parents. When I do, will you marry me?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3118,10 +3118,10 @@
    "ptr": 33848,
    "form": "nul",
    "jp": "[千里子/ちりこ]「……１つだけお[願/ねが]いがあるの<W10>」",
-   "en": "",
+   "en": "...I have just one request.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3131,10 +3131,10 @@
    "ptr": 33868,
    "form": "nul",
    "jp": "ルサンチ「お[願/ねが]い？<W20>」",
-   "en": "",
+   "en": "A request?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3144,10 +3144,10 @@
    "ptr": 33888,
    "form": "nul",
    "jp": "ビッグ「そいつがお[前/まえ]の[彼女/おんな]か？」",
-   "en": "",
+   "en": "Is that your girlfriend?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3157,10 +3157,10 @@
    "ptr": 33928,
    "form": "nul",
    "jp": "ルサンチ「がぁ……！」",
-   "en": "",
+   "en": "Gah...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,10 +3170,10 @@
    "ptr": 33948,
    "form": "nul",
    "jp": "[千里子/ちりこ]「きゃぁっ！」",
-   "en": "",
+   "en": "Eeek!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3183,10 +3183,10 @@
    "ptr": 33968,
    "form": "nul",
    "jp": "ルサンチ「[本間君/ほんまくん]！<W15>」",
-   "en": "",
+   "en": "Honma-kun!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3196,10 +3196,10 @@
    "ptr": 34028,
    "form": "nul",
    "jp": "ルサンチ「や、やめろ！　ちーちゃんは[彼女/かのじょ]じゃない。[今日/きょう]、[別/わか]れたんだ。だから、[僕/ぼく]とは[無関係/むかんけい]だ<W12>」",
-   "en": "",
+   "en": "S-Stop it! Chi-chan's not my girlfriend. We broke up today. So she's got nothing to do with me!<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3209,10 +3209,10 @@
    "ptr": 34048,
    "form": "nul",
    "jp": "ビッグ「そんな[風/ふう]には[見/み]えなかったがな」",
-   "en": "",
+   "en": "That's not how it looked.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,10 +3222,10 @@
    "ptr": 34088,
    "form": "nul",
    "jp": "[千里子/ちりこ]「うぅ……」",
-   "en": "",
+   "en": "Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3235,10 +3235,10 @@
    "ptr": 34108,
    "form": "nul",
    "jp": "ルサンチ「やめろ！　やめてくれ！<W12>」",
-   "en": "",
+   "en": "Stop it! Please, stop!<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,10 +3248,10 @@
    "ptr": 34128,
    "form": "nul",
    "jp": "ビッグ「やめてほしければ……どうすればいいと[思/おも]う？<W12>」",
-   "en": "",
+   "en": "If you want me to stop... what do you think you should do?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3261,10 +3261,10 @@
    "ptr": 34148,
    "form": "nul",
    "jp": "＊……そうか。\\n<B>[僕/ぼく]があの[子/こ]を[差/さ]し[出/だ]すって……そういう[意味/いみ]か。",
-   "en": "",
+   "en": "...I see. <B>Me, handing that girl over... So that's what he meant.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3274,10 +3274,10 @@
    "ptr": 34168,
    "form": "nul",
    "jp": "ルサンチ「あの[子/こ]を[渡/わた]せっていうのか？<W5>」",
-   "en": "",
+   "en": "You're telling me to hand that girl over?<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3287,10 +3287,10 @@
    "ptr": 34188,
    "form": "nul",
    "jp": "ビッグ「その[通/とお]りだ<W10>」",
-   "en": "",
+   "en": "That's right.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,10 +3300,10 @@
    "ptr": 34228,
    "form": "nul",
    "jp": "ルサンチ「よせぇっ！<W15>」",
-   "en": "",
+   "en": "Don't!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3313,10 +3313,10 @@
    "ptr": 34248,
    "form": "nul",
    "jp": "ビッグ「この[世/よ]にヒーローなんていない。それをお[前/まえ]が[証明/しょうめい]すればいいだけのことだ<W10>」",
-   "en": "",
+   "en": "There are no heroes in this world. All you have to do is prove it.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3326,10 +3326,10 @@
    "ptr": 34288,
    "form": "nul",
    "jp": "みこと「やめて！」",
-   "en": "",
+   "en": "Stop!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3339,10 +3339,10 @@
    "ptr": 34308,
    "form": "nul",
    "jp": "みこと「その[人/ひと]は[関係/かんけい]ないわ。[放/はな]してあげて<W5>」",
-   "en": "",
+   "en": "She has nothing to do with this. Let her go.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3352,10 +3352,10 @@
    "ptr": 36532,
    "form": "nul",
    "jp": "＊[僕/ぼく]は、[僕/ぼく]は、どうしたらいいの……？",
-   "en": "",
+   "en": "What am I... What am I supposed to do...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3365,10 +3365,10 @@
    "ptr": 36836,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。\\n<B>この[子/こ]を[本間君/ほんまくん]に[渡/わた]しちゃいけない！",
-   "en": "",
+   "en": "I'm a hero. <B>I can't hand this girl over to Honma-kun!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3378,10 +3378,10 @@
    "ptr": 36856,
    "form": "nul",
    "jp": "ルサンチ「<WV30>[駄目/だめ]だ！<W20>」",
-   "en": "",
+   "en": "<WV30>No!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3391,10 +3391,10 @@
    "ptr": 36876,
    "form": "nul",
    "jp": "みこと「[私/わたし]が[行/い]かないとあの[人/ひと]が……<W7>」",
-   "en": "",
+   "en": "If I don't go, she'll...<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3404,10 +3404,10 @@
    "ptr": 36896,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]はいいから！　その[子/こ]を[連/つ]れて[逃/に]げて！<W7>」",
-   "en": "",
+   "en": "Never mind me! Take that girl and run!<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3417,10 +3417,10 @@
    "ptr": 36916,
    "form": "nul",
    "jp": "ルサンチ「[何/なに][言/い]っているんだよ！　そんなことできるわけ\\nないだろ！」",
-   "en": "",
+   "en": "What are you saying!? You know I can't do that!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,10 +3430,10 @@
    "ptr": 36936,
    "form": "nul",
    "jp": "[千里子/ちりこ]「こんな[人/ひと]の[言/い]いなりになっちゃ[駄目/だめ]！　あなたはヒーローなんでしょ！」",
-   "en": "",
+   "en": "Don't let him tell you what to do! You're a hero, aren't you!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3443,10 +3443,10 @@
    "ptr": 36956,
    "form": "nul",
    "jp": "ルサンチ「だ、だけど！」",
-   "en": "",
+   "en": "B-But!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3456,10 +3456,10 @@
    "ptr": 36976,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[就職/しゅうしょく]をしてくれるのは[嬉/うれ]しい。でも[現実/げんじつ]の[中/なか]でも[正/ただ]しいことを[見失/みうしな]わないで」",
-   "en": "",
+   "en": "I'm glad you're getting a job. But out in the real world, don't lose sight of what's right.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3469,10 +3469,10 @@
    "ptr": 36996,
    "form": "nul",
    "jp": "[千里子/ちりこ]「それが、リアルライフヒーローでしょ？<W15>」",
-   "en": "",
+   "en": "That's what a Real Life Hero is, isn't it?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3482,10 +3482,10 @@
    "ptr": 37016,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん<W7>」",
-   "en": "",
+   "en": "Chi-chan...<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3495,10 +3495,10 @@
    "ptr": 37036,
    "form": "nul",
    "jp": "[千里子/ちりこ]「かける[君/くん]……いつまでもヒーローでいて」",
-   "en": "",
+   "en": "Kakeru-kun... always be a hero.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,10 +3508,10 @@
    "ptr": 37056,
    "form": "nul",
    "jp": "ビッグ「もういい。[聞/き]くに[堪/た]えん」",
-   "en": "",
+   "en": "Enough. I can't stand to listen.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3521,10 +3521,10 @@
    "ptr": 37096,
    "form": "nul",
    "jp": "ルサンチ「えっ？<W17>」",
-   "en": "",
+   "en": "Huh?<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3534,10 +3534,10 @@
    "ptr": 37116,
    "form": "nul",
    "jp": "ルサンチ「……ち、ちーちゃん？<W13>」",
-   "en": "",
+   "en": "...Ch-Chi-chan?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3547,10 +3547,10 @@
    "ptr": 37136,
    "form": "nul",
    "jp": "ルサンチ「……う、[嘘/うそ]でしょ？」",
-   "en": "",
+   "en": "...Th-This isn't real, is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3560,10 +3560,10 @@
    "ptr": 37156,
    "form": "nul",
    "jp": "ビッグ「どうする？　ヒーロー<W13>」",
-   "en": "",
+   "en": "What now, hero?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3573,10 +3573,10 @@
    "ptr": 37176,
    "form": "nul",
    "jp": "ルサンチ「う……うわああぁぁぁぁぁ！！」",
-   "en": "",
+   "en": "Uh... Uwaaaaaaaah!!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3586,10 +3586,10 @@
    "ptr": 37196,
    "form": "nul",
    "jp": "ビッグ「ん……？」",
-   "en": "",
+   "en": "Hm...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3599,10 +3599,10 @@
    "ptr": 38820,
    "form": "nul",
    "jp": "＊それからのことはよく[覚/おぼ]えていない。",
-   "en": "",
+   "en": "I don't remember much of what happened after that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3612,10 +3612,10 @@
    "ptr": 38840,
    "form": "nul",
    "jp": "＊１[時間以上/じかんいじょう][経/た]ったのだろうか。\\n<B>それとも１０[分位/ぷんくらい]のことだったのだろうか。",
-   "en": "",
+   "en": "Did more than an hour go by? <B>Or was it only ten minutes or so?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3625,10 +3625,10 @@
    "ptr": 38860,
    "form": "nul",
    "jp": "＊[気/き]がついたら[僕/ぼく]は[１人/ひとり]になっていた。",
-   "en": "",
+   "en": "Before I knew it, I was alone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3638,10 +3638,10 @@
    "ptr": 38880,
    "form": "nul",
    "jp": "ルサンチ「……あの[子/こ]からの[手紙/てがみ]だ<W20>」",
-   "en": "",
+   "en": "...A letter from that girl.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3651,10 +3651,10 @@
    "ptr": 38900,
    "form": "nul",
    "jp": "＊いろいろとお[世話/せわ]になりました。\\n<B>シリンダーラボには[１人/ひとり]で[行/い]きます。",
-   "en": "",
+   "en": "Thank you for everything you've done for me. <B>I'm going to the Cylinder Lab alone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3664,10 +3664,10 @@
    "ptr": 38920,
    "form": "nul",
    "jp": "＊あなたには[話/はな]しておくべきことがあったのですが、あまり[時間/じかん]がないのでこうして[手紙/てがみ]で[伝/つた]えます。",
-   "en": "",
+   "en": "There's something I should have told you, but time is short, so I'm putting it in this letter.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3677,10 +3677,10 @@
    "ptr": 38940,
    "form": "nul",
    "jp": "＊ロストホールの[中心地/ちゅうしんち]で[生/い]き[残/のこ]った５[人/にん]は、[時間/じかん]を[書/か]き[換/か]える[力/ちから]を[身/み]に[付/つ]けています。",
-   "en": "",
+   "en": "The five who survived at the center of the Lost Hole have gained the power to rewrite time.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,10 +3690,10 @@
    "ptr": 38960,
    "form": "nul",
    "jp": "＊あなたは[自分/じぶん]の[身/み]が[危機/きき]に[陥/おちい]ると、[無意識/むいしき]のうちに[過去/かこ]に[戻/もど]って[時間/じかん]を[書/か]き[換/か]えています。",
-   "en": "",
+   "en": "When you're in danger, you go back to the past and rewrite time without even knowing it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3703,10 +3703,10 @@
    "ptr": 38980,
    "form": "nul",
    "jp": "＊どうして、あなたたち５[人/にん]にだけそんな[力/ちから]が[身/み]に[付/つ]いたのか。\\n<B>[私/わたし]には[理由/りゆう]がわかりません。",
-   "en": "",
+   "en": "Why did only the five of you gain that power? <B>I don't know the reason.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3716,10 +3716,10 @@
    "ptr": 39000,
    "form": "nul",
    "jp": "＊でも１つ[言/い]えるのは、その[力/ちから]を[使/つか]えば、スケルトンたちの[計画/けいかく]を[阻止/そし]できるということです。",
-   "en": "",
+   "en": "But this much I know: that power can stop what Skeleton and his people are planning.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3729,10 +3729,10 @@
    "ptr": 39020,
    "form": "nul",
    "jp": "＊ロストホールで[得/え]た[力/ちから]でロストホールを[止/と]める。\\n<B>それは[運命/うんめい]なのではないでしょうか。",
-   "en": "",
+   "en": "The Lost Hole gave you the power to stop it. <B>Could that be your destiny?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3742,10 +3742,10 @@
    "ptr": 39040,
    "form": "nul",
    "jp": "＊あなたはタイムトラベラーとして[戦/たたか]わなければならない。\\n<B>[大事/だいじ]な[人/ひと]を[失/うしな]って[辛/つら]いのはわかります。",
-   "en": "",
+   "en": "You must fight, as a time traveler. <B>I know how much it hurts to lose someone precious.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3755,10 +3755,10 @@
    "ptr": 39060,
    "form": "nul",
    "jp": "＊でも、[立/た]ち[上/あ]がってください。",
-   "en": "",
+   "en": "But please, stand up again.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3768,10 +3768,10 @@
    "ptr": 39080,
    "form": "nul",
    "jp": "＊ヒーローならできるはずだと[信/しん]じています。",
-   "en": "",
+   "en": "I believe that a hero can do it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3781,10 +3781,10 @@
    "ptr": 39100,
    "form": "nul",
    "jp": "ルサンチ「タイムトラベラー？<W15>」",
-   "en": "",
+   "en": "A time traveler?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3794,10 +3794,10 @@
    "ptr": 39120,
    "form": "nul",
    "jp": "ルサンチ「ははははっ。<WV216>[自分/じぶん]の[危険/きけん]を[回避/かいひ]できる？<W40>」",
-   "en": "",
+   "en": "Ha ha ha ha!<WV216> I can keep myself out of danger?<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3807,10 +3807,10 @@
    "ptr": 39140,
    "form": "nul",
    "jp": "ルサンチ「<WV15>そんな[力/ちから]になんの[意味/いみ]があるんだよ。<WV115>[自分/じぶん]だけ[助/たす]かって<WV172>なんの[意味/いみ]があるんだよ<W30>」",
-   "en": "",
+   "en": "<WV15>What good is a power like that?<WV115> If I'm the only one saved,<WV172> what good does it do?<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3820,10 +3820,10 @@
    "ptr": 39180,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]はちーちゃんを[守/まも]ることができなかった……。<WV165>\\n[戦/たたか]う[意味/いみ]なんて、<WV264>どこにもないよ……<W40>」",
-   "en": "",
+   "en": "I couldn't protect Chi-chan...<WV165> There's nothing left...<WV264> nothing to fight for...<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3833,10 +3833,10 @@
    "ptr": 41612,
    "form": "nul",
    "jp": "＊こんな[奴/やつ]、[放/ほう]っておいても[大丈夫/だいじょうぶ]さ。\\n<B>そうさ、こんな[奴/やつ]……。",
-   "en": "",
+   "en": "A guy like this will be fine if I leave him. <B>That's right, a guy like this...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3846,10 +3846,10 @@
    "ptr": 41632,
    "form": "nul",
    "jp": "＊だけど……。",
-   "en": "",
+   "en": "But...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3859,10 +3859,10 @@
    "ptr": 41652,
    "form": "nul",
    "jp": "ルサンチ「[目/め]が[覚/さ]めてこいつがいなかったら……。<WV65>\\nちーちゃん、[悲/かな]しむのかな……<W12>」",
-   "en": "",
+   "en": "If she wakes up and he's not there...<WV65> I wonder if Chi-chan would be sad...<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3872,10 +3872,10 @@
    "ptr": 41672,
    "form": "nul",
    "jp": "＊こいつを[助/たす]けるのは[嫌/いや]だけど……<B>ちーちゃんが[悲/かな]しむのはもっと[嫌/いや]だ。",
-   "en": "",
+   "en": "I don't want to save this guy... <B>but seeing Chi-chan sad would be even worse.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3885,10 +3885,10 @@
    "ptr": 41692,
    "form": "nul",
    "jp": "＊……[助/たす]けよう、この[男/おとこ]を。",
-   "en": "",
+   "en": "...I'll save him. Even him.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3898,10 +3898,10 @@
    "ptr": 41712,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。\\n<B>ヒーローは[自分/じぶん]のためじゃなく、みんなのために[行動/こうどう]するんだ。",
-   "en": "",
+   "en": "I'm a hero. <B>Heroes don't act for themselves. They act for everyone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3911,10 +3911,10 @@
    "ptr": 42520,
    "form": "nul",
    "jp": "＊そうだ！\\n<B>こいつの[顔/かお]にラクガキしてやろう。",
-   "en": "",
+   "en": "I know! <B>I'll scribble on his face.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3924,10 +3924,10 @@
    "ptr": 42540,
    "form": "nul",
    "jp": "＊[書/か]くものならある。\\n<B>[僕/ぼく]はいつも<TIP202>ペンを[持/も]ち[歩/ある]いてる</TIP>から。",
-   "en": "",
+   "en": "I've got something to write with. <B>I <TIP202>always carry a pen</TIP>, you see.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3937,10 +3937,10 @@
    "ptr": 42560,
    "form": "nul",
    "jp": "＊さて、どんなラクガキをしてやろうか……。",
-   "en": "",
+   "en": "Now, what kind of scribble should I do...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3950,10 +3950,10 @@
    "ptr": 42580,
    "form": "nul",
    "jp": "＊<TIP203>まゆげをつなげる</TIP>？\\n<B><TIP204>まぶたに[目/め]</TIP>を[描/か]く？",
-   "en": "",
+   "en": "<TIP203>Give him a unibrow</TIP>? <B>Draw <TIP204>eyes on his eyelids</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3963,10 +3963,10 @@
    "ptr": 42600,
    "form": "nul",
    "jp": "＊<TIP205>[額/ひたい]に[肉/にく]</TIP>って[書/か]く？",
-   "en": "",
+   "en": "Write <TIP205>'meat' on his forehead</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3976,10 +3976,10 @@
    "ptr": 43248,
    "form": "nul",
    "jp": "＊……よし、できた！",
-   "en": "",
+   "en": "...There, all done!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3989,10 +3989,10 @@
    "ptr": 43268,
    "form": "nul",
    "jp": "ルサンチ「[悪/あく]の[組織/そしき]の[人間/にんげん]には、こういうメイクがお[似合/にあ]\\nいさ」",
-   "en": "",
+   "en": "That's the perfect makeup for a member of an evil organization!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4002,10 +4002,10 @@
    "ptr": 43288,
    "form": "nul",
    "jp": "＊それじゃ、[行/い]くとしよう。\\n<B>こんな[奴/やつ]、[助/たす]けてやる[必要/ひつよう]ないし。",
-   "en": "",
+   "en": "Well, time to go. <B>There's no need to save a guy like this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4015,10 +4015,10 @@
    "ptr": 43308,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「ううっ……」",
-   "en": "",
+   "en": "Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4028,10 +4028,10 @@
    "ptr": 43328,
    "form": "nul",
    "jp": "ルサンチ「……くそおっ！<W15>」",
-   "en": "",
+   "en": "...Darn iiit!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4041,10 +4041,10 @@
    "ptr": 43348,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。",
-   "en": "",
+   "en": "I'm a hero.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,10 +4054,10 @@
    "ptr": 43368,
    "form": "nul",
    "jp": "＊[困/こま]っている[人/ひと]はどんな[人間/にんげん]でも[助/たす]ける。\\n<B>それがヒーローなんだ。",
-   "en": "",
+   "en": "If someone's in trouble, I help them, no matter who they are. <B>That's what a hero is.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4067,10 +4067,10 @@
    "ptr": 44092,
    "form": "nul",
    "jp": "＊……よし、できた！",
-   "en": "",
+   "en": "...There, all done!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4080,10 +4080,10 @@
    "ptr": 44112,
    "form": "nul",
    "jp": "ルサンチ「[悪/あく]の[組織/そしき]の[人間/にんげん]には、こういうメイクがお[似合/にあ]\\nいさ」",
-   "en": "",
+   "en": "That's the perfect makeup for a member of an evil organization!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4093,10 +4093,10 @@
    "ptr": 44132,
    "form": "nul",
    "jp": "＊それじゃ、[行/い]くとしよう。\\n<B>こんな[奴/やつ]、[助/たす]けてやる[必要/ひつよう]ないし。",
-   "en": "",
+   "en": "Well, time to go. <B>There's no need to save a guy like this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4106,10 +4106,10 @@
    "ptr": 44152,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「ううっ……」",
-   "en": "",
+   "en": "Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4119,10 +4119,10 @@
    "ptr": 44172,
    "form": "nul",
    "jp": "ルサンチ「……くそおっ！<W15>」",
-   "en": "",
+   "en": "...Darn iiit!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4132,10 +4132,10 @@
    "ptr": 44192,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。",
-   "en": "",
+   "en": "I'm a hero.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4145,10 +4145,10 @@
    "ptr": 44212,
    "form": "nul",
    "jp": "＊[困/こま]っている[人/ひと]はどんな[人間/にんげん]でも[助/たす]ける。\\n<B>それがヒーローなんだ。",
-   "en": "",
+   "en": "If someone's in trouble, I help them, no matter who they are. <B>That's what a hero is.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4158,10 +4158,10 @@
    "ptr": 44936,
    "form": "nul",
    "jp": "＊……よし、できた！",
-   "en": "",
+   "en": "...There, all done!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4171,10 +4171,10 @@
    "ptr": 44956,
    "form": "nul",
    "jp": "ルサンチ「[悪/あく]の[組織/そしき]の[人間/にんげん]には、こういうメイクがお[似合/にあ]\\nいさ」",
-   "en": "",
+   "en": "That's the perfect makeup for a member of an evil organization!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4184,10 +4184,10 @@
    "ptr": 44976,
    "form": "nul",
    "jp": "＊それじゃ、[行/い]くとしよう。\\n<B>こんな[奴/やつ]、[助/たす]けてやる[必要/ひつよう]ないし。",
-   "en": "",
+   "en": "Well, time to go. <B>There's no need to save a guy like this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4197,10 +4197,10 @@
    "ptr": 44996,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「ううっ……」",
-   "en": "",
+   "en": "Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4210,10 +4210,10 @@
    "ptr": 45016,
    "form": "nul",
    "jp": "ルサンチ「……くそおっ！<W15>」",
-   "en": "",
+   "en": "...Darn iiit!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4223,10 +4223,10 @@
    "ptr": 45036,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。",
-   "en": "",
+   "en": "I'm a hero.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4236,10 +4236,10 @@
    "ptr": 45056,
    "form": "nul",
    "jp": "＊[困/こま]っている[人/ひと]はどんな[人間/にんげん]でも[助/たす]ける。\\n<B>それがヒーローなんだ。",
-   "en": "",
+   "en": "If someone's in trouble, I help them, no matter who they are. <B>That's what a hero is.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4249,10 +4249,10 @@
    "ptr": 45772,
    "form": "nul",
    "jp": "＊……[僕/ぼく]は[迷/まよ]っていた。",
-   "en": "",
+   "en": "...I was torn.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4262,10 +4262,10 @@
    "ptr": 45792,
    "form": "nul",
    "jp": "＊こいつをこのまま[放/はな]っておくことに、どうしても[後/うし]ろめたさを[感/かん]じてしまう。",
-   "en": "",
+   "en": "I couldn't help feeling guilty about just leaving this guy here.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4275,10 +4275,10 @@
    "ptr": 45812,
    "form": "nul",
    "jp": "＊[僕/ぼく]はこいつのことが[大嫌/だいきら]いなのに……。",
-   "en": "",
+   "en": "Even though I can't stand him...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4288,10 +4288,10 @@
    "ptr": 45832,
    "form": "nul",
    "jp": "[鈴川/すずかわ]「ううっ……」",
-   "en": "",
+   "en": "Uugh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4301,10 +4301,10 @@
    "ptr": 45852,
    "form": "nul",
    "jp": "ルサンチ「……くそおっ！」",
-   "en": "",
+   "en": "...Darn iiit!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4314,10 +4314,10 @@
    "ptr": 45872,
    "form": "nul",
    "jp": "＊[僕/ぼく]はヒーローだ。\\n<B>[好/す]き[嫌/きら]いで[助/たす]ける[人/ひと]を[選/えら]んだりしない。",
-   "en": "",
+   "en": "I'm a hero. <B>I don't just save the people I like.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4327,10 +4327,10 @@
    "ptr": 46616,
    "form": "nul",
    "jp": "ルサンチ「[待/ま]ってくださいよ！　[怪我人/けがにん]を[見捨/みす]てるんで\\nすか！？」",
-   "en": "",
+   "en": "Wait a minute! You're going to abandon the injured!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4340,10 +4340,10 @@
    "ptr": 46636,
    "form": "nul",
    "jp": "[野中/のなか]「そういうわけじゃない」",
-   "en": "",
+   "en": "It's not like that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4353,10 +4353,10 @@
    "ptr": 46656,
    "form": "nul",
    "jp": "ルサンチ「だったら！」",
-   "en": "",
+   "en": "Then why!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4366,10 +4366,10 @@
    "ptr": 46676,
    "form": "nul",
    "jp": "[野中/のなか]「すぐに[救急/きゅうきゅう]がくると[言/い]ったはずだ」",
-   "en": "",
+   "en": "I told you, the paramedics will be here soon.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4379,10 +4379,10 @@
    "ptr": 46696,
    "form": "nul",
    "jp": "ルサンチ「すぐって[何分後/なんぷんご]ですか！？」",
-   "en": "",
+   "en": "Soon? How many minutes is soon!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4392,10 +4392,10 @@
    "ptr": 46716,
    "form": "nul",
    "jp": "[野中/のなか]「それは……」",
-   "en": "",
+   "en": "Well...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4405,10 +4405,10 @@
    "ptr": 46736,
    "form": "nul",
    "jp": "ルサンチ「こっちはあちこち[怪我人/けがにん]だらけでヒーヒーなん\\nです！」",
-   "en": "",
+   "en": "We're up to our ears in injured people here!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4418,10 +4418,10 @@
    "ptr": 46756,
    "form": "nul",
    "jp": "[野中/のなか]「……ヒーヒー？<W7>」",
-   "en": "",
+   "en": "...Your ears?<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4431,10 +4431,10 @@
    "ptr": 46776,
    "form": "nul",
    "jp": "ルサンチ「ヒーヒーでもピーピーでもいいんです！　とにかく\\nいつになるかわかんないんですよね！？」",
-   "en": "",
+   "en": "Ears, rears, whatever! The point is, you don't know when they'll get here, do you!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4444,10 +4444,10 @@
    "ptr": 46796,
    "form": "nul",
    "jp": "[野中/のなか]「それほど[時間/じかん]はかからないはずだ」",
-   "en": "",
+   "en": "It shouldn't take that long.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4457,10 +4457,10 @@
    "ptr": 46816,
    "form": "nul",
    "jp": "ルサンチ「じゃあ、いつですか？　[何時何分何秒/なんじなんぷんなんびょう]、<TIP222>[地球/ちきゅう]が[何回回/なんかいまわ]った[時/とき]</TIP>ですかっ！？」",
-   "en": "",
+   "en": "Then when? What hour, what minute, what second, <TIP222>after how many spins of the Earth</TIP>!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4470,10 +4470,10 @@
    "ptr": 46836,
    "form": "nul",
    "jp": "[野中/のなか]「いや、[地球/ちきゅう]が[回/まわ]ったら[朝/あさ]になるぞ」",
-   "en": "",
+   "en": "Well, if the Earth spins, it'll be morning.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4483,10 +4483,10 @@
    "ptr": 46856,
    "form": "nul",
    "jp": "ルサンチ「っていうか、[何/なに]、[悠然/ゆうぜん]とかまえてるんですか！？」",
-   "en": "",
+   "en": "And anyway, how can you just stand there, all cool and collected!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4496,10 +4496,10 @@
    "ptr": 46876,
    "form": "nul",
    "jp": "[野中/のなか]「そういうわけじゃ」",
-   "en": "",
+   "en": "It's not like that...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4509,10 +4509,10 @@
    "ptr": 46896,
    "form": "nul",
    "jp": "ルサンチ「あなたボスですか。それともヤマさんですか！？」",
-   "en": "",
+   "en": "Who are you, the Boss? Or are you Yama-san!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4522,10 +4522,10 @@
    "ptr": 46916,
    "form": "nul",
    "jp": "[野中/のなか]「[俺/おれ]は<TIP223>ボス</TIP>でも<TIP224>ヤマさん</TIP>でもない！」",
-   "en": "",
+   "en": "I'm not the <TIP223>Boss</TIP>, and I'm not <TIP224>Yama-san</TIP>!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4535,10 +4535,10 @@
    "ptr": 46936,
    "form": "nul",
    "jp": "ルサンチ「ひっ！」",
-   "en": "",
+   "en": "Eek!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4548,10 +4548,10 @@
    "ptr": 46956,
    "form": "nul",
    "jp": "[野中/のなか]「……すまない。[大声/おおごえ]を[出/だ]して」",
-   "en": "",
+   "en": "...Sorry. I shouldn't have shouted.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4561,10 +4561,10 @@
    "ptr": 46976,
    "form": "nul",
    "jp": "ルサンチ「い、いえ……」",
-   "en": "",
+   "en": "N-No, it's okay...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4574,10 +4574,10 @@
    "ptr": 46996,
    "form": "nul",
    "jp": "[野中/のなか]「[確/たし]かに[君/きみ]の[言/い]う[通/とお]りだ。[本来/ほんらい]なら[俺/おれ]はここで[職務/しょくむ]を[全/まっと]うしなければならない」",
-   "en": "",
+   "en": "You've got a point, son. By rights, I ought to stay here and do my duty.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4587,10 +4587,10 @@
    "ptr": 47016,
    "form": "nul",
    "jp": "[野中/のなか]「しかし、すまない……[今/いま]、[俺/おれ]が[行/い]かなければ、\\n[死/し]んでしまう[男/おとこ]がいるんだ」",
-   "en": "",
+   "en": "But I'm sorry... There's a man who'll die if I don't go to him now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4600,10 +4600,10 @@
    "ptr": 47036,
    "form": "nul",
    "jp": "ルサンチ「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4613,10 +4613,10 @@
    "ptr": 47056,
    "form": "nul",
    "jp": "＊[死/し]んでしまうって？\\n<B>そんなこと[急/きゅう]に[言/い]われても……。",
-   "en": "",
+   "en": "Someone's going to die? <B>You can't just spring that on me...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4626,10 +4626,10 @@
    "ptr": 47076,
    "form": "nul",
    "jp": "＊あれ、あの[子/こ]は……。\\n<B>[芸能/げいのう][事務/じむ][所/しょ]で[会/あ]った[子/こ]みたいだけど……。",
-   "en": "",
+   "en": "Huh? That girl... <B>She looks like the one I met at the talent agency...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4639,10 +4639,10 @@
    "ptr": 47096,
    "form": "nul",
    "jp": "ルサンチ「……[気/き]のせいだよね」",
-   "en": "",
+   "en": "...Must be my imagination.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4652,10 +4652,10 @@
    "ptr": 47116,
    "form": "nul",
    "jp": "＊さあ、[怪我人/けがにん]を[助/たす]けなきゃ。",
-   "en": "",
+   "en": "Right, I've got to help the injured.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4665,10 +4665,10 @@
    "ptr": 49596,
    "form": "nul",
    "jp": "＊そうか。\\n<B>お[金/かね]の[問題/もんだい]か。",
-   "en": "",
+   "en": "I get it. <B>It's about money.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4678,10 +4678,10 @@
    "ptr": 49616,
    "form": "nul",
    "jp": "＊[警察/けいさつ]だってタダじゃ[動/うご]いてくれないってことなんだ。",
-   "en": "",
+   "en": "Even the police won't lift a finger for free.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4691,10 +4691,10 @@
    "ptr": 49636,
    "form": "nul",
    "jp": "＊[助/たす]けてほしけりゃ[金/かね]を[出/だ]せ……か。\\n<B>[大人/おとな]って……<B>[大人/おとな]って、[汚/きたな]いよ！",
-   "en": "",
+   "en": "If you want help, pay up... Is that it? <B>Grown-ups... <B>Grown-ups are so dirty!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4704,10 +4704,10 @@
    "ptr": 49656,
    "form": "nul",
    "jp": "＊でも、このまま[何/なに]もしなければ、[警察/けいさつ]の[人/ひと]は[行/い]ってしまう。",
-   "en": "",
+   "en": "But if I do nothing, this policeman's going to leave.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4717,10 +4717,10 @@
    "ptr": 49676,
    "form": "nul",
    "jp": "＊うう……<TIP225>[僕/ぼく]にその[手/て]を[汚/よご]せというのか</TIP>？\\n<B>でも、それで[怪我人/けがにん]をひとりでも[多/おお]く[助/たす]けられるなら！",
-   "en": "",
+   "en": "Ugh... <TIP225>You'd have me dirty those hands</TIP>? <B>But if it helps me save even one more person!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4730,10 +4730,10 @@
    "ptr": 49696,
    "form": "nul",
    "jp": "ルサンチ「<W10>……わかりました！<W10>」",
-   "en": "",
+   "en": "<W10>...All right!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4743,10 +4743,10 @@
    "ptr": 49716,
    "form": "nul",
    "jp": "ルサンチ「これ、[受/う]け[取/と]ってください」",
-   "en": "",
+   "en": "Please, take this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4756,10 +4756,10 @@
    "ptr": 49736,
    "form": "nul",
    "jp": "[野中/のなか]「この[金/かね]は？」",
-   "en": "",
+   "en": "What's this money for?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4769,10 +4769,10 @@
    "ptr": 49756,
    "form": "nul",
    "jp": "ルサンチ「[小銭/こぜに]じゃ[駄目/だめ]なんですか！？」",
-   "en": "",
+   "en": "Is small change no good!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4782,10 +4782,10 @@
    "ptr": 49776,
    "form": "nul",
    "jp": "[野中/のなか]「[駄目/だめ]というか」",
-   "en": "",
+   "en": "It's not that it's no good...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4795,10 +4795,10 @@
    "ptr": 49796,
    "form": "nul",
    "jp": "ルサンチ「[小銭/こぜに]も[立派/りっぱ]なお[金/かね]です！」",
-   "en": "",
+   "en": "Small change is real money, too!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4808,10 +4808,10 @@
    "ptr": 49816,
    "form": "nul",
    "jp": "[野中/のなか]「それはそうだが……」",
-   "en": "",
+   "en": "Well, that's true, but...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4821,10 +4821,10 @@
    "ptr": 49836,
    "form": "nul",
    "jp": "ルサンチ「[足/た]りないというなら、[電子/でんし]マネーの１２[円/えん]もつけます！」",
-   "en": "",
+   "en": "If it's not enough, I'll throw in my 12 yen of e-money!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4834,10 +4834,10 @@
    "ptr": 49856,
    "form": "nul",
    "jp": "[野中/のなか]「[何/なに]を[言/い]ってるのか、さっぱりわからん」",
-   "en": "",
+   "en": "I haven't got the faintest idea what you're talking about.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4847,10 +4847,10 @@
    "ptr": 49876,
    "form": "nul",
    "jp": "ルサンチ「いいえ、わかっているはずです！」",
-   "en": "",
+   "en": "No, you know exactly what I'm talking about!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4860,10 +4860,10 @@
    "ptr": 49896,
    "form": "nul",
    "jp": "[野中/のなか]「[俺/おれ]はこんなことをしている[場合/ばあい]じゃないんだ」",
-   "en": "",
+   "en": "I don't have time for this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4873,10 +4873,10 @@
    "ptr": 49916,
    "form": "nul",
    "jp": "ルサンチ「[受/う]け[取/と]ってくださいっ！」",
-   "en": "",
+   "en": "Please, just take it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4886,10 +4886,10 @@
    "ptr": 49936,
    "form": "nul",
    "jp": "[野中/のなか]「……これでいいのか？<W15>」",
-   "en": "",
+   "en": "...There. Happy now?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4899,10 +4899,10 @@
    "ptr": 49956,
    "form": "nul",
    "jp": "＊[警察/けいさつ]の[人/ひと]が[手/て]にしたのは１[円玉/えんだま]だった。",
-   "en": "",
+   "en": "What the policeman had picked up was a one-yen coin.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4912,10 +4912,10 @@
    "ptr": 49976,
    "form": "nul",
    "jp": "＊[僕/ぼく]は[感動/かんどう]した。",
-   "en": "",
+   "en": "I was moved.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4925,10 +4925,10 @@
    "ptr": 49996,
    "form": "nul",
    "jp": "＊たった１[円/えん]でいいなんて！\\n<B>この[警察/けいさつ]の[人/ひと]、[本当/ほんとう]はすごくいい[人/ひと]かも！",
-   "en": "",
+   "en": "He'll do it for just one yen! <B>This policeman might actually be a really good guy!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4938,10 +4938,10 @@
    "ptr": 50016,
    "form": "nul",
    "jp": "[野中/のなか]「じゃあ、[気/き]をつけるんだぞ。このあたりは[特/とく]に[物騒/ぶっそう]だからな」",
-   "en": "",
+   "en": "Well, you be careful. It's especially dangerous around here.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4951,10 +4951,10 @@
    "ptr": 50036,
    "form": "nul",
    "jp": "ルサンチ「えっ！？」",
-   "en": "",
+   "en": "Huh!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4964,10 +4964,10 @@
    "ptr": 50056,
    "form": "nul",
    "jp": "＊お[金/かね]を[受/う]け[取/と]ったクセに[行/い]っちゃうなんて。\\n<B>[大人/おとな]って……[大人/おとな]って、[汚/きたな]いよ！",
-   "en": "",
+   "en": "He took the money, and he's leaving anyway. <B>Grown-ups... Grown-ups are so dirty!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4977,10 +4977,10 @@
    "ptr": 50076,
    "form": "nul",
    "jp": "＊あれ、あの[子/こ]は……。\\n<B>[芸能事務所/げいのうじむしょ]で[会/あ]った[子/こ]みたいだけど……。",
-   "en": "",
+   "en": "Huh? That girl... <B>She looks like the one I met at the talent agency...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4990,10 +4990,10 @@
    "ptr": 50096,
    "form": "nul",
    "jp": "ルサンチ「……[気/き]のせいだよね<W10>」",
-   "en": "",
+   "en": "...Must be my imagination.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5003,10 +5003,10 @@
    "ptr": 50116,
    "form": "nul",
    "jp": "＊さあ、[怪我人/けがにん]を[助/たす]けなきゃ。",
-   "en": "",
+   "en": "Right, I've got to help the injured.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5016,10 +5016,10 @@
    "ptr": 52616,
    "form": "nul",
    "jp": "＊……[困/こま]ったな。\\n<B>[無理/むり]に[引/ひ]き[止/と]めない[方/ほう]がいい[気/き]もするけど。",
-   "en": "",
+   "en": "...This is tricky. <B>I get the feeling I shouldn't force him to stay.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5029,10 +5029,10 @@
    "ptr": 52636,
    "form": "nul",
    "jp": "＊……いや、やっぱり、[警察/けいさつ]の[人/ひと]に[助/たす]けてもらわないと！",
-   "en": "",
+   "en": "...No, I really do need the police to help!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5042,10 +5042,10 @@
    "ptr": 53056,
    "form": "nul",
    "jp": "ルサンチ「<WV10>……わかった。[渡/わた]すよ<W17>」",
-   "en": "",
+   "en": "<WV10>...Okay. I'll hand her over.<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5055,10 +5055,10 @@
    "ptr": 53076,
    "form": "nul",
    "jp": "ビッグ「ずいぶん[素直/すなお]だな<W18>」",
-   "en": "",
+   "en": "You're being very obedient.<W18>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5068,10 +5068,10 @@
    "ptr": 53096,
    "form": "nul",
    "jp": "＊[本間君/ほんまくん]がこの[子/こ]を[追/お]いかけてるのには[理由/りゆう]があるはずだ。\\n<B>[強引/ごういん]な[手段/しゅだん]を[使/つか]わなくちゃいけないくらいの[理由/りゆう]が……。",
-   "en": "",
+   "en": "Honma-kun must have a reason for chasing this girl. <B>One big enough to make him use force...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5081,10 +5081,10 @@
    "ptr": 53116,
    "form": "nul",
    "jp": "ルサンチ「そうか！　この[子/こ]はドクロの[一味/いちみ]なんだ！」",
-   "en": "",
+   "en": "I get it! This girl's one of the skulls!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5094,10 +5094,10 @@
    "ptr": 53136,
    "form": "nul",
    "jp": "みこと「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5107,10 +5107,10 @@
    "ptr": 53156,
    "form": "nul",
    "jp": "ルサンチ「それで[本間君/ほんまくん]は[捕/つか]まえようとしてるんだね！」",
-   "en": "",
+   "en": "And that's why you're trying to catch her, right, Honma-kun!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5120,10 +5120,10 @@
    "ptr": 53176,
    "form": "nul",
    "jp": "みこと「[逆/ぎゃく]よ。[逆/ぎゃく]。ドクロの[一味/いちみ]はこの[人/ひと]」",
-   "en": "",
+   "en": "Backwards. You've got it backwards. HE's one of the skulls.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5133,10 +5133,10 @@
    "ptr": 53196,
    "form": "nul",
    "jp": "ルサンチ「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5146,10 +5146,10 @@
    "ptr": 53216,
    "form": "nul",
    "jp": "ルサンチ「ええっ！？　どういうことだよ！？」",
-   "en": "",
+   "en": "Whaaat!? What's going on here!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5159,10 +5159,10 @@
    "ptr": 54160,
    "form": "nul",
    "jp": "＊よし！\\n<B>ここは[女/おんな]の[子/こ]の[意思/いし]に[任/まか]せよう。",
-   "en": "",
+   "en": "Right! <B>I'll leave this up to the girl.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5172,10 +5172,10 @@
    "ptr": 54180,
    "form": "nul",
    "jp": "ルサンチ「[君/きみ]はどうしたい？<W8>」",
-   "en": "",
+   "en": "What do you want to do?<W8>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5185,10 +5185,10 @@
    "ptr": 54200,
    "form": "nul",
    "jp": "みこと「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5198,10 +5198,10 @@
    "ptr": 54220,
    "form": "nul",
    "jp": "ルサンチ「[助/たす]けてもらいたい？　それともあいつのとこに\\n[行/い]く？<W10>」",
-   "en": "",
+   "en": "Do you want to be saved? Or do you want to go with him?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5211,10 +5211,10 @@
    "ptr": 54240,
    "form": "nul",
    "jp": "みこと「……あなたヒーローなんでしょ？<W10>」",
-   "en": "",
+   "en": "...You're a hero, aren't you?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5224,10 +5224,10 @@
    "ptr": 54260,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]は[人々/ひとびと]の<TIP229>[自主性/じしゅせい]を[重/おも]んじるヒーロー</TIP>なもので」",
-   "en": "",
+   "en": "Well, I'm a <TIP229>hero who respects people's autonomy</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5237,10 +5237,10 @@
    "ptr": 54280,
    "form": "nul",
    "jp": "ビッグ「[早/はや]く[女/おんな]を[渡/わた]せ」",
-   "en": "",
+   "en": "Hurry up and hand over the woman.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5250,10 +5250,10 @@
    "ptr": 55004,
    "form": "nul",
    "jp": "＊どうしよう……[全然/ぜんぜん]、[状況/じょうきょう]がわからない。\\n<B>でも、[僕/ぼく]はこの[子/こ]を[守/まも]らなきゃいけない。",
-   "en": "",
+   "en": "What do I do...? I've got no idea what's going on. <B>But I have to protect this girl.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5263,10 +5263,10 @@
    "ptr": 55024,
    "form": "nul",
    "jp": "＊なんかよくわからないけど、そうしなきゃいけない[気/き]がする。",
-   "en": "",
+   "en": "I don't really get it, but I just feel like I have to.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5276,10 +5276,10 @@
    "ptr": 55044,
    "form": "nul",
    "jp": "ビッグ「[女/おんな]を[渡/わた]せ」",
-   "en": "",
+   "en": "Hand over the woman.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5289,10 +5289,10 @@
    "ptr": 55520,
    "form": "nul",
    "jp": "＊ナパを[放/ほう]ってはおけない！\\n<B>[助/たす]けないと！",
-   "en": "",
+   "en": "I can't just leave Napa! <B>I've got to help her!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5302,10 +5302,10 @@
    "ptr": 55540,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]も[戦/たたか]うよ！<W15>」",
-   "en": "",
+   "en": "I'll fight, too!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5315,10 +5315,10 @@
    "ptr": 55560,
    "form": "nul",
    "jp": "ナパ「ココハマカセテ、イッテル！<W15>」",
-   "en": "",
+   "en": "I tell you, I handle this!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5328,10 +5328,10 @@
    "ptr": 55580,
    "form": "nul",
    "jp": "ルサンチ「ナパ……<W15>」",
-   "en": "",
+   "en": "Napa...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5341,10 +5341,10 @@
    "ptr": 56036,
    "form": "nul",
    "jp": "＊ナパがこんなに[苦/くる]しそうなのに……。",
-   "en": "",
+   "en": "Napa's in so much pain, and yet...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5354,10 +5354,10 @@
    "ptr": 56056,
    "form": "nul",
    "jp": "＊[駄目/だめ]だ！\\n<B>このまま[逃/に]げるなんて……[僕/ぼく]にはできない！",
-   "en": "",
+   "en": "No! <B>Running away like this... I can't do it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5367,10 +5367,10 @@
    "ptr": 56456,
    "form": "nul",
    "jp": "ビッグ「[渡/わた]せ」",
-   "en": "",
+   "en": "Give her to me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5380,10 +5380,10 @@
    "ptr": 56496,
    "form": "nul",
    "jp": "＊し……しっかりしろ！　この[子/こ]を[守/まも]るんだ！",
-   "en": "",
+   "en": "G... Get a grip! I've got to protect this girl!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5393,10 +5393,10 @@
    "ptr": 56536,
    "form": "nul",
    "jp": "ルサンチ「う……うおおおっ！」",
-   "en": "",
+   "en": "Uh... Uwooooh!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5406,10 +5406,10 @@
    "ptr": 56616,
    "form": "nul",
    "jp": "＊そこで[僕/ぼく]が[見/み]たのは……<B>[破壊/はかい]され[尽/つく]した[街/まち]とたくさんの[死体/したい]だった……。",
-   "en": "",
+   "en": "What I saw there was... <B>a city in ruins, and so many bodies...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5419,10 +5419,10 @@
    "ptr": 56636,
    "form": "nul",
    "jp": "＊『<TIP241>[非実在美少女/ひじつざいびしょうじょ]ＬＯＶＥ</TIP>』？",
-   "en": "",
+   "en": "'<TIP241>Nonexistent Beauties LOVE</TIP>'?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5432,10 +5432,10 @@
    "ptr": 56656,
    "form": "nul",
    "jp": "＊こここ、<B>ここ、<B>[鯉/こい][村/むら]さん……。\\n<B>しし、[死/し]んでる！？",
-   "en": "",
+   "en": "K-K-K, <B>K-Ko, <B>Koimura-san... <B>H-He's dead!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5445,10 +5445,10 @@
    "ptr": 56676,
    "form": "nul",
    "jp": "＊ここここ、こっちは……<B>は、は、[速水君/はやみくん]……！",
-   "en": "",
+   "en": "A-A-A-And over here... <B>H-H-Hayami-kun...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5458,10 +5458,10 @@
    "ptr": 56696,
    "form": "nul",
    "jp": "ルサンチ「……あ、あああっ！」",
-   "en": "",
+   "en": "...Ah, aaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5471,10 +5471,10 @@
    "ptr": 56716,
    "form": "nul",
    "jp": "＊これって……あのときみたいだ……。",
-   "en": "",
+   "en": "This is... just like back then...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5484,10 +5484,10 @@
    "ptr": 57720,
    "form": "nul",
    "jp": "＊[何/なに]が[起/お]こったの？",
-   "en": "",
+   "en": "What happened?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5497,10 +5497,10 @@
    "ptr": 57740,
    "form": "nul",
    "jp": "＊みんな、[動/うご]かないよ。\\n<B>[死/し]んじゃってるの？",
-   "en": "",
+   "en": "Nobody's moving. <B>Are they all dead?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5510,10 +5510,10 @@
    "ptr": 57760,
    "form": "nul",
    "jp": "＊こんなことになるんなら、[研究所/けんきゅうじょ]の[見学/けんがく]なんてやめればよかった。",
-   "en": "",
+   "en": "If I'd known this would happen, I'd never have come on the lab tour.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5523,10 +5523,10 @@
    "ptr": 57780,
    "form": "nul",
    "jp": "[女/おんな]「[誰/だれ]かいますかー？」",
-   "en": "",
+   "en": "Is anybody there?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5536,10 +5536,10 @@
    "ptr": 57820,
    "form": "nul",
    "jp": "かける（１２[歳/さい]）「[助/たす]けて……[助/たす]けて！」",
-   "en": "",
+   "en": "Help... Help me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5549,10 +5549,10 @@
    "ptr": 57840,
    "form": "nul",
    "jp": "かける（１２[歳/さい]）「[怖/こわ]いよぉ！　[嫌/いや]だよぉ！　[助/たす]けてよぉ！」",
-   "en": "",
+   "en": "I'm scared! I don't like it! Help meee!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5562,10 +5562,10 @@
    "ptr": 58592,
    "form": "nul",
    "jp": "＊[人/ひと]の[気配/けはい]が[消/き]えた[街/まち]で、[僕/ぼく]はずっと[泣/な]き[叫/さけ]び[続/つづ]けた。\\n<B>[世界/せかい]が[終/お]わる、その[時/とき]まで……。",
-   "en": "",
+   "en": "In a city with no sign of life, I went on crying and screaming. <B>Until the moment the world ended...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5575,10 +5575,10 @@
    "ptr": 58988,
    "form": "nul",
    "jp": "ルサンチ「それは、ちーちゃん[次第/しだい]だね」",
-   "en": "",
+   "en": "That's up to you, Chi-chan.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5588,10 +5588,10 @@
    "ptr": 59008,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[私/わたし]だって[別/べつ]にかける[君/くん]のことを[嫌/きら]いで[別/わか]れようと[思/おも]ったわけじゃないし<W15>」",
-   "en": "",
+   "en": "It's not like I wanted to break up because I hated you, Kakeru-kun...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5601,10 +5601,10 @@
    "ptr": 59028,
    "form": "nul",
    "jp": "ルサンチ「……でも、[鈴川/すずかわ]って[人/ひと]は？」",
-   "en": "",
+   "en": "...But what about that Suzukawa guy?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5614,10 +5614,10 @@
    "ptr": 59048,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[鈴川/すずかわ]さんはただの[先生/せんせい]よ。それ[以上/いじょう]でも[以下/いか]\\nでもないわ。[好/この]みじゃないし<W15>」",
-   "en": "",
+   "en": "Suzukawa-san is just my teacher. Nothing more, nothing less. He's not even my type.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5627,10 +5627,10 @@
    "ptr": 59068,
    "form": "nul",
    "jp": "ルサンチ「あいつ[悪/あく]の[秘密/ひみつ][組織/そしき]じゃなかったのか……？」",
-   "en": "",
+   "en": "So he wasn't with an evil secret organization...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5640,10 +5640,10 @@
    "ptr": 59088,
    "form": "nul",
    "jp": "[千里子/ちりこ]「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5653,10 +5653,10 @@
    "ptr": 59108,
    "form": "nul",
    "jp": "ルサンチ「なんでもない。なんでもない。ごめん、[言/い]い[過/す]ぎたよ」",
-   "en": "",
+   "en": "It's nothing. It's nothing. Sorry, I went too far.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5666,10 +5666,10 @@
    "ptr": 60060,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]、[彼女/かのじょ]が[出来/でき]たんだ」",
-   "en": "",
+   "en": "I've got a girlfriend now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5679,10 +5679,10 @@
    "ptr": 60080,
    "form": "nul",
    "jp": "[千里子/ちりこ]「えっ！？　そんなのって……！」",
-   "en": "",
+   "en": "What!? But that's...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5692,10 +5692,10 @@
    "ptr": 60100,
    "form": "nul",
    "jp": "＊おっ、ちーちゃん、[予想/よそう]よりいいリアクション。",
-   "en": "",
+   "en": "Ooh, Chi-chan's reaction is even better than I expected.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5705,10 +5705,10 @@
    "ptr": 60120,
    "form": "nul",
    "jp": "＊そう、これは<TIP258>ちょっとしたイタズラ</TIP>だ。",
-   "en": "",
+   "en": "Yep, this is just <TIP258>a harmless little prank</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5718,10 +5718,10 @@
    "ptr": 60140,
    "form": "nul",
    "jp": "＊[僕/ぼく]はずいぶん[悲/かな]しんだから、[少/すこ]しお[返/かえ]しをしたっていいはずだ。",
-   "en": "",
+   "en": "I went through a lot of heartache, so I've earned a little payback.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5731,10 +5731,10 @@
    "ptr": 60160,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん、[今/いま]のは[本当/ほんとう]の[話/はなし]じゃなくて」",
-   "en": "",
+   "en": "Chi-chan, what I just said wasn't really true, it was...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5744,10 +5744,10 @@
    "ptr": 60180,
    "form": "nul",
    "jp": "みこと「どうかした？」",
-   "en": "",
+   "en": "Is something wrong?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5757,10 +5757,10 @@
    "ptr": 60200,
    "form": "nul",
    "jp": "[千里子/ちりこ]「この[子/こ]なのね。この[子/こ]がかける[君/くん]の[新/あたら]しい[彼女/かのじょ]」",
-   "en": "",
+   "en": "So it's her. She's your new girlfriend, Kakeru-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5770,10 +5770,10 @@
    "ptr": 60220,
    "form": "nul",
    "jp": "ルサンチ「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5783,10 +5783,10 @@
    "ptr": 60240,
    "form": "nul",
    "jp": "ルサンチ「[違/ちが]う、[違/ちが]うんだよ。だから、[本当/ほんとう]の[話/はなし]じゃないんだって」",
-   "en": "",
+   "en": "No, no, it's not like that. I'm telling you, it isn't actually true.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5796,10 +5796,10 @@
    "ptr": 60260,
    "form": "nul",
    "jp": "[千里子/ちりこ]「じゃあ……[嘘/うそ]なの？」",
-   "en": "",
+   "en": "Then... it was a lie?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5809,10 +5809,10 @@
    "ptr": 60280,
    "form": "nul",
    "jp": "ルサンチ「そうそう！　[嘘/うそ]だよ！　[僕/ぼく]はちーちゃんと[一緒/いっしょ]に\\nいたいんだ！」",
-   "en": "",
+   "en": "Yeah, yeah! It was a lie! I want to be with you, Chi-chan!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5822,10 +5822,10 @@
    "ptr": 60300,
    "form": "nul",
    "jp": "[千里子/ちりこ]「それは、かける[君/くん][次第/しだい]よ」",
-   "en": "",
+   "en": "That's up to you, Kakeru-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5835,10 +5835,10 @@
    "ptr": 60320,
    "form": "nul",
    "jp": "ルサンチ「[僕/ぼく]だって[別/べつ]にちーちゃんのことを[嫌/きら]いで[別/わか]れようと[思/おも]ったわけじゃないし！」",
-   "en": "",
+   "en": "It's not like I wanted to break up because I hated you, Chi-chan!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5848,10 +5848,10 @@
    "ptr": 60340,
    "form": "nul",
    "jp": "[千里子/ちりこ]「……でも、この[子/こ]は？<W10>」",
-   "en": "",
+   "en": "...But what about this girl?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5861,10 +5861,10 @@
    "ptr": 60360,
    "form": "nul",
    "jp": "ルサンチ「[彼女/かのじょ]はただの[通/とお]りすがりだよっ。それ[以上/いじょう]でも[以下/いか]でもない。[好/この]みじゃないし」",
-   "en": "",
+   "en": "She's just a passerby. Nothing more, nothing less. She's not even my type.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5874,10 +5874,10 @@
    "ptr": 60380,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[言/い]い[訳/わけ]はもういいから」",
-   "en": "",
+   "en": "I've heard enough excuses.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5887,10 +5887,10 @@
    "ptr": 60400,
    "form": "nul",
    "jp": "ルサンチ「いや、[言/い]い[訳/わけ]じゃなくてさ……」",
-   "en": "",
+   "en": "No, it's not an excuse...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5900,10 +5900,10 @@
    "ptr": 60420,
    "form": "nul",
    "jp": "[千里子/ちりこ]「[確/たし]かに[別/わか]れましょうと[言/い]ったのは[私/わたし]。だけど、さっき[別/わか]れたばっかりで、あんまりじゃない」",
-   "en": "",
+   "en": "I know I'm the one who said we should break up. But we only just did. Isn't this a bit much?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5913,10 +5913,10 @@
    "ptr": 60440,
    "form": "nul",
    "jp": "ルサンチ「いや、だから……！」",
-   "en": "",
+   "en": "No, like I said...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5926,10 +5926,10 @@
    "ptr": 60460,
    "form": "nul",
    "jp": "[千里子/ちりこ]「さよなら、かける[君/くん]。[新/あたら]しい[彼女/かのじょ]とお[幸/しあわ]せに」",
-   "en": "",
+   "en": "Goodbye, Kakeru-kun. I hope you're happy with your new girlfriend.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5939,10 +5939,10 @@
    "ptr": 60480,
    "form": "nul",
    "jp": "ルサンチ「ちーちゃん、[待/ま]ってよ！　[誤解/ごかい]なんだって！」",
-   "en": "",
+   "en": "Chi-chan, wait! It's a misunderstanding!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5952,10 +5952,10 @@
    "ptr": 60500,
    "form": "nul",
    "jp": "みこと「[待/ま]って！　あなたには[役割/やくわり]が……」",
-   "en": "",
+   "en": "Wait! You have a role to play...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5965,10 +5965,10 @@
    "ptr": 60520,
    "form": "nul",
    "jp": "＊ちーちゃんは[見/み]つからなかった。",
-   "en": "",
+   "en": "I never found Chi-chan.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5978,10 +5978,10 @@
    "ptr": 60540,
    "form": "nul",
    "jp": "＊[僕/ぼく]はひとりぼっちになった。\\n<B>でも、[寂/さみ]しい[時間/じかん]はそれほど[長/なが]くなかった。",
-   "en": "",
+   "en": "I was all alone. <B>But I wasn't lonely for all that long.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5991,10 +5991,10 @@
    "ptr": 60560,
    "form": "nul",
    "jp": "＊なぜなら、この[数時間/すうじかん][後/ご]に、[世界/せかい]も[消/き]えてしまったからだ……。",
-   "en": "",
+   "en": "Because a few hours later, the world disappeared, too...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6004,10 +6004,10 @@
    "ptr": 63092,
    "form": "nul",
    "jp": "＊どうしよう、どう[答/こた]えよう……。",
-   "en": "",
+   "en": "What do I do? What do I say...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6017,10 +6017,10 @@
    "ptr": 63112,
    "form": "nul",
    "jp": "＊[僕/ぼく]がどんなに[辛/つら]かったか、ちーちゃんはわかってるのかな。\\n<B>そうだ、ちょっとちーちゃんをびっくりさせてやれ。",
-   "en": "",
+   "en": "Does Chi-chan even know how much it hurt? <B>I know, I'll give her a little scare.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6030,10 +6030,10 @@
    "ptr": 63516,
    "form": "nul",
    "jp": "＊ちーちゃんを[助/たす]けるためだ。\\n<B>この[子/こ]を[渡/わた]すしかない。",
-   "en": "",
+   "en": "It's to save Chi-chan. <B>I've got no choice but to hand this girl over.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6043,10 +6043,10 @@
    "ptr": 63536,
    "form": "nul",
    "jp": "＊[本間君/ほんまくん]だって[女/おんな]の[子/こ]を[傷/きず]つけたりはしないはずだ。\\n<B>いくらなんでも、そんなことは……。",
-   "en": "",
+   "en": "Even Honma-kun wouldn't hurt a girl. <B>Surely not even he would do that...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6056,10 +6056,10 @@
    "ptr": 63556,
    "form": "nul",
    "jp": "ルサンチ「<WV25>[本間君/ほんまくん]、この[子/こ]を[傷/きず]つけたりしないよね？<W18>」",
-   "en": "",
+   "en": "<WV25>Honma-kun, you're not going to hurt this girl, are you?<W18>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6069,10 +6069,10 @@
    "ptr": 63576,
    "form": "nul",
    "jp": "[千里子/ちりこ]「かける[君/くん]！　あなたはヒーローでしょ！　その[子/こ]を[助/たす]けなきゃ！」",
-   "en": "",
+   "en": "Kakeru-kun! You're a hero, aren't you!? You have to save that girl!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6082,10 +6082,10 @@
    "ptr": 63596,
    "form": "nul",
    "jp": "＊ちーちゃん……！",
-   "en": "",
+   "en": "Chi-chan...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6095,10 +6095,10 @@
    "ptr": 63616,
    "form": "nul",
    "jp": "＊そうだ、[僕/ぼく]は……。",
-   "en": "",
+   "en": "That's right, I'm...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6108,10 +6108,10 @@
    "ptr": 64360,
    "form": "nul",
    "jp": "＊この[子/こ]を[渡/わた]すわけにはいかない。\\n<B>でも、このままじゃちーちゃんが……。",
-   "en": "",
+   "en": "I can't hand this girl over. <B>But if I don't, Chi-chan will...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6121,10 +6121,10 @@
    "ptr": 64380,
    "form": "nul",
    "jp": "＊どちらかを[選/えら]ぶなんて、[僕/ぼく]にはできないよ。",
-   "en": "",
+   "en": "I can't choose between them. I just can't.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6134,10 +6134,10 @@
    "ptr": 64400,
    "form": "nul",
    "jp": "ルサンチ「[本間君/ほんまくん]、どうしてこんなことするんだよ！」",
-   "en": "",
+   "en": "Honma-kun, why are you doing this!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6147,10 +6147,10 @@
    "ptr": 64420,
    "form": "nul",
    "jp": "ルサンチ「お[願/ねが]いだからやめてよ……[本間君/ほんまくん]……」",
-   "en": "",
+   "en": "Please, I'm begging you, stop... Honma-kun...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6160,10 +6160,10 @@
    "ptr": 64440,
    "form": "nul",
    "jp": "[千里子/ちりこ]「かける[君/くん]！　あなたはヒーローでしょ！　その[子/こ]を[助/たす]けなきゃ！」",
-   "en": "",
+   "en": "Kakeru-kun! You're a hero, aren't you!? You have to save that girl!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6173,10 +6173,10 @@
    "ptr": 64460,
    "form": "nul",
    "jp": "ルサンチ「<WV30>ちーちゃん……<W15>」",
-   "en": "",
+   "en": "<WV30>Chi-chan...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6186,10 +6186,10 @@
    "ptr": 64480,
    "form": "nul",
    "jp": "＊そうだ、[僕/ぼく]は……。",
-   "en": "",
+   "en": "That's right, I'm...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6199,10 +6199,10 @@
    "ptr": 65244,
    "form": "nul",
    "jp": "＊ちーちゃんを[助/たす]けるためだ。\\n<B>この[子/こ]を[渡/わた]すしかない。",
-   "en": "",
+   "en": "It's to save Chi-chan. <B>I've got no choice but to hand this girl over.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6212,10 +6212,10 @@
    "ptr": 65264,
    "form": "nul",
    "jp": "＊……でも、それでちーちゃんは[喜/よろこ]んでくれるだろうか。",
-   "en": "",
+   "en": "...But would that make Chi-chan happy?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6225,10 +6225,10 @@
    "ptr": 65284,
    "form": "nul",
    "jp": "[千里子/ちりこ]「かける[君/くん]！　あなたはヒーローでしょ！　その[子/こ]を[助/たす]けなきゃ！」",
-   "en": "",
+   "en": "Kakeru-kun! You're a hero, aren't you!? You have to save that girl!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6238,10 +6238,10 @@
    "ptr": 65304,
    "form": "nul",
    "jp": "＊ちーちゃん……！",
-   "en": "",
+   "en": "Chi-chan...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6251,10 +6251,10 @@
    "ptr": 65324,
    "form": "nul",
    "jp": "＊そうだ、[僕/ぼく]は……。",
-   "en": "",
+   "en": "That's right, I'm...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6264,10 +6264,10 @@
    "ptr": 66028,
    "form": "nul",
    "jp": "ルサンチ「こうで、こうで、こう……っと」",
-   "en": "",
+   "en": "Like this, and like this, and... like this!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6277,10 +6277,10 @@
    "ptr": 66048,
    "form": "nul",
    "jp": "ルサンチ「ふーっ」",
-   "en": "",
+   "en": "Phew!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6290,10 +6290,10 @@
    "ptr": 66328,
    "form": "nul",
    "jp": "ルサンチ「こうで、こうで、こう……っと」",
-   "en": "",
+   "en": "Like this, and like this, and... like this!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6303,10 +6303,10 @@
    "ptr": 66348,
    "form": "nul",
    "jp": "ルサンチ「ふーっ」",
-   "en": "",
+   "en": "Phew!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6316,10 +6316,10 @@
    "ptr": 66628,
    "form": "nul",
    "jp": "ルサンチ「こうで、こうで、こう……っと」",
-   "en": "",
+   "en": "Like this, and like this, and... like this!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6329,10 +6329,10 @@
    "ptr": 66648,
    "form": "nul",
    "jp": "ルサンチ「ふーっ」",
-   "en": "",
+   "en": "Phew!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

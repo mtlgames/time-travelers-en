@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もしもしぃ？",
-   "en": "",
+   "en": "Hellooo?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ねぇねぇ[聞/き]いて！",
-   "en": "",
+   "en": "Hey, hey, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[暑/あつ]かったからまたアイス[食/た]べちゃった。\n[知/し]ってる？　『バリバリ[君/くん]セレブ』\nバリバリ[君/くん]の[新商品/しんしょうひん]なんだって。",
-   "en": "",
+   "en": "It was hot, so I had ice cream again. Heard of 'Crunchy-kun Celeb'? It's brand new.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "……ん？\nなに、その[顔/かお]。",
-   "en": "",
+   "en": "...Hm? What's that look for?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そうよ、そうですよ。\n[私/わたし]の[頭/あたま]の[中/なか]は、[数式/すうしき]と[甘/あま]いものしか\n[入/はい]っていませんよ。",
-   "en": "",
+   "en": "Yes, yes, that's right. There's nothing in my head but equations and sweets.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "でも、これだけは[聞/き]いて！\n……ほんとにセレブなんだよ。",
-   "en": "",
+   "en": "But just hear me out on this! ...It really is fit for a celeb.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[中/なか]にミルク[味/あじ]の[氷/こおり]が[入/はい]ってて、\n[食感/しょっかん]がバリバリなだけじゃないの。\nバリバリ[君/くん]なのに。",
-   "en": "",
+   "en": "It's got milk-flavored ice inside, so it's not just crunchy. From Crunchy-kun!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ああっ。\n[話/はな]してたらまた[食/た]べたくなっちゃった。",
-   "en": "",
+   "en": "Aah. Now that I've talked about it, I want another one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[食/た]べれば？",
-   "en": "",
+   "en": "Why not have one?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[太/ふと]るよ？",
-   "en": "",
+   "en": "You'll get fat, you know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うんっ！",
-   "en": "",
+   "en": "Yeah!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ちぇ……。",
-   "en": "",
+   "en": "Aw, man...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "なんで[黙/だま]るの？",
-   "en": "",
+   "en": "Why'd you go quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[何/なに]？ちょっと[待/ま]って！",
-   "en": "",
+   "en": "What? Hold on a sec!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "ごめん。[何/なん]か[呼/よ]んでるからもう[切/き]るね。",
-   "en": "",
+   "en": "Sorry. Someone's calling me, so I'll hang up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "じゃあね。",
-   "en": "",
+   "en": "See ya.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

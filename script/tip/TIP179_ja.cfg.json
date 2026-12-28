@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[宇宙物理学/うちゅうぶつりがく]などでは、[現在/げんざい]の[理論/りろん]で[予測/よそく]される[数値/すうち]と[実際/じっさい]に[観測/かんそく]された[重力/じゅうりょく]の[数値/すうち]に[差/さ]が[見/み]られること。この[世界/せかい]の２０１３[年/ねん]４[月/がつ]２８[日/にち]では、[世界中/せかいじゅう]の[重力波計測/じゅうりょくはけいそく]を[行/おこな]っている[研究機関/けんきゅうきかん]が[異常/いじょう]な[数値/すうち]を[検出/けんしゅつ]したが、その[原因/げんいん]は[不明/ふめい]とされている。",
-   "en": "",
+   "en": "In astrophysics and related fields, a difference between the gravity predicted by current theory and the gravity actually observed. In this world, on April 28, 2013, research institutions measuring gravitational waves all over the globe detected abnormal values, but the cause is said to be unknown.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

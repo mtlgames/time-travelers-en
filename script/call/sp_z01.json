@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもし。ちょうどよかった。\n[聞/き]きたいことがあるんだけど……。",
-   "en": "",
+   "en": "Hello? Perfect timing. There's something I want to ask you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "んーと……キミの[誕生日/たんじょうび]っていつ？",
-   "en": "",
+   "en": "Ummm... When's your birthday?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[教/おし]える",
-   "en": "",
+   "en": "Tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[教/おし]えない",
-   "en": "",
+   "en": "Don't tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "なるほどね。\n%s。",
-   "en": "",
+   "en": "I see, I see. %s.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ええーっ。",
-   "en": "",
+   "en": "Whaaat?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "なんで[隠/かく]すの？\nいいじゃん。[教/おし]えてよ。",
-   "en": "",
+   "en": "Why are you hiding it? Come on. Tell me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "[教/おし]える",
-   "en": "",
+   "en": "Tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[教/おし]えない",
-   "en": "",
+   "en": "Don't tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "なんで[隠/かく]すの？\nいいじゃん。[教/おし]えてよ。",
-   "en": "",
+   "en": "Why are you hiding it? Come on. Tell me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[教/おし]える",
-   "en": "",
+   "en": "Tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[教/おし]えない",
-   "en": "",
+   "en": "Don't tell her",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そっか。\nプレゼントを[渡/わた]すのは、ほら、[難/むずか]しいけど\nその[日/ひ]は[必/かなら]ずおめでとうコールするね。",
-   "en": "",
+   "en": "Okay. A present is, well, tricky, but I'll be sure to call and say happy birthday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "えっと、ちなみに[私/わたし]の[誕生日/たんじょうび]は９[月/がつ]１５[日/にち]ね。",
-   "en": "",
+   "en": "Um, by the way, my birthday's September 15th.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[当然/とうぜん]、[未来/みらい]からプレゼント[贈/おく]れなんて\n[無茶/むちゃ]なことは[言/い]わないよ。",
-   "en": "",
+   "en": "Of course, I won't ask for the impossible, like a present from the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "でも、キミも\nおめでとうコールしてくれると[嬉/うれ]しいな。\nじゃあ、またね。",
-   "en": "",
+   "en": "But I'd be happy if you'd give me a birthday call, too. Okay, see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

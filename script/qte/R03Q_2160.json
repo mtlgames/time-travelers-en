@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リアルライスヒーロー",
-   "en": "",
+   "en": "Real Rice Hero",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リアルワイフヒーロー",
-   "en": "",
+   "en": "Real Wife Hero",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リアルライフヒーロー",
-   "en": "",
+   "en": "Real Life Hero",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リア[充/じゅう]ライフヒーロー",
-   "en": "",
+   "en": "Real High Life Hero",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   }
  ]

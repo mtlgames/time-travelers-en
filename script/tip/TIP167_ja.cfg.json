@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[衆議院/しゅうぎいん]の[常任委員会/じょうにんいいんかい]の１つで、[内閣/ないかく]の[提出/ていしゅつ]する[予算案/よさんあん]の[審議/しんぎ]を[行/おこな]うことを[任務/にんむ]としている。ただし、[単純/たんじゅん]に[予算/よさん]の[数字/すうじ]のみを[扱/あつか]う[訳/わけ]ではなく、[予算/よさん]に[関/かか]わる[国政/こくせい]の[審議/しんぎ]ということで、[予算/よさん]とは[直接関係/ちょくせつかんけい]のない[事項/じこう]の[審議/しんぎ]も[行/おこな]われている。",
-   "en": "",
+   "en": "The Lower House Budget Committee, one of the standing committees of the House of Representatives, is charged with deliberating on the budget bills submitted by the Cabinet. It does not deal only with budget figures, however. As it deliberates on any affairs of state that involve the budget, it also takes up matters with no direct connection to it.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "もしもし？\n[暑/あつ]いねぇ……。",
-   "en": "",
+   "en": "Hello? It's so hot...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[飲料水/いんりょうすい]が[記録的/きろくてき]に[売/う]れてるって[言/い]うのも\n[頷/うなず]けるわ。",
-   "en": "",
+   "en": "No wonder they say drinks are selling in record numbers.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そう[言/い]えばペットボトル[飲料/いんりょう]のオマケって\n[年々豪華/ねんねんごうか]になってる[気/き]がするんだけど。",
-   "en": "",
+   "en": "You know, the freebies with bottled drinks seem to get fancier every year.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そっちの[世界/せかい]はどう？\nやっぱりオマケ[付/つ]きのお[菓子/かし]みたいに\nどっちがオマケだよ、みたいになってる？",
-   "en": "",
+   "en": "How's your world? Like candy with toys, where you can't tell which is the freebie?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "[大/たい]して[変/か]わらない",
-   "en": "",
+   "en": "Not all that different",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ジュースがオマケ",
-   "en": "",
+   "en": "The drink's the freebie",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ふーん……まぁ、そっか。\n[何事/なにごと]にも[限度/げんど]はあるよね。",
-   "en": "",
+   "en": "Hmm... Well, I guess so. There's a limit to everything.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "やっぱり！",
-   "en": "",
+   "en": "I knew it!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "でも、ジュースがおまけって、\nやりすぎじゃない？",
-   "en": "",
+   "en": "But isn't it going too far if the drink's the freebie?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "その『[興味/きょうみ]ありません』みたいな\nあからさまな[態度/たいど]、どうにかならない？\nまぁ、[確/たし]かにどうでもいい[話/はなし]だけど。",
-   "en": "",
+   "en": "Could you look any less interested? I mean, sure, it is pretty trivial.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[確/たし]かによくできてるし、[一/ひと]つ[買/か]っちゃうと\n[集/あつ]めたくなる[気持/きも]ちはわかるなぁ。",
-   "en": "",
+   "en": "They are really well made, and I get how buying one makes you want them all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "でも、この[調子/ちょうし]で[行/い]っちゃうと\nどんどんオマケもエスカレートするでしょ？",
-   "en": "",
+   "en": "But at this rate, the freebies will just keep getting bigger, won't they?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "そのうちアイドルと[握手/あくしゅ]ができる\nオマケとかついちゃったり。",
-   "en": "",
+   "en": "Before long, the freebie might be a handshake with an idol or something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "あっ！\n[充電切/じゅうでんき]れそうだから[切/き]るね。じゃねー。",
-   "en": "",
+   "en": "Oh! My battery's about to die, so I'm hanging up. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

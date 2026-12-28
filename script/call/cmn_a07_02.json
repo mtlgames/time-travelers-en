@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもし？　[今/いま]、[友/とも]だちとお[茶/ちゃ]してるんだ。",
-   "en": "",
+   "en": "Hello? I'm having tea with a friend.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "えっ？　[違/ちが]う[違/ちが]う！　ただの[友達/ともだち]！\nもー。なんですぐそうやって\n[決/き]め[付/つ]けるかなぁ……。",
-   "en": "",
+   "en": "Huh? No, no! Just a friend! Geez. Why do you always jump to conclusions...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "ごめん。[友達/ともだち]がうるさいから、もう[切/き]るね。\nまた[電話/でんわ]して。じゃね～。",
-   "en": "",
+   "en": "Sorry, my friend's bugging me, so I'd better go. Call me again. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ねぇねぇ。ハッブル[望遠鏡/ぼうえんきょう]って[分/わ]かる？\n１９９０[年/ねん]に[地上/ちじょう]６００キロの[大気圏外/たいきけんがい]に\n[打/う]ち[上/あ]げられた[天体望遠鏡/てんたいぼうえんきょう]なんだけどさ。",
-   "en": "",
+   "en": "Hey, know the Hubble telescope? It was launched in 1990, 600 km up, out in space.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "で、この[望遠鏡/ぼうえんきょう]のお[陰/かげ]でこれまで[宇宙/うちゅう]の[謎/なぞ]が\n[加速度的/かそくどてき]に[明/あ]かされてきたんだけど……。\n１９９９[年/ねん]に[故障/こしょう]しちゃってたんだ。",
-   "en": "",
+   "en": "It's been solving space's mysteries faster and faster... But it broke in 1999.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "それが、[昨日行/きのうおこな]われたサービスミッションで\n[修理/しゅうり]が[完了/かんりょう]したんだって！",
-   "en": "",
+   "en": "And yesterday, they finished repairing it on a servicing mission!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "それが[嬉/うれ]しいの？",
-   "en": "",
+   "en": "And that makes you happy?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[修理/しゅうり]したらいい[事/こと]あるの？",
-   "en": "",
+   "en": "What good does fixing it do?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "だって",
-   "en": "",
+   "en": "I mean,",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あれ？ [興味/きょうみ]なかった？",
-   "en": "",
+   "en": "Huh? Not interested?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "これでまた[ＮＡＳＡ/ナサ]のホームページに\n[銀河/ぎんが]の[写真/しゃしん]が[更新/こうしん]されていくって\n[考/かんが]えただけで[口元/くちもと]が[緩/ゆる]みっぱなしだよ。",
-   "en": "",
+   "en": "NASA's site will get new galaxy photos again! Just the thought has me grinning.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "あっ、もしかしたらもう[試験撮影/しけんさつえい]の[映像/えいぞう]とか\nアップされてるかも。",
-   "en": "",
+   "en": "Oh, maybe they've already uploaded some test shots.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[私/わたし]ちょっと[見/み]に[行/い]ってくる！\nじゃあ、またねー。",
-   "en": "",
+   "en": "I'm gonna go take a look! Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

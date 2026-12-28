@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あーあ……もう[着/つ]いちゃった。",
-   "en": "",
+   "en": "Awww... We're here already.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]は[本当/ほんとう]にありがと。\n……[天/あま]の[川/がわ]、きれいだったね。",
-   "en": "",
+   "en": "Thank you so much for today. ...The Milky Way was beautiful, wasn't it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "お[願/ねが]いがあるんだけど……いいかな。",
-   "en": "",
+   "en": "I have a favor to ask... Is that okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ちょっと、[顔/かお]を[近/ちか]づけてくれない？",
-   "en": "",
+   "en": "Could you lean in a little closer?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "いいから。[早/はや]く。",
-   "en": "",
+   "en": "Just do it. Hurry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "　　まことも画面に顔を寄せ唇のアップ。",
-   "en": "",
+   "en": "Makoto also leans in to the screen, close-up of her lips.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "じゃあ……おやすみ……",
-   "en": "",
+   "en": "Well... good night...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

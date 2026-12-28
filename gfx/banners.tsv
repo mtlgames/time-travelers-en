@@ -1,0 +1,24 @@
+# QTE command banners: black slanted letters with an orange rim, centred on the sprite
+@qte	-	-	font=sans-bi size=21 min=17 fill=000000 stroke=1:c8781e clear=alpha	-
+mem/psp/menu/qte_telop01.xa	000	95,0,277,40	@qte	Defuse the time bomb!
+mem/psp/menu/qte_telop02.xa	000	124,0,226,40	@qte	Stop the car!
+mem/psp/menu/qte_telop03.xa	000	122,0,223,40	@qte	Seize the wheel!
+mem/psp/menu/qte_telop04.xa	000	137,0,197,40	@qte	Dodge the attacks!
+mem/psp/menu/qte_telop05.xa	000	96,0,282,40	@qte	Throw a bigger tantrum!
+mem/psp/menu/qte_telop06.xa	000	112,0,251,40	@qte	Laugh in rhythm!
+mem/psp/menu/qte_telop07.xa	000	68,0,336,40	@qte	Dodge the soccer goal!
+# 08 and 09 share this texture; 09 gets its own line below through its quad
+mem/psp/menu/qte_telop08.xa	000	0,0,512,64	@qte	-
+mem/psp/menu/qte_telop08.xa	000	70,2,340,28	@qte	Dodge the mystery man's attacks!
+mem/psp/menu/qte_telop08.xa	000	140,34,220,28	@qte	Dodge the attacks!
+mem/psp/menu/qte_telop08.xa	000	quad 0.0	u=70,0,340,32 s=-170,-30,340,32	-
+mem/psp/menu/qte_telop09.xa	000	quad 0.0	u=140,32,220,32 s=-110,-30,220,32	-
+mem/psp/menu/qte_telop10.xa	000	94,0,281,40	@qte	Answer quickly and honestly!
+mem/psp/menu/qte_telop11.xa	000	108,0,252,40	@qte	Give Shinohara orders!
+mem/psp/menu/qte_telop12.xa	000	139,0,251,40	@qte	Save Harumi and Yota!
+mem/psp/menu/qte_telop13.xa	000	161,0,142,40	@qte	Dive in!
+mem/psp/menu/qte_telop14.xa	000	136,0,197,40	@qte	Clear the debris!
+mem/psp/menu/qte_telop15.xa	000	136,0,197,40	@qte	Choose a card!
+mem/psp/menu/qte_telop16.xa	000	152,0,166,40	@qte	Shoot Sawaki!
+mem/psp/menu/qte_telop17.xa	000	121,0,226,40	@qte	Defuse the bomb!
+mem/psp/menu/qte_telop18.xa	000	98,0,276,40	@qte	Defeat Big Hand!

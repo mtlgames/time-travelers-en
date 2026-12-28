@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[ＥＳＳ/イーエスエス]は[事態/じたい]に[対/たい]して[効率的/こうりつてき]な[対処/たいしょ]を[行/おこな]うため、[柔軟/じゅうなん]な[組織編成/そしきへんせい]が[行/おこな]われるが、[通常/つうじょう]１２[班/はん]で[構成/こうせい]されている。\\nそれぞれの[班/はん]は『[捜査班/そうさはん]』、[指揮/しき]にあたる[警部/けいぶ]もしくは[警部補/けいぶほ]は、『[捜査班長/そうさはんちょう]』と[呼/よ]ばれている。",
-   "en": "",
+   "en": "ESS organizes itself flexibly so that it can deal with any situation efficiently, but it normally consists of 12 squads.\\nEach of these is called an 'investigation squad,' and the inspector or assistant inspector in command is called the 'squad leader.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

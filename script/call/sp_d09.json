@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[今日/きょう]は[楽/たの]しかったよ。ありがと。",
-   "en": "",
+   "en": "I had fun today. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[楽/たの]しくなかった",
-   "en": "",
+   "en": "I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "また、どこか[行/い]こうね。",
-   "en": "",
+   "en": "Let's go somewhere again, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "え……そっか。\nなんかムリに[付/つ]き[合/あわ]せちゃったみたいでごめん。",
-   "en": "",
+   "en": "Oh... I see. Sorry. I guess I kinda dragged you along.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "……それじゃあ、[帰/かえ]るね。",
-   "en": "",
+   "en": "...Okay, I'm going home.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ちょっと……なんとか[言/い]ってよ。",
-   "en": "",
+   "en": "Hey... Say something, will you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[楽/たの]しくなかった",
-   "en": "",
+   "en": "I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "じゃあ、[帰/かえ]ろっか。",
-   "en": "",
+   "en": "Okay, shall we head home?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[家/うち]まで[送/おく]る",
-   "en": "",
+   "en": "I'll see you home",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "バイバイ",
-   "en": "",
+   "en": "Bye-bye",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うん。\n……ありがと。",
-   "en": "",
+   "en": "Yeah. ...Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "　　フェードアウト→自宅前",
-   "en": "",
+   "en": "Fade out, to the front of her house",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "うん。じゃあまたね。",
-   "en": "",
+   "en": "Yeah. Okay, see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[何/なに]、[帰/かえ]りたくないの？\nそんなムリ[言/い]わないでよ。",
-   "en": "",
+   "en": "What, you don't want to go home? Come on, you know we can't.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

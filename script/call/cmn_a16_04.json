@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ちょっと[聞/き]いてよ……。",
-   "en": "",
+   "en": "Listen to this...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[私/わたし]のお[母/かあ]さんって、\nたまに[予言者/よげんしゃ]みたいだったりするんだよね。",
-   "en": "",
+   "en": "You know, my mom can be like some kind of prophet sometimes.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[大/おお]きな[事件/じけん]とか[起/お]きる[前/まえ]に[予言/よげん]して、\nそれでホントに[当/あ]たったりするの。\nどう？信じられる？",
-   "en": "",
+   "en": "She'll predict some big event, and then it really happens. Can you believe it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "まぁ、\n[無敵/むてき]の[相場師/そうばし]って[呼/よ]ばれるぐらいだから、\nちょっとした[予知能力/よちのうりょく]でもあるのかもね。",
-   "en": "",
+   "en": "They do call her the invincible trader. Maybe she's a little bit psychic.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "すごいね",
-   "en": "",
+   "en": "That's amazing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "どうせ[偶然/ぐうぜん]でしょ？",
-   "en": "",
+   "en": "Just a coincidence, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "でもさ。",
-   "en": "",
+   "en": "But, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "それにさぁ……",
-   "en": "",
+   "en": "And besides...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "あれ？[誰/だれ]か[来/き]たみたい。",
-   "en": "",
+   "en": "Huh? I think someone's here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ごめんね。[切/き]るね？",
-   "en": "",
+   "en": "Sorry. I'm hanging up, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "こう[人/ひと]の[少/すく]ない[街/まち]に[出/で]ると\nもう[今年/ことし]も[終/お]わりだなって[実感/じっかん]しちゃうよね。",
-   "en": "",
+   "en": "When the streets are this empty, it really hits you that the year's almost over.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "この[時間/じかん]って、みんな[何/なに]してるのかな？",
-   "en": "",
+   "en": "What do you think everyone's doing right now?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[年越/としこし]そば[食/た]べてテレビ[観/み]てる",
-   "en": "",
+   "en": "New Year's Eve soba and TV",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[田舎/いなか]の[親戚/しんせき]と[集/あつ]まってる",
-   "en": "",
+   "en": "With family in the country",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "うん、[日本/にほん]の[年/とし]の[瀬/せ]のお[約束/やくそく]だよね。\n[親戚一同/しんせきいちどう][集/あつ]まって、[紅白/こうはく][観/み]ながら[年越/としこし]しそば。",
-   "en": "",
+   "en": "Yep, a classic New Year's Eve. All the relatives, the Kohaku, New Year's Eve soba.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "でも、ウチは[親戚/しんせき]とかいないから\nそういうのちょっと[憧/あこが]れるな。",
-   "en": "",
+   "en": "We don't have any relatives, though, so I kinda envy that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "[親戚/しんせき]とか[仲悪/なかわる]いの？",
-   "en": "",
+   "en": "Bad blood with relatives?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "そっか……ウチは[親戚/しんせき]とかいないから\nそういうのちょっと[憧/あこが]れるな。",
-   "en": "",
+   "en": "I see... We don't have any relatives, so I kinda envy that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "[親戚/しんせき]とか[仲悪/なかわる]いの？",
-   "en": "",
+   "en": "Bad blood with relatives?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "うーん、[仲悪/なかわる]いって[言/い]うか[存在/そんざい]しない？\n[違/ちが]うな……[存在/そんざい]がハッキリしない？",
-   "en": "",
+   "en": "Hmm, not bad blood, more like they don't exist? No... like we don't know if they do?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "お[母/かあ]さんが、[私/わたし]を[産/う]むより[前/まえ]の[記憶/きおく]を\n[失/な]くしちゃっててね。[親戚/しんせき]どころか、\nお[父/とう]さんの[存在/そんざい]すら[不明/ふめい]だよ。",
-   "en": "",
+   "en": "Mom lost her memory of life before me. Forget relatives, even my dad's a mystery.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "[悪/わる]い……",
-   "en": "",
+   "en": "Sorry...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "あーもう！\nそんなヘビーな[話/はなし]じゃないってば！",
-   "en": "",
+   "en": "Oh, come on! I'm telling you, it's nothing that heavy!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[当/とう]のお[母/かあ]さんがサッパリしてるし\nうらやましいっていうのも、\nにぎやかなことに[対/たい]してだけだから。",
-   "en": "",
+   "en": "Mom herself isn't bothered, and all I envy is how lively it sounds.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "ちょっと……キミがしんみりしないでよ……。",
-   "en": "",
+   "en": "Hey... Don't you go getting all gloomy on me...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "そうだ！　えっと……。",
-   "en": "",
+   "en": "I know! Um...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "あなたにお[聞/き]きします。\n[今年/ことし]を[振/ふ]り[返/かえ]って、なにかいいことは\nありましたか？",
-   "en": "",
+   "en": "Here is a question for you. Looking back on this year, did anything good happen?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "まことと[出会/であ]えた",
-   "en": "",
+   "en": "I got to meet Mikoto",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "[面白/おもしろ]いゲームをプレイ[中/ちゅう]",
-   "en": "",
+   "en": "I'm playing a fun game",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "……そう[言/い]うこと\n[聞/き]きたいわけじゃなかったんだけどな……",
-   "en": "",
+   "en": "...That's not really what I was asking for, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "えー！\n１[年/ねん]を[振/ふ]り[返/かえ]ってゲームしか\n[思/おも]い[出/だ]さないって、かなりヤバくない？",
-   "en": "",
+   "en": "Whaaat! A whole year, and all you can think of is a game? Isn't that pretty bad?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "もう！　つまんないなぁ……。\nほらほら、なんか[言/い]ってよ。",
-   "en": "",
+   "en": "Geez! You're no fun... Come on, come on, say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "あっ！　[電車/でんしゃ]きた。\n[車内/しゃない]での[通話/つうわ]はまずいから[一旦/いったん][切/き]るよ。\nじゃ、[現地/げんち]でね。",
-   "en": "",
+   "en": "Oh! Train's here. I shouldn't talk on board, so I'll hang up for now. See you there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "　　まこと電話を切る。（時間進行演出）→会場へ",
-   "en": "",
+   "en": "Makoto hangs up the phone. (time passes) -> to the venue",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

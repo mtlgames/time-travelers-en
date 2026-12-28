@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "この『タイムストップ』の[原因/げんいん]は、バスに\\n[乗/の]ってた[俺/おれ]の[行動/こうどう]のせいだ。さっきの[事故/じこ]\\n[同様/どうよう]、[君/きみ]のせいではない。<I>",
-   "en": "",
+   "en": "This 'Time Stop' happened because of what I did on the bus. Same as the accident before, it's not your fault.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "タイムトラベルチャートで、[時間/じかん]を[巻/ま]き[戻/もど]\\nし、[俺/おれ]が[犯/おか]した[間違/まちが]いを[君/きみ]の[手/て]で[正/ただ]して\\nくれ。<I>",
-   "en": "",
+   "en": "Turn back time with the Time Travel Chart, and set right the mistake I made.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

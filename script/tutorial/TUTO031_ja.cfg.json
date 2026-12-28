@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『ヘルプ』ではゲームの[遊/あそ]び[方/かた]についての\\n[説明/せつめい]を[確認/かくにん]できます。<I>",
-   "en": "",
+   "en": "'Help' explains how to play the game.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

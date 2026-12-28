@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[前/まえ]に[推進力不足/すいしんりょくぶそく]と[言/い]ってたよね",
-   "en": "",
+   "en": "You said it lacked thrust",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[前/まえ]に[推進力不足/すいしんりょくぶそく]と[言/い]ってたよね",
-   "en": "",
+   "en": "You said it lacked thrust",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "そうだねえ。\nでも、[結局一番重/けっきょくいちばんおも]いのは[推進剤/すいしんざい]……\nつまり、[燃料/ねんりょう]なんだよね。",
-   "en": "",
+   "en": "Yeah, I did. But in the end, the heaviest thing's the propellant... The fuel, I mean.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[確/たし]かにロケットが[軽量化/けいりょうか]できれば、\n[燃料/ねんりょう]も[多少/たしょう]は[減/へ]らせるだろうけど。",
-   "en": "",
+   "en": "Sure, if the rocket were lighter, I could cut the fuel a little.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "なるほど",
-   "en": "",
+   "en": "I see",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "そうなんだ",
-   "en": "",
+   "en": "Oh, really?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "とはいっても、ものすごい[大気摩擦/たいきまさつ]に\n[耐/た]えるだけの[強度/きょうど]は[必要/ひつよう]だし。\n[重量/じゅうりょう]と[強度/きょうど]のバランスはシビアでね。",
-   "en": "",
+   "en": "But it has to be strong enough to handle crazy air friction. It's a tough balance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

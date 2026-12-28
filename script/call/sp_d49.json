@@ -9,10 +9,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[雨/あめ]、[降/ふ]らなくてよかったね。",
-   "en": "",
+   "en": "I'm glad it didn't rain.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "うん。そうだね",
-   "en": "",
+   "en": "Yeah. Me too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "[実/じつ]はこっちは[降/ふ]ってる",
-   "en": "",
+   "en": "It's raining here, actually",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "もう……ガッカリだよ。",
-   "en": "",
+   "en": "Geez... What a letdown.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[言/い]ったよね？\n[隣/となり]にいるみたいにデートするって。",
-   "en": "",
+   "en": "Didn't I say? On our dates, we act like we're right next to each other.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[私/わたし]が[雨/あめ][降/ふ]ってないって[言/い]ったら[降/ふ]ってないの。\nもう、[気/き]をつけてよ。",
-   "en": "",
+   "en": "If I say it's not raining, it's not raining. Geez, be careful.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "ん？　[考/かんが]えごと？",
-   "en": "",
+   "en": "Hm? Lost in thought?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "うん。そうだね",
-   "en": "",
+   "en": "Yeah. Me too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "[実/じつ]はこっちは[降/ふ]ってる",
-   "en": "",
+   "en": "It's raining here, actually",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "ん？　[考/かんが]えごと？",
-   "en": "",
+   "en": "Hm? Lost in thought?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 1056,
    "form": "nul",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "でも、せっかくの[七夕祭/たなばたまつ]りなんだから\n[天/あま]の[川/がわ]が[見/み]えないと[意味/いみ]ないよね。",
-   "en": "",
+   "en": "But it's the Tanabata Festival. There's no point if we can't see the Milky Way.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[短冊/たんざく]も[濡/ぬ]れたら[願/ねが]いごとは[叶/かな]わなそうだし。",
-   "en": "",
+   "en": "And I don't think wishes come true if the wish strips get wet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "それに……",
-   "en": "",
+   "en": "Besides...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "きゃっ。",
-   "en": "",
+   "en": "Eek.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "まことをタッチする（ＤＳとＶＩＴＡのみ）",
-   "en": "",
+   "en": "Touch Mikoto (DS/VITA)",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "タッチしない。",
-   "en": "",
+   "en": "Don't touch.",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "……ありがと。",
-   "en": "",
+   "en": "...Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[浴衣/ゆかた]なんて[着慣/きな]れないから、\nちょっと[歩/ある]きにくいんだよね。",
-   "en": "",
+   "en": "I'm not used to wearing a yukata, so it's a bit hard to walk.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "よく[似合/にあ]ってるよ",
-   "en": "",
+   "en": "It looks great on you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "そ、そう？\n……ありがとう。",
-   "en": "",
+   "en": "Y-You think so? ...Thank you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "[何/なに]？　[黙/だま]りこくっちゃって……。\nもしかして[私/わたし]の[浴衣姿/ゆかたすがた]に\n[見/み]とれちゃってるわけ？",
-   "en": "",
+   "en": "What? You've gone all quiet... Can't take your eyes off me in my yukata, maybe?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "ちょっと[恥/は]ずかしいな……",
-   "en": "",
+   "en": "This is a little embarrassing...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "あのね……[実/じつ]は[友/とも]だちにも[誘/さそ]われてたんだ。\n[七夕祭/たなばたまつ]り、[一緒/いっしょ]に[行/い]こうって。",
-   "en": "",
+   "en": "You know... my friends actually asked me to go to the Tanabata Festival too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "[友達/ともだち]と[行/い]かなくて[大丈夫/だいじょうぶ]？",
-   "en": "",
+   "en": "Your friends won't mind?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "[鉢合/はちあ]わせたら[大変/たいへん]だ",
-   "en": "",
+   "en": "It'd be bad to run into them",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "うん、それは[大丈夫/だいじょうぶ]なんだけど、\n[彼氏/かれし]とデートなんじゃないか？って\nみんな[騒/さわ]いじゃって。",
-   "en": "",
+   "en": "Yeah, it's fine, but they all went wild, like, 'Ooh, got a date with your boyfriend?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[別/べつ]に[大変/たいへん]じゃないよ。\nキミは[堂々/どうどう]としてればいいの。",
-   "en": "",
+   "en": "It wouldn't be bad at all. Just hold your head high.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "キミとの[方/ほう]が[先約/せんやく]だったし。\n[私/わたし]って[結構/けっこう][律儀/りちぎ]なんだよ。",
-   "en": "",
+   "en": "I promised you first, after all. I'm pretty good about keeping my word, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "……それに、ずっと[楽/たの]しみにしてたし。",
-   "en": "",
+   "en": "...And I've been looking forward to it this whole time.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "あっ！　[電車/でんしゃ][来/き]たよ。\nじゃあ、[着/つ]いたらかけ[直/なお]すね。",
-   "en": "",
+   "en": "Oh! The train's here. Okay, I'll call you back when I get there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

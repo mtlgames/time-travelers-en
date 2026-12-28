@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもしぃ？",
-   "en": "",
+   "en": "Hellooo?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ねえ、[聞/き]いて、[聞/き]いて。\n[今日/きょう]、[部活/ぶかつ]の[後輩/こうはい]が[放/はな]った[矢/や]が\n[初/はじ]めて[的/まと]に[当/あ]たったんだけどさ！",
-   "en": "",
+   "en": "Hey, listen, listen! At club today, one of the younger kids hit their first target!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "その[子/こ]、[自分/じぶん]でも[信/しん]じられなかったみたいで、\n[弓/ゆみ]を[構/かま]えたまま、\nぼっーと、[放心状態/ほうしんじょうたい]だったんだよね。",
-   "en": "",
+   "en": "They couldn't believe it. They just stood there in a daze, bow still raised.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "それで[少/すこ]し[経/た]ってから[大喜/おおよろこ]びしちゃって、\nなんか、こっちまで[嬉/うれ]しくなっちゃった。",
-   "en": "",
+   "en": "Then it sank in and they were over the moon. It made me happy, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "よかったね",
-   "en": "",
+   "en": "That's great",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "それが？",
-   "en": "",
+   "en": "And?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "うんっ！",
-   "en": "",
+   "en": "Yeah!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[何/なに]、その[態度/たいど]～！",
-   "en": "",
+   "en": "What's with that attitude!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "なんで[黙/だま]るの？",
-   "en": "",
+   "en": "Why'd you go quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

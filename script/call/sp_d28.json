@@ -9,10 +9,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "[眩/まぶ]しい！\nやっぱり、[夏/なつ]の[日差/ひざ]しってすごいね。",
-   "en": "",
+   "en": "So bright! The summer sun really is something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1936,
    "form": "nul",
    "jp": "[水着/みずぎ]……かわいいね",
-   "en": "",
+   "en": "Your swimsuit... It's cute",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 1952,
    "form": "nul",
    "jp": "[水着/みずぎ]……セクシーだね",
-   "en": "",
+   "en": "Your swimsuit... It's sexy",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "そう？　ありがと……",
-   "en": "",
+   "en": "You think so? Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "……やだ。[何/なに][言/い]ってるの？",
-   "en": "",
+   "en": "...Hey. What are you saying?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "そんなにじっと[見/み]ないで。\nなんか、[恥/は]ずかしくなるでしょ。",
-   "en": "",
+   "en": "Don't stare so hard. It's embarrassing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "　　みこと胸元を押さえて",
-   "en": "",
+   "en": "Mikoto covers her chest",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1184,
    "form": "nul",
    "jp": "ちょっと！　どこ[見/み]てるの？",
-   "en": "",
+   "en": "Hey! Where are you looking?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "キミと[海/うみ]にくるから……ちょっと[頑張/がんば]ったんだ。",
-   "en": "",
+   "en": "I was going to the beach with you, so... I made a bit of an effort.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "じゃあ、まぁ……お[約束/やくそく]だけど……",
-   "en": "",
+   "en": "Okay, well... I know it's a cliche, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1232,
    "form": "nul",
    "jp": "[日焼/ひや]け[止/ど]めでも、[塗/ぬ]ってもらおうかな？",
-   "en": "",
+   "en": "Maybe I'll have you put some sunscreen on me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 1984,
    "form": "nul",
    "jp": "みことをタッチする（ＤＳとＶＩＴＡのみ）",
-   "en": "",
+   "en": "Touch Mikoto (DS, VITA only)",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 2000,
    "form": "nul",
    "jp": "タッチしない。",
-   "en": "",
+   "en": "Don't touch.",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "ひゃっ！",
-   "en": "",
+   "en": "Eek!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "くすぐったいよ！",
-   "en": "",
+   "en": "That tickles!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 1280,
    "form": "nul",
    "jp": "ちょっとタイム！　[待/ま]って！\n[周/まわ]りから[変/へん]な[人/ひと]に[思/おも]われちゃうって！",
-   "en": "",
+   "en": "Time out! Wait! People are going to think I'm a weirdo!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 1296,
    "form": "nul",
    "jp": "[日焼/ひや]け[止/ど]めは\nさすがにちょっと[無理/むり]があったね……",
-   "en": "",
+   "en": "Yeah, the sunscreen was asking a bit too much...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1312,
    "form": "nul",
    "jp": "さて！　[海/うみ]に[入/はい]ろ。",
-   "en": "",
+   "en": "All right! Let's get in the water.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1328,
    "form": "nul",
    "jp": "　　フェードアウト（時間進行演出）→フェードイン",
-   "en": "",
+   "en": "Fade out (time passes), then fade in",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1344,
    "form": "nul",
    "jp": "あー！　[疲/つか]れた！\nちょっと[座/すわ]って[休/やす]もうよ。",
-   "en": "",
+   "en": "Ahh! I'm beat! Let's sit down and rest a bit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1392,
    "form": "nul",
    "jp": "ぜーんぜん[見/み]えないけど、\nこの[海/うみ]の[向/む]こうってアメリカだよね。",
-   "en": "",
+   "en": "You can't see it at aaall, but America's across this sea, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 2016,
    "form": "nul",
    "jp": "ロサンゼルス[辺/あた]りかな？",
-   "en": "",
+   "en": "Around Los Angeles, maybe?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 2032,
    "form": "nul",
    "jp": "[何/なん]でそんな[当/あ]たり[前/まえ]のことを……",
-   "en": "",
+   "en": "Why state the obvious...?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1408,
    "form": "nul",
    "jp": "うん、そうだね。",
-   "en": "",
+   "en": "Yeah, that's right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 1424,
    "form": "nul",
    "jp": "……そう。[当/あ]たり[前/まえ]だよね。",
-   "en": "",
+   "en": "...Yeah. It is obvious, isn't it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1456,
    "form": "nul",
    "jp": "[地球半周/ちきゅうはんしゅう]……か……",
-   "en": "",
+   "en": "Halfway around the world... huh...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1488,
    "form": "nul",
    "jp": "[私/わたし]ね、[中学卒業/ちゅうがくそつぎょう]する[時/とき]に、\n[飛/と]び[級/きゅう]でボストンの[大学/だいがく]にこないかって\n[誘/さそ]われたんだ。",
-   "en": "",
+   "en": "After junior high, a college in Boston asked me to skip high school and go there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 2064,
    "form": "nul",
    "jp": "[断/ことわ]ったの？",
-   "en": "",
+   "en": "Did you turn it down?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 2080,
    "form": "nul",
    "jp": "[自慢/じまん]してる？",
-   "en": "",
+   "en": "Are you bragging?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1520,
    "form": "nul",
    "jp": "うん。[断/ことわ]っちゃった。",
-   "en": "",
+   "en": "Yeah. I turned it down.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 1536,
    "form": "nul",
    "jp": "でも[後悔/こうかい]はしてないよ。",
-   "en": "",
+   "en": "But I don't regret it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 1552,
    "form": "nul",
    "jp": "ボストンに[行/い]ってたら、\nキミと[出会/であ]えなかったと[思/おも]うし。",
-   "en": "",
+   "en": "If I'd gone to Boston, I don't think I'd have met you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1568,
    "form": "nul",
    "jp": "それに[私/わたし]ね……",
-   "en": "",
+   "en": "And besides, I...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 1584,
    "form": "nul",
    "jp": "[違/ちが]うよ。[自慢/じまん]じゃないって。",
-   "en": "",
+   "en": "No, I'm not. It's not bragging.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 1600,
    "form": "nul",
    "jp": "でね、そのお[誘/さそ]いは[断/ことわ]ったんだ。\nだって[私/わたし]ね……",
-   "en": "",
+   "en": "Anyway, I turned the offer down. Because, you see, I...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 1616,
    "form": "nul",
    "jp": "[私/わたし]ね……",
-   "en": "",
+   "en": "I...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 1648,
    "form": "nul",
    "jp": "お[母/かあ]さんが[大切/たいせつ]だから。",
-   "en": "",
+   "en": "Because my mom means a lot to me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 1664,
    "form": "nul",
    "jp": "……ほら、ずっとお[母/かあ]さんと[二人暮/ふたりぐら]しでしょ。",
-   "en": "",
+   "en": "...You know, it's always been just me and Mom.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 1680,
    "form": "nul",
    "jp": "[私/わたし]がいなくなったら、\nお[母/かあ]さん１[人/り]になっちゃうじゃん？",
-   "en": "",
+   "en": "If I were gone, Mom would be all alone, wouldn't she?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 1696,
    "form": "nul",
    "jp": "[科学者/かがくしゃ]への[道/みち]は、[私/わたし]の[大事/だいじ]な[夢/ゆめ]。でもね。",
-   "en": "",
+   "en": "Becoming a scientist is my big dream. But, you know...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 1712,
    "form": "nul",
    "jp": "お[母/かあ]さんを[一人/ひとり][残/のこ]して[海外/かいがい]に[行/い]ってまで、\n[急/いそ]いでなる[必要/ひつよう]もないかなって。",
-   "en": "",
+   "en": "I don't need to rush it so much that I'd go overseas and leave Mom all alone.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 1744,
    "form": "nul",
    "jp": "[私/わたし]、もったいないことしたかな？\nキミはどう[思/おも]う？",
-   "en": "",
+   "en": "Did I let a big chance slip by? What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": 2112,
    "form": "nul",
    "jp": "チャンスは[大事/だいじ]だ",
-   "en": "",
+   "en": "The chance matters",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": 2128,
    "form": "nul",
    "jp": "お[母/かあ]さんは[大事/だいじ]だ",
-   "en": "",
+   "en": "Your mom matters",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,10 +659,10 @@
    "ptr": 1760,
    "form": "nul",
    "jp": "うん、それはわかってる。",
-   "en": "",
+   "en": "Yeah, I know that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,10 +672,10 @@
    "ptr": 1776,
    "form": "nul",
    "jp": "でもね。[私/わたし]が[本当/ほんとう]に\nすごい[科学者/かがくしゃ]になれる[人間/にんげん]なら、\nチャンスは[必/かなら]ずまたくるって[思/おも]うんだ。",
-   "en": "",
+   "en": "But if I've really got it in me to be a great scientist, the chance will come again.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": 1792,
    "form": "nul",
    "jp": "そうだよね。\n[私/わたし]にとってはお[母/かあ]さんが[一番/いちばん][大事/だいじ]。",
-   "en": "",
+   "en": "Yeah. To me, Mom matters most.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": 1808,
    "form": "nul",
    "jp": "だから[今/いま]はめいっぱい[親孝行/おやこうこう]して\n[外国/がいこく][行/い]きはそのあとにゆっくり[考/かんが]える。",
-   "en": "",
+   "en": "So for now I'll be the best daughter I can, and think about going abroad after that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": 1856,
    "form": "nul",
    "jp": "……よし！　[頑張/がんば]るぞ！",
-   "en": "",
+   "en": "...Okay! I'm gonna do my best!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "ガンバレ",
-   "en": "",
+   "en": "Go for it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": 1872,
    "form": "nul",
    "jp": "うん。ありがと。",
-   "en": "",
+   "en": "Yeah. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": 1904,
    "form": "nul",
    "jp": "さてっと。じゃあ、そろそろ[帰/かえ]ろ！",
-   "en": "",
+   "en": "All righty. Okay, let's head home!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -776,10 +776,10 @@
    "ptr": 1920,
    "form": "nul",
    "jp": "　　フェードアウト→駅前へ",
-   "en": "",
+   "en": "Fade out, to the station front",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

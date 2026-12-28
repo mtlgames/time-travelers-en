@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "あ……あーあー。[聞/き]こえた？\n……[私/わたし]の[声/こえ]が[聞/き]きたかったんでしょ。\nじゃ、またね。",
-   "en": "",
+   "en": "Uh... Testing, testing. Did you hear that? ...You wanted to hear my voice, right? See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

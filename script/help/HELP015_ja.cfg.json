@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "１８[時以降/じいこう]では、[突然/とつぜん]、[物語/ものがたり]の[進行/しんこう]がストップして\\nしまう[場面/ばめん]があります。\\nこれを『タイムロック』と[呼/よ]びます。\\nタイムロックは、[他/ほか]の[主人公/しゅじんこう]の[物語/ものがたり]から[解除/かいじょ]する\\nことができます。",
-   "en": "",
+   "en": "From 18:00 on, there are scenes where the story suddenly stops. This is called a 'Time Lock'. A Time Lock can be lifted from another main character's story.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[他/ほか]の[主人公/しゅじんこう]の[物語/ものがたり]を[進/すす]めているとき、タイム\\nロックの[原因/げんいん]を[取/と]り[除/のぞ]くシーンまで[到達/とうたつ]すると、\\n『[ＴＩＭＥ　ＬＯＣＫ/タイムロック][解除/かいじょ]』の[表示/ひょうじ]が[出/で]ます。これが\\n[解除/かいじょ]された[合図/あいず]です。",
-   "en": "",
+   "en": "Play the other main characters' stories. When you reach the scene that removes the cause of the Time Lock, 'TIME LOCK lifted!' appears. This is the sign that you can go on.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[解除/かいじょ]の[鍵/かぎ]は[誰/だれ]の[物語/ものがたり]に[隠/かく]されているのか、あなたの\\n[推理力/すいりりょく]が[試/ため]されます。",
-   "en": "",
+   "en": "Whose story hides the key to lifting it? Your powers of deduction will be put to the test.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

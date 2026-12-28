@@ -1,0 +1,383 @@
+# Netleaks viewer comments. Vertical Japanese lines become rotated English (read top to bottom).
+# ASCII art and Latin text stay; in art that holds kana only the kana are replaced.
+# One comment can run over two cells: the generator list of chains is by screen position.
+@c	-	-	font=sans-s size=16 min=10 fill=a1a1a1 rot=90 clear=alpha	-
+@h	-	-	font=sans-s size=15 min=9 fill=a1a1a1 clear=alpha	-
+
+# ---- c05a_0040_c1 (000)
+sep/C05/psp/telop/c05a_0040_c1.xa	000	272,0,24,156	@c	It's fake, right?
+sep/C05/psp/telop/c05a_0040_c1.xa	000	272,168,24,232	@c	UGYAAAAAAAAAHHHHH
+sep/C05/psp/telop/c05a_0040_c1.xa	000	296,0,24,152	@c	*shaking*
+sep/C05/psp/telop/c05a_0040_c1.xa	000	296,160,25,280	@c	NOOOOOOOOOOOOOOOOOOO
+sep/C05/psp/telop/c05a_0040_c1.xa	000	344,0,24,80	@c	*gawk*
+sep/C05/psp/telop/c05a_0040_c1.xa	000	344,88,24,384	@c	I DON'T WANNA DIEEEEEEEEEEEEEEEE
+sep/C05/psp/telop/c05a_0040_c1.xa	000	368,0,24,208	@c	La la la, can't hear youuu
+sep/C05/psp/telop/c05a_0040_c1.xa	000	368,224,24,228	@c	This is no time to be eating!
+sep/C05/psp/telop/c05a_0040_c1.xa	000	392,264,25,164	@c	Wh-Whaaaaat?!
+sep/C05/psp/telop/c05a_0040_c1.xa	000	392,432,25,56	@c	omg
+sep/C05/psp/telop/c05a_0040_c1.xa	000	416,0,24,364	@c	Eeeeeeeeeeeeeeeeeeeeeeeek
+sep/C05/psp/telop/c05a_0040_c1.xa	000	416,376,25,102	@c	Life over
+sep/C05/psp/telop/c05a_0040_c1.xa	000	440,0,24,184	@c	STOOOOOOOOOP
+sep/C05/psp/telop/c05a_0040_c1.xa	000	440,200,24,124	@c	No freakin' way
+sep/C05/psp/telop/c05a_0040_c1.xa	000	440,336,24,104	@c	For real!?
+sep/C05/psp/telop/c05a_0040_c1.xa	000	464,0,24,264	@c	NOOOOOOOOOOOOOOOO
+sep/C05/psp/telop/c05a_0040_c1.xa	000	464,280,24,180	@c	NOOOOOOOOOO!
+sep/C05/psp/telop/c05a_0040_c1.xa	000	488,0,24,344	@c	NO WAAAAAAAAAAAAAAAAAAY
+sep/C05/psp/telop/c05a_0040_c1.xa	000	488,352,24,88	@c	Srsly?!
+sep/C05/psp/telop/c05a_0040_c1.xa	000	248,272,24,104	@c	I could die
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,272,23,21	@h size=13	AH
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,307,30,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	215,307,31,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,343,30,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	215,343,31,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,377,30,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	215,377,31,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,413,30,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	215,413,31,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	138,447,30,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	215,447,31,21	@h size=13	HYA
+sep/C05/psp/telop/c05a_0040_c1.xa	000	213,272,33,21	@h size=13	HYA
+
+# ---- c05a_0040_c1 (001)
+sep/C05/psp/telop/c05a_0040_c1.xa	001	32,0,24,281	@c	Serves you Tokyoites right lololol
+sep/C05/psp/telop/c05a_0040_c1.xa	001	56,0,24,296	@c	I live in Hokkaido, I win lololololol
+sep/C05/psp/telop/c05a_0040_c1.xa	001	80,0,25,364	@c	"Run," they say. The trains aren't even running!
+sep/C05/psp/telop/c05a_0040_c1.xa	001	104,0,24,240	@c	GYAAAAAAAAAAAAHHHH
+sep/C05/psp/telop/c05a_0040_c1.xa	001	104,248,25,208	@c	Huh? Vanish??????
+sep/C05/psp/telop/c05a_0040_c1.xa	001	128,24,24,432	@c	This scrolls fast, so: I'm wearing my sister's panties.
+sep/C05/psp/telop/c05a_0040_c1.xa	001	152,0,24,504	@c	IT'S THE END OF THE WORLD, HERE IT COMES ————————
+sep/C05/psp/telop/c05a_0040_c1.xa	001	176,0,24,332	@c	AAAAAAAAAAAAAAAAAAAHHHHHHH
+sep/C05/psp/telop/c05a_0040_c1.xa	001	204,0,28,197	@c	Short life... orz
+sep/C05/psp/telop/c05a_0040_c1.xa	001	208,264,24,220	@c	RUUUUUUUUUUUUN!
+sep/C05/psp/telop/c05a_0040_c1.xa	001	232,264,24,245	@c	What? Tokyo's gonna vanish...?
+sep/C05/psp/telop/c05a_0040_c1.xa	001	232,0,24,236	@c	asdfghjkl;';p
+
+# ---- c05a_2080_c3
+sep/C05/psp/telop/c05a_2080_c3.xa	000	232,0,24,332	@c	No no no! Giving up is a no-no!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	232,344,24,136	@c	GO FOR IIIT
+sep/C05/psp/telop/c05a_2080_c3.xa	000	208,0,25,274	@c	I'll hang in there, so you do too
+sep/C05/psp/telop/c05a_2080_c3.xa	000	184,0,24,296	@c	Don't let him get to you! That's what he wants!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	184,304,25,184	@c	Oh crap, oh crap.
+sep/C05/psp/telop/c05a_2080_c3.xa	000	160,0,24,240	@c	I'm coming, just hold on!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	160,240,24,248	@c	Go go go, Hina-chan!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	136,0,25,68	@c	FIGHT
+sep/C05/psp/telop/c05a_2080_c3.xa	000	112,0,24,368	@c	You can do it! You can do it! You absolutely can!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	88,0,24,429	@c	Ignore him! It's just some story the makeup guy made up!
+sep/C05/psp/telop/c05a_2080_c3.xa	000	64,0,24,325	@c	Skeleton, my butt. Quit acting all see-through!
+
+# ---- c05a_2080_c5
+sep/C05/psp/telop/c05a_2080_c5.xa	000	488,0,24,300	@c	Don't give up! Don't you give up, man!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	488,312,24,176	@c	One big push now
+sep/C05/psp/telop/c05a_2080_c5.xa	000	468,0,20,228	@c	Just try a little harder!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	464,232,24,256	@c	Get serious and you'll change!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	440,0,24,336	@c	You're so close now, just a bit more!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	440,336,25,176	@c	Get more fired up!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	416,0,25,408	@c	I'm holding it in too, and I'm about to wet myself!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	392,0,24,512	@c	Somebody ask him how long that skeleton makeup took him!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	368,0,24,308	@c	When you're scared, sing a song and relax
+sep/C05/psp/telop/c05a_2080_c5.xa	000	368,320,24,144	@c	Way scarier, lol.
+sep/C05/psp/telop/c05a_2080_c5.xa	000	344,0,24,456	@c	When people get fired up, they meet their true selves!
+sep/C05/psp/telop/c05a_2080_c5.xa	000	320,0,24,512	@c	Next to that face paint of his, my ugly mug is waaay
+sep/C05/psp/telop/c05a_2080_c5.xa	000	296,0,24,408	@c	Turn your sadness into anger and stand up, Hina-chan!
+
+# ---- c05a_3010_c3
+sep/C05/psp/telop/c05a_3010_c3.xa	000	488,0,24,192	@c	We're watching over you!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	488,192,24,256	@c	Get serious and you'll change!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	464,0,24,340	@c	You're so close now, just a bit more!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	440,0,24,392	@c	Hina-chan, if you see this comment, wave at us~!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	416,0,24,416	@c	However rough the road, let's walk it with a smile!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	395,0,22,432	@c size=15	Sing "Udon Is a Side Dish" right in Skeleton's face!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,0,26,20	@h	H
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,69,26,20	@h	I
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,139,26,20	@h	N
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,210,26,20	@h	A
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,279,26,19	@h	!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,348,26,20	@h	G
+sep/C05/psp/telop/c05a_3010_c3.xa	000	340,420,26,19	@h	O
+sep/C05/psp/telop/c05a_3010_c3.xa	000	196,418,28,21	@h	G
+sep/C05/psp/telop/c05a_3010_c3.xa	000	196,489,28,21	@h	O!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	455,448,52,22	@h size=14	SLAP
+sep/C05/psp/telop/c05a_3010_c3.xa	000	296,0,24,488	@c	Stop Skeleton right here and that's Pulitzer material!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	272,0,24,344	@c	Even if you're scared, don't let it show!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	272,352,24,152	@c	Don't you lose!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	250,0,22,476	@c size=15	I'm gonna go flatten those terrorists at the station too!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	224,0,25,392	@c	Turn your sadness into anger and stand up, Hina-chan!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	200,264,25,144	@c	sense of unity!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	152,336,24,176	@c	One big push now
+sep/C05/psp/telop/c05a_3010_c3.xa	000	120,0,25,268	@c	Gooo! You can do it if you try!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	96,0,25,208	@c	Hina, get up already!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	96,208,24,80	@c	I feel a
+sep/C05/psp/telop/c05a_3010_c3.xa	000	72,0,25,280	@c	we're only useless nobodies anyway.
+sep/C05/psp/telop/c05a_3010_c3.xa	000	48,0,25,304	@c	We're rooting for you, Hina. Mobs are scary, but
+sep/C05/psp/telop/c05a_3010_c3.xa	000	24,0,24,288	@c	Do your best for handsome me too!
+sep/C05/psp/telop/c05a_3010_c3.xa	000	0,0,24,300	@c	It's OK. He's just a flesh-and-blood human.
+
+# ---- c05a_3030_c31
+sep/C05/psp/telop/c05a_3030_c31.xa	000	488,0,24,168	@c	Skeleton's her BF?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	488,176,24,336	@c	Isn't Hina in with the terrorists too?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	464,0,24,240	@c	Isn't this whole thing rigged?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	464,248,24,260	@c	lolll what a total farce lmaooo
+sep/C05/psp/telop/c05a_3030_c31.xa	000	440,0,24,116	@c	I'm so let down
+sep/C05/psp/telop/c05a_3030_c31.xa	000	440,176,24,332	@c	Hey, Hina. Explain what's going on!
+sep/C05/psp/telop/c05a_3030_c31.xa	000	416,0,24,280	@c	What? Who the heck is Shunsuke?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	416,288,25,220	@c	So it was all staged? GG
+sep/C05/psp/telop/c05a_3030_c31.xa	000	392,0,24,328	@c	So Hina-chan's boyfriend = Skeleton?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	392,344,25,164	@c	Epic troll alert lol
+sep/C05/psp/telop/c05a_3030_c31.xa	000	368,0,24,328	@c	Huh? The space elevator's a dummy? What?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	344,0,25,296	@c	Whaaat? Too many twists to follow
+sep/C05/psp/telop/c05a_3030_c31.xa	000	344,296,24,216	@c	Huh? What's wrong, Hina?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	320,0,24,400	@c	Quantum energy? What's that, is it tasty?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	296,0,24,320	@c	Skeleton's real face is mega hot lololol
+sep/C05/psp/telop/c05a_3030_c31.xa	000	272,0,24,416	@c	You match-fixing jerk! Nothing but fixed matches!
+sep/C05/psp/telop/c05a_3030_c31.xa	000	248,0,24,304	@c	Screw you! Gimme back my tears, dammit!
+sep/C05/psp/telop/c05a_3030_c31.xa	000	224,0,25,284	@c	Huh? This was all booked in advance?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	200,0,25,248	@c	Hey hey, what's this about?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	200,256,25,256	@c	Hey, Hina-chan. What happened?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	176,0,25,288	@c	What the? What just happened?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	152,0,24,312	@c	This plot's so bad I spat out my tea lololol
+sep/C05/psp/telop/c05a_3030_c31.xa	000	128,0,24,280	@c	What's this twist while I was in the john?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	104,0,24,280	@c	You'd better not make me angry.
+sep/C05/psp/telop/c05a_3030_c31.xa	000	80,0,24,260	@c	So the terrorists staged it?
+sep/C05/psp/telop/c05a_3030_c31.xa	000	56,0,24,304	@c	What a magnificent trolling lololololol
+sep/C05/psp/telop/c05a_3030_c31.xa	000	32,0,25,168	@c	Comedy couple lol
+
+# ---- c05a_3030_c4
+sep/C05/psp/telop/c05a_3030_c4.xa	000	488,0,24,256	@c	Hina-chan has a boyfriend?!
+sep/C05/psp/telop/c05a_3030_c4.xa	000	488,256,24,64	@c	Yup.
+sep/C05/psp/telop/c05a_3030_c4.xa	000	488,328,24,128	@c	Hina has a life?
+sep/C05/psp/telop/c05a_3030_c4.xa	000	464,0,24,328	@c	Hey, they're showing this on TV Five
+sep/C05/psp/telop/c05a_3030_c4.xa	000	440,0,24,344	@c	lolololol what is this plot twist lolololol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	352,0,24,368	@c	Well, sure. She is a TV announcer, after all...
+sep/C05/psp/telop/c05a_3030_c4.xa	000	296,8,36,21	@h	DU
+sep/C05/psp/telop/c05a_3030_c4.xa	000	296,274,36,37	@h	N!
+sep/C05/psp/telop/c05a_3030_c4.xa	000	212,40,52,21	@h	IT'S
+sep/C05/psp/telop/c05a_3030_c4.xa	000	212,111,52,21	@h	SO
+sep/C05/psp/telop/c05a_3030_c4.xa	000	212,180,52,21	@h	OVER
+sep/C05/psp/telop/c05a_3030_c4.xa	000	394,4,34,142	@c	Wh-What?!
+sep/C05/psp/telop/c05a_3030_c4.xa	000	396,188,30,104	@c	EHHHHHHH
+sep/C05/psp/telop/c05a_3030_c4.xa	000	396,314,30,108	@c	HHHHHHHH
+sep/C05/psp/telop/c05a_3030_c4.xa	000	298,368,24,79	@c	BANG!
+sep/C05/psp/telop/c05a_3030_c4.xa	000	168,0,25,344	@c	lololol this is totally on TV right now lolololol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	145,0,23,288	@c	But who's the guy? A pro athlete?
+sep/C05/psp/telop/c05a_3030_c4.xa	000	112,0,33,168	@c	Love at first sight... orz
+sep/C05/psp/telop/c05a_3030_c4.xa	000	88,0,25,328	@c	I was an idiot to fall for her, even for a sec...
+sep/C05/psp/telop/c05a_3030_c4.xa	000	64,0,24,288	@c	All the dateless guys are wailing lolololol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	40,0,24,384	@c	No way lol my comment got shown on TV lolololol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	120,176,24,320	@c	TV Five is on Netleaks lol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	96,328,25,160	@c	What a confession!
+sep/C05/psp/telop/c05a_3030_c4.xa	000	16,232,24,204	@c	La la, can't hear youuu
+sep/C05/psp/telop/c05a_3030_c4.xa	000	216,248,24,200	@c	Give me back my heart lol
+sep/C05/psp/telop/c05a_3030_c4.xa	000	240,248,24,256	@c	Heyyy, is everybody watching~?
+
+# ---- c05a_3040_c1 (000)
+sep/C05/psp/telop/c05a_3040_c1.xa	000	488,0,24,332	@c	I'll believe in Hina-chan just a little longer!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	488,336,24,176	@c	I believe in you, Hina.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	464,0,24,440	@c	I've cheered this far. I'll cheer for you to the very end.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	440,0,25,240	@c	We're counting on youuuuuuu
+sep/C05/psp/telop/c05a_3040_c1.xa	000	440,240,25,236	@c	I'm in my sixties and rooting too
+sep/C05/psp/telop/c05a_3040_c1.xa	000	416,0,24,216	@c	Honestly, sorry I doubted you.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	416,224,24,232	@c	You'd better stop it, no matter what!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	392,0,25,344	@c	We humbly await your safe return
+sep/C05/psp/telop/c05a_3040_c1.xa	000	368,0,24,268	@c	I believe in Hina-chan too!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	368,304,25,204	@c	I'll keep believing in Fushimi.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	344,0,24,328	@c	I don't care if you're taken. Marry me.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	344,328,25,180	@c	You can totally do it
+sep/C05/psp/telop/c05a_3040_c1.xa	000	320,0,24,344	@c	No matter what anyone says, till the very end,
+sep/C05/psp/telop/c05a_3040_c1.xa	000	296,0,25,332	@c	Whether Tokyo's done for comes down to this!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	272,0,25,248	@c	Believing in her is well worth it!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	272,256,24,208	@c	You'd better stop it!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	248,0,25,384	@c	Only Hina-chan can stop Skeleton!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	224,304,25,208	@c	Aww, you guys are all so nice
+sep/C05/psp/telop/c05a_3040_c1.xa	000	200,0,25,179	@c	Go get 'em, Hina-chan
+sep/C05/psp/telop/c05a_3040_c1.xa	000	128,0,24,480	@c	Hina-chan, ditch those terrorist creeps and come to my place
+sep/C05/psp/telop/c05a_3040_c1.xa	000	104,0,24,380	@c	I'll make udon and wait for you to come home, Hina-chan.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	80,0,24,328	@c	Let's all believe in her. In Hina-chan.
+sep/C05/psp/telop/c05a_3040_c1.xa	000	56,0,25,264	@c	It's OK. We've all got your back
+sep/C05/psp/telop/c05a_3040_c1.xa	000	56,272,25,236	@c	Be careful, Hina-chan!
+sep/C05/psp/telop/c05a_3040_c1.xa	000	32,0,25,256	@c	*pant pant* ...Hina, so cute, Hina
+sep/C05/psp/telop/c05a_3040_c1.xa	000	8,0,24,416	@c	I'll read the room too and believe just a little longer.
+
+# ---- c05a_3040_c1 (001)
+sep/C05/psp/telop/c05a_3040_c1.xa	001	232,0,24,480	@c	Hina, whatever happens, please stop Skeletooooooon!
+sep/C05/psp/telop/c05a_3040_c1.xa	001	208,0,24,208	@c	We've got your back
+sep/C05/psp/telop/c05a_3040_c1.xa	001	185,3,23,20	@h	W
+sep/C05/psp/telop/c05a_3040_c1.xa	001	185,108,23,21	@h	I
+sep/C05/psp/telop/c05a_3040_c1.xa	001	185,218,23,25	@h	N
+sep/C05/psp/telop/c05a_3040_c1.xa	001	185,334,23,21	@h	!
+sep/C05/psp/telop/c05a_3040_c1.xa	001	160,0,24,300	@c	Hina, if you stop Tokyo from vanishing,
+sep/C05/psp/telop/c05a_3040_c1.xa	001	136,0,24,228	@c	I'll tell the police everything.
+sep/C05/psp/telop/c05a_3040_c1.xa	001	112,0,24,340	@c	So you'd better not lose, no matter what!
+
+# ---- r05a_3010_c105 (000)
+sep/R05/psp/telop/r05a_3010_c105.xa	000	488,0,24,216	@c	WOOOOOOOOOOO!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	488,216,24,265	@c	You're so cool! Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	464,0,25,344	@c	Res-sen-ti! Res-sen-ti! Res-sen-ti!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	464,344,25,136	@c	I'm in love!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	440,0,24,176	@c	You are justice!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	440,176,25,224	@c	Res-sen-ti! Res-sen-ti!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	416,0,24,220	@c	Oh man. My eyes are sweating...
+sep/R05/psp/telop/r05a_3010_c105.xa	000	416,216,24,152	@c	Yeah! Attaboy!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	416,368,25,144	@c	a gallon of
+sep/R05/psp/telop/r05a_3010_c105.xa	000	368,472,24,40	@c	'em!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	392,0,24,512	@c	I'M GETTING SO PUMPED AAAAAAAAAH lololololol
+sep/R05/psp/telop/r05a_3010_c105.xa	000	368,0,24,408	@c	It's a festival! A festival! Heave-ho! Heave-ho!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	368,408,24,64	@c	YEAH
+sep/R05/psp/telop/r05a_3010_c105.xa	000	344,0,25,512	@c	GOOOOOOOO! RESSENTIIIIIIIIIIIIIIII MAAAAAAAAA
+sep/R05/psp/telop/r05a_3010_c105.xa	000	320,0,25,40	@c	AN
+sep/R05/psp/telop/r05a_3010_c105.xa	000	320,40,24,328	@c	You can do it! You've got this! Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	248,352,25,160	@c	My hot tears won't
+sep/R05/psp/telop/r05a_3010_c105.xa	000	224,0,24,296	@c	You, you're the real hero!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	224,296,25,216	@c	Justice always wins in the end!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	200,0,24,384	@c	WOOOOOOOOO! Now I'm all fired up!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	200,384,24,128	@c	stop! I've cried
+sep/R05/psp/telop/r05a_3010_c105.xa	000	176,0,25,232	@c	I know justice will win!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	176,232,24,248	@c	JUS - TICE! JUS - TICE!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	152,0,24,400	@c	He's a hero! This guy's a genuine, bona fide hero!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	152,440,25,72	@c	Ressenti
+sep/R05/psp/telop/r05a_3010_c105.xa	000	128,0,24,288	@c	Yeah! Go! Ressenti☆Maaan!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	128,296,24,216	@c	Fight for your justice!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	104,16,25,496	@c	All I can do is cheer. Where do I put all this frustration
+sep/R05/psp/telop/r05a_3010_c105.xa	000	80,0,25,112	@c	of mine?!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	80,112,24,396	@c	Ressenti, heave-ho! Hero, heave-ho!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	56,8,25,504	@c	Put your guts into it! That's all it takes! Your fear will
+sep/R05/psp/telop/r05a_3010_c105.xa	000	32,0,24,160	@c	vanish! Hang in!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	32,160,24,152	@c	Chant Ressenti!
+sep/R05/psp/telop/r05a_3010_c105.xa	000	8,0,25,308	@c	Fight! Fight! Res-sen-ti!
+
+# ---- r05a_3010_c105 (001)
+sep/R05/psp/telop/r05a_3010_c105.xa	001	8,16,24,496	@c	How can this lame guy's fight be getting me so fired up
+sep/R05/psp/telop/r05a_3010_c105.xa	001	56,472,25,40	@c	?!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	56,0,25,448	@c	This scrolls fast, so: I'm wearing my mom's underwear.
+sep/R05/psp/telop/r05a_3010_c105.xa	001	80,0,24,508	@c	We'll be living witnesses! Make a legend! Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	104,0,24,180	@c	could be so cool!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	104,192,25,320	@c	We can win! We can totally win this one!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	128,0,25,512	@c	Whoa! I never knew "justice," a word I thought was lame,
+sep/R05/psp/telop/r05a_3010_c105.xa	001	202,111,26,75	@c	GO GO!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	333,174,24,76	@c	GO GO!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	333,378,24,73	@c	Ressenti
+sep/R05/psp/telop/r05a_3010_c105.xa	001	264,352,25,160	@c	Ressenti☆Man, you
+sep/R05/psp/telop/r05a_3010_c105.xa	001	240,352,25,136	@c	are justice!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	216,352,25,160	@c	Hang in there, Lord
+sep/R05/psp/telop/r05a_3010_c105.xa	001	192,352,25,112	@c	Ressenti!
+sep/R05/psp/telop/r05a_3010_c105.xa	001	168,352,24,160	@c	God, Buddha, Ressen
+
+# ---- r05a_3010_c3 (000)
+sep/R05/psp/telop/r05a_3010_c3.xa	000	488,0,24,392	@c	He looks weak, but... we've got no choice but to trust him!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	464,0,24,112	@c	Counting on you!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	464,112,26,128	@c	Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	464,240,25,208	@c	You'd better win this!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	440,0,25,176	@c	Protect Tokyo!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	440,176,25,296	@c	Ressenti☆Man, GO FIGHT!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	416,0,25,481	@c	Even Hina-chan did it! You can too, Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	392,0,26,501	@c	Whoa. For a sec that pudgy body of his looked totally ripped lol
+sep/R05/psp/telop/r05a_3010_c3.xa	000	368,0,27,264	@c	Show some chubby-guy pride!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	368,296,25,216	@c	Show us your manly pride!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	344,0,24,468	@c	He's kinda unreliable... but right now it's all up to him!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	320,0,25,512	@c	Somehow his looks make him way more relatable than a real hero
+sep/R05/psp/telop/r05a_3010_c3.xa	000	296,8,25,504	@c	His costume's American-comic style, but that body reeks of the 80s
+sep/R05/psp/telop/r05a_3010_c3.xa	000	272,8,25,504	@c	I'm a slacker NEET pushing forty, but if there's a tomorrow,
+sep/R05/psp/telop/r05a_3010_c3.xa	000	248,0,25,73	@c	job hunt
+sep/R05/psp/telop/r05a_3010_c3.xa	000	248,80,25,348	@c	I've seen this guy walking around town!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	224,0,25,232	@c	Protect our Tokyo!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	224,272,25,240	@c	I'm trusting him with my life!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	200,0,25,328	@c	You'd better take down that big lug!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	200,384,25,128	@c	GG, normie lol
+sep/R05/psp/telop/r05a_3010_c3.xa	000	176,0,27,332	@c	I don't wanna die either, so I'm rooting for ya!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	80,0,24,361	@c	I'm lol get lol ting lol pum lol ped lolololol
+sep/R05/psp/telop/r05a_3010_c3.xa	000	56,0,25,456	@c	You have to win! I've got my first date ever next week!
+sep/R05/psp/telop/r05a_3010_c3.xa	000	32,0,25,380	@c	It's OK to believe Tokyo will be saved... right?
+sep/R05/psp/telop/r05a_3010_c3.xa	000	8,0,25,320	@c	Ressenti☆Man support barrage, locked and loaded!
+
+# ---- r05a_3010_c3 (001)
+sep/R05/psp/telop/r05a_3010_c3.xa	001	488,0,24,448	@c	Well worth watching this fight, even if you pawned the wife!
+sep/R05/psp/telop/r05a_3010_c3.xa	001	464,0,25,400	@c	If I survive this, maybe I'll work for real...
+sep/R05/psp/telop/r05a_3010_c3.xa	001	440,0,25,344	@c	I wanna fight to cheers like that too.
+sep/R05/psp/telop/r05a_3010_c3.xa	001	440,344,27,168	@c	Nice one, Saitama gramps
+sep/R05/psp/telop/r05a_3010_c3.xa	001	416,0,24,512	@c	He's taking on a brute like that, so he must be tough, right?
+sep/R05/psp/telop/r05a_3010_c3.xa	001	392,0,25,416	@c	I'm shaking with excitemeeeeeeeeeent!
+sep/R05/psp/telop/r05a_3010_c3.xa	001	368,0,25,432	@c	I'm a girl, and this guy's starting to look hot to me...
+sep/R05/psp/telop/r05a_3010_c3.xa	001	344,0,25,391	@c	Cheering while kneeling buck naked at my terminal.
+sep/R05/psp/telop/r05a_3010_c3.xa	001	320,0,25,370	@c	Oh crap! The terrorists' gunfire is getting closer!
+sep/R05/psp/telop/r05a_3010_c3.xa	001	296,0,25,233	@c	Run while you watch this!
+sep/R05/psp/telop/r05a_3010_c3.xa	001	296,288,26,224	@c	Res-sen-ti! Res-sen-ti!
+sep/R05/psp/telop/r05a_3010_c3.xa	001	272,0,25,376	@c	What did "ressentiment" mean again, anyway?
+
+# ---- r05a_3010_c31 (000)
+sep/R05/psp/telop/r05a_3010_c31.xa	000	488,0,24,201	@c	Go, Ressenti☆Man!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	488,200,24,216	@c	Show us your manly pride!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	464,0,25,328	@c	Is it OK to let Ressenti☆Man fight alone?
+sep/R05/psp/telop/r05a_3010_c31.xa	000	464,360,25,152	@c	I couldn't. To get
+sep/R05/psp/telop/r05a_3010_c31.xa	000	440,0,26,201	@c	I'll try from tomorrow
+sep/R05/psp/telop/r05a_3010_c31.xa	000	440,208,26,255	@c	You can do it! I believe in you!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	416,0,25,426	@c	Ressenti☆Man is protecting that tomorrow for you, y'know
+sep/R05/psp/telop/r05a_3010_c31.xa	000	392,0,25,353	@c	So there really was a hero in this world
+sep/R05/psp/telop/r05a_3010_c31.xa	000	392,352,25,160	@c	You are justice!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	368,0,24,478	@c	Ressenti☆Man, stand up! Please get back on your feet!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	344,0,26,440	@c	All we can do is believe. That this guy will work a miracle...
+sep/R05/psp/telop/r05a_3010_c31.xa	000	320,0,25,361	@c	Ressenti☆Man, stop! That's enough...
+sep/R05/psp/telop/r05a_3010_c31.xa	000	296,0,25,512	@c	It's no good. Even if he gets up, he'll just get pounded again
+sep/R05/psp/telop/r05a_3010_c31.xa	000	272,0,25,100	@c	like that!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	272,112,24,397	@c	It hurts just to watch... That's more than enough.
+sep/R05/psp/telop/r05a_3010_c31.xa	000	248,0,25,420	@c	I'd be down for good by now... This guy's amazing.
+sep/R05/psp/telop/r05a_3010_c31.xa	000	224,8,25,504	@c	I'm a slacker NEET pushing forty, but if there's a tomorrow,
+sep/R05/psp/telop/r05a_3010_c31.xa	000	200,0,24,74	@c	job hunt
+sep/R05/psp/telop/r05a_3010_c31.xa	000	200,80,25,280	@c	I can't... I can't see the screen for tears.
+sep/R05/psp/telop/r05a_3010_c31.xa	000	176,0,27,232	@c	Protect our Tokyo!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	176,344,26,165	@c	Nice one, Saitama gramps
+sep/R05/psp/telop/r05a_3010_c31.xa	000	152,0,23,508	@c	this beat up and still fight for everybody...
+sep/R05/psp/telop/r05a_3010_c31.xa	000	128,0,25,448	@c	No way. If this guy goes down, we're all done for, right?
+sep/R05/psp/telop/r05a_3010_c31.xa	000	32,72,26,325	@c	It's no use! He's gonna get wrecked like this!
+sep/R05/psp/telop/r05a_3010_c31.xa	000	8,72,25,322	@c	Why would he go that far fighting for us?!
+
+# ---- r05a_3010_c31 (001)
+sep/R05/psp/telop/r05a_3010_c31.xa	001	488,8,24,504	@c	Stop! If you're gonna hurt Ressenti☆Man any more, hurt
+sep/R05/psp/telop/r05a_3010_c31.xa	001	464,0,24,72	@c	me!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	464,80,26,328	@c	Is cheering all we can do?
+sep/R05/psp/telop/r05a_3010_c31.xa	001	440,0,25,400	@c	Aren't his bones broken? Can he really still get up?
+sep/R05/psp/telop/r05a_3010_c31.xa	001	416,0,25,400	@c	If I survive this, maybe I'll work for real...
+sep/R05/psp/telop/r05a_3010_c31.xa	001	392,0,25,433	@c	How can he win?! Somebody come up with a plan or something!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	368,0,26,478	@c	If the enemy had a weak point... but there's no such thing...
+sep/R05/psp/telop/r05a_3010_c31.xa	001	344,0,25,365	@c	He's a hero! This guy is the true hero!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	320,80,27,429	@c	Mr. Ressenti☆Man! Win and you can do anything to me, so
+sep/R05/psp/telop/r05a_3010_c31.xa	001	296,0,26,133	@c	get up!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	296,192,26,320	@c	What can he do to turn this around?!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	272,0,26,392	@c	It's hopeless... I get chills just watching...
+sep/R05/psp/telop/r05a_3010_c31.xa	001	248,88,25,424	@c	Even a pro fight would be stopped by now. How can he
+sep/R05/psp/telop/r05a_3010_c31.xa	001	224,0,27,179	@c	keep fighting?
+sep/R05/psp/telop/r05a_3010_c31.xa	001	224,288,26,224	@c	Res-sen-ti! Res-sen-ti!
+sep/R05/psp/telop/r05a_3010_c31.xa	001	200,0,26,414	@c	I'm begging you! Get up and work a miracle!
+
+# ---- r05a_3010_c63 (000): friends of the hero
+sep/R05/psp/telop/r05a_3010_c63.xa	000	488,0,24,104	@c	Allies!
+sep/R05/psp/telop/r05a_3010_c63.xa	000	488,104,24,136	@c	Weirdos incoming
+sep/R05/psp/telop/r05a_3010_c63.xa	000	488,240,24,120	@c	Creeps incoming
+sep/R05/psp/telop/r05a_3010_c63.xa	000	464,0,24,452	@c	FRIENDS ARE HEEEEEERE, HERE COMES AAAAAAAAAAA
+sep/R05/psp/telop/r05a_3010_c63.xa	000	440,0,25,464	@c	HIS FRIENDS ARE HEEEEEEEEEEEEEEEEEEEEEERE
+sep/R05/psp/telop/r05a_3010_c63.xa	000	416,0,24,368	@c	Writes "serious," reads "major complex" lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	000	392,0,24,400	@c	Way fast lol oh geeeeez they're skinnyyyyyy
+sep/R05/psp/telop/r05a_3010_c63.xa	000	368,0,24,375	@c	THE BUDDIES ARE HEEEEEEEEEERE
+sep/R05/psp/telop/r05a_3010_c63.xa	000	344,0,25,448	@c	Another one, and an unreal one's heeeeere———!
+sep/R05/psp/telop/r05a_3010_c63.xa	000	320,0,24,453	@c	Oh craaaaaaap lol this one's kinda coooooooool
+sep/R05/psp/telop/r05a_3010_c63.xa	000	296,0,24,216	@c	YABEEEEEEEEE!
+sep/R05/psp/telop/r05a_3010_c63.xa	000	296,216,25,296	@c	Creepy, but so cooooooooool
+sep/R05/psp/telop/r05a_3010_c63.xa	000	272,0,25,416	@c	Ressenti☆Man's buddies are way too hot lololololol
+sep/R05/psp/telop/r05a_3010_c63.xa	000	174,0,22,21	@h	A
+sep/R05/psp/telop/r05a_3010_c63.xa	000	174,41,22,21	@h	L
+sep/R05/psp/telop/r05a_3010_c63.xa	000	174,81,22,21	@h	L
+sep/R05/psp/telop/r05a_3010_c63.xa	000	174,121,22,21	@h	Y
+sep/R05/psp/telop/r05a_3010_c63.xa	000	174,161,22,20	@h	!
+
+# ---- r05a_3010_c63 (001)
+sep/R05/psp/telop/r05a_3010_c63.xa	001	488,0,24,412	@c	How'd these guys even get in here lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	464,0,24,336	@c	Officer, it's these people lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	440,0,24,440	@c	These guys are even bigger freaks than Ressenti☆Man lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	416,0,25,456	@c	Major complex, and zero effort to hide their faces lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	392,0,25,460	@c	Isn't Mr. Major Complex my high school classmate K-mura?
+sep/R05/psp/telop/r05a_3010_c63.xa	001	368,0,25,184	@c	Deets on K-mura pls.
+sep/R05/psp/telop/r05a_3010_c63.xa	001	368,184,24,208	@c	They're a sentai team now lol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	344,0,25,384	@c	The skinny one would break a bone if he tripped lololol
+sep/R05/psp/telop/r05a_3010_c63.xa	001	320,0,24,250	@c	Super reliable allies are heeere
+sep/R05/psp/telop/r05a_3010_c63.xa	001	320,248,24,264	@c	HEEEEEEEEEEEERE
+sep/R05/psp/telop/r05a_3010_c63.xa	001	272,0,24,432	@c	For a sec I actually wanted to join these guys......
+sep/R05/psp/telop/r05a_3010_c63.xa	001	112,23,25,101	@c	ALLIES!
+sep/R05/psp/telop/r05a_3010_c63.xa	001	179,56,20,42	@h size=13 spacing=4	HE\nRE

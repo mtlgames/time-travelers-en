@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あのさ、あのさ。",
-   "en": "",
+   "en": "Hey, hey, guess what.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[学校/がっこう]の[近/ちか]くのお[肉屋/にくや]さんで\n[揚/あ]げたてのコロッケが[買/か]えるんだ。",
-   "en": "",
+   "en": "The butcher's near my school sells croquettes fresh out of the fryer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "なんでお[肉屋/にくや]さんのコロッケって\nあんなに[美味/おい]しいんだろうね。",
-   "en": "",
+   "en": "Why are croquettes from a butcher's always so delicious?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "やっぱり[肉/にく]？\nそれとも[油/あぶら]？\nいやいや[衣/ころも]？",
-   "en": "",
+   "en": "Is it the meat after all? Or the oil? No, no, the breading?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あのお[肉屋/にくや]さん、\nキミの[時代/じだい]でもあるのかなあ。\nあれば[嬉/うれ]しいんだけどなぁ。",
-   "en": "",
+   "en": "I wonder if that butcher's is still there in your time. I'd be happy if it was.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[言/い]っていいの？",
-   "en": "",
+   "en": "Am I allowed to say?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "どうかな？",
-   "en": "",
+   "en": "I wonder",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ちぇ……。",
-   "en": "",
+   "en": "Aw, man...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "お[腹/なか][空/す]いたなぁ……。",
-   "en": "",
+   "en": "I'm so hungry...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "なんで[黙/だま]るの？",
-   "en": "",
+   "en": "Why'd you go quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "あっ……ごめんね。",
-   "en": "",
+   "en": "Oh... sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "まったね。",
-   "en": "",
+   "en": "See ya later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

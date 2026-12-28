@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "３[年前/ねんまえ]から[続/つづ]く[政府要人/せいふようじん]の[暗殺事件/あんさつじけん]で、いずれも[警備/けいび]の[隙/すき]をついて[誘拐/ゆうかい]、その[後/あと]に[殺害/さつがい]された[遺体/いたい]が[見/み]つかるという[経緯/けいい]をたどっている。[警察/けいさつ]は[同一犯/どういつはん]と[見/み]ているが、[捜査/そうさ]は[難航/なんこう]している。[模倣/もほう][犯/はん]も[多/おお]く[生/う]み[出/だ]し[治安/ちあん][悪化/あっか]の\\n[一因/いちいん]となっている。",
-   "en": "",
+   "en": "A series of assassinations of high-ranking government figures that began three years ago. In every case, the victim is abducted through a gap in security and later found dead. The police believe it is the work of a single culprit, but have made little headway. The case has also produced many copycats, and is one cause of worsening public safety.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

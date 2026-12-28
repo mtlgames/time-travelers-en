@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "char",
    "jp": "このデータに[上書/うわが]きしますか？",
-   "en": "",
+   "en": "Overwrite this data?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "char",
    "jp": "この[場所/ばしょ]にセーブしますか？",
-   "en": "",
+   "en": "Save here?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "char",
    "jp": "このデータに[上書/うわが]きしますか？",
-   "en": "",
+   "en": "Overwrite this data?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -230,10 +230,10 @@
    "ptr": null,
    "form": "char",
    "jp": "この[場所/ばしょ]にセーブしますか？",
-   "en": "",
+   "en": "Save here?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -243,10 +243,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -256,10 +256,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -269,10 +269,10 @@
    "ptr": null,
    "form": "char",
    "jp": "データをセーブしています。",
-   "en": "",
+   "en": "Saving data.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_outline01 = env:Text_CreateSet"
   },
   {
@@ -282,10 +282,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[電源/でんげん]をＯＦＦにしないでください。",
-   "en": "",
+   "en": "Do not turn off the power.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_outline02 = env:Text_CreateSet"
   },
   {
@@ -295,10 +295,10 @@
    "ptr": null,
    "form": "char",
    "jp": "セーブが[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Save complete.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -308,10 +308,10 @@
    "ptr": null,
    "form": "char",
    "jp": "プレイ[中/ちゅう]に「[初心者/しょしんしゃ]ガイド」を[表示/ひょうじ]しますか？",
-   "en": "",
+   "en": "Show the 'Beginner's Guide' during play?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -321,10 +321,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -334,10 +334,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[目崎/めさき]の[高校/こうこう][時代/じだい]の[理科/りか]の[成績/せいせき]は、[化学/かがく]が１、[生物/せいぶつ]が２、[物理/ぶつり]が１。[元々/もともと]、[授業/じゅぎょう]にもろくに[出席/しゅっせき]しない[不良/ふりょう][生徒/せいと]だったが、[理科/りか]は[大嫌/だいきら]いな[生活/せいかつ][指導/しどう]の[教師/きょうし]が[教/おし]えていたこともあり、テスト[前/まえ]もまったく[勉強/べんきょう]する[気/き]にならず、[特/とく]に[成績/せいせき]が[悪/わる]かった。",
-   "en": "",
+   "en": "Mezaki's high school science grades, out of 5: chemistry 1, biology 2, physics 1. He was a delinquent who hardly ever showed up for class to begin with, but as science was taught by the teacher in charge of discipline, whom he loathed, he could not bring himself to study at all even before tests, and his grades were especially bad.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

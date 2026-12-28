@@ -9,10 +9,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "もしもし？　あー。これからお[昼/ひる][食/た]べるとこ。\n[友/とも]だち[待/ま]たせてるから[行/い]くね。",
-   "en": "",
+   "en": "Hello? Oh, I'm just about to have lunch. My friends are waiting, so I'll go.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "また[電話/でんわ]して。じゃあね～。",
-   "en": "",
+   "en": "Call me again. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

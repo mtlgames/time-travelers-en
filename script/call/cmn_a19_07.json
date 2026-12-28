@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[学校/がっこう]の[近/ちか]くに……",
-   "en": "",
+   "en": "So, near my school...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ドーナツ[屋/や]さんが[開店/かいてん]したんだけど……",
-   "en": "",
+   "en": "A new doughnut shop just opened...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "いつも[混/こ]んでるんだよね。",
-   "en": "",
+   "en": "It's always packed.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "そんなにおいしいの？",
-   "en": "",
+   "en": "Are they that good?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[店員/てんいん]さんがかわいいとか？",
-   "en": "",
+   "en": "Maybe the staff is cute?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "そう！",
-   "en": "",
+   "en": "That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ネットで[調/しら]べたら[超有名店/ちょうゆうめいてん]みたい。\n[今度行/こんどい]かなきゃ！",
-   "en": "",
+   "en": "I looked it up online, and it's super famous. I've gotta go soon!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "バカじゃないの？",
-   "en": "",
+   "en": "Are you stupid?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "あれ？ [聞/き]こえなかった？",
-   "en": "",
+   "en": "Huh? Didn't you hear me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "はぁ……",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "お[腹空/なかす]いたなぁ。",
-   "en": "",
+   "en": "I'm so hungry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

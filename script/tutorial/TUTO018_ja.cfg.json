@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "あのー……サイドブレーキを[引/ひ]いて[止/と]めればいいと[思/おも]うんですが、なぜ３[回/かい][続/つづ]けて[間違/まちが]ってしまうのでしょう。<I>",
-   "en": "",
+   "en": "Um... I think you just have to pull the hand brake to stop. How come it went wrong three times in a row?<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[私/わたし]と、もう[一回/いっかい]チャレンジしてみましょう！\\n[時間/じかん]を[巻/ま]き[戻/もど]してください。<I>",
-   "en": "",
+   "en": "Let's give it one more try, you and me! Please turn back time.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

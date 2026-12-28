@@ -1,0 +1,214 @@
+# Button help line (navi): grey labels with a soft edge; the dimmed copies are fainter
+@nav	-	-	font=sans-s size=12 min=10 fill=808080 stroke=1:75757550 align=l	-
+@navd	-	-	@nav fill=80808066 stroke=1:78787820	-
+mem/psp/menu/navi.xa	000	5,28,53,15	@nav	Cursor
+mem/psp/menu/navi.xa	000	60,21,27,22	@nav	-
+mem/psp/menu/navi.xa	000	60,28,27,15	@nav	Move
+mem/psp/menu/navi.xa	000	90,21,33,22	@nav	-
+mem/psp/menu/navi.xa	000	90,28,33,15	@nav	Confirm
+mem/psp/menu/navi.xa	000	124,21,30,22	@nav	-
+mem/psp/menu/navi.xa	000	124,28,30,15	@nav	Back
+mem/psp/menu/navi.xa	000	156,21,56,22	@nav	-
+mem/psp/menu/navi.xa	000	156,28,56,15	@nav	Controls
+mem/psp/menu/navi.xa	000	212,21,68,22	@nav	-
+mem/psp/menu/navi.xa	000	212,28,68,15	@nav	Camera Controls
+mem/psp/menu/navi.xa	000	0,45,144,21	@nav	-
+mem/psp/menu/navi.xa	000	0,51,144,15	@nav align=c	Take Screenshot
+mem/psp/menu/navi.xa	000	149,45,31,22	@nav	-
+mem/psp/menu/navi.xa	000	149,52,31,15	@nav	Zoom
+mem/psp/menu/navi.xa	000	185,45,33,21	@nav	-
+mem/psp/menu/navi.xa	000	185,51,33,15	@nav	Play
+mem/psp/menu/navi.xa	000	226,45,42,21	@nav	-
+mem/psp/menu/navi.xa	000	226,51,42,15	@nav	Close
+mem/psp/menu/navi.xa	000	273,45,31,21	@nav	-
+mem/psp/menu/navi.xa	000	273,51,31,15	@nav	Reread
+mem/psp/menu/navi.xa	000	6,69,69,22	@nav	-
+mem/psp/menu/navi.xa	000	6,76,69,15	@nav	Rotate Model
+mem/psp/menu/navi.xa	000	82,69,69,21	@nav	-
+mem/psp/menu/navi.xa	000	82,75,69,15	@nav	Switch Help
+mem/psp/menu/navi.xa	000	158,69,69,21	@nav	-
+mem/psp/menu/navi.xa	000	158,75,69,15	@nav	Switch Page
+mem/psp/menu/navi.xa	000	229,69,72,21	@nav	-
+mem/psp/menu/navi.xa	000	229,75,72,15	@nav	Switch TIPS
+mem/psp/menu/navi.xa	000	49,93,66,21	@nav	-
+mem/psp/menu/navi.xa	000	49,99,66,15	@nav	Change Sort
+mem/psp/menu/navi.xa	000	125,93,55,22	@nav	-
+mem/psp/menu/navi.xa	000	125,100,55,15	@nav	Pause
+mem/psp/menu/navi.xa	000	181,93,63,21	@nav	-
+mem/psp/menu/navi.xa	000	181,99,63,15	@nav	Settings
+mem/psp/menu/navi.xa	000	273,93,31,21	@navd	-
+mem/psp/menu/navi.xa	000	273,99,31,15	@navd	Reread
+mem/psp/menu/navi.xa	000	48,117,80,22	@nav	-
+mem/psp/menu/navi.xa	000	48,124,80,15	@nav	View Hint
+mem/psp/menu/navi.xa	000	132,116,47,23	@nav	-
+mem/psp/menu/navi.xa	000	132,123,47,15	@nav	Previous
+mem/psp/menu/navi.xa	000	180,117,48,21	@nav	-
+mem/psp/menu/navi.xa	000	180,123,48,15	@nav	Next
+mem/psp/menu/navi.xa	000	233,117,31,21	@nav	-
+mem/psp/menu/navi.xa	000	233,123,31,15	@nav	Select
+mem/psp/menu/navi.xa	000	269,117,31,21	@navd	-
+mem/psp/menu/navi.xa	000	269,123,31,15	@navd	Select
+mem/psp/menu/navi.xa	000	48,140,78,23	@nav	-
+mem/psp/menu/navi.xa	000	48,148,78,15	@nav	Zoom In / Out
+mem/psp/menu/navi.xa	000	132,140,47,23	@navd	-
+mem/psp/menu/navi.xa	000	132,148,47,15	@navd	Previous
+mem/psp/menu/navi.xa	000	180,141,48,21	@navd	-
+mem/psp/menu/navi.xa	000	180,147,48,15	@navd	Next
+mem/psp/menu/navi.xa	000	229,141,72,21	@navd	-
+mem/psp/menu/navi.xa	000	229,147,72,15	@navd	Switch TIPS
+mem/psp/menu/navi.xa	000	164,168,144,15	@nav align=c	Time Travel Chart
+mem/psp/menu/navi.xa	000	40,184,68,24	@nav	-
+mem/psp/menu/navi.xa	000	40,192,68,15	@nav	Move Camera
+mem/psp/menu/navi.xa	000	108,184,68,24	@navd	-
+mem/psp/menu/navi.xa	000	108,192,68,15	@navd	Move Camera
+mem/psp/menu/navi.xa	000	181,185,63,21	@navd	-
+mem/psp/menu/navi.xa	000	181,191,63,15	@navd	Settings
+mem/psp/menu/navi.xa	000	5,220,53,15	@navd	Cursor
+mem/psp/menu/navi.xa	000	60,213,27,22	@navd	-
+mem/psp/menu/navi.xa	000	60,220,27,15	@navd	Move
+mem/psp/menu/navi.xa	000	90,213,33,22	@navd	-
+mem/psp/menu/navi.xa	000	90,220,33,15	@navd	Confirm
+mem/psp/menu/navi.xa	000	137,213,60,21	@nav	-
+mem/psp/menu/navi.xa	000	137,219,60,15	@nav	Switch Item
+mem/psp/menu/navi.xa	000	200,221,40,13	@nav	Scene
+# hint buttons (the plate keeps its icon)
+@hint	-	-	font=sans-s size=14 min=11 fill=808080 clear=rows	-
+mem/psp/menu/navi.xa	001	46,14,118,23	@hint fill=808080c0	View More Hints
+mem/psp/menu/navi.xa	001	46,62,118,23	@hint	View More Hints
+mem/psp/menu/navi.xa	001	65,110,90,23	@hint fill=808080c0 align=l	View Hint
+mem/psp/menu/navi.xa	001	65,158,90,23	@hint align=l	View Hint
+# skip button
+mem/psp/menu/qte_skip.xa	000	92,16,66,20	@hint fill=808080c0	Skip
+mem/psp/menu/qte_skip.xa	000	92,64,66,20	@hint	Skip
+mem/psp/menu/qte_skip.xa	000	92,120,66,20	@hint fill=808080c0	Skip
+mem/psp/menu/qte_skip.xa	000	92,168,66,20	@hint	Skip
+# laugh syllables on the rhythm notes
+@note	-	-	font=sans-x size=24 min=18 fill=ffffff clear=fill:25b0b9	-
+mem/psp/menu/qte_rhythm.xa	000	35,220,34,34	@note	ah
+mem/psp/menu/qte_rhythm.xa	000	35,352,34,34	@note	ha
+# TIME STOP / TIME LOCK stay; only the Japanese after them changes
+@lift	-	-	font=sans-bi size=35 min=26 fill=ffffff align=l valign=b	-
+mem/psp/menu/goodchoice_untimelock.xa	000	298,63,103,44	@lift	-
+mem/psp/menu/goodchoice_untimelock.xa	000	304,63,97,42	@lift	lifted!
+mem/psp/menu/goodchoice_untimelock.xa	000	300,136,101,43	@lift	-
+mem/psp/menu/goodchoice_untimelock.xa	000	305,136,96,42	@lift	lifted!
+# notices and headings over the game
+@msg	-	-	font=sans-s size=22 min=17 fill=ffffff shadow=2,2:000000a0 stroke=1:00000050	-
+@head	-	-	font=sans-bi size=17 min=13 fill=ffffff shadow=1,1:000000a0 align=l	-
+mem/psp/menu/text_outline_chara.xa	000	3,151,431,29	@msg	Skip Play is now OFF.
+mem/psp/menu/text_outline_chara.xa	000	2,180,408,32	@msg	Auto Play is now OFF.
+mem/psp/menu/text_outline_chara.xa	000	1,303,329,35	@msg size=20	Set to Headphone Mode.
+mem/psp/menu/text_outline_chara.xa	000	1,359,309,35	@msg size=20	Set to Speaker Mode.
+mem/psp/menu/text_outline_chara.xa	000	414,314,65,22	font=sans-b size=19 min=15 fill=ffffff glow=2:ffb004	Hint
+mem/psp/menu/text_outline_chara.xa	000	8,426,116,24	@head	Text Log
+mem/psp/menu/text_outline_chara.xa	000	9,454,110,20	@head	Story So Far
+# the Story So Far heading is wider than the Japanese: longer cell, same left edge
+mem/psp/menu/text_outline_chara.xa	000	quad 91.5	u=9,454,110,20 s=-223,-127,110,20	-
+mem/psp/menu/text_outline_chara.xa	000	8,478,160,32	@head	Character Select
+# controls screens: title, then white labels beside the button icons
+@title	-	-	font=sans-b size=17 min=14 fill=000000 align=l clear=cols	-
+mem/psp/menu/control_*.xa	000	20,1,90,26	@title	Controls
+@c	-	-	font=sans-s size=13 min=10 fill=ffffff shadow=0,0:00000000 stroke=1:20202050 align=l	-
+@cr	-	-	@c align=r	-
+@touch	-	-	@cr glow=2:6cc4f0	-
+# control A
+mem/psp/menu/control_a.xa	000	27,274,112,39	@c	-
+mem/psp/menu/control_a.xa	000	29,275,110,18	@c	Auto Play OFF
+mem/psp/menu/control_a.xa	000	29,294,110,18	@c	Deselect TIPS
+mem/psp/menu/control_a.xa	000	161,274,45,16	@c	Button
+mem/psp/menu/control_a.xa	000	161,290,45,16	@c	Button
+mem/psp/menu/control_a.xa	000	268,273,148,29	@c align=c	Take Screenshot
+mem/psp/menu/control_a.xa	000	250,306,105,44	@c	-
+mem/psp/menu/control_a.xa	000	250,308,105,21	@c	Advance Text
+mem/psp/menu/control_a.xa	000	250,330,105,20	@c	Confirm
+mem/psp/menu/control_a.xa	000	203,350,152,22	@c align=c	Auto Play Pause / Resume
+mem/psp/menu/control_a.xa	000	358,304,154,69	@c	-
+mem/psp/menu/control_a.xa	000	359,308,91,21	@touch	Touch Controls
+mem/psp/menu/control_a.xa	000	446,308,66,21	@cr	Advance Text
+mem/psp/menu/control_a.xa	000	420,330,90,20	@cr	Confirm
+mem/psp/menu/control_a.xa	000	360,351,150,21	@cr	Auto Play Pause / Resume
+mem/psp/menu/control_a.xa	000	0,324,81,23	@c	-
+mem/psp/menu/control_a.xa	000	0,330,81,17	@c font=xcond-s	D-Pad (Left)
+mem/psp/menu/control_a.xa	000	0,348,79,24	@c	-
+mem/psp/menu/control_a.xa	000	0,354,79,17	@c font=xcond-s	D-Pad (Right)
+mem/psp/menu/control_a.xa	000	0,372,93,24	@c	-
+mem/psp/menu/control_a.xa	000	0,378,93,17	@c font=xcond-s	D-Pad (Down)
+mem/psp/menu/control_a.xa	000	0,396,80,23	@c	-
+mem/psp/menu/control_a.xa	000	0,402,80,17	@c font=xcond-s	D-Pad (Up)
+mem/psp/menu/control_a.xa	000	0,420,93,24	@c	-
+mem/psp/menu/control_a.xa	000	0,426,93,17	@c font=xcond-s	D-Pad (Left/Right)
+mem/psp/menu/control_a.xa	000	0,444,94,23	@c	-
+mem/psp/menu/control_a.xa	000	0,450,94,17	@c font=xcond-s	D-Pad (Up/Down)
+mem/psp/menu/control_a.xa	000	0,468,68,14	@c	PS Button
+mem/psp/menu/control_a.xa	000	28,485,165,27	@c	Open Time Travel Chart
+mem/psp/menu/control_a.xa	000	96,327,105,16	@c	START Button
+mem/psp/menu/control_a.xa	000	80,343,118,17	@cr	Tap the
+mem/psp/menu/control_a.xa	000	130,359,41,17	@c	screen
+mem/psp/menu/control_a.xa	000	193,373,95,23	@c	Auto Play ON
+mem/psp/menu/control_a.xa	000	312,376,39,16	@c	Button
+mem/psp/menu/control_a.xa	000	367,376,41,15	@c	Button
+mem/psp/menu/control_a.xa	000	126,396,121,28	@c	Select / Deselect TIPS
+mem/psp/menu/control_a.xa	000	321,393,85,26	@c	Open Story So Far
+mem/psp/menu/control_a.xa	000	431,392,81,24	@c	Select a Choice
+mem/psp/menu/control_a.xa	000	190,421,141,27	@c	Adjust Auto Play Speed
+mem/psp/menu/control_a.xa	000	377,418,129,30	@c	Open Main Menu
+mem/psp/menu/control_a.xa	000	131,447,53,27	@c	Advance
+mem/psp/menu/control_a.xa	000	210,447,108,27	@c	Open Text Log
+mem/psp/menu/control_a.xa	000	365,448,143,28	@c	Return to HOME Menu
+mem/psp/menu/control_a.xa	000	196,476,55,15	@c align=c	R Button
+mem/psp/menu/control_a.xa	000	196,491,54,16	@c align=c	L Button
+# control B
+mem/psp/menu/control_b.xa	000	0,276,195,50	@c	-
+mem/psp/menu/control_b.xa	000	2,278,110,23	@touch align=l	Touch Controls
+mem/psp/menu/control_b.xa	000	2,303,193,22	@c	Reread (only on a selected reread point)
+mem/psp/menu/control_b.xa	000	262,275,162,27	@c	Move Cursor to Reread Point
+mem/psp/menu/control_b.xa	000	219,303,150,25	@c	-
+mem/psp/menu/control_b.xa	000	212,328,158,21	@c	-
+mem/psp/menu/control_b.xa	000	224,305,100,22	@c	Reread
+mem/psp/menu/control_b.xa	000	198,328,171,20	@c align=c	(only on a selected reread point)
+mem/psp/menu/control_b.xa	000	400,304,112,26	@c	-
+mem/psp/menu/control_b.xa	000	378,330,134,21	@c	-
+mem/psp/menu/control_b.xa	000	401,307,111,21	@c	Deselect TIPS
+mem/psp/menu/control_b.xa	000	380,330,132,20	@c align=c	Return to Previous Screen
+mem/psp/menu/control_b.xa	000	8,325,75,23	@c	-
+mem/psp/menu/control_b.xa	000	8,331,75,17	@c	Move Cursor
+mem/psp/menu/control_b.xa	000	8,350,69,23	@c	-
+mem/psp/menu/control_b.xa	000	8,356,69,17	@c	Switch Page
+mem/psp/menu/control_b.xa	000	30,376,121,29	@c	Select / Deselect TIPS
+mem/psp/menu/control_b.xa	000	221,352,75,26	@c	Move Cursor
+mem/psp/menu/control_b.xa	000	221,380,66,27	@c	Switch Page
+mem/psp/menu/control_b.xa	000	300,356,110,19	@c align=c	START Button
+mem/psp/menu/control_b.xa	000	334,384,42,20	@c	Button
+mem/psp/menu/control_b.xa	000	334,404,42,20	@c	Button
+mem/psp/menu/control_b.xa	000	333,424,42,19	@c	Button
+mem/psp/menu/control_b.xa	000	47,408,58,32	@c	Controls
+mem/psp/menu/control_b.xa	000	0,444,109,25	@c	-
+mem/psp/menu/control_b.xa	000	2,451,107,17	@c font=xcond-s	D-Pad (Up/Down)
+mem/psp/menu/control_b.xa	000	0,472,109,23	@c	-
+mem/psp/menu/control_b.xa	000	2,478,107,17	@c font=xcond-s	D-Pad (Left/Right)
+mem/psp/menu/control_b.xa	000	112,411,172,24	@c	-
+mem/psp/menu/control_b.xa	000	114,418,170,17	@c	R Button + D-Pad (Up/Down)
+mem/psp/menu/control_b.xa	000	112,440,184,16	@c	Drag the Slider
+mem/psp/menu/control_b.xa	000	112,460,107,16	@c	Tap the Cursor
+mem/psp/menu/control_b.xa	000	112,479,76,16	@c	Tap ↑↓
+# control C
+mem/psp/menu/control_c.xa	000	51,276,89,29	@c	-
+mem/psp/menu/control_c.xa	000	52,281,86,22	@c	Go Back
+mem/psp/menu/control_c.xa	000	170,276,36,27	@c	-
+mem/psp/menu/control_c.xa	000	170,281,36,22	@c	Confirm
+mem/psp/menu/control_c.xa	000	27,304,63,28	@c	-
+mem/psp/menu/control_c.xa	000	29,309,59,22	@c	Change Time
+mem/psp/menu/control_c.xa	000	27,332,56,29	@c	-
+mem/psp/menu/control_c.xa	000	29,337,54,22	@c	Switch Route
+mem/psp/menu/control_c.xa	000	0,386,136,24	@c align=c	Change Time (1-Hour Steps)
+mem/psp/menu/control_c.xa	000	47,410,59,32	@c	Controls
+mem/psp/menu/control_c.xa	000	0,444,113,24	@c	-
+mem/psp/menu/control_c.xa	000	2,451,111,17	@c font=xcond-s	D-Pad (Up/Down)
+mem/psp/menu/control_c.xa	000	0,468,113,28	@c	-
+mem/psp/menu/control_c.xa	000	2,478,111,17	@c font=xcond-s	D-Pad (Left/Right)
+mem/psp/menu/control_c.xa	000	111,411,173,24	@c	-
+mem/psp/menu/control_c.xa	000	114,418,169,17	@c	R Button + D-Pad (Up/Down)
+mem/psp/menu/control_c.xa	000	304,356,105,19	@c align=c	START Button
+mem/psp/menu/control_c.xa	000	334,384,43,21	@c	Button
+mem/psp/menu/control_c.xa	000	334,404,42,20	@c	Button
+mem/psp/menu/control_c.xa	000	333,424,44,20	@c	Button

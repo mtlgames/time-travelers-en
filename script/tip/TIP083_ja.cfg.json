@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[政府/せいふ]は２０１４[年/ねん]に『[新/しん]エネルギー[国家管理法/こっかかんりほう]』を[成立/せいりつ]させ、[電力自給政策/でんりょくじきゅうせいさく]を[推進/すいしん]している。[政府/せいふ]の[答申/とうしん]によれば、[効率的/こうりつてき]な[太陽発電/たいようはつでん]や[地熱発電/ちねつはつでん]が[実用化/じつようか]され、[既存/きそん]の[電源開発/でんげんかいはつ]は[縮小/しゅくしょう]されるとされているが、[国民/こくみん]の[一部/いちぶ]からは[情報開示不足/じょうほうかいじぶそく]が[指摘/してき]されている。",
-   "en": "",
+   "en": "The government passed the 'National New Energy Management Act' in 2014 and is promoting a policy of self-sufficiency in electricity. According to a government report, efficient solar and geothermal power will be put into practical use and the development of existing power sources scaled back. Some citizens, however, point out that not enough information is being disclosed.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

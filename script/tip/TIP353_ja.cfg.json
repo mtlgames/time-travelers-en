@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[本来/ほんらい]はアダム・スミスの『[国富論/こくふろん]』の『[見/み]えざる[手/て]』から[派生/はせい]した[経済用語/けいざいようご]。[市場/しじょう]による[調整/ちょうせい][機能/きのう]の[事/こと]を[指/さ]します。スケルトンは[自然/しぜん][科学/かがく]における[決定論的/けっていろんてき]な[意味/いみ]で\\n[使/つか]っていますが、この[世界/せかい]の[因果決定/いんがけってい]がどのようになされているのか、あなたなら[理解/りかい][出来/でき]るはずです。　【イシイ】",
-   "en": "",
+   "en": "Properly, an economic term derived from the \"invisible hand\" in Adam Smith's 'The Wealth of Nations.' It refers to the way the market regulates itself. Skeleton uses it in the deterministic sense of the natural sciences, but you should be able to understand just how cause and effect are decided in this world. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

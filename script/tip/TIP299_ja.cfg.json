@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[発電/はつでん][所/じょ]などから[送/おく]られた[電力/でんりょく]を[必要/ひつよう]な[機器/きき][等/など]に[配分/はいぶん]・\\n[供給/きょうきゅう]する[設備/せつび]のこと。[異常事態/いじょうじたい]が[発生/はっせい]した[際/さい]は、[緊急/きんきゅう]\\n[停止/ていし]するなどの[機能/きのう]を[有/ゆう]する。",
-   "en": "",
+   "en": "Equipment that distributes and supplies the electricity sent from power plants and the like to the devices that need it. In an abnormal situation, it can perform an emergency shutdown, among other functions.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

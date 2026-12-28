@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[召使/めしつかい]の[男/おとこ]、しもべの[意味/いみ]。[主人/しゅじん]の[命令/めいれい]であれば、どんな\\n[屈辱的/くつじょくてき]なことでも[絶対服従/ぜったいふくじゅう]しなければならない[立場/たちば]。\\n[世/よ]の[中/なか]には、[美/うつく]しい[女性相手/じょせいあいて]であれば、[自分/じぶん]から[志願/しがん]し\\nてでも[下僕/げぼく]になりたがる[男性/だんせい]もいるという。[男女/だんじょ]の[間/あいだ]は\\n[不可思議/ふかしぎ]に[満/み]ちている。",
-   "en": "",
+   "en": "A male servant. One whose position demands absolute obedience to any order from his master, no matter how humiliating.\\nIt is said that there are men in this world who, if the master is a beautiful woman, would even volunteer for the job. Relations between men and women are full of mystery.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

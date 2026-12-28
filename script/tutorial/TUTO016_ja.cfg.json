@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ダメだ……。この[局面/きょくめん]はどうやら[俺１人/おれひとり]の\\n[力/ちから]では、[打開/だかい]は[難/むずか]しそうだ。<I>",
-   "en": "",
+   "en": "It's no good... Looks like I can't get out of this one on my own.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "こうなったら、あのテレビ[局/きょく]の[車/くるま]と[連絡/れんらく]を\\nとるしかないだろう。[今度/こんど]こそ[君/きみ]の[手/て]で\\n[運命/うんめい]を[変/か]えてくれ。<I>",
-   "en": "",
+   "en": "My only option is to get in touch with that TV station's van. Change our fate this time.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ある[出来事/できごと]は[原因/げんいん]と[結果/けっか]が[結/むす]びついて[成/な]り[立/た]っているという[考/かんが]え[方/かた]。[原因/げんいん]があるからこそ、[出来事/できごと]が[発生/はっせい]するということだが、タイムトラベルに[基/もと]づく[矛盾/むじゅん]や[変動/へんどう]であるタイムパラドクスは、この[因果律/いんがりつ]という[概念/がいねん]に[基/もと]づいている。",
-   "en": "",
+   "en": "The idea that any event comes about through a link between cause and effect. In other words, an event occurs precisely because there is a cause. The time paradox, meaning the contradictions and changes that arise from time travel, is based on this concept of causality.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

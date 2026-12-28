@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "なるべく[科学的/かがくてき]に[正/ただ]しい[記述/きじゅつ]を[心掛/こころが]けたつもりですが、ストーリーや[文字数/もじすう]の[関係/かんけい]で[意図的/いとてき]に[簡単/かんたん]な[記載/きさい]にしたり、あえて[意味/いみ]をぼかしたりした[箇所/かしょ]もございます。これは[考証側/こうしょうがわ]の[言/い]いわけです。【[白土/しらと]】",
-   "en": "",
+   "en": "I tried to keep the descriptions as scientifically correct as I could, but for the sake of the story or the character count, there are also places where I deliberately simplified things or left the meaning vague. This is an excuse from the person in charge of the research. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

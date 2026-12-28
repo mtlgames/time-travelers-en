@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ネットワークに[不正/ふせい]アクセスを[試/こころ]みる[者/もの]を[追跡/ついせき]するためのプログラム。この[時代/じだい]の[政府/せいふ]が[開発/かいはつ]に[関与/かんよ]しており、[通常/つうじょう]の[方法/ほうほう]ではなかなか[検出/けんしゅつ]することが[出来/でき]ず、[侵入者/しんにゅうしゃ]に[気付/きづ]かれないように[追跡/ついせき]することが[可能/かのう]。",
-   "en": "",
+   "en": "A program for tracking down anyone who tries to gain unauthorized access to a network. The government of this era is involved in its development. It is very hard to detect by ordinary means, and can trace an intruder without being noticed.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

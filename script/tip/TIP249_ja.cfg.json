@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "みことは[英語/えいご]で『５』[以外/いがい]をとったことがない。ちなみに[苦手/にがて]な[科目/かもく]は[音楽/おんがく]。",
-   "en": "",
+   "en": "Mikoto has never gotten anything but a top grade of '5' in English. Her weak subject, by the way, is music.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

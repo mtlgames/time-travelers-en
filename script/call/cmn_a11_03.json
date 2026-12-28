@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "はーい。",
-   "en": "",
+   "en": "Yeees?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "あのさ、あのさ。",
-   "en": "",
+   "en": "Hey, hey, guess what.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[今日/きょう]も[真珠夫人/しんじゅふじん]すごかったよ！\nもうドっロドロ！",
-   "en": "",
+   "en": "'Madame Pearl' was amazing again today! Soooo much drama!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "どんなに[人/ひと]を[好/す]きになっても\nあんな[恋愛/れんあい]はパス。",
-   "en": "",
+   "en": "No matter how much I loved someone, I'd pass on a romance like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "っていうか、\n[私/わたし]、なかなか[好/す]きな[人/ひと]が\nできないんだよねぇ。",
-   "en": "",
+   "en": "Actually, I can never seem to find anyone I like.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そもそも[好/す]きになられたこともないしさ。\nなーんか、[私/わたし]、[女子/じょし]として\n[問題/もんだい]があるのかな。",
-   "en": "",
+   "en": "And nobody's ever liked me, either. Is there something wrong with me as a girl?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "キミ、どう[思/おも]う？\n……ってキミに[聞/き]いても[仕方/しかた]ないか。\nキミ、[恋愛/れんあい][関係/かんけい]、[弱/よわ]そうだしね。",
-   "en": "",
+   "en": "What do you think? ...No use asking you, huh? You seem pretty hopeless at romance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "はは、[冗談/じょうだん]、[冗談/じょうだん]。",
-   "en": "",
+   "en": "Haha, kidding, kidding.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "じゃっあね～。",
-   "en": "",
+   "en": "See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

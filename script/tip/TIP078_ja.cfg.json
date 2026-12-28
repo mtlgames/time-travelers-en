@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "マクスウェルの[電磁方程式/でんじほうていしき]から[導/みちび]き[出/だ]される、[過去/かこ]に[向/む]かって[進/すす]む[波/なみ]のこと。[未来/みらい]に[進/すす]む[波/なみ]は[遅延波/ちえんは]と[呼/よ]ばれる。どちらも[数学的/すうがくてき]な[解/かい]によって[可能性/かのうせい]が[示唆/しさ]されるものだが、[通常/つうじょう]は[遅延波/ちえんは]のみが[用/もち]いられ、[先進波/せんしんは]は[無/な]いものとして[扱/あつか]われる。",
-   "en": "",
+   "en": "A wave that travels toward the past, derived from Maxwell's equations of electromagnetism. A wave that travels toward the future is called a retarded wave. Mathematical solutions suggest that both are possible, but normally only retarded waves are used, and advanced waves are treated as if they did not exist.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

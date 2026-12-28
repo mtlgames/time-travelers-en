@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ああ……キミか……。",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[聞/き]いてよ。[最近/さいきん]の[若/わか]い[子/こ]ってなんなの？\n[指/ゆび]が[痛/いた]いだの、[足/あし]が[痛/いた]いだの\n[文句/もんく]ばっかり[言/い]ってさぁ。",
-   "en": "",
+   "en": "Listen to this. What is it with kids these days? 'My fingers hurt, my feet hurt...'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そんなの[当/あ]たり[前/まえ]だっての！\n……あっ、[部活/ぶかつ]の[後輩/こうはい]の[話/はなし]ね。\nごめん、わけわかんなかった？",
-   "en": "",
+   "en": "Well, of course! ...Oh, I mean the younger kids at club. Sorry, did I lose you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "でもさ、[痛/いた]かったり[辛/つら]かったりするから、\nそのあとの[喜/よろこ]びも[大/おお]きいわけじゃん。\nそんな[気持/きも]ちをわかってほしいんだけどなあ。",
-   "en": "",
+   "en": "But the pain and hard work make it feel so good after. I wish they'd get that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そうだね",
-   "en": "",
+   "en": "That's true",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[辛/つら]いだけだよ",
-   "en": "",
+   "en": "It's just painful",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[本気/ほんき]？",
-   "en": "",
+   "en": "Are you serious?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[気合入/きあいい]れなさいよ、[気合/きあい]！",
-   "en": "",
+   "en": "Show some spirit! Spirit!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

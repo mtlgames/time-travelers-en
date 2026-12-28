@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？これから[友/とも]だちと[近/ちか]くの[神社/じんじゃ]に[行/い]くんだ。[夏祭/なつまつ]りの[縁日/えんにち]やってるんだよ",
-   "en": "",
+   "en": "Hello? I'm off to the shrine nearby with my friends. The summer festival's on.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "[見/み]て[見/み]て。これ、かわいくない？",
-   "en": "",
+   "en": "Look, look. Isn't this cute?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "いつかキミと[一緒/いっしょ]に[行/い]きたいな。あっ、そろそろ[待/ま]ち[合/あ]わせの[時間/じかん]だ。じゃあ[行/い]くね",
-   "en": "",
+   "en": "I hope we can go together someday. Oh, it's almost time to meet up. Okay, I'm off.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

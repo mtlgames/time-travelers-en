@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[自分/じぶん]の[無知/むち]を[誤魔化/ごまか]すときには、キレたふりをしてこの[台詞/せりふ]を[言/い]えばいい。",
-   "en": "",
+   "en": "When you want to cover up your own ignorance, just pretend to lose your temper and say this line.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

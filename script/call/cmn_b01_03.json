@@ -9,10 +9,10 @@
    "ptr": 64,
    "form": "nul",
    "jp": "ちょっと……[恥/は]ずかしいよ。",
-   "en": "",
+   "en": "Hey... You're embarrassing me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

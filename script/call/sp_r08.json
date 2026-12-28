@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "できるだけ[高/たか]い[所/ところ]から[飛/と]ばせない？",
-   "en": "",
+   "en": "Launch from higher up?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "できるだけ[高/たか]い[所/ところ]から[飛/と]ばせない？",
-   "en": "",
+   "en": "Launch from higher up?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ロケット[担/かつ]いで\nエベレストに[登/のぼ]れってわけね。\nできると[思/おも]って[言/い]ってる？",
-   "en": "",
+   "en": "So, climb Everest with a rocket on my back. Do you honestly think I could?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "いや、まぁ……",
-   "en": "",
+   "en": "No, well...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[何/なに]かヒントになればと[思/おも]って……",
-   "en": "",
+   "en": "I hoped it might help...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "……ん？\nそれって……すごい！ ナイスアイデアかも！",
-   "en": "",
+   "en": "...Hm? Wait, that's... amazing! That might be a great idea!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "そっかぁ……。",
-   "en": "",
+   "en": "I seeee...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ちょっと[調/しら]べたいことがあるから\n[私行/わたしい]くね。\nじゃあ、また。",
-   "en": "",
+   "en": "There's something I want to look into, so I'm off. Okay, talk later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

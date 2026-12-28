@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "くっ……[警告/けいこく]してただろう。あの[運転手/うんてんしゅ]、\\n[刺激/しげき]しては、まずそうだと。<I>",
-   "en": "",
+   "en": "Damn it... I warned you. I said provoking that driver looked like a bad idea.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[奴/やつ]はすでに[制御不能/せいぎょふのう]の[爆弾/ばくだん]のような[状態/じょうたい]\\nだ。しかも[銃/じゅう]を[持/も]っているせいで、[俺/おれ]は\\n[圧倒的/あっとうてき]に[不利/ふり]な[状況/じょうきょう]にある。<I>",
-   "en": "",
+   "en": "He's already like a bomb that could go off any second. And he's got a gun, so the odds are stacked against me.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "こういうときは[無理/むり]をせずに、まず[犯人/はんにん]\\nを[落/お]ち[着/つ]かせる[方法/ほうほう]がないか、[考/かんが]えてみて\\nくれ。<I>",
-   "en": "",
+   "en": "At times like this, don't force it. First, think about whether there's a way to calm him down.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

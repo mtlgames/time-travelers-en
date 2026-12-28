@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[伏見雛/ふしみひな]です。１４[時/じ]１５[分/ふん]、[刑事/けいじ]さんが\\n[交差点/こうさてん]で[爆弾/ばくだん]を[解除/かいじょ]していたのと[同/おな]じ\\n[時刻/じこく]に[来/き]ました。<I>",
-   "en": "",
+   "en": "Hina Fushimi here. We're now at 14:15, the same time the detective was defusing the bomb at the crossing.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "このとき、[私/わたし]はちょうど[局/きょく]の[地下駐車場/ちかちゅうしゃじょう]\\nから、[車/くるま]で[取材/しゅざい]に[出/で]かけるところだった\\nんです。<I>",
-   "en": "",
+   "en": "Right about then, I was just leaving the station's underground parking garage in the van to cover a story.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

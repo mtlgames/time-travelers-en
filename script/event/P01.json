@@ -11,10 +11,10 @@
    "ptr": 1424,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はすれ[違/ちが]った[通行人/つうこうにん]とぶつかった。\\n<B>[勢/いきお]い[余/あま]って[転倒/てんとう]し、ポケットから[携帯/けいたい]がこぼれた。",
-   "en": "",
+   "en": "Kamiya bumped into a passerby and went sprawling. <B>His phone slipped out of his pocket.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 1444,
    "form": "nul",
    "jp": "[通行人/つうこうにん]「[気/き]をつけろ」",
-   "en": "",
+   "en": "Watch it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 1464,
    "form": "nul",
    "jp": "[神谷/かみや]「すみません！」",
-   "en": "",
+   "en": "Sorry!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 1544,
    "form": "nul",
    "jp": "＊＊＜[渋谷/しぶや]の[交差点/こうさてん]まで[１人/ひとり]でこい＞",
-   "en": "",
+   "en": "\"Come to the Shibuya crossing alone.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 1564,
    "form": "nul",
    "jp": "＊＊＜[仲間/なかま]には[知/し]らせるな＞",
-   "en": "",
+   "en": "\"Do not tell your colleagues.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 1584,
    "form": "nul",
    "jp": "＊＊メールには[画像/がぞう]が[添付/てんぷ]されていた。",
-   "en": "",
+   "en": "There was a picture attached to the email.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 1604,
    "form": "nul",
    "jp": "＊[晴美/はるみ]……[陽太/ようた]。",
-   "en": "",
+   "en": "Harumi... Yota.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 1624,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はきつく[歯/は]を[食/く]いしばった。\\n<B>[奥歯/おくば]に[割/わ]れんばかりの[力/ちから]がかかる。",
-   "en": "",
+   "en": "Kamiya clenched his teeth. <B>He bit down hard enough to crack his molars.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 2716,
    "form": "nul",
    "jp": "＊[腿/もも]が[焼/や]けるように[熱/あつ]い。\\n<B>[体/からだ]から[酸素/さんそ]がなくなりそうだ。",
-   "en": "",
+   "en": "My thighs are on fire. <B>Feels like there's no oxygen left in my body.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 2736,
    "form": "nul",
    "jp": "＊[心臓/しんぞう]はいつ[破裂/はれつ]してもおかしくない。",
-   "en": "",
+   "en": "My heart could burst any second.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 2756,
    "form": "nul",
    "jp": "＊＊[男/おとこ]は[走/はし]っていた。\\n<B>かけがえのない[人/ひと]のために、[渋谷/しぶや]の[街/まち]を[全力/ぜんりょく]で[走/はし]っていた。",
-   "en": "",
+   "en": "A man was running. <B>Flat out through Shibuya, for the people he couldn't bear to lose.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 2776,
    "form": "nul",
    "jp": "＊くそっ。\\n<B>なんでこうなった。<B>[目的/もくてき]は[一体/いったい]なんだ。",
-   "en": "",
+   "en": "Damn it. <B>How did it come to this? <B>What the hell are they after?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 3484,
    "form": "nul",
    "jp": "＊＊[数十分前/すうじっぷんまえ]のことだった。",
-   "en": "",
+   "en": "It had begun less than an hour before.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 3504,
    "form": "nul",
    "jp": "＊＊[警視庁/けいしちょう][刑事/けいじ][部/ぶ]<TIP413>[捜査一課緊急出動班/ESS]</TIP>[所属/しょぞく]の[神谷/かみや][壮馬/そうま]の[元/もと]に、[差出人/さしだしにん][不明/ふめい]のメールが[届/とど]いた。",
-   "en": "",
+   "en": "Soma Kamiya, Tokyo Police <TIP413>Emergency Service Squad</TIP>, got an anonymous email.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 3524,
    "form": "nul",
    "jp": "＊＊[添付/てんぷ]されていた[画像/がぞう]には、[神谷/かみや]の[妻/つま]と[息子/むすこ]が[映/うつ]っていた。",
-   "en": "",
+   "en": "The attached picture showed Kamiya's wife and son.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 3544,
    "form": "nul",
    "jp": "＊＊[今日/きょう]の[朝/あさ]、[２人/ふたり]の[明/あか]るい[笑顔/えがお]に[送/おく]られ、[神谷/かみや]は[仕事/しごと]へと[向/む]かった。",
-   "en": "",
+   "en": "That morning, the two of them had seen Kamiya off to work with bright smiles.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 3564,
    "form": "nul",
    "jp": "＊＊それから[僅/わず]か７[時間/じかん]。\\n<B>[妻/つま]と[息子/むすこ]は[何者/なにもの]かに[誘拐/ゆうかい]された。",
-   "en": "",
+   "en": "Just seven hours later, <B>someone had kidnapped his wife and son.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 3584,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]には[犯人/はんにん]の[指示/しじ]に[従/したが]うしか[選択肢/せんたくし]がなかった。",
-   "en": "",
+   "en": "Kamiya had no choice but to follow the kidnapper's instructions.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 3604,
    "form": "nul",
    "jp": "＊＊[同僚/どうりょう]に[隠/かく]したまま[警視庁/けいしちょう]を[飛/と]び[出/だ]し、[犯人/はんにん]の[指定/してい]する<TIP365>[渋谷駅/しぶやえき][前/まえ]の[交差点/こうさてん]</TIP>へと[急/いそ]いだ。",
-   "en": "",
+   "en": "Telling no one, he left headquarters and rushed to <TIP365>the crossing at Shibuya Station</TIP> as told.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 4820,
    "form": "nul",
    "jp": "＊＊ハチ[公像/こうぞう]。\\n<B>ビルの[谷間/たにま]から[見/み]える[銀/ぎん]の[塔/とう]……<B>[通称/つうしょう]、<TIP004>[宇宙/うちゅう]エレベーター</TIP>。",
-   "en": "",
+   "en": "Hachiko's statue. <B>A silver tower between the buildings... <B>the \"<TIP004>space elevator</TIP>.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 4840,
    "form": "nul",
    "jp": "＊＊まったくいつもと[変/か]わらない[光景/こうけい]だ。",
-   "en": "",
+   "en": "It was the same scene as on any other day.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 5264,
    "form": "nul",
    "jp": "＊[交差点/こうさてん]まできたぞ。<B>\\nさぁ、どうすればいいんだ。",
-   "en": "",
+   "en": "I'm at the crossing. <B>All right, now what?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 5284,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[周囲/しゅうい]をうかがう。<B>\\nすると[奇妙/きみょう]な[光景/こうけい]が[目/め]に[入/はい]った。",
-   "en": "",
+   "en": "Kamiya scanned his surroundings. <B>Then a strange sight caught his eye.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 5688,
    "form": "nul",
    "jp": "＊……なんだ……<TIP366>あの[子/こ]</TIP>？",
-   "en": "",
+   "en": "...What's with... <TIP366>that girl</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 5920,
    "form": "nul",
    "jp": "＊＊[少女/しょうじょ]はいつまで[経/た]っても、[道路/どうろ]を[渡/わた]りきらない。",
-   "en": "",
+   "en": "Time passed, but the girl still hadn't made it across the street.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 5940,
    "form": "nul",
    "jp": "＊＊[１人/ひとり][取/と]り[残/のこ]されているうちに、[歩行者/ほこうしゃ][信号/しんごう]が[赤/あか]になってしまった。",
-   "en": "",
+   "en": "She was left standing there alone as the pedestrian signal turned red.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 6508,
    "form": "nul",
    "jp": "＊……あのカバン……なんだ？",
-   "en": "",
+   "en": "...That bag... What is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 6728,
    "form": "nul",
    "jp": "＊＊[渋谷/しぶや]の<TIP001>[交差点/こうさてん]</TIP>は、いつも[通/どお]りの[人/ひと]ごみだった。",
-   "en": "",
+   "en": "The Shibuya <TIP001>crossing</TIP> was as crowded as always.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 6748,
    "form": "nul",
    "jp": "＊＊そう。いつも[通/どお]り。",
-   "en": "",
+   "en": "Yes. The same as always.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 6768,
    "form": "nul",
    "jp": "＊＊<TIP002>[大型/おおがた][透過/とうか]ビジョン</TIP>。\\n<B><TIP003>[有機ＥＬ/ゆうきイーエル]</TIP>の[横断歩道/おうだんほどう]。",
-   "en": "",
+   "en": "The <TIP002>giant see-through screens</TIP>. <B>The <TIP003>OLED</TIP> crosswalks.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 7248,
    "form": "nul",
    "jp": "＊＊＜<TIP005>[交差点/こうさてん]</TIP>にカバンが[置/お]かれているだろ？＞\\n<B>＜[中/なか]を[開/あ]けてみろ＞",
-   "en": "",
+   "en": "\"You see the bag left on the <TIP005>crossing</TIP>, don't you?\" <B>\"Open it.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 7268,
    "form": "nul",
    "jp": "＊＊＜[大事/だいじ]なものが[入/はい]っているはずだ＞",
-   "en": "",
+   "en": "\"You should find something precious inside.\"",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 7664,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[反射的/はんしゃてき]に[交差点/こうさてん]へと[飛/と]び[出/だ]していた。",
-   "en": "",
+   "en": "Kamiya dashed out into the crossing on reflex.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 7684,
    "form": "nul",
    "jp": "＊＊……[大事/だいじ]なもの。\\n<B>その[言葉/ことば]が[神谷/かみや]の[心/こころ]に[爪/つめ]を[立/た]てた。",
-   "en": "",
+   "en": "...Something precious. <B>The words dug their claws into Kamiya's heart.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 7704,
    "form": "nul",
    "jp": "＊なんだ。\\n<B>[大事/だいじ]なものってなんだ。",
-   "en": "",
+   "en": "What is it? <B>What do they mean, something precious?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 7724,
    "form": "nul",
    "jp": "＊＊はやる[心/こころ]を[抑/おさ]え、[静/しず]かにカバンに[触/ふ]れた。",
-   "en": "",
+   "en": "Reining in his impatience, he gently touched the bag.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 7744,
    "form": "nul",
    "jp": "＊[大事/だいじ]なもの……。\\n<B>[俺/おれ]にとって[大事/だいじ]なもの……。",
-   "en": "",
+   "en": "Something precious... <B>Something precious to me...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 7764,
    "form": "nul",
    "jp": "＊ひとつ[挙/あ]げるなら……[家族/かぞく]だ。\\n<B>[俺/おれ]にとって[大事/だいじ]なものは[家族/かぞく]だ。",
-   "en": "",
+   "en": "If I had to name one thing... it's family. <B>What's precious to me is my family.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 7784,
    "form": "nul",
    "jp": "＊＊[嫌/いや]な[予感/よかん]に[指/ゆび]が[震/ふる]える。\\n<B>それでもカバンを[開/あ]けなければならない。",
-   "en": "",
+   "en": "His fingers shook with foreboding. <B>Even so, he had to open the bag.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 7804,
    "form": "nul",
    "jp": "＊＊[覚悟/かくご]を[決/き]めて[一気/いっき]に[開/あ]ける。",
-   "en": "",
+   "en": "He steeled himself and pulled it open in one go.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 8808,
    "form": "nul",
    "jp": "＊……これは？\\n<B>まさか……[爆弾/ばくだん]？",
-   "en": "",
+   "en": "...What is this? <B>It can't be... A bomb?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 9040,
    "form": "nul",
    "jp": "＊……[何/なに]が[入/はい]ってるんだ？",
-   "en": "",
+   "en": "...What's in there?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 9308,
    "form": "nul",
    "jp": "＊……これは……[爆弾/ばくだん]！？",
-   "en": "",
+   "en": "...This is... a bomb!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 9328,
    "form": "nul",
    "jp": "＊＊デジタル[表示/ひょうじ]がカウントダウンをしている。\\n<B>[残/のこ]り[時間/じかん]はすでに３０[秒/びょう]を[切/き]った。",
-   "en": "",
+   "en": "A digital display was counting down. <B>Less than 30 seconds remained.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 9348,
    "form": "nul",
    "jp": "＊[駄目/だめ]だ。\\n<B>こいつを[持/も]って[移動/いどう]するにしても[時間/じかん]がない。",
-   "en": "",
+   "en": "No good. <B>There's no time to carry this thing anywhere.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 9368,
    "form": "nul",
    "jp": "＊へたをしたら[街中/まちなか]で[爆発/ばくはつ]させてしまう。",
-   "en": "",
+   "en": "One wrong move and it goes off in the middle of the city.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 9388,
    "form": "nul",
    "jp": "＊だったら、[俺/おれ]が……<B>[俺/おれ]が[止/と]めるしかない。",
-   "en": "",
+   "en": "Then it's up to me... <B>I have to stop it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 9408,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[装置/そうち]を[調/しら]べた。\\n<B>ビスに[留/と]められた、[爆破/ばくは]デバイスを[確認/かくにん]した。",
-   "en": "",
+   "en": "Kamiya examined the device. <B>He found the detonator, held in place by screws.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 9428,
    "form": "nul",
    "jp": "＊[緊急/きんきゅう][停止/ていし][装置/そうち]がついている。\\n<B>これで[爆発/ばくはつ]を[止/と]められるかもしれない。",
-   "en": "",
+   "en": "It's got an emergency stop. <B>That might keep it from blowing.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 9448,
    "form": "nul",
    "jp": "＊だが、うかつにいじれば、[爆発/ばくはつ]するかもしれない。\\n<B>かといって[何/なに]もしなければ、カウントは[進/すす]んでいくばかりだ。",
-   "en": "",
+   "en": "But if I'm careless with it, it could go off. <B>And if I do nothing, the count just keeps running.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 9468,
    "form": "nul",
    "jp": "＊やるしかない。\\n<B>やるしかないんだ。",
-   "en": "",
+   "en": "I have to do it. <B>There's no other way.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 9488,
    "form": "nul",
    "jp": "＊＊しかし、[無情/むじょう]にもカウントはみるみる[減/へ]っていく。",
-   "en": "",
+   "en": "But the count dropped mercilessly, second by second.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 9508,
    "form": "nul",
    "jp": "＊[落/お]ち[着/つ]け。\\n<B>[最後/さいご]の１[秒/びょう]まで[諦/あきら]めるな。",
-   "en": "",
+   "en": "Stay calm. <B>Don't give up until the very last second.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 10824,
    "form": "nul",
    "jp": "＊よし、[解除/かいじょ]した。",
-   "en": "",
+   "en": "All right, it's disarmed.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 10844,
    "form": "nul",
    "jp": "＊[何/なに]！？\\n<B>どうして、[止/と]まらないんだ！",
-   "en": "",
+   "en": "What!? <B>Why won't it stop!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 10864,
    "form": "nul",
    "jp": "＊[確/たし]かに[解除/かいじょ]したのに。",
-   "en": "",
+   "en": "I know I disarmed it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 11300,
    "form": "nul",
    "jp": "＊＊[緊張/きんちょう]の[糸/いと]が[切/き]れ[神谷/かみや]は[大/おお]きく[息/いき]を[吐/は]いた。",
-   "en": "",
+   "en": "The tension broke, and Kamiya let out a long breath.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 11320,
    "form": "nul",
    "jp": "＊＊[歩行者/ほこうしゃ]の[信号/しんごう]が[青/あお]になり、[交差点/こうさてん]に[人/ひと]が[流/なが]れ[込/こ]んでくる。\\n<B>その[場/ば]に[座/すわ]り[込/こ]んだ[神谷/かみや]を、[歩行者/ほこうしゃ]が[不思議/ふしぎ]そうに[眺/なが]めた。",
-   "en": "",
+   "en": "The signal turned green and people poured in. <B>They eyed Kamiya, slumped on the ground.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 11340,
    "form": "nul",
    "jp": "＊[電話/でんわ]だ。",
-   "en": "",
+   "en": "The phone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 11360,
    "form": "nul",
    "jp": "[音声/おんせい][合成/ごうせい]「[今/いま]のが[本物/ほんもの]なら……どうなっていたかな？」",
-   "en": "",
+   "en": "If that had been real... what do you think would have happened?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 11380,
    "form": "nul",
    "jp": "[神谷/かみや]「どういうつもりだ？<W20>」",
-   "en": "",
+   "en": "What are you playing at?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 11400,
    "form": "nul",
    "jp": "[音声/おんせい][合成/ごうせい]「[指示/しじ]に[逆/さか]らうな、ということだ<W23>」",
-   "en": "",
+   "en": "It means do as you are told.<W23>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 11440,
    "form": "nul",
    "jp": "[音声/おんせい][合成/ごうせい]「[渋谷駅/しぶやえき][発/はつ]１４[時/じ]２０[分/ぷん]、１[番/ばん][系統/けいとう]のバスを\\nジャックする。それを[手伝/てつだ]え<W35>」",
-   "en": "",
+   "en": "The Route 1 bus, leaving Shibuya Station at 14:20, will be hijacked. You will help.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 11460,
    "form": "nul",
    "jp": "[神谷/かみや]「[家族/かぞく]は[無事/ぶじ]なんだろうな？」",
-   "en": "",
+   "en": "My family's safe, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 11480,
    "form": "nul",
    "jp": "[音声/おんせい][合成/ごうせい]「[今/いま]は[２人/ふたり]とも[無事/ぶじ]だ……いや、[２人/ふたり]でなく\\n３[人/にん]か。[女/おんな]は[腹/はら]に[赤/あか]ん[坊/ぼう]がいるみたいだな<W10>」",
-   "en": "",
+   "en": "Both are safe for now... Or should I say all three? It seems the woman is pregnant.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 11500,
    "form": "nul",
    "jp": "[神谷/かみや]「くっ……！」",
-   "en": "",
+   "en": "Ngh...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 11520,
    "form": "nul",
    "jp": "[音声/おんせい][合成/ごうせい]「[忘/わす]れないで……[家族/かぞく]の[命/いのち]は、お[前/まえ]の[行動/こうどう][次第/しだい]だ<W10>」",
-   "en": "",
+   "en": "Do not forget... Your family's lives depend on what you do.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 11540,
    "form": "nul",
    "jp": "[陽太/ようた]「もしもし……お[父/とう]さん？」",
-   "en": "",
+   "en": "Hello...? Dad?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 11560,
    "form": "nul",
    "jp": "[神谷/かみや]「[陽太/ようた]？　[陽太/ようた]なのか！？」",
-   "en": "",
+   "en": "Yota? Is that you, Yota!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 11580,
    "form": "nul",
    "jp": "＊＊[陽太/ようた]からの[返事/へんじ]がある[前/まえ]に、[電話/でんわ]は[一方的/いっぽうてき]に[切/き]られた。\\n<B>[通話/つうわ]が[切/き]れた[音/おと]が[神谷/かみや]の[耳/みみ]に、[物悲/ものがな]しく[響/ひび]く。",
-   "en": "",
+   "en": "The call was cut off before Yota could answer. <B>The dead tone rang mournfully in Kamiya's ear.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 11600,
    "form": "nul",
    "jp": "＊くそっ！",
-   "en": "",
+   "en": "Damn it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 11620,
    "form": "nul",
    "jp": "＊＊なぜ[誘拐/ゆうかい]までしてバスジャックの[手伝/てつだ]いをさせるのか？\\n<B>[大/おお]きな[疑問/ぎもん]はあったが、[今/いま]は[思/おも]いを[巡/めぐ]らす[余裕/よゆう]はなかった。",
-   "en": "",
+   "en": "Why kidnap them just to make him help hijack a bus? <B>He had no time to dwell on it now.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 11640,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]の[頭/あたま]の[中/なか]にあるのは[家族/かぞく][２人/ふたり]の[命/いのち]……<B>ただ、それだけだった。",
-   "en": "",
+   "en": "The lives of his wife and son... <B>There was nothing else in Kamiya's mind.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 13944,
    "form": "nul",
    "jp": "[神谷/かみや]「ハッ！<W20>」",
-   "en": "",
+   "en": "Hah!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 14276,
    "form": "nul",
    "jp": "＊あれは……[野中/のなか]さん？",
-   "en": "",
+   "en": "Is that... Nonaka-san?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 14296,
    "form": "nul",
    "jp": "＊[気/き]づかれた！",
-   "en": "",
+   "en": "He's spotted me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 14316,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]！<W20>」",
-   "en": "",
+   "en": "Kamiya!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 14336,
    "form": "nul",
    "jp": "＊＊[野中/のなか]は[ＥＳＳ所属/イーエスエスしょぞく]の<TIP031>[警部補/けいぶほ]</TIP>だ。\\n<B>[神谷/かみや]にとって、[先輩/せんぱい]に[当/あ]たる[上/あ]がりの<TIP032>[捜査班長/そうさはんちょう]</TIP>である。",
-   "en": "",
+   "en": "Nonaka was an ESS <TIP031>assistant inspector</TIP>, <B>Kamiya's senior and a seasoned <TIP032>squad leader</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 14356,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]が<TIP033>[ＥＳＳ/イーエスエス]</TIP>に[転属/てんぞく]された[際/さい]、[何/なに]かと[面倒/めんどう]を[見/み]てくれた[恩人/おんじん]でもあった。",
-   "en": "",
+   "en": "Kamiya owed him a lot for looking after him when he was transferred to <TIP033>ESS</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 14376,
    "form": "nul",
    "jp": "[神谷/かみや]「[野中/のなか]さん、すまない。[今/いま]は[急/いそ]いでるんだ」",
-   "en": "",
+   "en": "Sorry, Nonaka-san. I'm in a hurry.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 14396,
    "form": "nul",
    "jp": "[野中/のなか]「ちょっと[待/ま]て。[一課/いっか]で、お[前/まえ]に[妙/みょう]な[疑/うたが]いが\\nかかってる」",
-   "en": "",
+   "en": "Hold on. First Division has some odd suspicions about you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 14416,
    "form": "nul",
    "jp": "[神谷/かみや]「[妙/みょう]な[疑/うたが]い？」",
-   "en": "",
+   "en": "What kind of suspicions?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 14436,
    "form": "nul",
    "jp": "[野中/のなか]「テロ[組織/そしき]への[内通/ないつう]だそうだ」",
-   "en": "",
+   "en": "They say you're feeding information to terrorists.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 14456,
    "form": "nul",
    "jp": "＊テロ[組織/そしき]への[内通/ないつう]？\\n<B>どういうことだ？",
-   "en": "",
+   "en": "Me, a mole for terrorists? <B>What's going on?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 14476,
    "form": "nul",
    "jp": "＊まさか……[誘拐犯/ゆうかいはん]からの[指示/しじ]が[警察/けいさつ]に[漏/も]れたのか？",
-   "en": "",
+   "en": "Don't tell me... Did the kidnapper's instructions leak to the police?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 14496,
    "form": "nul",
    "jp": "[野中/のなか]「……[神谷/かみや]<W15>」",
-   "en": "",
+   "en": "...Kamiya.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 14516,
    "form": "nul",
    "jp": "[野中/のなか]「お[前/まえ]がテロリストの[仲間/なかま]だなんて、[俺/おれ]には\\n[信/しん]じられん」",
-   "en": "",
+   "en": "You, in with terrorists? I can't believe that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 14536,
    "form": "nul",
    "jp": "[野中/のなか]「[今/いま]ならまだ[間/ま]に[合/あ]う。[出頭/しゅっとう]して、[俺/おれ]と[一緒/いっしょ]に[濡/ぬ]れ[衣/ぎぬ]を[晴/は]らそう」",
-   "en": "",
+   "en": "It's not too late. Turn yourself in, and we'll clear your name together.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 16228,
    "form": "nul",
    "jp": "＊[野中/のなか]さんの[気持/きも]ちはありがたいが、[出頭/しゅっとう]するわけにはいかない。\\n<B>[犯人/はんにん]の[指示/しじ]に[従/したが]わなければ、[晴美/はるみ]と[陽太/ようた]の[命/いのち]が[危/あぶ]ないからだ。",
-   "en": "",
+   "en": "Thanks, Nonaka-san, but I can't turn myself in. <B>If I disobey, Harumi and Yota could die.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 16248,
    "form": "nul",
    "jp": "＊どうする？\\n<B>どうやって、この[状況/じょうきょう]をどうやって[切/き]り[抜/ぬ]ける……？",
-   "en": "",
+   "en": "What do I do? <B>How do I get myself out of this...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 16780,
    "form": "nul",
    "jp": "＊この[場/ば]から[逃/に]げるしかない！",
-   "en": "",
+   "en": "I've got to run for it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 16800,
    "form": "nul",
    "jp": "[神谷/かみや]「すまない。[野中/のなか]さん。[今/いま]は[見逃/みのが]してくれ。\\n[理由/りゆう]は……<WV130>[後/あと]で[必/かなら]ず[教/おし]える<W15>」",
-   "en": "",
+   "en": "Sorry, Nonaka-san. Let me go for now. I'll explain why...<WV130> later. I promise.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 16820,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]……[身/み]が[潔白/けっぱく]ならどうして[逃/に]げる……」",
-   "en": "",
+   "en": "Kamiya... If you're innocent, why run...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 16840,
    "form": "nul",
    "jp": "＊＊[野中/のなか]は[舌打/したう]ちをすると、[耳/みみ]の[無線機/むせんき]に[手/て]をやった。",
-   "en": "",
+   "en": "Nonaka clicked his tongue and put a hand to the radio at his ear.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 16860,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]が[逃走/とうそう]した。[場所/ばしょ]は[渋谷駅東口/しぶやえきひがしぐち]。<WV105>\\n[至急/しきゅう][応援/おうえん]を[頼/たの]む<W25>」",
-   "en": "",
+   "en": "Kamiya's on the run. Location, Shibuya Station, east exit.<WV105> Send backup, fast.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 17660,
    "form": "nul",
    "jp": "＊あれだ！\\n<B>あのバスだ。",
-   "en": "",
+   "en": "There! <B>That's the bus.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 17680,
    "form": "nul",
    "jp": "＊＊ふいにパトカーのサイレンが[響/ひび]く。\\n<B>[神谷/かみや]の[前/まえ]をパトカーが[囲/かこ]むように[塞/ふさ]いだ。",
-   "en": "",
+   "en": "A police siren wailed without warning. <B>Patrol cars closed in around Kamiya.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 18228,
    "form": "nul",
    "jp": "＊……これは？\\n<B>どういうことだ？",
-   "en": "",
+   "en": "...What is this? <B>What's going on?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 18248,
    "form": "nul",
    "jp": "[警官/けいかん]「[確保/かくほ]ォっ！」",
-   "en": "",
+   "en": "Grab hiiim!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 18268,
    "form": "nul",
    "jp": "＊＊[警官/けいかん]たちが[神谷/かみや]を[背後/はいご]から[押/お]さえつけ、[手錠/てじょう]をかけた。",
-   "en": "",
+   "en": "The officers pinned Kamiya from behind and handcuffed him.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 18288,
    "form": "nul",
    "jp": "＊＊[逃/に]げようとする[暇/ひま]もなかった。",
-   "en": "",
+   "en": "He never had a chance to run.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 18808,
    "form": "nul",
    "jp": "[野中/のなか]「なぜ[逃/に]げた。[理由/りゆう]があるなら、なぜそれを[言/い]わ\\nない」",
-   "en": "",
+   "en": "Why did you run? If you've got a reason, why won't you say it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1337,10 +1337,10 @@
    "ptr": 18828,
    "form": "nul",
    "jp": "[神谷/かみや]「すまない……それだけは……[言/い]えない」",
-   "en": "",
+   "en": "I'm sorry... That's the one thing... I can't tell you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 18848,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]……」",
-   "en": "",
+   "en": "Kamiya...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 18868,
    "form": "nul",
    "jp": "＊＊[誘拐犯/ゆうかいはん]に[指定/してい]されたバスが[発車/はっしゃ]していく。\\n<B>[神谷/かみや]は[唇/くちびる]を[噛/か]み[締/し]め、バスを[見送/みおく]るしかなかった。",
-   "en": "",
+   "en": "The bus the kidnapper had named pulled away. <B>Kamiya could only bite his lip and watch it go.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 19480,
    "form": "nul",
    "jp": "＊＊[渋谷駅東口/しぶやえきひがしぐち]までやってくると、[目的/もくてき]のバスが[神谷/かみや]の[目/め]に[飛/と]び[込/こ]んだ。",
-   "en": "",
+   "en": "As Kamiya reached the east exit of Shibuya Station, the bus he was after leapt into view.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 19884,
    "form": "nul",
    "jp": "＊＊パトカーの[中/なか]で、[神谷/かみや]は[信/しん]じられない[話/はなし]を[聞/き]かされた。",
-   "en": "",
+   "en": "In the patrol car, Kamiya was told something he could not believe.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 19904,
    "form": "nul",
    "jp": "＊＊テロ[組織/そしき]の[内通/ないつう][者/しゃ]であるという[証拠/しょうこ]を、すでに[捜査/そうさ][一課/いっか]が[掴/つか]んでいるというのだ。",
-   "en": "",
+   "en": "First Division already had evidence that he was a mole for a terrorist organization.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 19924,
    "form": "nul",
    "jp": "[刑事/けいじ]「[沢木/さわき]さんが[失望/しつぼう]していたぞ、[神谷/かみや]」",
-   "en": "",
+   "en": "Sawaki-san's disappointed in you, Kamiya.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 19944,
    "form": "nul",
    "jp": "＊[沢木/さわき]さんが[失望/しつぼう]？",
-   "en": "",
+   "en": "Sawaki-san, disappointed?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 19964,
    "form": "nul",
    "jp": "＊[馬鹿/ばか]な。\\n<B>そんなことは、あり[得/え]ない。",
-   "en": "",
+   "en": "Ridiculous. <B>That's not possible.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 19984,
    "form": "nul",
    "jp": "＊[俺/おれ]と[沢木/さわき]さんは[捜査/そうさ][方針/ほうしん]の[違/ちが]いから[現場/げんば]で[衝突/しょうとつ]することも[多/おお]かった。",
-   "en": "",
+   "en": "Sawaki-san and I often clashed in the field over how to run a case.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 20004,
    "form": "nul",
    "jp": "＊けれども、[心/こころ]の[深/ふか]いところで[俺/おれ]たちは[信頼/しんらい]し[合/あ]っていたはずだ。",
-   "en": "",
+   "en": "But deep down, we trusted each other. I was sure of it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 20996,
    "form": "nul",
    "jp": "＊＊それは<TIP034>ある[立/た]てこもり[事件/じけん]</TIP>に[神谷/かみや]が[駆/か]り[出/だ]されたときのことだった。",
-   "en": "",
+   "en": "It had happened when Kamiya was called out to <TIP034>a certain hostage standoff</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 21016,
    "form": "nul",
    "jp": "＊＊[人質/ひとじち]の[女性/じょせい]を[無事/ぶじ]に[保護/ほご]した[神谷/かみや]は、[犯人/はんにん]を[連行/れんこう]してビルの[黒煙/こくえん]の[中/なか]から[外/そと]へ[出/で]た。",
-   "en": "",
+   "en": "With the hostage safe, Kamiya led her captor out of the building through the black smoke.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 21036,
    "form": "nul",
    "jp": "＊＊[外/そと]では、[何台/なんだい]も[止/と]まったパトカーの[前/まえ]で、[沢木/さわき]が[鬼/おに]のような[顔/かお]をしていた。",
-   "en": "",
+   "en": "Outside, in front of a row of patrol cars, stood Sawaki, his face twisted with rage.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 21056,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[埃/ほこり]まみれの[格好/かっこう]をしながら、[沢木/さわき]の[元/もと]にしっかりとした[足取/あしど]りでやってきた。",
-   "en": "",
+   "en": "Covered in dust, Kamiya walked up to Sawaki with a steady stride.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 21076,
    "form": "nul",
    "jp": "[沢木/さわき]「またいつもの[命令/めいれい][無視/むし]か」",
-   "en": "",
+   "en": "Ignoring orders again, as usual?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 21096,
    "form": "nul",
    "jp": "[神谷/かみや]「[命令/めいれい]の[不服従/ふふくじゅう]に[関/かん]しては[言/い]い[訳/わけ]はしない」",
-   "en": "",
+   "en": "I disobeyed an order. I won't make excuses for it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 21116,
    "form": "nul",
    "jp": "[沢木/さわき]「[犯人/はんにん]は[確保/かくほ]、[人質/ひとじち]も[無事/ぶじ][保護/ほご]……<WV123>しかし、それは[結果/けっか][論/ろん]だ。[被害/ひがい]が[大/おお]きくなる[可能性/かのうせい]は[考/かんが]えなかったのか？<W35>」",
-   "en": "",
+   "en": "Suspect in custody, hostage safe...<WV123> So it ended well. Did you consider how much worse it could have been?<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 21136,
    "form": "nul",
    "jp": "[神谷/かみや]「[大勢/おおぜい]の[安全/あんぜん]と[１人/ひとり]の[命/いのち]……<WV99>[俺/おれ]にはどちらも[選/えら]べ\\nない。<WV162>[選/えら]べないのなら、どちらも[守/まも]るしかない<W42>」",
-   "en": "",
+   "en": "The safety of many, or one life...<WV99> I can't choose between them.<WV162> And if I can't choose, I have to protect both.<W42>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 21156,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[沢木/さわき]の[目/め]を[真/ま]っ[直/す]ぐに[見/み]つめる。\\n<B>[沢木/さわき]も[神谷/かみや]から[目/め]を[離/はな]さなかった。",
-   "en": "",
+   "en": "Kamiya looked Sawaki straight in the eye. <B>Sawaki did not look away either.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 21176,
    "form": "nul",
    "jp": "[沢木/さわき]「……[処遇/しょぐう]は[追/お]って[通達/つうたつ]する」",
-   "en": "",
+   "en": "...You will be informed of my decision in due course.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 21196,
    "form": "nul",
    "jp": "[沢木/さわき]「ご[苦労/くろう]だった。さすが、[不死身/ふじみ]と[呼/よ]ばれる[男/おとこ]だ」",
-   "en": "",
+   "en": "Good work. You live up to your name, immortal man.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 21216,
    "form": "nul",
    "jp": "＊＊すれ[違/ちが]いざまの[一言/ひとこと]だった。\\n<B>その[小/ちい]さな[声/こえ]はすぐに[周囲/しゅうい]の[喧騒/けんそう]にかき[消/け]された。",
-   "en": "",
+   "en": "He said it as they passed each other. <B>The commotion swallowed his quiet words at once.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 21236,
    "form": "nul",
    "jp": "＊＊しかし、[神谷/かみや]の[心/こころ]にはしっかりと[刻/きざ]まれた。",
-   "en": "",
+   "en": "But they were carved deep into Kamiya's heart.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 21256,
    "form": "nul",
    "jp": "＊この[人/ひと]と[俺/おれ]は[合/あ]わない。\\n<B>だけど、[信頼/しんらい]することはできる。",
-   "en": "",
+   "en": "This man and I will never get along. <B>But I can trust him.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 21276,
    "form": "nul",
    "jp": "＊＊ぶつかることが[多/おお]かったが、[神谷/かみや]は[沢木/さわき]のことを[認/みと]めていた。",
-   "en": "",
+   "en": "They often clashed, but Kamiya respected Sawaki.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 21296,
    "form": "nul",
    "jp": "＊＊きっと[沢木/さわき]も[同/おな]じように[感/かん]じているはず……[神谷/かみや]はずっとそう[思/おも]っていた。",
-   "en": "",
+   "en": "Surely Sawaki felt the same way... Kamiya had always believed that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 23740,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]……お[前/まえ]に[誰/だれ]にも[言/い]えない[事情/じじょう]があるのはわかった<W45>」",
-   "en": "",
+   "en": "Kamiya... I can see you've got something you can't tell anyone.<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 23760,
    "form": "nul",
    "jp": "[神谷/かみや]「[野中/のなか]さん……<W15>」",
-   "en": "",
+   "en": "Nonaka-san...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 23780,
    "form": "nul",
    "jp": "[野中/のなか]「だからこそ、[沢木/さわき]さんを[頼/たよ]るんだ。あの[人/ひと]なら\\n[悪/わる]いようにはしない<W35>」",
-   "en": "",
+   "en": "That's exactly why you should go to Sawaki-san. He'll do right by you.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 23800,
    "form": "nul",
    "jp": "＊たしかに、[沢木/さわき]さんの<TIP035>[ＥＳＳ/イーエスエス][専任管理官/せんにんかんりかん]</TIP>の[地位/ちい]は[伊達/だて]ではない。\\n<B>あの[人/ひと]なら、[俺/おれ]の[無実/むじつ]を[見抜/みぬ]くはずだ。",
-   "en": "",
+   "en": "True, he's not <TIP035>ESS's superintendent</TIP> for nothing. <B>Sawaki-san will see I'm innocent.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 23820,
    "form": "nul",
    "jp": "＊[仮/かり]に[見抜/みぬ]けなかったとしても、[俺/おれ]のことを[簡単/かんたん]に[疑/うたが]ったりはしない。",
-   "en": "",
+   "en": "And even if he can't, he won't be quick to doubt me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 23840,
    "form": "nul",
    "jp": "＊だが、[晴美/はるみ]と[陽太/ようた]の[命/いのち]は……。",
-   "en": "",
+   "en": "But Harumi and Yota's lives are...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 24796,
    "form": "nul",
    "jp": "[野中/のなか]「どうした？」",
-   "en": "",
+   "en": "What's wrong?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 24816,
    "form": "nul",
    "jp": "[警官/けいかん]「すいません。こんなところで[工事/こうじ]の[予定/よてい]はない\\nはずなんですが」",
-   "en": "",
+   "en": "Sorry, sir. There shouldn't be any roadwork scheduled here.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 24836,
    "form": "nul",
    "jp": "ドクロ「すいませーん<W15>」",
-   "en": "",
+   "en": "'Scuse meee.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 24856,
    "form": "nul",
    "jp": "ドクロ「[仲間/なかま]を[解放/かいほう]しろ<W30>」",
-   "en": "",
+   "en": "Let our buddy go.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 24876,
    "form": "nul",
    "jp": "[野中/のなか]「どういうことだ、[神谷/かみや]<W15>」",
-   "en": "",
+   "en": "What's the meaning of this, Kamiya?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 24896,
    "form": "nul",
    "jp": "[神谷/かみや]「[違/ちが]う。[野中/のなか]さん。[違/ちが]うんだ」",
-   "en": "",
+   "en": "No. Nonaka-san, it's not what you think.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 24916,
    "form": "nul",
    "jp": "ドクロ「[神谷/かみや]、[早/はや]く[降/お]りろ<W30>」",
-   "en": "",
+   "en": "Kamiya, get out here. Now.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 25608,
    "form": "nul",
    "jp": "＊……くっ。\\n<B>ここで[俺/おれ]が[車/くるま]を[降/お]りれば、[余計/よけい]にテロリストの[仲間/なかま]と[疑/うたが]われる。",
-   "en": "",
+   "en": "...Ngh. <B>If I get out here, I'll look even more like one of the terrorists.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 25628,
    "form": "nul",
    "jp": "＊だが、[命令/めいれい]を[聞/き]かなければ、[晴美/はるみ]と[陽太/ようた]の[命/いのち]が……。",
-   "en": "",
+   "en": "But if I don't do as they say, Harumi and Yota will...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1883,10 +1883,10 @@
    "ptr": 25648,
    "form": "nul",
    "jp": "＊[俺/おれ]はどうすればいいんだ。",
-   "en": "",
+   "en": "What am I supposed to do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1896,10 +1896,10 @@
    "ptr": 26132,
    "form": "nul",
    "jp": "＊ここは、[車/くるま]を[降/お]りるしかない。[犯人/はんにん]の[命令/めいれい]に[逆/さか]らえば、[晴美/はるみ]と[陽太/ようた]がどうなるかわからない。",
-   "en": "",
+   "en": "I have to get out. If I disobey, who knows what'll happen to Harumi and Yota.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,10 +1909,10 @@
    "ptr": 26152,
    "form": "nul",
    "jp": "＊[２人/ふたり]を[無事/ぶじ]に[取/と]り[戻/もど]すには、ここは[指示/しじ]に[従/したが]うしか……。",
-   "en": "",
+   "en": "To get them both back safe, I've got to follow orders...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1922,10 +1922,10 @@
    "ptr": 26172,
    "form": "nul",
    "jp": "ドクロ「[仲間/なかま]を[解放/かいほう]しないのなら[撃/う]つ」",
-   "en": "",
+   "en": "Let our buddy go or we shoot.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,10 +1935,10 @@
    "ptr": 26728,
    "form": "nul",
    "jp": "[神谷/かみや]「[野中/のなか]さん、[手錠/てじょう]のカギを[外/はず]してくれ」",
-   "en": "",
+   "en": "Nonaka-san, take the cuffs off me.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,10 +1948,10 @@
    "ptr": 26748,
    "form": "nul",
    "jp": "[警官/けいかん]「[駄目/だめ]です！　こんな[奴/やつ]の[言/い]うことをきく[必要/ひつよう]\\nありません<W10>」",
-   "en": "",
+   "en": "Don't do it, sir! You don't have to listen to this guy!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,10 +1961,10 @@
    "ptr": 26768,
    "form": "nul",
    "jp": "[神谷/かみや]「[理由/りゆう]があるんだ。[野中/のなか]さん、[信/しん]じてくれ<W23>」",
-   "en": "",
+   "en": "I've got my reasons. Nonaka-san, trust me.<W23>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,10 +1974,10 @@
    "ptr": 26788,
    "form": "nul",
    "jp": "[神谷/かみや]「……すいません<W50>」",
-   "en": "",
+   "en": "...I'm sorry.<W50>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,10 +1987,10 @@
    "ptr": 27400,
    "form": "nul",
    "jp": "＊[急/いそ]いでバス[停/てい]に[向/む]かわなければ……。",
-   "en": "",
+   "en": "I have to get to that bus stop, fast...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,10 +2000,10 @@
    "ptr": 27420,
    "form": "nul",
    "jp": "＊バスジャックを[手伝/てつだ]えという[以上/いじょう]、[犯人/はんにん]も[現場/げんば]にやってくるはずだ。",
-   "en": "",
+   "en": "If they want help hijacking the bus, the kidnapper should show up there too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,10 +2013,10 @@
    "ptr": 27440,
    "form": "nul",
    "jp": "＊[奴/やつ]らの[指示/しじ]に[従/したが]うふりをしながら、[晴美/はるみ]と[陽太/ようた]の[監禁/かんきん][場所/ばしょ]を[聞/き]き[出/だ]すしかない。",
-   "en": "",
+   "en": "I'll play along, and get them to tell me where they're holding Harumi and Yota.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2026,10 +2026,10 @@
    "ptr": 27992,
    "form": "nul",
    "jp": "ドクロ「[早/はや]く[行/い]け」",
-   "en": "",
+   "en": "Get goin'.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,10 +2039,10 @@
    "ptr": 28768,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はバスに[乗/の]り[込/こ]んだ。\\n<B>[車内/しゃない]は[何人/なんにん]かの[乗客/じょうきゃく]がすでに[乗/の]っていた。",
-   "en": "",
+   "en": "Kamiya boarded the bus. <B>Several passengers were already inside.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,10 +2052,10 @@
    "ptr": 28788,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はさりげなく[乗客/じょうきゃく]を[見渡/みわた]してみる。",
-   "en": "",
+   "en": "Kamiya casually looked the passengers over.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,10 +2065,10 @@
    "ptr": 28808,
    "form": "nul",
    "jp": "＊<TIP038>１[番/ばん][系統/けいとう]</TIP>。\\n<B>このバスで[間違/まちが]いない。",
-   "en": "",
+   "en": "<TIP038>Route 1</TIP>. <B>This is the right bus.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2078,10 +2078,10 @@
    "ptr": 28828,
    "form": "nul",
    "jp": "＊……[特/とく]に[怪/あや]しい[人物/じんぶつ]はいないようだが……。",
-   "en": "",
+   "en": "...No one looks especially suspicious...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,10 +2091,10 @@
    "ptr": 28848,
    "form": "nul",
    "jp": "[少女/しょうじょ]「[騒/さわ]ぐな！　[騒/さわ]げば[撃/う]つ！」",
-   "en": "",
+   "en": "Keep quiet! Make a sound and I'll shoot!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2104,10 +2104,10 @@
    "ptr": 28888,
    "form": "nul",
    "jp": "＊……あの[子/こ]……さっき[交差点/こうさてん]でカバンを[置/お]いた[子/こ]だ。",
-   "en": "",
+   "en": "...That girl... She's the one who left the bag on the crossing.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2117,10 +2117,10 @@
    "ptr": 28908,
    "form": "nul",
    "jp": "＊やはり、[犯人/はんにん]の[仲間/なかま]だったのか。\\n<B>[見/み]たところ[高校生/こうこうせい]のようだが……どうしてこんなことを。",
-   "en": "",
+   "en": "So she is with the kidnapper. <B>She looks like a high schooler... Why would she do this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,10 +2130,10 @@
    "ptr": 28928,
    "form": "nul",
    "jp": "＊いや、[気/き]になるのはそれだけじゃない。\\n<B>そもそもこのバスジャックの[目的/もくてき]はなんだ？",
-   "en": "",
+   "en": "No, that's not all that bothers me. <B>What's this hijacking for in the first place?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,10 +2143,10 @@
    "ptr": 28948,
    "form": "nul",
    "jp": "＊[誘拐/ゆうかい]という[手/て]の[込/こ]んだ[真似/まね]までして、[俺/おれ]に[手伝/てつだ]わせる[理由/りゆう]はなんだ？",
-   "en": "",
+   "en": "Why go to the trouble of a kidnapping just to make me help?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,10 +2156,10 @@
    "ptr": 28968,
    "form": "nul",
    "jp": "＊この[事件/じけん]……[何/なに]か[裏/うら]があるのか？",
-   "en": "",
+   "en": "This case... Is there something more behind it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2169,10 +2169,10 @@
    "ptr": 28988,
    "form": "nul",
    "jp": "[少女/しょうじょ]「[行/い]くぞ<W15>」",
-   "en": "",
+   "en": "Let's go.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,10 +2182,10 @@
    "ptr": 29008,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「おう<W15>」",
-   "en": "",
+   "en": "You got it.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2195,10 +2195,10 @@
    "ptr": 30424,
    "form": "nul",
    "jp": "＊あれは、[電話/でんわ][番号/ばんごう]か？",
-   "en": "",
+   "en": "Is that a phone number?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2208,10 +2208,10 @@
    "ptr": 30756,
    "form": "nul",
    "jp": "＊こいつらに[協力/きょうりょく]しろというのか。",
-   "en": "",
+   "en": "So I'm supposed to cooperate with these people?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2221,10 +2221,10 @@
    "ptr": 30776,
    "form": "nul",
    "jp": "＊……ドクロのマスクと[言/い]えば、[最近/さいきん]の[通/とお]り[魔/ま][事件/じけん]を[思/おも]い[出/だ]すが……。",
-   "en": "",
+   "en": "...Skull masks. Reminds me of those recent random attacks...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,10 +2234,10 @@
    "ptr": 30796,
    "form": "nul",
    "jp": "＊もし、バスジャックと[通/とお]り[魔/ま][事件/じけん]に[関連性/かんれんせい]があるとしたら……。",
-   "en": "",
+   "en": "If the hijacking and those attacks are connected...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,10 +2247,10 @@
    "ptr": 30816,
    "form": "nul",
    "jp": "＊こいつらの[意図/いと]は？\\n<B>[指図/さしず]しているのは[誰/だれ]だ？",
-   "en": "",
+   "en": "What are they after? <B>Who's giving the orders?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,10 +2260,10 @@
    "ptr": 30836,
    "form": "nul",
    "jp": "＊くそっ。",
-   "en": "",
+   "en": "Damn it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2273,10 +2273,10 @@
    "ptr": 30856,
    "form": "nul",
    "jp": "＊……[陽太/ようた]。\\n<B>……[晴美/はるみ]。",
-   "en": "",
+   "en": "...Yota. <B>...Harumi.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2286,10 +2286,10 @@
    "ptr": 30876,
    "form": "nul",
    "jp": "＊[今/いま]すぐにでもお[前/まえ]たちを[助/たす]けに[行/い]きたいのに。",
-   "en": "",
+   "en": "If only I could come and save you both right now...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,10 +2299,10 @@
    "ptr": 30896,
    "form": "nul",
    "jp": "＊……いや……[焦/あせ]るな。\\n<B>[焦/あせ]っては[駄目/だめ]だ。",
-   "en": "",
+   "en": "...No... Don't rush. <B>I can't afford to rush this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2312,10 +2312,10 @@
    "ptr": 30916,
    "form": "nul",
    "jp": "＊[俺/おれ]が[焦/あせ]ればバスの[乗客/じょうきゃく]に[危害/きがい]が[及/およ]ぶ[可能性/かのうせい]がある。",
-   "en": "",
+   "en": "If I get impatient, the passengers could get hurt.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2325,10 +2325,10 @@
    "ptr": 30936,
    "form": "nul",
    "jp": "＊それに[俺/おれ]が[協力/きょうりょく]を[拒/こば]めば、[晴美/はるみ]たちの[命/いのち]が[危/あぶ]ない。\\n<B>まずは[接触/せっしょく]をして[様子/ようす]をうかがわないと。",
-   "en": "",
+   "en": "And if I refuse, Harumi and Yota could die. <B>First, make contact and see how they act.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,10 +2338,10 @@
    "ptr": 30956,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[少女/しょうじょ]に[接触/せっしょく]することにした。",
-   "en": "",
+   "en": "Kamiya decided to approach the girl.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2351,10 +2351,10 @@
    "ptr": 30976,
    "form": "nul",
    "jp": "[少女/しょうじょ]「[動/うご]くな。<WV46>[死/し]にたいか<W15>」",
-   "en": "",
+   "en": "Don't move.<WV46> Do you want to die?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2364,10 +2364,10 @@
    "ptr": 30996,
    "form": "nul",
    "jp": "[神谷/かみや]「お[前/まえ]たちの[手伝/てつだ]いをしろと[言/い]われた。<WV88>[俺/おれ]は[何/なに]を\\nすればいい？<W20>」",
-   "en": "",
+   "en": "I was told to help you people.<WV88> What do I do?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2377,10 +2377,10 @@
    "ptr": 31016,
    "form": "nul",
    "jp": "[少女/しょうじょ]「あなたが……[神谷/かみや]？<W20>」",
-   "en": "",
+   "en": "You're... Kamiya?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2390,10 +2390,10 @@
    "ptr": 31036,
    "form": "nul",
    "jp": "[神谷/かみや]「そうだ<W20>」",
-   "en": "",
+   "en": "That's right.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2403,10 +2403,10 @@
    "ptr": 31056,
    "form": "nul",
    "jp": "[少女/しょうじょ]「……ようやく[会/あ]えた<W7>」",
-   "en": "",
+   "en": "...We meet at last.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2416,10 +2416,10 @@
    "ptr": 31076,
    "form": "nul",
    "jp": "[神谷/かみや]「えっ<W25>」",
-   "en": "",
+   "en": "What?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2429,10 +2429,10 @@
    "ptr": 31096,
    "form": "nul",
    "jp": "[少女/しょうじょ]「いや、なんでもない<W25>」",
-   "en": "",
+   "en": "No, it's nothing.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,10 +2442,10 @@
    "ptr": 31116,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「お[前/まえ]は[何/なに]を[失/うしな]った？」",
-   "en": "",
+   "en": "What did you lose?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2455,10 +2455,10 @@
    "ptr": 31136,
    "form": "nul",
    "jp": "＊えっ？",
-   "en": "",
+   "en": "What?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2468,10 +2468,10 @@
    "ptr": 31156,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「お[前/まえ]は[何/なに]を[失/うしな]ったんだ！？」",
-   "en": "",
+   "en": "I said, what did you lose!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2481,10 +2481,10 @@
    "ptr": 31176,
    "form": "nul",
    "jp": "＊これは[合言葉/あいことば]なのか？\\n<B>しかし、そんなものがあるなんて[聞/き]いてないぞ。",
-   "en": "",
+   "en": "Is this a password? <B>Nobody told me about any password.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2494,10 +2494,10 @@
    "ptr": 31196,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「[答/こた]えろ！　お[前/まえ]は[何/なに]を[失/うしな]ったんだ！？」",
-   "en": "",
+   "en": "Answer me! What did you lose!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2507,10 +2507,10 @@
    "ptr": 31216,
    "form": "nul",
    "jp": "[神谷/かみや]「[親友/しんゆう]……<WV70>[親友/しんゆう]を[失/うしな]った<W20>」",
-   "en": "",
+   "en": "My best friend...<WV70> I lost my best friend.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,10 +2520,10 @@
    "ptr": 31236,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「そうか。わかった<W15>」",
-   "en": "",
+   "en": "Yeah? All right.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2533,10 +2533,10 @@
    "ptr": 31256,
    "form": "nul",
    "jp": "＊……なんとか[切/き]り[抜/ぬ]けられたようだ。",
-   "en": "",
+   "en": "...Looks like I got through that one.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2546,10 +2546,10 @@
    "ptr": 33904,
    "form": "nul",
    "jp": "＊テレビファイブだと？<B>\\n[電話/でんわ]しろというのか……？",
-   "en": "",
+   "en": "TV Five? <B>They want me to call...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2559,10 +2559,10 @@
    "ptr": 33924,
    "form": "nul",
    "jp": "＊どうする？",
-   "en": "",
+   "en": "What do I do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2572,10 +2572,10 @@
    "ptr": 33944,
    "form": "nul",
    "jp": "＊[犯人/はんにん]が[側/そば]にいる[状態/じょうたい]で[不用意/ふようい]にマスコミと[接触/せっしょく]するのは[危険/きけん]だ。",
-   "en": "",
+   "en": "Contacting the media with the hijackers right beside me is asking for trouble.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,10 +2585,10 @@
    "ptr": 33964,
    "form": "nul",
    "jp": "＊だが、バスを[止/と]めるためには、[外部/がいぶ]と[連絡/れんらく]を[取/と]るしかない。",
-   "en": "",
+   "en": "But the only way to stop this bus is to get word to the outside.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2598,10 +2598,10 @@
    "ptr": 34556,
    "form": "nul",
    "jp": "＊ここは[電話/でんわ]をするべきだ。\\n<B>バスがジャックされていることを、[外部/がいぶ]に[知/し]らせなければ……。",
-   "en": "",
+   "en": "I should make the call. <B>I have to let someone know this bus has been hijacked...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2611,10 +2611,10 @@
    "ptr": 34576,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はこっそりと[電話/でんわ]の[番号/ばんごう]を[押/お]した。\\n<B>すぐに、[女/おんな]の[声/こえ]が[聞/き]こえてきた。",
-   "en": "",
+   "en": "Kamiya stealthily dialed the number. <B>A woman's voice answered at once.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2624,10 +2624,10 @@
    "ptr": 34596,
    "form": "nul",
    "jp": "＊[電話/でんわ]は[集音/しゅうおん]スイッチを[入/い]れて、[隠/かく]し[持/も]っていよう。\\n<B>テロリストにばれると、[厄介/やっかい]なことになる。",
-   "en": "",
+   "en": "I'll switch on the pickup mic and hide the phone. <B>If they notice, I'm in trouble.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,10 +2637,10 @@
    "ptr": 34616,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[後/うし]ろ[手/で]に[電話/でんわ]を[隠/かく]し、[車内/しゃない]のやりとりが[聞/き]こえるようにした。",
-   "en": "",
+   "en": "Kamiya hid the phone behind his back, so that it would pick up what was said on the bus.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2650,10 +2650,10 @@
    "ptr": 34636,
    "form": "nul",
    "jp": "[神谷/かみや]「バスをジャックして、これからどうする？」",
-   "en": "",
+   "en": "So you've hijacked a bus. What happens now?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2663,10 +2663,10 @@
    "ptr": 34656,
    "form": "nul",
    "jp": "[少女/しょうじょ]「わかっているだろ。[爆破/ばくは]テロだ」",
-   "en": "",
+   "en": "You already know. A bombing.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2676,10 +2676,10 @@
    "ptr": 34676,
    "form": "nul",
    "jp": "[神谷/かみや]「[爆破/ばくは]テロ？<W15>」",
-   "en": "",
+   "en": "A bombing?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2689,10 +2689,10 @@
    "ptr": 34696,
    "form": "nul",
    "jp": "[少女/しょうじょ]「そうだ。テレビファイブに[爆破/ばくは]テロを[仕/し]かける。<WV115>\\nそれが[私/わたし]たちの[目的/もくてき]だ<W20>」",
-   "en": "",
+   "en": "Yes. We are going to bomb TV Five.<WV115> That is our goal.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,10 +2702,10 @@
    "ptr": 34716,
    "form": "nul",
    "jp": "[神谷/かみや]「それじゃ、[爆弾/ばくだん]は？」",
-   "en": "",
+   "en": "Then where's the bomb?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2715,10 +2715,10 @@
    "ptr": 34736,
    "form": "nul",
    "jp": "[少女/しょうじょ]「ここに[用意/ようい]してある<W15>」",
-   "en": "",
+   "en": "I have it right here.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,10 +2728,10 @@
    "ptr": 34796,
    "form": "nul",
    "jp": "＊しまった。<B>[気/き]づかれたか……？",
-   "en": "",
+   "en": "Damn. <B>Did she notice...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2741,10 +2741,10 @@
    "ptr": 34816,
    "form": "nul",
    "jp": "[少女/しょうじょ]「[電話/でんわ]を[切/き]れ」",
-   "en": "",
+   "en": "Hang up the phone.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2754,10 +2754,10 @@
    "ptr": 34836,
    "form": "nul",
    "jp": "＊なぜ、[見逃/みのが]した？\\n<B>あの[子/こ]、テロリストの[仲間/なかま]ではないのか？",
-   "en": "",
+   "en": "Why did she let me off? <B>Isn't that girl one of the terrorists?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2767,10 +2767,10 @@
    "ptr": 36408,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「なんだ、あの[車/くるま]！」",
-   "en": "",
+   "en": "What's with that car!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,10 +2780,10 @@
    "ptr": 36428,
    "form": "nul",
    "jp": "＊あの[爆弾/ばくだん]だ。",
-   "en": "",
+   "en": "That bomb.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2793,10 +2793,10 @@
    "ptr": 36448,
    "form": "nul",
    "jp": "＊[爆破/ばくは]テロを[阻止/そし]するためには、あれをなんとかしなければ……。",
-   "en": "",
+   "en": "To stop the bombing, I have to do something about it...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2806,10 +2806,10 @@
    "ptr": 36468,
    "form": "nul",
    "jp": "＊だが、[奴/やつ]らは[銃/じゅう]を[持/も]っている。[素手/すで]では[圧倒的/あっとうてき]に[不利/ふり]だ。\\n<B>それに、[表立/おもてだ]って[逆/さか]らえば、[晴美/はるみ]と[陽太/ようた]の[命/いのち]だって[危/あぶ]ない。",
-   "en": "",
+   "en": "But they're armed and I'm not. <B>And if I defy them openly, Harumi and Yota could die.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2819,10 +2819,10 @@
    "ptr": 36488,
    "form": "nul",
    "jp": "＊[考/かんが]えろ。\\n<B>[俺/おれ]はどうすればいい。<B>どうすれば……。",
-   "en": "",
+   "en": "Think. <B>What do I do? <B>What do I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2832,10 +2832,10 @@
    "ptr": 36508,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「おい、あいつら[撃/う]ち[殺/ころ]しちまおうか」",
-   "en": "",
+   "en": "Hey, how 'bout I just shoot 'em dead?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2845,10 +2845,10 @@
    "ptr": 36528,
    "form": "nul",
    "jp": "[少女/しょうじょ]「[駄目/だめ]だ。それは[計画/けいかく]に[入/はい]っていない！」",
-   "en": "",
+   "en": "No. That isn't part of the plan!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2858,10 +2858,10 @@
    "ptr": 36548,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「はぁ？　てめー、[俺/おれ]に[命令/めいれい]したな？」",
-   "en": "",
+   "en": "Huh? You givin' me orders?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,10 +2884,10 @@
    "ptr": 36588,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「リーダーは[俺/おれ]なのに、[命令/めいれい]しやがったな！！」",
-   "en": "",
+   "en": "I'm the leader here, and you're givin' ME orders!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2897,10 +2897,10 @@
    "ptr": 36608,
    "form": "nul",
    "jp": "＊チャンスだ。\\n<B>このスキに、あれを[奪/うば]ってしまうか……。",
-   "en": "",
+   "en": "Now's my chance. <B>While they're at it, I could grab that thing...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2910,10 +2910,10 @@
    "ptr": 37892,
    "form": "nul",
    "jp": "＊＊[進路/しんろ]がテレビファイブのマークをつけたバンに[塞/ふさ]がれた。\\n<B>バスは[急/きゅう]ブレーキで[止/と]まるしかなかった。",
-   "en": "",
+   "en": "A van with the TV Five logo blocked the way. <B>The bus came to a sudden stop.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2923,10 +2923,10 @@
    "ptr": 38236,
    "form": "nul",
    "jp": "＊……だが、[待/ま]て。\\n<B>あの[運転手/うんてんしゅ]、プライドが[高/たか]そうだ。",
-   "en": "",
+   "en": "...No, wait. <B>That driver looks like he's got an ego.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2936,10 +2936,10 @@
    "ptr": 38256,
    "form": "nul",
    "jp": "＊ここでヘタに[刺激/しげき]すれば、[本当/ほんとう]に[撃/う]ちかねない。",
-   "en": "",
+   "en": "If I provoke him now, he might really shoot.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2949,10 +2949,10 @@
    "ptr": 38276,
    "form": "nul",
    "jp": "＊それにあの[子/こ]はさっき、[俺/おれ]の[電話/でんわ]を[見逃/みのが]してくれた。\\n<B>ならば、[俺/おれ]はここで……。",
-   "en": "",
+   "en": "And that girl let my phone call slide earlier. <B>In that case, what I should do is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,10 +2962,10 @@
    "ptr": 39172,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「ははははは！　いいぞ！　いいぞ！」",
-   "en": "",
+   "en": "Hahahahaha! Yeah! That's it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2975,10 +2975,10 @@
    "ptr": 39608,
    "form": "nul",
    "jp": "＊＊バスはさらにスピードを[上/あ]げ、テレビファイブへと[向/む]かう。\\n<B>テレビファイブまで[残/のこ]り[数百/すうひゃく]メートルだ。",
-   "en": "",
+   "en": "The bus sped up, heading for TV Five. <B>Only a few hundred meters remained.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2988,10 +2988,10 @@
    "ptr": 39628,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「テレビ[局/きょく]なんて、[俺/おれ]が[吹/ふ]っ[飛/と]ばしてやる！」",
-   "en": "",
+   "en": "I'm gonna blow that TV station sky-high!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3001,10 +3001,10 @@
    "ptr": 39648,
    "form": "nul",
    "jp": "＊どうする？\\n<B>このまま、[指/ゆび]をくわえてテロを[見過/みす]ごすわけには……。",
-   "en": "",
+   "en": "What do I do? <B>I can't just stand by and let this attack happen...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3014,10 +3014,10 @@
    "ptr": 40276,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「どいつもこいつも、[俺/おれ]をコケにしやがって！」",
-   "en": "",
+   "en": "Every last one of ya, makin' a fool outta me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3027,10 +3027,10 @@
    "ptr": 40296,
    "form": "nul",
    "jp": "＊あいつを[落/お]ち[着/つ]かせるしかない。",
-   "en": "",
+   "en": "I have to calm him down.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3040,10 +3040,10 @@
    "ptr": 40316,
    "form": "nul",
    "jp": "[神谷/かみや]「[待/ま]ってくれ<W15>」",
-   "en": "",
+   "en": "Hold on.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3053,10 +3053,10 @@
    "ptr": 40336,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「ああん？　お[前/まえ]も[文句/もんく]あるのか？<W15>」",
-   "en": "",
+   "en": "Aah? You got a problem too?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,10 +3066,10 @@
    "ptr": 40356,
    "form": "nul",
    "jp": "[神谷/かみや]「ここでのリーダーは[君/きみ]だ。<WV72>[俺/おれ]たちは、[君/きみ]の[命令/めいれい]に[従/したが]う<W30>」",
-   "en": "",
+   "en": "You're the leader here.<WV72> We follow your orders.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3079,10 +3079,10 @@
    "ptr": 40376,
    "form": "nul",
    "jp": "[神谷/かみや]「それでいいな？<W25>」",
-   "en": "",
+   "en": "That's fine with you, right?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3092,10 +3092,10 @@
    "ptr": 40396,
    "form": "nul",
    "jp": "[少女/しょうじょ]「わかった……<W15>」",
-   "en": "",
+   "en": "Fine...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3105,10 +3105,10 @@
    "ptr": 40416,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「わかればいい。わかればいいんだ<W15>」",
-   "en": "",
+   "en": "Long as ya get it. Long as ya get it.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3118,10 +3118,10 @@
    "ptr": 40456,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「そうと[決/き]まれば……<W15>」",
-   "en": "",
+   "en": "Now that that's settled...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3131,10 +3131,10 @@
    "ptr": 41412,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「このまま[玄関/げんかん]に[突/つ]っ[込/こ]む！」",
-   "en": "",
+   "en": "We're goin' straight through the front door!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3144,10 +3144,10 @@
    "ptr": 41916,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「はははははっ！」",
-   "en": "",
+   "en": "Hahahahaha!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3157,10 +3157,10 @@
    "ptr": 41936,
    "form": "nul",
    "jp": "[少女/しょうじょ]「やめて！」",
-   "en": "",
+   "en": "Stop it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,10 +3170,10 @@
    "ptr": 41976,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「<WV33>[放/はな]せ！」",
-   "en": "",
+   "en": "<WV33>Lemme go!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3183,10 +3183,10 @@
    "ptr": 42356,
    "form": "nul",
    "jp": "テレビファイブ[守衛/しゅえい]「おい！」",
-   "en": "",
+   "en": "Hey!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3196,10 +3196,10 @@
    "ptr": 42652,
    "form": "nul",
    "jp": "＊させるものか！",
-   "en": "",
+   "en": "Not on my watch!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3209,10 +3209,10 @@
    "ptr": 43108,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「……<W30>ちっく……しょう」",
-   "en": "",
+   "en": "...<W30>Damn... it...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,10 +3222,10 @@
    "ptr": 43148,
    "form": "nul",
    "jp": "[神谷/かみや]「やらせるかよ<W15>」",
-   "en": "",
+   "en": "Like I'd let you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3235,10 +3235,10 @@
    "ptr": 43188,
    "form": "nul",
    "jp": "＊[電話/でんわ]の[命令/めいれい]に[背/そむ]いてしまったが、[黙/だま]ってテロを[見逃/みのが]すことはできない。",
-   "en": "",
+   "en": "I went against the caller's orders, but I couldn't just let a terror attack happen.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,10 +3248,10 @@
    "ptr": 43208,
    "form": "nul",
    "jp": "＊……しかし、[妙/みょう]だ。",
-   "en": "",
+   "en": "...Still, it's strange.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3261,10 +3261,10 @@
    "ptr": 43228,
    "form": "nul",
    "jp": "＊どうして[電話/でんわ]の[主/ぬし]は[俺/おれ]にバスジャックを[手伝/てつだ]わせようとしたのだ。",
-   "en": "",
+   "en": "Why did the caller want me to help with the hijacking?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3274,10 +3274,10 @@
    "ptr": 43248,
    "form": "nul",
    "jp": "＊[犯行/はんこう]は[２人/ふたり]いれば、[十分/じゅうぶん]に[可能/かのう]だった。\\n<B>[俺/おれ]を[加/くわ]えればむしろリスクが[増/ま]す。",
-   "en": "",
+   "en": "Two people were plenty for the job. <B>Adding me only raised the risk.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3287,10 +3287,10 @@
    "ptr": 43268,
    "form": "nul",
    "jp": "＊[実際/じっさい]、テレビ[局/きょく]への[爆破/ばくは]テロは[失敗/しっぱい]してしまった。\\n<B>……[一体/いったい]、[電話/でんわ]の[主/ぬし]は[何/なに]を[考/かんが]えているのだ。",
-   "en": "",
+   "en": "And the attack on the station did fail. <B>...What the hell is the caller thinking?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,10 +3300,10 @@
    "ptr": 44428,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]は[反射的/はんしゃてき]に、[交差点/こうさてん]へと[飛/と]び[出/だ]していた。",
-   "en": "",
+   "en": "Kamiya dashed out into the crossing on reflex.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3313,10 +3313,10 @@
    "ptr": 44780,
    "form": "nul",
    "jp": "＊ほら、つかまーえたっ！",
-   "en": "",
+   "en": "There, gotchaaa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3326,10 +3326,10 @@
    "ptr": 44800,
    "form": "nul",
    "jp": "[神谷/かみや]「やあ！　こんにちは<W20>」",
-   "en": "",
+   "en": "Hey there! Good afternoon!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3339,10 +3339,10 @@
    "ptr": 44860,
    "form": "nul",
    "jp": "[神谷/かみや]「うっ！<W15>」",
-   "en": "",
+   "en": "Oof!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3352,10 +3352,10 @@
    "ptr": 44880,
    "form": "nul",
    "jp": "＊いかん。[誤解/ごかい]されている。\\n<B>これは[捜査/そうさ]の[一環/いっかん]だと[説明/せつめい]しないと。",
-   "en": "",
+   "en": "Not good. She's got the wrong idea. <B>I have to explain this is part of an investigation.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3365,10 +3365,10 @@
    "ptr": 44900,
    "form": "nul",
    "jp": "アフロの[男/おとこ]「おまわりさん！　おまわりさんいませんか！？　[痴漢/ちかん]です！　ここに[痴漢/ちかん]がいます！！」",
-   "en": "",
+   "en": "Officer! Is there an officer here!? A pervert! There's a pervert here!!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3378,10 +3378,10 @@
    "ptr": 44920,
    "form": "nul",
    "jp": "＊ナイスタイミング。\\n<B>これで[俺/おれ]がおまわりさんだという[事/こと]が[証明/しょうめい]できる。",
-   "en": "",
+   "en": "Perfect timing. <B>Now I can prove that I'm an officer.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3391,10 +3391,10 @@
    "ptr": 44940,
    "form": "nul",
    "jp": "[神谷/かみや]「はい、[私/わたし]がおまわりさんです<W15>」",
-   "en": "",
+   "en": "Yes, I'm an officer.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3404,10 +3404,10 @@
    "ptr": 44980,
    "form": "nul",
    "jp": "[神谷/かみや]「で、どこです？　[痴漢/ちかん]……？<W25>」",
-   "en": "",
+   "en": "So, where is he? This pervert...?<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3417,10 +3417,10 @@
    "ptr": 45000,
    "form": "nul",
    "jp": "アフロの[男/おとこ]「[痴漢/ちかん]は、お[前/まえ]じゃあぁぁぁぁぁ！」",
-   "en": "",
+   "en": "The pervert is YOUUUUUU!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,10 +3430,10 @@
    "ptr": 45040,
    "form": "nul",
    "jp": "＊[周囲/しゅうい]の[目/め]がいっせいに[俺/おれ]に[向/む]く。",
-   "en": "",
+   "en": "All eyes turn on me at once.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3443,10 +3443,10 @@
    "ptr": 45060,
    "form": "nul",
    "jp": "＊……なんてことだ。\\n<B>このままでは、[俺/おれ]は<TIP006>[痴漢/ちかん]</TIP>[扱い/あつか]されてしまう！",
-   "en": "",
+   "en": "...Oh, hell. <B>At this rate, I'll be branded a <TIP006>pervert</TIP>!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3456,10 +3456,10 @@
    "ptr": 45080,
    "form": "nul",
    "jp": "＊[何/なん]とか……。\\n<B>[何/なん]とか[反論/はんろん]しなければ……。",
-   "en": "",
+   "en": "I have to... <B>I have to say something in my defense...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3469,10 +3469,10 @@
    "ptr": 45100,
    "form": "nul",
    "jp": "[神谷/かみや]「い……いや、この[子/こ]はきっと[誘拐犯/ゆうかいはん]の[一味/いちみ]な\\nんだ！　さっき、[交差点/こうさてん]でも……」",
-   "en": "",
+   "en": "N-No, this girl must be in with the kidnappers! Just now, on the crossing, she...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3482,10 +3482,10 @@
    "ptr": 45120,
    "form": "nul",
    "jp": "＊いかん……。<B>[見失/みうしな]ってしまった。",
-   "en": "",
+   "en": "Damn... <B>I've lost sight of her.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3495,10 +3495,10 @@
    "ptr": 45160,
    "form": "nul",
    "jp": "＊[突/つ]き[刺/さ]さる[冷/つめ]たい<TIP007>[視線/しせん]</TIP>……。<B>[俺/おれ]は……<B>[俺/おれ]は……。",
-   "en": "",
+   "en": "Cold <TIP007>stares</TIP>, stabbing into me... <B>I... <B>I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,10 +3508,10 @@
    "ptr": 45180,
    "form": "nul",
    "jp": "＊[俺/おれ]は、<TIP008>[迷惑防止条例/めいわくぼうしじょうれい]</TIP>[違反/いはん]の[疑/うたが]いで[逮捕/たいほ]された。",
-   "en": "",
+   "en": "I was arrested on suspicion of violating the <TIP008>public nuisance ordinance</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3521,10 +3521,10 @@
    "ptr": 45200,
    "form": "nul",
    "jp": "＊[警官/けいかん]に[連行/れんこう]されながら、[俺/おれ]は[考/かんが]えていた。\\n<B><TIP009>[交差点/こうさてん]</TIP>におかれたカバンの[中身/なかみ]は、[何/なん]だったのだろうと……。",
-   "en": "",
+   "en": "As the officers led me away, I wondered: <B>what was in that bag on the <TIP009>crossing</TIP>...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3534,10 +3534,10 @@
    "ptr": 47256,
    "form": "nul",
    "jp": "＊[大事/だいじ]なもの……<B>それより[女子高生/じょしこうせい]だ。",
-   "en": "",
+   "en": "Something precious... <B>Never mind that. The schoolgirl!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3547,10 +3547,10 @@
    "ptr": 47276,
    "form": "nul",
    "jp": "＊あの[子/こ]、よく[見/み]るとなかなかカワイイ[顔/かお]をしていた。\\n<B>しかも[謎/なぞ]めいている。",
-   "en": "",
+   "en": "Now that I think about it, she had a pretty cute face. <B>And an air of mystery, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3560,10 +3560,10 @@
    "ptr": 47296,
    "form": "nul",
    "jp": "＊……いや、[俺/おれ]は[別/べつ]にふしだらな[動機/どうき]で[考/かんが]えているわけじゃない。\\n<B>これは、あくまでも[刑事/けいじ]としての[職務/しょくむ]の[一環/いっかん]だ。",
-   "en": "",
+   "en": "...No, my motives are not indecent. <B>This is strictly part of my duty as a detective.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3573,10 +3573,10 @@
    "ptr": 47316,
    "form": "nul",
    "jp": "＊なにせ、あの[子/こ]は[誘拐犯/ゆうかいはん]と[関係/かんけい]している[可能性/かのうせい]だってあるのだから。",
-   "en": "",
+   "en": "After all, that girl could well be connected to the kidnapper.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3586,10 +3586,10 @@
    "ptr": 48016,
    "form": "nul",
    "jp": "＊しまった！　[時間/じかん][切/ぎ]れだ。\\n<B>[爆発/ばくはつ]する！",
-   "en": "",
+   "en": "Damn! Out of time. <B>It's going to blow!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3599,10 +3599,10 @@
    "ptr": 48300,
    "form": "nul",
    "jp": "[神谷/かみや]「あぁっ！」",
-   "en": "",
+   "en": "Aah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3612,10 +3612,10 @@
    "ptr": 48320,
    "form": "nul",
    "jp": "＊……[何/なに]が[起/お]きたか、わからなかった。",
-   "en": "",
+   "en": "...I had no idea what had happened.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3625,10 +3625,10 @@
    "ptr": 48360,
    "form": "nul",
    "jp": "[蔵元/くらもと]「<WV30>おい、しっかりしろ！　[大丈夫/だいじょうぶ]か！？<W15>」",
-   "en": "",
+   "en": "<WV30>Hey, stay with me! You all right!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3638,10 +3638,10 @@
    "ptr": 48380,
    "form": "nul",
    "jp": "＊[呼/よ]びかける[声/こえ]で、[意識/いしき]が[戻/もど]ってくる……。",
-   "en": "",
+   "en": "The voice calling to me brings me back around...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3651,10 +3651,10 @@
    "ptr": 48400,
    "form": "nul",
    "jp": "＊どうやら[俺/おれ]は、この[男/おとこ]が[運転/うんてん]する[車/くるま]に[轢/ひ]かれたらしい。",
-   "en": "",
+   "en": "Looks like this man hit me with his car.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3664,10 +3664,10 @@
    "ptr": 48420,
    "form": "nul",
    "jp": "＊[近/ちか]くで[若/わか]い[女/おんな]のすすり[泣/な]きが[聞/き]こえた。",
-   "en": "",
+   "en": "Nearby, I heard a young woman sobbing.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3677,10 +3677,10 @@
    "ptr": 48440,
    "form": "nul",
    "jp": "[雛/ひな]「すみません、[蔵元/くらもと]さん……[私/わたし]がいけないんです。<WV100>\\n[危/あぶ]ないとわかっていながら、[何/なに]も[言/い]わなかった\\n[私/わたし]が……<W20>」",
-   "en": "",
+   "en": "I'm sorry, Kuramoto-san... It's my fault.<WV100> I knew it was dangerous, and I didn't say anything...<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,10 +3690,10 @@
    "ptr": 48460,
    "form": "nul",
    "jp": "[蔵元/くらもと]「[伏見/ふしみ]、お[前/まえ]のせいじゃない。[今/いま]、[救急車/きゅうきゅうしゃ]を\\n[呼/よ]んだ」",
-   "en": "",
+   "en": "It ain't your fault, Fushimi. I just called an ambulance.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3703,10 +3703,10 @@
    "ptr": 48480,
    "form": "nul",
    "jp": "[雛/ひな]「いえ……[悪/わる]いのは[私/わたし]です、[蔵元/くらもと]さん……。<WV125>\\n[私/わたし]のせいで……この[方/かた]が……<W80>」",
-   "en": "",
+   "en": "No... I'm the one to blame, Kuramoto-san...<WV125> Because of me... this man is...<W80>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3716,10 +3716,10 @@
    "ptr": 48500,
    "form": "nul",
    "jp": "＊[俺/おれ]はこんなことをしている[場合/ばあい]じゃないんだ。\\n<B>[早/はや]く[行/い]かなければ。",
-   "en": "",
+   "en": "I don't have time for this. <B>I have to get going.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3729,10 +3729,10 @@
    "ptr": 48520,
    "form": "nul",
    "jp": "＊[一刻/いっこく]も[早/はや]く、[俺/おれ]は……。",
-   "en": "",
+   "en": "Every second counts. I have to...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3742,10 +3742,10 @@
    "ptr": 48540,
    "form": "nul",
    "jp": "＊[陽太/ようた]……<B>[晴美/はるみ]……。",
-   "en": "",
+   "en": "Yota... <B>Harumi...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3755,10 +3755,10 @@
    "ptr": 50008,
    "form": "nul",
    "jp": "＊[野中/のなか]さんを[撃/う]ち[殺/ころ]すしかない！\\n<B>[立/た]ちはだかる[邪魔者/じゃまもの]は、[誰/だれ]であろうと[排除/はいじょ]しなければ！",
-   "en": "",
+   "en": "I've got to shoot Nonaka-san dead! <B>Anyone who gets in my way has to go. Anyone!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3768,10 +3768,10 @@
    "ptr": 50028,
    "form": "nul",
    "jp": "[神谷/かみや]「……っ！<W15>」",
-   "en": "",
+   "en": "...Ngh!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3781,10 +3781,10 @@
    "ptr": 50048,
    "form": "nul",
    "jp": "[野中/のなか]「……っ！<W15>」",
-   "en": "",
+   "en": "...Ngh!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3794,10 +3794,10 @@
    "ptr": 50068,
    "form": "nul",
    "jp": "＊[俺/おれ]は[野中/のなか]さんに[襲/おそ]いかかり、[懐/ふところ]から[拳銃/けんじゅう]を[奪/うば]った。",
-   "en": "",
+   "en": "I lunged at Nonaka-san and snatched the pistol from inside his jacket.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3807,10 +3807,10 @@
    "ptr": 50108,
    "form": "nul",
    "jp": "[野中/のなか]「やめるんだ[神谷/かみや]……！　そんなことして[何/なん]になる！<W15>」",
-   "en": "",
+   "en": "Stop it, Kamiya...! What good will this do you!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3820,10 +3820,10 @@
    "ptr": 50128,
    "form": "nul",
    "jp": "[神谷/かみや]「[邪魔/じゃま]しないでくれ。[俺/おれ]は、どうしても[行/い]かなけ\\nればならないんだ！<W15>」",
-   "en": "",
+   "en": "Stay out of my way. I have to go, no matter what!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3833,10 +3833,10 @@
    "ptr": 50148,
    "form": "nul",
    "jp": "[野中/のなか]「ダメだっ！　ここでお[前/まえ]を[行/い]かせるわけには……<W15>」",
-   "en": "",
+   "en": "No! I can't let you leave here...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3846,10 +3846,10 @@
    "ptr": 50188,
    "form": "nul",
    "jp": "[神谷/かみや]「[野中/のなか]さん……[俺/おれ]は……」",
-   "en": "",
+   "en": "Nonaka-san... I...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3859,10 +3859,10 @@
    "ptr": 50208,
    "form": "nul",
    "jp": "[野中/のなか]「[神谷/かみや]が[逃走/とうそう]……[場所/ばしょ]は……[渋谷駅東口/しぶやえきひがしぐち]……。<WV160>\\n[拳銃/けんじゅう]を……<WV237>[奪/うば]われた……<W20>」",
-   "en": "",
+   "en": "Kamiya's... on the run... Shibuya Station... east exit...<WV160> He took...<WV237> my gun...<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3872,10 +3872,10 @@
    "ptr": 51412,
    "form": "nul",
    "jp": "＊あれだ！\\n<B>あのバスだ。",
-   "en": "",
+   "en": "There! <B>That's the bus.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3885,10 +3885,10 @@
    "ptr": 51432,
    "form": "nul",
    "jp": "＊＊ふいにパトカーのサイレンが[響/ひび]く。",
-   "en": "",
+   "en": "A police siren wailed without warning.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3898,10 +3898,10 @@
    "ptr": 51724,
    "form": "nul",
    "jp": "＊＊[警官/けいかん]たちが[銃/じゅう]を[構/かま]えて、[神谷/かみや]を[取/と]り[囲/かこ]む。",
-   "en": "",
+   "en": "Officers surrounded Kamiya, guns drawn.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3911,10 +3911,10 @@
    "ptr": 52016,
    "form": "nul",
    "jp": "[神谷/かみや]「<WV30>[邪魔/じゃま]するな！　[俺/おれ]は……！　[俺/おれ]はあのバスに……」",
-   "en": "",
+   "en": "<WV30>Out of my way! I...! I have to get...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3924,10 +3924,10 @@
    "ptr": 52056,
    "form": "nul",
    "jp": "[神谷/かみや]「[乗/の]るんだ……<W20>」",
-   "en": "",
+   "en": "on that bus...<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3937,10 +3937,10 @@
    "ptr": 52076,
    "form": "nul",
    "jp": "＊……なぜだ。\\n<B>なぜ[俺/おれ]は、[野中/のなか]さんを[撃/う]ち[殺/ころ]してしまったのだろうか……。",
-   "en": "",
+   "en": "...Why? <B>Why did I shoot Nonaka-san dead...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3950,10 +3950,10 @@
    "ptr": 52576,
    "form": "nul",
    "jp": "＊＊[渋谷駅東口/しぶやえきひがしぐち]までやってくると、[目的/もくてき]のバスが[神谷/かみや]の[目/め]に[飛/と]び[込/こ]んだ。",
-   "en": "",
+   "en": "As Kamiya reached the east exit of Shibuya Station, the bus he was after leapt into view.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3963,10 +3963,10 @@
    "ptr": 52976,
    "form": "nul",
    "jp": "＊どうすればいい……。\\n<B>いくら[考/かんが]えても、[答/こた]えは[出/で]なかった。",
-   "en": "",
+   "en": "What do I do...? <B>However hard I thought, no answer came.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3976,10 +3976,10 @@
    "ptr": 52996,
    "form": "nul",
    "jp": "[野中/のなか]「おい、[何/なに]を[迷/まよ]ってる！　[早/はや]くしないと[手遅/ておく]れに\\nなるぞ！<W19>」",
-   "en": "",
+   "en": "Hey, what's there to think about!? Hurry up or it'll be too late!<W19>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3989,10 +3989,10 @@
    "ptr": 53016,
    "form": "nul",
    "jp": "＊そうだ……。\\n<B>[早/はや]く[行/い]かなければ、バスが[出/で]てすべてが[手遅/ておく]れになる。",
-   "en": "",
+   "en": "That's right... <B>If I don't hurry, the bus will leave, and it'll all be too late.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4002,10 +4002,10 @@
    "ptr": 53036,
    "form": "nul",
    "jp": "＊となれば……。",
-   "en": "",
+   "en": "In that case...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4015,10 +4015,10 @@
    "ptr": 53608,
    "form": "nul",
    "jp": "＊このまま[逃/に]げれば、[俺/おれ]はテロリストの[仲間/なかま]だ。\\n<B>[何/なん]とか[野中/のなか]さんの[誤解/ごかい]を[解/と]かねば。",
-   "en": "",
+   "en": "If I run now, he'll think I'm one of them. <B>I've got to set Nonaka-san straight.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4028,10 +4028,10 @@
    "ptr": 53628,
    "form": "nul",
    "jp": "[神谷/かみや]「[頼/たの]む、[信/しん]じてくれ！　すべて[仕組/しく]まれているんだ<W15>」",
-   "en": "",
+   "en": "Please, believe me! This is all a setup.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4041,10 +4041,10 @@
    "ptr": 53648,
    "form": "nul",
    "jp": "ドクロ「[仲間/なかま]を[解放/かいほう]しないのなら[撃/う]つ<W20>」",
-   "en": "",
+   "en": "Let our buddy go or we shoot.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,10 +4054,10 @@
    "ptr": 53668,
    "form": "nul",
    "jp": "[野中/のなか]「この[状況/じょうきょう]で、お[前/まえ]をどうやって[信/しん]じればいい\\nんだ！<W20>」",
-   "en": "",
+   "en": "Look around you! How am I supposed to believe you!?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4067,10 +4067,10 @@
    "ptr": 53688,
    "form": "nul",
    "jp": "＊くっ……。\\n<B>やはり[逃/に]げるしかないのか？",
-   "en": "",
+   "en": "Ngh... <B>Is running really the only way?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4080,10 +4080,10 @@
    "ptr": 54408,
    "form": "nul",
    "jp": "＊……どうする？\\n<B>このままでは、どこからどう[見/み]ても[俺/おれ]はテロリストの[仲間/なかま]だ。",
-   "en": "",
+   "en": "...What do I do? <B>Right now, anyone would take me for one of the terrorists.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4093,10 +4093,10 @@
    "ptr": 54428,
    "form": "nul",
    "jp": "ドクロ「[組織/そしき]の[命令/めいれい]を[忘/わす]れるな<W15>」",
-   "en": "",
+   "en": "Don't forget the organization's orders.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4106,10 +4106,10 @@
    "ptr": 54448,
    "form": "nul",
    "jp": "＊[電話/でんわ]での[命令/めいれい]に[従/したが]えと[言/い]いたいのか。\\n<B>ならば……。",
-   "en": "",
+   "en": "Is he telling me to obey the orders I got by phone? <B>In that case...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4119,10 +4119,10 @@
    "ptr": 55140,
    "form": "nul",
    "jp": "＊[今/いま]だっ！",
-   "en": "",
+   "en": "Now!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4132,10 +4132,10 @@
    "ptr": 55200,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「てめえ！　なにしやがる！<W13>」",
-   "en": "",
+   "en": "You bastard! What're ya doin'!?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4145,10 +4145,10 @@
    "ptr": 55240,
    "form": "nul",
    "jp": "[少女/しょうじょ]「ダメッ！　その[人/ひと]は……！」",
-   "en": "",
+   "en": "No! That man is...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4158,10 +4158,10 @@
    "ptr": 55320,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「わかったか！　[俺/おれ]に[逆/さか]らったらどうなるか！<W13>」",
-   "en": "",
+   "en": "See that!? That's what ya get for crossin' me!<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4171,10 +4171,10 @@
    "ptr": 55340,
    "form": "nul",
    "jp": "＊[俺/おれ]は……[誰/だれ]ひとり[助/たす]けることができないのか？\\n<B>バスの[乗客/じょうきゃく]。",
-   "en": "",
+   "en": "Can't I... save a single person? <B>The passengers on the bus.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4184,10 +4184,10 @@
    "ptr": 55360,
    "form": "nul",
    "jp": "＊テレビ[局/きょく]の[社員/しゃいん]。\\n<B>[晴美/はるみ]、[陽太/ようた]……。",
-   "en": "",
+   "en": "The people at the TV station. <B>Harumi, Yota...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4197,10 +4197,10 @@
    "ptr": 55420,
    "form": "nul",
    "jp": "＊＊[乗客/じょうきゃく]たちの[悲痛/ひつう]な[叫/さけ]び。\\n<B>それが、[神谷/かみや]が[最後/さいご]に[聞/き]いたものだった。",
-   "en": "",
+   "en": "The passengers' anguished screams. <B>They were the last thing Kamiya ever heard.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4210,10 +4210,10 @@
    "ptr": 56472,
    "form": "nul",
    "jp": "＊やはり[電話/でんわ]は[危険/きけん]だ。やめておこう。\\n<B>バスには[大勢/おおぜい]の[一般人/いっぱんじん]が[乗/の]っている。",
-   "en": "",
+   "en": "No, the phone's too dangerous. Forget it. <B>The bus is full of civilians.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4223,10 +4223,10 @@
    "ptr": 56492,
    "form": "nul",
    "jp": "＊[下手/へた]なことをしたら、[彼/かれ]らに[危害/きがい]が[及/およ]ぶだろう。",
-   "en": "",
+   "en": "One wrong move, and they're the ones who'll get hurt.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4236,10 +4236,10 @@
    "ptr": 56512,
    "form": "nul",
    "jp": "[神谷/かみや]「バスをジャックして、これからどうする？<W15>」",
-   "en": "",
+   "en": "So you've hijacked a bus. What happens now?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4249,10 +4249,10 @@
    "ptr": 56532,
    "form": "nul",
    "jp": "[少女/しょうじょ]「わかっているだろ。[爆破/ばくは]テロだ<W15>」",
-   "en": "",
+   "en": "You already know. A bombing.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4262,10 +4262,10 @@
    "ptr": 56552,
    "form": "nul",
    "jp": "[神谷/かみや]「[爆破/ばくは]テロ？<W15>」",
-   "en": "",
+   "en": "A bombing?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4275,10 +4275,10 @@
    "ptr": 56572,
    "form": "nul",
    "jp": "[少女/しょうじょ]「そうだ。テレビファイブに[爆破/ばくは]テロを[仕/し]かける。<WV115>\\nそれが[私/わたし]たちの[目的/もくてき]だ<W30>」",
-   "en": "",
+   "en": "Yes. We are going to bomb TV Five. <WV115>That is our goal.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4288,10 +4288,10 @@
    "ptr": 56592,
    "form": "nul",
    "jp": "[神谷/かみや]「それじゃ、[爆弾/ばくだん]は？<W15>」",
-   "en": "",
+   "en": "Then where's the bomb?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4301,10 +4301,10 @@
    "ptr": 56612,
    "form": "nul",
    "jp": "[少女/しょうじょ]「ここに[用意/ようい]してある<W22>」",
-   "en": "",
+   "en": "I have it right here.<W22>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4314,10 +4314,10 @@
    "ptr": 56632,
    "form": "nul",
    "jp": "＊……なんとかして、テロを[阻止/そし]しなければ。\\n<B>こいつらは[乗客/じょうきゃく]もろともバスを[爆発/ばくはつ]させるつもりだろう。",
-   "en": "",
+   "en": "...I have to stop this attack somehow. <B>They mean to blow up the bus, passengers and all.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4327,10 +4327,10 @@
    "ptr": 56652,
    "form": "nul",
    "jp": "＊[目的地/もくてきち]に[着/つ]くまで、まだ[少/すこ]し[時間/じかん]がある。\\n<B>チャンスを[待/ま]て。",
-   "en": "",
+   "en": "There's still some time before we get there. <B>Wait for an opening.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4340,10 +4340,10 @@
    "ptr": 56672,
    "form": "nul",
    "jp": "＊[爆弾/ばくだん]さえ[奪/うば]ってしまえば……！",
-   "en": "",
+   "en": "If I can just get that bomb away from them...!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4353,10 +4353,10 @@
    "ptr": 57952,
    "form": "nul",
    "jp": "＊……[落/お]ち[着/つ]いて[考/かんが]えろ。\\n<B>[今/いま]の[状況/じょうきょう]を[考慮/こうりょ]し、[判断/はんだん]するんだ。",
-   "en": "",
+   "en": "...Calm down and think. <B>Look at the situation, then make the call.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4366,10 +4366,10 @@
    "ptr": 58320,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「どいつもこいつも、[俺/おれ]をコケにしやがって！」",
-   "en": "",
+   "en": "Every last one of ya, makin' a fool outta me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4379,10 +4379,10 @@
    "ptr": 58340,
    "form": "nul",
    "jp": "＊[爆弾/ばくだん]を[奪/うば]おう。",
-   "en": "",
+   "en": "I'll grab the bomb.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4392,10 +4392,10 @@
    "ptr": 58360,
    "form": "nul",
    "jp": "＊あの[子/こ]には[悪/わる]いが……。\\n<B>このチャンスを[逃/のが]すわけにはいかない！",
-   "en": "",
+   "en": "Sorry, kid... <B>But I can't let this chance slip by!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4405,10 +4405,10 @@
    "ptr": 58400,
    "form": "nul",
    "jp": "＊＊[神谷/かみや]はバッグを[奪/うば]うと、[身/み]を[翻/ひるがえ]した。",
-   "en": "",
+   "en": "Kamiya snatched the bag and spun around.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4418,10 +4418,10 @@
    "ptr": 58420,
    "form": "nul",
    "jp": "＊＊そして、バスの[後部/こうぶ]に[向/む]かうと、バッグを[守/まも]るように[通路/つうろ]に[立/た]った。",
-   "en": "",
+   "en": "He made for the back of the bus and planted himself in the aisle, shielding the bag.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4431,10 +4431,10 @@
    "ptr": 58440,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「[余計/よけい]なことしやがって。そのバッグ[返/かえ]せ」",
-   "en": "",
+   "en": "Stickin' yer nose in, huh? Give back that bag!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4444,10 +4444,10 @@
    "ptr": 58460,
    "form": "nul",
    "jp": "[神谷/かみや]「その[前/まえ]に[乗客/じょうきゃく]を[解放/かいほう]しろ！」",
-   "en": "",
+   "en": "Let the passengers go first!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4457,10 +4457,10 @@
    "ptr": 58480,
    "form": "nul",
    "jp": "＊＊その[瞬間/しゅんかん]、[運転手/うんてんしゅ]が[血相/けっそう]を[変/か]えた。",
-   "en": "",
+   "en": "The driver's face twisted with rage.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4470,10 +4470,10 @@
    "ptr": 58500,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「ああん！？　てめぇまで[命令/めいれい]すんのか。リーダー\\nであるこの[俺/おれ]に！！」",
-   "en": "",
+   "en": "Huuuh!? Now you're givin' me orders, too? Me, the leader!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4483,10 +4483,10 @@
    "ptr": 58520,
    "form": "nul",
    "jp": "＊＊[運転手/うんてんしゅ]は[胸/むね]ポケットから[小/ちい]さなスイッチを[取/と]り[出/だ]した。\\n<B>それは、[爆弾/ばくだん]を[遠隔/えんかく][爆破/ばくは]するリモコンだった。",
-   "en": "",
+   "en": "The driver took a small switch from his breast pocket. <B>A remote detonator for the bomb.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4496,10 +4496,10 @@
    "ptr": 58540,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「[２人/ふたり][揃/そろ]って、[俺/おれ]に[命令/めいれい]しやがって……」",
-   "en": "",
+   "en": "The both of ya, bossin' me around...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4509,10 +4509,10 @@
    "ptr": 58560,
    "form": "nul",
    "jp": "＊まずい！！\\n<B>あいつ、[正気/しょうき]じゃない！",
-   "en": "",
+   "en": "This is bad!! <B>He's out of his mind!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4522,10 +4522,10 @@
    "ptr": 58580,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「リーダーは[俺/おれ]だああああっ！！」",
-   "en": "",
+   "en": "I'm the leader heeeeere!!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4535,10 +4535,10 @@
    "ptr": 58600,
    "form": "nul",
    "jp": "[少女/しょうじょ]「ダメッ！」",
-   "en": "",
+   "en": "No!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4548,10 +4548,10 @@
    "ptr": 58620,
    "form": "nul",
    "jp": "＊＊[運転手/うんてんしゅ]がボタンを[押/お]す。",
-   "en": "",
+   "en": "The driver pressed the button.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4561,10 +4561,10 @@
    "ptr": 58640,
    "form": "nul",
    "jp": "＊＊カバンの[中/なか]から[不愉快/ふゆかい]な[電子音/でんしおん]が[響/ひび]き[渡/わた]る。",
-   "en": "",
+   "en": "An ugly electronic tone rang out from inside the bag.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4574,10 +4574,10 @@
    "ptr": 60476,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「どいつもこいつも、[俺/おれ]をコケにしやがって！」",
-   "en": "",
+   "en": "Every last one of ya, makin' a fool outta me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4587,10 +4587,10 @@
    "ptr": 60496,
    "form": "nul",
    "jp": "＊[考/かんが]えてるヒマはない！\\n<B>[銃/じゅう]を[奪/うば]わなければ！",
-   "en": "",
+   "en": "No time to think! <B>I have to get that gun!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4600,10 +4600,10 @@
    "ptr": 60516,
    "form": "nul",
    "jp": "[神谷/かみや]「やめろ！」",
-   "en": "",
+   "en": "Stop!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4613,10 +4613,10 @@
    "ptr": 60536,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「てめぇ、[邪魔/じゃま]すんな！」",
-   "en": "",
+   "en": "Outta my way, punk!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4626,10 +4626,10 @@
    "ptr": 60576,
    "form": "nul",
    "jp": "[少女/しょうじょ]「ダメ！　この[人/ひと]は！」",
-   "en": "",
+   "en": "No! Not him!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4639,10 +4639,10 @@
    "ptr": 60596,
    "form": "nul",
    "jp": "＊＊ドクロのマスクが[引/ひ]き[金/がね]を[引/ひ]く[瞬間/しゅんかん]だった。\\n<B>[少女/しょうじょ]が[神谷/かみや]の[前/まえ]に[立/た]ちはだかった。",
-   "en": "",
+   "en": "Just as the man in the skull mask pulled the trigger, <B>the girl leapt in front of Kamiya.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4652,10 +4652,10 @@
    "ptr": 60616,
    "form": "nul",
    "jp": "＊＊そして、[弾丸/だんがん]は[神谷/かみや]ではなく、[少女/しょうじょ]の[体/からだ]を<TIP316>[貫/つらぬ]いた</TIP>。\\n<B>[神谷/かみや]は[力/ちから]なく[倒/たお]れた[少女/しょうじょ]を[抱/だ]きかかえた。",
-   "en": "",
+   "en": "And the bullet <TIP316>pierced</TIP> the girl instead. <B>Kamiya caught her limp body in his arms.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4665,10 +4665,10 @@
    "ptr": 60656,
    "form": "nul",
    "jp": "＊なんてことだ。",
-   "en": "",
+   "en": "My God.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4678,10 +4678,10 @@
    "ptr": 60676,
    "form": "nul",
    "jp": "＊あそこで[俺/おれ]が[助/たす]けに[入/はい]っていれば、この[子/こ]は[撃/う]たれることはなかったのに……。",
-   "en": "",
+   "en": "If I'd stepped in to help back there, she never would've been shot...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4691,10 +4691,10 @@
    "ptr": 60696,
    "form": "nul",
    "jp": "＊くそっ！\\n<B>[俺/おれ]はなんという[過/あやま]ちを……。",
-   "en": "",
+   "en": "Damn it! <B>What have I done...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4704,10 +4704,10 @@
    "ptr": 62180,
    "form": "nul",
    "jp": "＊くっ……[押/お]し[返/かえ]される！",
-   "en": "",
+   "en": "Ngh... He's pushing me back!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4717,10 +4717,10 @@
    "ptr": 63740,
    "form": "nul",
    "jp": "[神谷/かみや]「いや……こうじゃない……」",
-   "en": "",
+   "en": "No... not like this...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4730,10 +4730,10 @@
    "ptr": 64028,
    "form": "nul",
    "jp": "[神谷/かみや]「くっ……[間/ま]に[合/あ]うか？<W15>」",
-   "en": "",
+   "en": "Ngh... Will I make it?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4743,10 +4743,10 @@
    "ptr": 64048,
    "form": "nul",
    "jp": "[神谷/かみや]「ボタンを[押/お]せばいいのか……？<W15>」",
-   "en": "",
+   "en": "Do I just press the button...?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4756,10 +4756,10 @@
    "ptr": 64556,
    "form": "nul",
    "jp": "[神谷/かみや]「ちがう……[冷静/れいせい]にならなければ……」",
-   "en": "",
+   "en": "Wrong... Gotta keep a cool head...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4769,10 +4769,10 @@
    "ptr": 64856,
    "form": "nul",
    "jp": "[神谷/かみや]「[間違/まちが]えた……やり[直/なお]しだ……」",
-   "en": "",
+   "en": "Got it wrong... Start over...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4782,10 +4782,10 @@
    "ptr": 65328,
    "form": "nul",
    "jp": "[神谷/かみや]「よし……」",
-   "en": "",
+   "en": "All right...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4795,10 +4795,10 @@
    "ptr": 65584,
    "form": "nul",
    "jp": "[神谷/かみや]「ぐぐっ……」",
-   "en": "",
+   "en": "Nnngh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4808,10 +4808,10 @@
    "ptr": 65956,
    "form": "nul",
    "jp": "[神谷/かみや]「なっ！」",
-   "en": "",
+   "en": "What!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4821,10 +4821,10 @@
    "ptr": 65996,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「くそォ！！」",
-   "en": "",
+   "en": "Dammiiit!!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4834,10 +4834,10 @@
    "ptr": 66308,
    "form": "nul",
    "jp": "[神谷/かみや]「くっ……」",
-   "en": "",
+   "en": "Ngh...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4847,10 +4847,10 @@
    "ptr": 66328,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「くそォ！！」",
-   "en": "",
+   "en": "Dammiiit!!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4860,10 +4860,10 @@
    "ptr": 66680,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「[邪魔/じゃま]するな！<W10>」",
-   "en": "",
+   "en": "Outta my way!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4873,10 +4873,10 @@
    "ptr": 66700,
    "form": "nul",
    "jp": "ドクロの[運転手/うんてんしゅ]「んがぁっ！」",
-   "en": "",
+   "en": "Ngaaah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4886,10 +4886,10 @@
    "ptr": 66720,
    "form": "nul",
    "jp": "[少女/しょうじょ]「あぁっ！」",
-   "en": "",
+   "en": "Aah!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[東京都/とうきょうと][渋谷区/しぶやく][代々木/よよぎ]にあるショッピングセンター[兼/けん]マンション。コアなサブカルチャーの[店/みせ]が[軒/のき]を[連/つら]ね、そのせいで『オタクの[九龍城/クーロンじょう]』とまで[呼/よ]ばれている。",
-   "en": "",
+   "en": "A combined shopping center and apartment building in Yoyogi, Shibuya Ward, Tokyo. It is packed with hardcore subculture shops, so much so that it has even been called 'the Kowloon Walled City of otaku.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

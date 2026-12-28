@@ -1,0 +1,76 @@
+# Character select: the Japanese names are cleared, the Latin names under them stay as the English names
+@prompt	-	-	font=sans-s size=14 fill=7b808f align=l clear=alpha	-
+@jpname	-	-	clear=rows	-
+mem/psp/menu/chara_sellect.xa	000	12,281,224,23	@prompt	Choose a character
+mem/psp/menu/chara_sellect.xa	000	373,291,113,17	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	272,329,61,17	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	392,332,78,18	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	394,379,84,17	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	285,422,77,17	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	400,422,79,17	@jpname	-
+mem/psp/menu/chara_sellect.xa	000	386,308,92,10	font=sans-b size=11 min=9 fill=686030 clear=rows	Ressenti☆Man
+# Mode select (the second sentence gets one cell of its own; its borrowed tail is blanked)
+@mode	-	-	font=sans-s size=14 fill=7f7f7f align=r clear=alpha	-
+mem/psp/menu/modeselect.xa	000	22,4,229,22	@mode	Start the main Time Travelers story
+mem/psp/menu/modeselect.xa	000	10,28,241,22	@mode	Start the Time Travelers Phone
+mem/psp/menu/modeselect.xa	000	quad 0.0	u=10,28,241,22 s=-6,-132,241,22	-
+mem/psp/menu/modeselect.xa	000	quad 0.1	u=0,0,1,1 s=234,-132,1,1	-
+mem/psp/menu/modeselect.xa	000	0,51,130,22	font=sans-b size=15 fill=ff5a12 align=l pad=2 clear=alpha	Mode Select
+# Main menus: items
+@item	-	-	font=sans-b size=12 min=11 fill=ffffff align=l clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	348,308,116,21	font=sans-b size=14 fill=ff5a12 align=l clear=alpha pad=3	Main Menu
+mem/psp/menu/mainmenu_*_big.xa	000	40,332,145,16	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,333,145,15	@item	Time Travel Chart
+mem/psp/menu/mainmenu_*_big.xa	000	40,348,127,16	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,349,127,15	@item	Time Stop List
+mem/psp/menu/mainmenu_*_big.xa	000	40,364,81,15	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,365,81,14	@item	TIPS List
+mem/psp/menu/mainmenu_*_big.xa	000	40,380,64,16	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,381,64,15	@item	Options
+mem/psp/menu/mainmenu_*_big.xa	000	40,396,41,16	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,397,41,14	@item	Help
+mem/psp/menu/mainmenu_*_big.xa	000	40,412,91,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	40,417,91,15	@item	Back to Title
+mem/psp/menu/mainmenu_*_big.xa	000	181,343,153,22	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	182,348,151,16	@item	Avant-Title & Preview List
+# Main menus: descriptions
+@desc	-	-	font=sans-s size=12 min=11 fill=808080 align=c clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	333,344,179,24	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	333,351,179,16	@desc	View the game help
+mem/psp/menu/mainmenu_*_big.xa	000	340,368,172,25	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	340,377,172,16	@desc	Change the game settings
+mem/psp/menu/mainmenu_*_big.xa	000	340,400,172,25	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	340,410,172,16	@desc	Return to the title screen
+mem/psp/menu/mainmenu_*_big.xa	000	297,432,215,25	clear=alpha	-
+# five routes share one texture, whose menu takes this cell only as far as x=427 and adds "View the" before it
+mem/psp/menu/mainmenu_[!m]*_big.xa	000	298,438,129,16	@desc align=l	Time Stop List
+mem/psp/menu/mainmenu_mikotohen_big.xa	000	297,438,215,16	@desc	View the Time Stop List
+mem/psp/menu/mainmenu_*_big.xa	000	282,456,230,25	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	282,465,230,16	@desc	View the Time Travel Chart
+mem/psp/menu/mainmenu_*_big.xa	000	350,480,162,25	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	000	350,490,162,16	@desc	View the TIPS List
+# "View the" in a free spot, for the Avant-Title line: the game puts its shared tail after the label, the quad puts it before
+mem/psp/menu/mainmenu_*_big.xa	000	258,328,50,15	@desc align=r	View the
+# only the detective and Mikoto menus have description quads
+mem/psp/menu/mainmenu_keijihen_big.xa	000	quad 178.0	u=258,328,50,15 s=-100,90,50,15	-
+mem/psp/menu/mainmenu_keijihen_big.xa	000	quad 181.0	u=182,343,151,22 s=-46,85,151,22	-
+mem/psp/menu/mainmenu_mikotohen_big.xa	000	quad 180.0	u=258,328,50,15 s=-100,90,50,15	-
+mem/psp/menu/mainmenu_mikotohen_big.xa	000	quad 183.0	u=182,343,151,22 s=-46,85,151,22	-
+# the detective menu shares that one "View the" quad with its Time Stop line: start the label where it ends
+mem/psp/menu/mainmenu_keijihen_big.xa	000	quad 177.1	u=297,432,130,25 s=-47,85,130,25	-
+# route names beside the main menu (only the current route's is shown)
+@route	-	-	font=cond-b size=12 min=11 fill=808080 align=r clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	22,224,62,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	22,231,57,13	@route	Student
+mem/psp/menu/mainmenu_*_big.xa	001	24,248,60,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	24,255,55,13	@route	Con Artist
+mem/psp/menu/mainmenu_*_big.xa	001	12,272,72,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	12,279,67,13	@route	Ressenti
+mem/psp/menu/mainmenu_*_big.xa	001	37,296,43,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	37,303,42,13	@route	Detective
+mem/psp/menu/mainmenu_*_big.xa	001	0,320,84,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	0,327,79,13	@route	Newscaster
+mem/psp/menu/mainmenu_*_big.xa	001	1,344,83,20	clear=alpha	-
+mem/psp/menu/mainmenu_*_big.xa	001	1,351,78,13	@route	Mikoto
+mem/psp/menu/mainmenu_mikotohen_big.xa	001	133,200,119,20	clear=alpha	-
+mem/psp/menu/mainmenu_mikotohen_big.xa	001	133,206,118,14	@route	Time Traveler

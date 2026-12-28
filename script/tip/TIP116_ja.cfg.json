@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1240.xc:pos=50,50:２０３１[年/ねん]のアイドル[雑誌/ざっし][業界/ぎょうかい]シェアは、[創刊/そうかん]５０[年/ねん]の[老舗誌/しにせし]『[ＰＯＭ/ポム]！』が[圧倒的割合/あっとうてきわりあい]を[占/し]めている。そして、それに[続/つづ]く[形/かたち]で、[声優兼/せいゆうけん]アイドル[専門誌/せんもんし]『ボイス[ＢＬＯ/ビーエルオー]』[小学生/しょうがくせい][以下/いか]に[特化/とっか]した『[俺/おれ]たちの[妹/いもうと]』など、セグメント[化/か]されたジャンル[誌/し]が[割拠/かっきょ]している。",
-   "en": "",
+   "en": "In 2031, the idol magazine market is dominated by 'POM!', a long-established title now in its 50th year. Behind it, niche magazines each hold their own turf, such as 'Voice BLO,' devoted to voice actors who are also idols, and 'Our Little Sister,' which specializes in idols of elementary school age and under.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

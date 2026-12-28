@@ -20,7 +20,12 @@ ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "en
         "qte": 1, "menu": 4, "dialog_option": 1, "system": 4, "chapter": 1, "character": 1, "outline_chapter": 1,
         "outline_hour": 1, "help_list": 1, "help_title": 1, "help_page": 1, "help": 5, "tutorial": 4, "tip_filter": 1,
         "tip_title": 1, "tip_category": 1, "staffroll": 1, "phone_call": 3, "phone_response": 1, "phone_ui": 2,
-        "phone_mail_title": 1, "phone_mail_reply": 1, "phone_tips_title": 2, "phone_credits": 1}
+        "phone_mail_title": 1, "phone_mail_reply": 1, "phone_tips_title": 2, "phone_credits": 1, "phone_dialog": 2}
+# Boxes our build makes wider than the game's (docs/boxes.tsv measures the original):
+# outline_chapter: menu_outline.lua gives every label its own x, so a longer one starts further left (its longest starts at 180).
+# tip_category: gfx/listmenus.tsv moves the opening bracket, menu_tip.lua's centre moves with it. staffroll: 480 px screen, centred.
+# phone_dialog: the phone's full-width message window. The other phone_ui rows sit in narrow headers.
+WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460, "phone_dialog": 330}
 PAGE = {"phone_mail": 5, "phone_diary": 5, "phone_tips": 5}  # more rows go to another page
 CENTRED = {"event", "hint", "navigation", "system", "menu", "phone_call"}  # rows of even length read better
 INSET, INSET_ROWS, INSET_WIDTH = " " * 46, 3, 170  # a TIPS picture covers the left of the first three rows
@@ -38,7 +43,7 @@ def tables():
 
 @functools.cache
 def limits():
-    return widths.budgets()
+    return widths.budgets() | WIDER
 
 
 def face(group):

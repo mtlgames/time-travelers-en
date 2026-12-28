@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "……なっ、なんてひどい[選択/せんたく]を！　[野中/のなか]さんが[俺/おれ]の[恩人/おんじん]だとわかっていただろうに、[俺/おれ]の[手/て]で[撃/う]ち[殺/ころ]させるなんて！<I>",
-   "en": "",
+   "en": "...What a rotten choice! You knew I owe Nonaka-san everything, and you had me shoot him dead with my own hands!<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[早/はや]く！　[早/はや]く[時間/じかん]を[巻/ま]き[戻/もど]して、このあり[得/え]ない[選択/せんたく]をやり[直/なお]してくれ！<I>",
-   "en": "",
+   "en": "Hurry! Hurry up and turn back time, and redo that insane choice!<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

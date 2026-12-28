@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ウィット【ｗｉｔ】は[機知/きち]やとんち。ユーモア【ｈｕｍｏｒ】は[上品/じょうひん]な[笑/わら]いを[誘/さそ]うおかしみのこと。[上質/じょうしつ]なギャグにはこのふたつの[要素/ようそ]が[欠/か]かせないものだと[言/い]える。",
-   "en": "",
+   "en": "Wit is cleverness and quick thinking. Humor is a drollness that invites refined laughter. It is fair to say that no quality gag can do without these two elements.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

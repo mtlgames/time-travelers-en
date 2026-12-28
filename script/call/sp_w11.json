@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "[日本/にほん]が[誇/ほこ]る[長編/ちょうへん]アニメ[映画/えいが]が\nベルリン[国際映画祭/こくさいえいがさい]で[金熊賞/きんくましょう]を[取/と]ったって。",
-   "en": "",
+   "en": "An animated feature, Japan's pride, won the Golden Bear at the Berlin film festival.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[突拍子/とっぴょうし]もないファンタジーって\n[私/わたし]、あんまり[好/す]きじゃないんだけど\nあの[映画/えいが]は[面白/おもしろ]かったなぁ……。",
-   "en": "",
+   "en": "I'm not big on wild, out-there fantasy, but that movie was really good...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

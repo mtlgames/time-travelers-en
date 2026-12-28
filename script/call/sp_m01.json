@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うん……。",
-   "en": "",
+   "en": "Yeah...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "どう……かな？",
-   "en": "",
+   "en": "So... what do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ちょっと[恥/は]ずかしいな……。",
-   "en": "",
+   "en": "This is a little embarrassing...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ごめん。\nなんか[呼/よ]んでるからもう[切/き]るね。",
-   "en": "",
+   "en": "Sorry. Someone's calling me, so I'll hang up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "じゃあ……ねっ。",
-   "en": "",
+   "en": "Okay... bye!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

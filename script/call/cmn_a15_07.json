@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "ああ……キミか……。",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うう。\n[吹/ふ]き[出物/でもの]が[出/で]ちゃった。\n[甘/あま]いもの[食/た]べ[過/す]ぎてたからなぁ。",
-   "en": "",
+   "en": "Ugh. I've got a pimple. That's what I get for eating too many sweets.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ビタミン[取/と]りな！",
-   "en": "",
+   "en": "Get some vitamins!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[早/はや]く[寝/ね]な！",
-   "en": "",
+   "en": "Go to bed early!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うんっ。ありがと……。",
-   "en": "",
+   "en": "Yeah. Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うんっ。ありがと……。",
-   "en": "",
+   "en": "Yeah. Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あれ？ [分/わ]からなかった？",
-   "en": "",
+   "en": "Huh? Didn't you get that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "お[腹/なか][空/す]いたなぁ……。",
-   "en": "",
+   "en": "I'm so hungry...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

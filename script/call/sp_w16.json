@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "[国会議員/こっかいぎいん]が[中継中/ちゅうけいちゅう]に[疑惑/ぎわく]の[総合商社/そうごうしょうしゃ]や！って\n[発言/はつげん]したらしくてクラスで[話題/わだい]になってたよ。",
-   "en": "",
+   "en": "A Diet member said 'You're a one-stop scandal shop!' on TV. The class was abuzz.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

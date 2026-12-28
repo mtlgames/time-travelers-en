@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "えっ？\n[何/なに]？ [虫/むし]？",
-   "en": "",
+   "en": "Huh? What? A bug?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "ヤダヤダヤダ……",
-   "en": "",
+   "en": "No, no, no, no...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

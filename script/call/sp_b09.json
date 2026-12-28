@@ -9,10 +9,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "……これが[原因/げんいん]か。",
-   "en": "",
+   "en": "...So this is the cause.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[誰/だれ]？",
-   "en": "",
+   "en": "Who's this?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[今/いま]から[状況/じょうきょう]を[説明/せつめい]する。",
-   "en": "",
+   "en": "I will now explain the situation.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "その[質問/しつもん]には[答/こた]えられない。",
-   "en": "",
+   "en": "I cannot answer that question.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "……そのまま[黙/だま]って[話/はなし]を[聞/き]け。",
-   "en": "",
+   "en": "...Stay silent and listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "いいか。よく[聞/き]くんだ。\nお[前/まえ]は２００２[年/ねん]の[人間/にんげん]と\n[会話/かいわ]をしていたわけではない。",
-   "en": "",
+   "en": "Listen carefully. You have not been talking with a person in 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "その[携帯端末/けいたいたんまつ]がアクセスしているのは、\n２０４９[年/ねん]の[帝都大学/ていとだいがく]にある\n[量子/りょうし]コンピュータだ。",
-   "en": "",
+   "en": "That handset is accessing a quantum computer at Teito University in 2049.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "なんの[話/はなし]？",
-   "en": "",
+   "en": "What are you talking about?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[意味/いみ]がわからない",
-   "en": "",
+   "en": "That makes no sense",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "あれは[量子/りょうし]コンピュータに\n[保管/ほかん]された２００２[年/ねん]だ。\n[現実/げんじつ]のものではない。あくまでデータだ。",
-   "en": "",
+   "en": "That is 2002 as stored in a quantum computer. It is not real. It is only data.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "[彼女/かのじょ]はデータじゃない！",
-   "en": "",
+   "en": "She isn't data!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "[彼女/かのじょ]は[現実/げんじつ]にいる！",
-   "en": "",
+   "en": "She's real!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "……どうしてそう[思/おも]える？\n[彼女/かのじょ]の[命/いのち]を[救/すく]ったからか？\n[未来/みらい]を[変/か]えることができたからか？",
-   "en": "",
+   "en": "...Why do you think so? Because you saved her life? Or changed the future?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "……[残念/ざんねん]だが[未来/みらい]は[変/か]わっていない。\n[信/しん]じられないならネットで[彼女/かのじょ]のことを\n[調/しら]べてみればいい。",
-   "en": "",
+   "en": "...Unfortunately, the future has not changed. If you doubt it, look her up online.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "……これでわかっただろう。\n[量子/りょうし]コンピュータに[保管/ほかん]された２００２[年/ねん]の\nデータの[一部/いちぶ]を、お[前/まえ]は[書/か]き[換/か]えた。",
-   "en": "",
+   "en": "...Now you see. You rewrote part of the 2002 data stored in the quantum computer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[結果/けっか]として、[量子/りょうし]コンピュータの[中/なか]で\n[彼女/かのじょ]のデータは[死亡/しぼう]を[回避/かいひ]した[後/あと]の\nシミュレートを[続/つづ]けるのだろう。",
-   "en": "",
+   "en": "The quantum computer will likely keep simulating a life where she avoided death.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "だが……ただそれだけのことだ。\n[現実/げんじつ]は[何/なに]も[変/か]わっていない。",
-   "en": "",
+   "en": "But... that is all it is. Nothing has changed in reality.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "いいか、よく[聞/き]け。\nお[前/まえ]の[目/め]にみこととして[映/うつ]っている\nあの[少女/しょうじょ]は、すでに[死/し]んでいる。",
-   "en": "",
+   "en": "Listen carefully. The girl you see as Mikoto is already dead.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[彼女/かのじょ]の[本当/ほんとう]の[名前/なまえ]は[里見/さとみ]まこと。\n２００２[年/ねん]に[死/し]んだんだ。",
-   "en": "",
+   "en": "Her real name is Makoto Satomi. She died in 2002.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "お[前/まえ]が[見/み]ているのは\nただのシミュレーションだ。",
-   "en": "",
+   "en": "What you are seeing is only a simulation.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[何/なに]か[言/い]いたいことがあるんじゃないのか？",
-   "en": "",
+   "en": "Is there not something you want to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[彼女/かのじょ]はデータじゃない！",
-   "en": "",
+   "en": "She isn't data!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "[彼女/かのじょ]は[現実/げんじつ]にいる！",
-   "en": "",
+   "en": "She's real!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[相手/あいて]のコンピューターに[侵入/しんにゅう]するクラッキングのためのプログラム。[雅人/まさと]が[作/つく]ったプログラムは、システムのセキュリティーホールなどの[発見/はっけん]などにも[使用/しよう]できるが、[本人/ほんにん]は[悪用/あくよう]する[気/き][満々/まんまん]である。",
-   "en": "",
+   "en": "A program for cracking, that is, for breaking into someone else's computer. The program Masato made can also be put to uses such as finding security holes in a system, but he himself has every intention of abusing it.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

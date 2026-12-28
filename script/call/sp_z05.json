@@ -9,10 +9,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あっ！ もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "じゃん！",
-   "en": "",
+   "en": "Ta-da!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[見/み]て[見/み]て！ なんか[言/い]うことない？",
-   "en": "",
+   "en": "Look, look! Don't you have something to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[髪型変/かみがたか]えたんだ",
-   "en": "",
+   "en": "You changed your hair",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "そう！",
-   "en": "",
+   "en": "That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "いいね",
-   "en": "",
+   "en": "I like it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "うーん、ちょっとなぁ",
-   "en": "",
+   "en": "Hmm, I'm not so sure",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ちょっと……\nなんとか[言/い]ってよ！",
-   "en": "",
+   "en": "Hey... Say something!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[髪型変/かみがたか]えたんだ",
-   "en": "",
+   "en": "You changed your hair",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "まぁね……\nそれほどでもあるよね。",
-   "en": "",
+   "en": "Well, yeah... I guess I am all that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "じゃあ、[今日/きょう]はこの[辺/へん]で。\nまたね。",
-   "en": "",
+   "en": "Okay, that's it for today. Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "そっか。",
-   "en": "",
+   "en": "I see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "うーん……。",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "[髪/かみ]の[長/なが]さを[変/か]えたら？",
-   "en": "",
+   "en": "Try changing the length?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[髪/かみ]の[色/いろ]を[変/か]えたら？",
-   "en": "",
+   "en": "Try changing the color?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[髪/かみ]の[長/なが]さと[色/いろ]を[変/か]えたら？",
-   "en": "",
+   "en": "Change length and color?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "ちょっと……\nなんとか[言/い]ってよ！",
-   "en": "",
+   "en": "Hey... Say something!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "いいね",
-   "en": "",
+   "en": "I like it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "うーん、ちょっとなぁ",
-   "en": "",
+   "en": "Hmm, I'm not so sure",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "えっ？ そうなんだ……。",
-   "en": "",
+   "en": "Huh? Oh, really...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "うん。ありがと……。\nじゃあ、がんばってみるね。",
-   "en": "",
+   "en": "Yeah. Thanks... Okay, I'll do my best.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "なんで[黙/だま]るの？",
-   "en": "",
+   "en": "Why'd you go quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "[髪/かみ]の[長/なが]さを[変/か]えたら？",
-   "en": "",
+   "en": "Try changing the length?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "[髪/かみ]の[色/いろ]を[変/か]えたら？",
-   "en": "",
+   "en": "Try changing the color?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "[髪/かみ]の[長/なが]さと[色/いろ]を[変/か]えたら？",
-   "en": "",
+   "en": "Change length and color?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

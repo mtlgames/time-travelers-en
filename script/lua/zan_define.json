@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "月日",
-   "en": "",
+   "en": "Month/Day",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBaseMD="
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBaseYes="
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBaseNo="
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[月/がつ]",
-   "en": "",
+   "en": "/",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBaseMonth="
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[日/にち]",
-   "en": "",
+   "en": ".",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBaseDay="
   },
   {
@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自室/じしつ]",
-   "en": "",
+   "en": "in her room",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgRoom="
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ベッド[内/ない]",
-   "en": "",
+   "en": "in bed",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgBed="
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自宅前/じたくまえ]",
-   "en": "",
+   "en": "outside her house",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgHome="
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[校門/こうもん]",
-   "en": "",
+   "en": "at the school gate",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgGate="
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[廊下/ろうか]",
-   "en": "",
+   "en": "in the hallway",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgCor="
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[科学部室/かがくぶしつ]",
-   "en": "",
+   "en": "in the Science Club room",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgSci="
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[教室/きょうしつ]",
-   "en": "",
+   "en": "in the classroom",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgCR="
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[教室/きょうしつ]",
-   "en": "",
+   "en": "in the classroom",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgCeil="
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[図書館/としょかん]",
-   "en": "",
+   "en": "in the library",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgLib="
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[屋上/おくじょう]",
-   "en": "",
+   "en": "on the roof",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgRoof="
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[弓道場/きゅうどうじょう]",
-   "en": "",
+   "en": "in the archery hall",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgArch="
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[駅/えき]のホーム",
-   "en": "",
+   "en": "on the station platform",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgStHm="
   },
   {
@@ -230,10 +230,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[駅/えき]",
-   "en": "",
+   "en": "at the station",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgSt="
   },
   {
@@ -243,10 +243,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[繁華街/はんかがい]",
-   "en": "",
+   "en": "downtown",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgDT="
   },
   {
@@ -256,10 +256,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[商店街/しょうてんがい]",
-   "en": "",
+   "en": "in the shopping arcade",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgShop="
   },
   {
@@ -269,10 +269,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[雑貨屋/ざっかや]",
-   "en": "",
+   "en": "at the gift shop",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgFS="
   },
   {
@@ -282,10 +282,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "レストラン",
-   "en": "",
+   "en": "at a restaurant",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgRst="
   },
   {
@@ -295,10 +295,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "プラネタリウム",
-   "en": "",
+   "en": "at the planetarium",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgPlnt="
   },
   {
@@ -308,10 +308,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カラオケボックス",
-   "en": "",
+   "en": "at karaoke",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgKara="
   },
   {
@@ -321,10 +321,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[海/うみ]",
-   "en": "",
+   "en": "at the beach",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgSea="
   },
   {
@@ -334,10 +334,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[神社前/じんじゃまえ]",
-   "en": "",
+   "en": "outside the shrine",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgShr="
   },
   {
@@ -347,10 +347,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[境内/けいだい]",
-   "en": "",
+   "en": "on the shrine grounds",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgPrec="
   },
   {
@@ -360,10 +360,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[夜空/よぞら]",
-   "en": "",
+   "en": "under the night sky",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgNsky="
   },
   {
@@ -373,10 +373,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[川辺/かわべ]",
-   "en": "",
+   "en": "by the river",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgRvr="
   },
   {
@@ -386,10 +386,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[学校/がっこう]",
-   "en": "",
+   "en": "at school",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgScl="
   },
   {
@@ -399,10 +399,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[自宅/じたく]",
-   "en": "",
+   "en": "at home",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgIn="
   },
   {
@@ -412,10 +412,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "お[店/みせ]",
-   "en": "",
+   "en": "at a shop",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgMise="
   },
   {
@@ -425,10 +425,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[図書館/としょかん]",
-   "en": "",
+   "en": "in the library",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextBgStudy="
   },
   {
@@ -438,10 +438,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[表示/ひょうじ]するメールを[選/えら]んでください。",
-   "en": "",
+   "en": "Choose which mail to view.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnMail="
   },
   {
@@ -451,10 +451,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[返信/へんしん]する[内容/ないよう]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a reply.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnReply="
   },
   {
@@ -464,10 +464,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[再生/さいせい]する[履歴/りれき]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a call to play.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnHistory="
   },
   {
@@ -477,10 +477,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[検索/けんさく]するキーワードを[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a keyword to search for.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnTips="
   },
   {
@@ -490,10 +490,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[表示/ひょうじ]する[日記/にっき]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a diary entry to view.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnDiary="
   },
   {
@@ -503,10 +503,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[画面/がめん]の[背景/はいけい]を[変更/へんこう]します。",
-   "en": "",
+   "en": "Change the screen background.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnBgSet="
   },
   {
@@ -516,10 +516,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[会話中字幕表示/かいわちゅうじまくひょうじ]のON/OFFを[設定/せってい]します。",
-   "en": "",
+   "en": "Turn subtitles during calls ON/OFF.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnTlpsSet="
   },
   {
@@ -529,10 +529,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "モーションセンサーのON/OFFを[設定/せってい]します。",
-   "en": "",
+   "en": "Turn the motion sensor ON/OFF.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnGyro="
   },
   {
@@ -542,10 +542,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[時計/とけい]の[表示方法/ひょうじほうほう]を[設定/せってい]します。",
-   "en": "",
+   "en": "Set how the clock is displayed.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnTime="
   },
   {
@@ -555,10 +555,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[設定/せってい]を[反映/はんえい]して、メインメニューに[戻/もど]ります。",
-   "en": "",
+   "en": "Apply settings and return to the Main Menu.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnSetting="
   },
   {
@@ -568,10 +568,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "オイルを[塗/ぬ]ってください。",
-   "en": "",
+   "en": "Apply the oil.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnOil="
   },
   {
@@ -581,10 +581,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことを[支/ささ]えてください。",
-   "en": "",
+   "en": "Hold Mikoto up.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnSupport="
   },
   {
@@ -594,10 +594,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[手/て]をつないでください。",
-   "en": "",
+   "en": "Hold her hand.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnHold="
   },
   {
@@ -607,10 +607,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[服装/ふくそう]を[変更/へんこう]します。",
-   "en": "",
+   "en": "Change the outfit.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnClo="
   },
   {
@@ -620,10 +620,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[髪型/かみがた]を[変更/へんこう]します。",
-   "en": "",
+   "en": "Change the hairstyle.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnHair="
   },
   {
@@ -633,10 +633,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[髪色/かみいろ]を[変更/へんこう]します。",
-   "en": "",
+   "en": "Change the hair color.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnColor="
   },
   {
@@ -646,10 +646,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "アクセサリーを[変更/へんこう]します。",
-   "en": "",
+   "en": "Change the accessory.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnAcce="
   },
   {
@@ -659,10 +659,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "きせかえを[反映/はんえい]して、[再生/さいせい]を[開始/かいし]します。",
-   "en": "",
+   "en": "Apply the new look and start playback.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnPlay="
   },
   {
@@ -672,10 +672,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[服装/ふくそう]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose an outfit.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnCloset="
   },
   {
@@ -685,10 +685,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[髪型/かみがた]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a hairstyle.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnHairset="
   },
   {
@@ -698,10 +698,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[髪色/かみいろ]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a hair color.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnColorset="
   },
   {
@@ -711,10 +711,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "アクセサリーを[選/えら]んでください。",
-   "en": "",
+   "en": "Choose an accessory.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnAcceset="
   },
   {
@@ -724,10 +724,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブデータを[削除/さくじょ]します。",
-   "en": "",
+   "en": "Delete the save data.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnDelete="
   },
   {
@@ -737,10 +737,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[印刷/いんさつ]したARマーカーを[床/ゆか]に[置/お]き、\\nニンテンドー３ＤＳ[本体/ほんたい]のカメラで[映/うつ]してください。",
-   "en": "",
+   "en": "Point your 3DS at the AR marker you printed.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCmnAR="
   },
   {
@@ -750,10 +750,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[日記/にっき]が[読/よ]めるようになりました。",
-   "en": "",
+   "en": "You can now read the diary.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDateGuide="
   },
   {
@@ -763,10 +763,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[決定/けってい]してよろしいですか？",
-   "en": "",
+   "en": "Is this OK?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDateDecide="
   },
   {
@@ -776,10 +776,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "パスワードが[違/ちが]います。",
-   "en": "",
+   "en": "The password is incorrect.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDatrErrPass="
   },
   {
@@ -789,10 +789,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[再生/さいせい]を[開始/かいし]してよろしいですか？",
-   "en": "",
+   "en": "Start playback?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryGuideA="
   },
   {
@@ -802,10 +802,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[再生/さいせい]しますか？",
-   "en": "",
+   "en": "Play this?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryGuideB="
   },
   {
@@ -815,10 +815,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[着/き]せ[替/か]えて[再生/さいせい]",
-   "en": "",
+   "en": "Dress Up and Play",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryDrsUp="
   },
   {
@@ -828,10 +828,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "そのまま[再生/さいせい]",
-   "en": "",
+   "en": "Play As Is",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryNorPlay="
   },
   {
@@ -841,10 +841,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "%d[月/がつ]%d[日/にち]",
-   "en": "",
+   "en": "%d/%d",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDiaryDate="
   },
   {
@@ -854,10 +854,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[戻/もど]る",
-   "en": "",
+   "en": "Back",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryReturn="
   },
   {
@@ -867,10 +867,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "2002[年/ねん]%d[月/がつ]%d[日/にち]　　　%sでの[会話/かいわ]",
-   "en": "",
+   "en": "%d/%d/2002 -- Call %s",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextHistoryGuide="
   },
   {
@@ -880,10 +880,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことは",
-   "en": "",
+   "en": "Mikoto is",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMkt="
   },
   {
@@ -893,10 +893,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "<C#FF3000>（[所在不明/しょざいふめい]のため）[電話/でんわ]が[繋/つな]がりません。</C>",
-   "en": "",
+   "en": "<C#FF3000>Whereabouts unknown. Cannot connect.</C>",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMissing="
   },
   {
@@ -906,10 +906,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことは、デートの[待/ま]ち[合/あ]わせ[中/ちゅう]です。",
-   "en": "",
+   "en": "Mikoto is waiting for her date.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDate="
   },
   {
@@ -919,10 +919,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "<C#FF3000>デートの[待/ま]ち[合/あ]わせ[時間/じかん]です。",
-   "en": "",
+   "en": "<C#FF3000>It is time to meet for the date.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDateNG="
   },
   {
@@ -932,10 +932,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことは、[三鷲市/みわしし]へ[移動中/いどうちゅう]です。",
-   "en": "",
+   "en": "Mikoto is on her way to Miwashi City.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventEnd="
   },
   {
@@ -945,10 +945,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[通話履歴/つうわりれき]をダウンロードしました。",
-   "en": "",
+   "en": "The call history has been downloaded.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHistory="
   },
   {
@@ -958,10 +958,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[時間間通信/じかんかんつうしん]に[深刻/しんこく]なエラーが[発生/はっせい]しました。",
-   "en": "",
+   "en": "Serious cross-time communication error.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventGOver="
   },
   {
@@ -971,10 +971,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "朝食",
-   "en": "",
+   "en": "Breakfast",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBf="
   },
   {
@@ -984,10 +984,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[朝食中/ちょうしょくちゅう]です。",
-   "en": "",
+   "en": "having breakfast.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBfs="
   },
   {
@@ -997,10 +997,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "昼食",
-   "en": "",
+   "en": "Lunch",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLun="
   },
   {
@@ -1010,10 +1010,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[昼食中/ちゅうしょくちゅう]です。",
-   "en": "",
+   "en": "having lunch.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLuns="
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "夕食",
-   "en": "",
+   "en": "Dinner",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDin="
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[夕食中/ゆうしょくちゅう]です。",
-   "en": "",
+   "en": "having dinner.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDins="
   },
   {
@@ -1049,10 +1049,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ホームルーム",
-   "en": "",
+   "en": "Homeroom",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHR="
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、ホームルーム[中/ちゅう]です。",
-   "en": "",
+   "en": "in homeroom.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHRs="
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "授業",
-   "en": "",
+   "en": "Class",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCW="
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[授業中/じゅぎょうちゅう]です。",
-   "en": "",
+   "en": "in class.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCWs="
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "体育",
-   "en": "",
+   "en": "Gym Class",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPE="
   },
   {
@@ -1114,10 +1114,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[体育/たいいく]の[授業中/じゅぎょうちゅう]です。",
-   "en": "",
+   "en": "in gym class.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPEs="
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "休憩時間",
-   "en": "",
+   "en": "Break Time",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBT="
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[休憩時間中/きゅうけいじかんちゅう]です。",
-   "en": "",
+   "en": "taking a break.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBTs="
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "校内清掃",
-   "en": "",
+   "en": "School Cleaning",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCln="
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[校内清掃中/こうないせいそうちゅう]です。",
-   "en": "",
+   "en": "cleaning the school.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventClns="
   },
   {
@@ -1179,10 +1179,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "テスト",
-   "en": "",
+   "en": "Test",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTest="
   },
   {
@@ -1192,10 +1192,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、テスト[中/ちゅう]です。",
-   "en": "",
+   "en": "taking a test.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTests="
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "弓道部活動",
-   "en": "",
+   "en": "Archery Club",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventAClb="
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[弓道部活動中/きゅうどうぶかつどうちゅう]です。",
-   "en": "",
+   "en": "at archery club practice.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventAClbs="
   },
   {
@@ -1231,10 +1231,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "科学部活動",
-   "en": "",
+   "en": "Science Club",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventSClb="
   },
   {
@@ -1244,10 +1244,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[科学部活動中/かがくぶかつどうちゅう]です。",
-   "en": "",
+   "en": "at a Science Club meeting.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventSClbs="
   },
   {
@@ -1257,10 +1257,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "入学式",
-   "en": "",
+   "en": "Entrance Ceremony",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventEnt="
   },
   {
@@ -1270,10 +1270,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[入学式に出席中/にゅうがくしき しゅっせきちゅう]です。",
-   "en": "",
+   "en": "attending the entrance ceremony.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventEnts="
   },
   {
@@ -1283,10 +1283,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "卒業式",
-   "en": "",
+   "en": "Graduation Ceremony",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventGrad="
   },
   {
@@ -1296,10 +1296,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[卒業式に出席中/そつぎょうしき しゅっせきちゅう]です。",
-   "en": "",
+   "en": "attending the graduation ceremony.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventGrads="
   },
   {
@@ -1309,10 +1309,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "終業式",
-   "en": "",
+   "en": "Closing Ceremony",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCls="
   },
   {
@@ -1322,10 +1322,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[終業式に出席中/しゅうぎょうしき しゅっせきちゅう]です。",
-   "en": "",
+   "en": "attending the closing ceremony.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventClss="
   },
   {
@@ -1335,10 +1335,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "始業式",
-   "en": "",
+   "en": "Opening Ceremony",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventOpn="
   },
   {
@@ -1348,10 +1348,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[始業式に出席中/しぎょうしき しゅっせきちゅう]です。",
-   "en": "",
+   "en": "attending the opening ceremony.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventOpns="
   },
   {
@@ -1361,10 +1361,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "学校行事",
-   "en": "",
+   "en": "School Event",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventEvt="
   },
   {
@@ -1374,10 +1374,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[学校行事/がっこうぎょうじ]の[準備中/じゅんびちゅう]です。",
-   "en": "",
+   "en": "getting ready for a school event.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventEvts="
   },
   {
@@ -1387,10 +1387,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "文化祭",
-   "en": "",
+   "en": "Culture Festival",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCFes="
   },
   {
@@ -1400,10 +1400,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[文化祭/ぶんかさい]に[出席中/しゅっせきちゅう]です。",
-   "en": "",
+   "en": "taking part in the culture festival.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventCFess="
   },
   {
@@ -1413,10 +1413,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "体育祭",
-   "en": "",
+   "en": "Sports Festival",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPFes="
   },
   {
@@ -1426,10 +1426,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[体育祭に出場中/たいいくさい しゅつじょうちゅう]です。",
-   "en": "",
+   "en": "competing in the sports festival.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPFess="
   },
   {
@@ -1439,10 +1439,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "図書館",
-   "en": "",
+   "en": "in the library",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLib="
   },
   {
@@ -1452,10 +1452,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[読書中/どくしょちゅう]です。",
-   "en": "",
+   "en": "reading.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLibs="
   },
   {
@@ -1465,10 +1465,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "インターハイ予選",
-   "en": "",
+   "en": "Inter-High Qualifiers",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventIH="
   },
   {
@@ -1478,10 +1478,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、インターハイ[予選/よせん]に[参加中/さんかちゅう]です。",
-   "en": "",
+   "en": "competing in the Inter-High qualifiers.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventIHs="
   },
   {
@@ -1491,10 +1491,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "自習",
-   "en": "",
+   "en": "Self-Study",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventStd="
   },
   {
@@ -1504,10 +1504,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[自習中/じしゅうちゅう]です。",
-   "en": "",
+   "en": "studying on her own.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventStds="
   },
   {
@@ -1517,10 +1517,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リラックス",
-   "en": "",
+   "en": "Relaxing",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventRlx="
   },
   {
@@ -1530,10 +1530,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、リラックス[中/ちゅう]です。",
-   "en": "",
+   "en": "relaxing.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventRlxs="
   },
   {
@@ -1543,10 +1543,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "入浴",
-   "en": "",
+   "en": "Bath",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBath="
   },
   {
@@ -1556,10 +1556,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[入浴中/にゅうよくちゅう]です。",
-   "en": "",
+   "en": "taking a bath.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventBaths="
   },
   {
@@ -1569,10 +1569,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "睡眠[寝]",
-   "en": "",
+   "en": "Sleep (Asleep)",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventSlp="
   },
   {
@@ -1582,10 +1582,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[睡眠中/すいみんちゅう]です。",
-   "en": "",
+   "en": "sleeping.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventSlps="
   },
   {
@@ -1595,10 +1595,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "睡眠[夢]",
-   "en": "",
+   "en": "Sleep (Dreaming)",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDrm="
   },
   {
@@ -1608,10 +1608,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[睡眠中/すいみんちゅう]です。",
-   "en": "",
+   "en": "sleeping.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventDrms="
   },
   {
@@ -1621,10 +1621,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "準備",
-   "en": "",
+   "en": "Getting Ready",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventRdy="
   },
   {
@@ -1634,10 +1634,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[外出/がいしゅつ]の[準備中/じゅんびちゅう]です。",
-   "en": "",
+   "en": "getting ready to go out.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventRdys="
   },
   {
@@ -1647,10 +1647,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "テレビ視聴",
-   "en": "",
+   "en": "Watching TV",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTV="
   },
   {
@@ -1660,10 +1660,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、テレビ[視聴中/しちょうちゅう]です。",
-   "en": "",
+   "en": "watching TV.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTVs="
   },
   {
@@ -1673,10 +1673,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "読書",
-   "en": "",
+   "en": "Reading",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventRead="
   },
   {
@@ -1686,10 +1686,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[読書中/どくしょちゅう]です。",
-   "en": "",
+   "en": "reading.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventReads="
   },
   {
@@ -1699,10 +1699,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "音楽鑑賞",
-   "en": "",
+   "en": "Listening to Music",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLsn="
   },
   {
@@ -1712,10 +1712,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[音楽鑑賞中/おんがくかんしょうちゅう]です。",
-   "en": "",
+   "en": "listening to music.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventLsns="
   },
   {
@@ -1725,10 +1725,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "映画鑑賞",
-   "en": "",
+   "en": "Watching a Movie",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMov="
   },
   {
@@ -1738,10 +1738,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[映画鑑賞中/えいがかんしょうちゅう]です。",
-   "en": "",
+   "en": "watching a movie.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMovs="
   },
   {
@@ -1751,10 +1751,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "インターネット閲覧",
-   "en": "",
+   "en": "Browsing the Internet",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventNet="
   },
   {
@@ -1764,10 +1764,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、インターネット[閲覧中/えつらんちゅう]です。",
-   "en": "",
+   "en": "browsing the Internet.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventNets="
   },
   {
@@ -1777,10 +1777,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "家事を手伝い",
-   "en": "",
+   "en": "Helping with Housework",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHelp="
   },
   {
@@ -1790,10 +1790,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[家事手伝/かじてつだ]い[中/ちゅう]です。",
-   "en": "",
+   "en": "helping with the housework.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHelps="
   },
   {
@@ -1803,10 +1803,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "友人と歓談",
-   "en": "",
+   "en": "Chatting with Friends",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTalk="
   },
   {
@@ -1816,10 +1816,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、おしゃべり[中/ちゅう]です。",
-   "en": "",
+   "en": "chatting.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTalks="
   },
   {
@@ -1829,10 +1829,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ショッピング",
-   "en": "",
+   "en": "Shopping",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventShop="
   },
   {
@@ -1842,10 +1842,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、ショッピング[中/ちゅう]です。",
-   "en": "",
+   "en": "shopping.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventShops="
   },
   {
@@ -1855,10 +1855,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "七夕祭り",
-   "en": "",
+   "en": "Tanabata Festival",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTnbt="
   },
   {
@@ -1868,10 +1868,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[七夕祭/たなばたまつ]りを[満喫中/まんきつ]です。",
-   "en": "",
+   "en": "enjoying the Tanabata Festival.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventTnbts="
   },
   {
@@ -1881,10 +1881,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "パーティ",
-   "en": "",
+   "en": "Party",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPty="
   },
   {
@@ -1894,10 +1894,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、パーティに[参加中/さんかちゅう]です。",
-   "en": "",
+   "en": "at a party.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventPtys="
   },
   {
@@ -1907,10 +1907,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "初詣参拝",
-   "en": "",
+   "en": "New Year's Shrine Visit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHmd="
   },
   {
@@ -1920,10 +1920,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[初詣参拝中/はつもうでさんぱいちゅう]です。",
-   "en": "",
+   "en": "making her New Year's shrine visit.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventHmds="
   },
   {
@@ -1933,10 +1933,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "移動[駅のホーム]",
-   "en": "",
+   "en": "Traveling (Station Platform)",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMStH="
   },
   {
@@ -1946,10 +1946,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[移動中/いどうちゅう]です。",
-   "en": "",
+   "en": "on the move.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMStHs="
   },
   {
@@ -1959,10 +1959,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "移動[移]",
-   "en": "",
+   "en": "Traveling (On the Move)",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMv="
   },
   {
@@ -1972,10 +1972,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[移動中/いどうちゅう]です。",
-   "en": "",
+   "en": "on the move.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMvs="
   },
   {
@@ -1985,10 +1985,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "移動[駅]",
-   "en": "",
+   "en": "Traveling (Station)",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMvSt="
   },
   {
@@ -1998,10 +1998,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[移動中/いどうちゅう]です。",
-   "en": "",
+   "en": "on the move.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventMvSts="
   },
   {
@@ -2011,10 +2011,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "勉強",
-   "en": "",
+   "en": "Studying",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventStudy="
   },
   {
@@ -2024,10 +2024,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "、[勉強中/べんきょうちゅう]です。",
-   "en": "",
+   "en": "studying.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextEventStudys="
   },
   {
@@ -2037,10 +2037,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "メールを[削除/さくじょ]してよろしいですか？",
-   "en": "",
+   "en": "Delete this mail?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextMailDelGuide="
   },
   {
@@ -2050,10 +2050,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[返信内容/へんしんないよう]を[選/えら]んでください。",
-   "en": "",
+   "en": "Choose a reply.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextMailSelGuide="
   },
   {
@@ -2063,10 +2063,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[返信/へんしん]が[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Reply sent.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextMailRepGuide="
   },
   {
@@ -2076,10 +2076,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[時間間通信/じかんかんつうしん]に[深刻/しんこく]なエラーが[発生/はっせい]しました。\\nリセットしてタイトルに[戻/もど]ります。",
-   "en": "",
+   "en": "Serious cross-time communication error.\\nResetting to the title screen.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectIniGuide="
   },
   {
@@ -2089,10 +2089,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[時間間通信/じかんかんつうしん]に[深刻/しんこく]なエラーが[発生/はっせい]しました。\\nリセットしてタイトルに[戻/もど]りますか？",
-   "en": "",
+   "en": "Serious cross-time communication error.\\nReset and return to the title screen?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectInitSel="
   },
   {
@@ -2102,10 +2102,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[電話/でんわ]をかけられるようになりました。",
-   "en": "",
+   "en": "You can now make calls.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectTelGuide="
   },
   {
@@ -2115,10 +2115,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ネットでキーワード[検索/けんさく]ができるようになりました。",
-   "en": "",
+   "en": "You can now search the web by keyword.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectTipGuide="
   },
   {
@@ -2128,10 +2128,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "メールの[送受信/そうじゅしん]ができるようになりました。",
-   "en": "",
+   "en": "You can now send and receive mail.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectMlGuide="
   },
   {
@@ -2141,10 +2141,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "タイムスキップ[機能/きのう]が[使/つか]えるようになりました。",
-   "en": "",
+   "en": "You can now use the Time Skip function.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSkpGuide="
   },
   {
@@ -2154,10 +2154,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[通話履歴/つうわりれき]を[見/み]られるようになりました。",
-   "en": "",
+   "en": "You can now view the call history.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectHisGuide="
   },
   {
@@ -2167,10 +2167,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことの[日記/にっき]を[読/よ]めるようになりました。",
-   "en": "",
+   "en": "You can now read Mikoto's diary.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectDiaGuide="
   },
   {
@@ -2180,10 +2180,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ネット[検索/けんさく]できるキーワードが[増/ふ]えました。",
-   "en": "",
+   "en": "You can now search for more keywords.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectAdTip="
   },
   {
@@ -2193,10 +2193,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[読/よ]める[日記/にっき]が[増/ふ]えました。",
-   "en": "",
+   "en": "You can now read more diary entries.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectAdDia="
   },
   {
@@ -2206,10 +2206,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブして、ゲームを[終了/しゅうりょう]しますか？",
-   "en": "",
+   "en": "Save and quit the game?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectBckGuide="
   },
   {
@@ -2219,10 +2219,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "データが[保存/ほぞん]されずに[終了/しゅうりょう]しますがよろしいですか？",
-   "en": "",
+   "en": "Quit without saving your data?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSaveGuide="
   },
   {
@@ -2232,10 +2232,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[現在/げんざい]この[機能/きのう]は[使用/しよう]できません。",
-   "en": "",
+   "en": "This feature is not available now.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSkipErr="
   },
   {
@@ -2245,10 +2245,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "デートの[予定/よてい]がキャンセルされました。",
-   "en": "",
+   "en": "The date has been canceled.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectDeat="
   },
   {
@@ -2258,10 +2258,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "リセットが[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Reset complete.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectInit="
   },
   {
@@ -2271,10 +2271,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブが[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Save complete.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSaveFix="
   },
   {
@@ -2284,10 +2284,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブに[失敗/しっぱい]しました。",
-   "en": "",
+   "en": "Save failed.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSaveErr="
   },
   {
@@ -2297,10 +2297,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[削除/さくじょ]が[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Deletion complete.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSaveDelFix="
   },
   {
@@ -2310,10 +2310,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[削除/さくじょ]に[失敗/しっぱい]しました。",
-   "en": "",
+   "en": "Deletion failed.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSelectSaveDelErr="
   },
   {
@@ -2323,10 +2323,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "２００２[年/ねん]の[時間/じかん]を[進/すす]めますか？",
-   "en": "",
+   "en": "Move time forward in 2002?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSkipForward="
   },
   {
@@ -2336,10 +2336,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "２００２[年/ねん]の[時間停止/じかんていし]を[解除/かいじょ]しますか？",
-   "en": "",
+   "en": "Resume the flow of time in 2002?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSkipRelease="
   },
   {
@@ -2349,10 +2349,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "２００２[年/ねん]の[時間/じかん]を[止/と]めますか？",
-   "en": "",
+   "en": "Stop time in 2002?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSkipTimeStop="
   },
   {
@@ -2362,10 +2362,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "48[時間以上時間/じかんいじょうじかん]を[進/すす]めることはできません。",
-   "en": "",
+   "en": "You cannot go forward 48 hours or more.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSkipLimit="
   },
   {
@@ -2375,10 +2375,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[既/すで]に[時間停止/じかんていし]は[解除/かいじょ]されています。",
-   "en": "",
+   "en": "Time is already flowing again.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextSkipNonDiff="
   },
   {
@@ -2388,10 +2388,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "昼",
-   "en": "",
+   "en": "Day",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeNoon="
   },
   {
@@ -2401,10 +2401,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "夕",
-   "en": "",
+   "en": "Evening",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeEve="
   },
   {
@@ -2414,10 +2414,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "夜",
-   "en": "",
+   "en": "Night",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeNight="
   },
   {
@@ -2427,10 +2427,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことは、[電話/でんわ]に[出/で]られないようです。",
-   "en": "",
+   "en": "Mikoto does not seem able to answer.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeOuter="
   },
   {
@@ -2440,10 +2440,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "みことは、[電話/でんわ]に[出/で]られないようです。",
-   "en": "",
+   "en": "Mikoto does not seem able to answer.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeCannot="
   },
   {
@@ -2453,10 +2453,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "1[件/けん]の%sがヒットしました。",
-   "en": "",
+   "en": "1 %s result found.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeTipHit="
   },
   {
@@ -2466,10 +2466,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[春休/はるやす]み★",
-   "en": "",
+   "en": "Spring Break★",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeSpring="
   },
   {
@@ -2479,10 +2479,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[夏休/なつやす]み★",
-   "en": "",
+   "en": "Summer Break★",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeSummer="
   },
   {
@@ -2492,10 +2492,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[冬休/ふゆやす]み★",
-   "en": "",
+   "en": "Winter Break★",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeWinter="
   },
   {
@@ -2505,10 +2505,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[祝日/しゅくじつ]★",
-   "en": "",
+   "en": "Public Holiday★",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeHoliday="
   },
   {
@@ -2518,10 +2518,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[休日/きゅうじつ]★",
-   "en": "",
+   "en": "Day Off★",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextTimeBreak="
   },
   {
@@ -2531,10 +2531,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ワードローブ",
-   "en": "",
+   "en": "Wardrobe",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWardrobe="
   },
   {
@@ -2544,10 +2544,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ヘアスタイル",
-   "en": "",
+   "en": "Hairstyle",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHairStyle="
   },
   {
@@ -2557,10 +2557,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ヘアカラー",
-   "en": "",
+   "en": "Hair Color",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHairDolor="
   },
   {
@@ -2570,10 +2570,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "アクセサリー",
-   "en": "",
+   "en": "Accessories",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccessory="
   },
   {
@@ -2583,10 +2583,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[再生開始/さいせいかいし]",
-   "en": "",
+   "en": "Start Playback",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressPlay="
   },
   {
@@ -2596,10 +2596,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ストレートロング",
-   "en": "",
+   "en": "Long Straight",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSStraightL="
   },
   {
@@ -2609,10 +2609,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ストレートショート",
-   "en": "",
+   "en": "Short Straight",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSStraightS="
   },
   {
@@ -2622,10 +2622,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ストレートミドル",
-   "en": "",
+   "en": "Medium Straight",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSStraightM="
   },
   {
@@ -2635,10 +2635,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "パーマミドル",
-   "en": "",
+   "en": "Medium Perm",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSPermM="
   },
   {
@@ -2648,10 +2648,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "パーマロング",
-   "en": "",
+   "en": "Long Perm",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSPermL="
   },
   {
@@ -2661,10 +2661,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ポニーテール",
-   "en": "",
+   "en": "Ponytail",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSPony="
   },
   {
@@ -2674,10 +2674,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ツインテール",
-   "en": "",
+   "en": "Twintails",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHSTwin="
   },
   {
@@ -2687,10 +2687,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[茶色/ちゃいろ]",
-   "en": "",
+   "en": "Brown",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCBrown="
   },
   {
@@ -2700,10 +2700,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[黒/くろ]",
-   "en": "",
+   "en": "Black",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCBlack="
   },
   {
@@ -2713,10 +2713,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[金色/きんいろ]",
-   "en": "",
+   "en": "Blonde",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCGold="
   },
   {
@@ -2726,10 +2726,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ピンク",
-   "en": "",
+   "en": "Pink",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCPink="
   },
   {
@@ -2739,10 +2739,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[緑色/みどりいろ]",
-   "en": "",
+   "en": "Green",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCGreen="
   },
   {
@@ -2752,10 +2752,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[青色/あおいろ]",
-   "en": "",
+   "en": "Blue",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressHCBlue="
   },
   {
@@ -2765,10 +2765,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccNon="
   },
   {
@@ -2778,10 +2778,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[白/しろ]いアクセサリー",
-   "en": "",
+   "en": "White Accessory",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccWhite="
   },
   {
@@ -2791,10 +2791,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[黄色/きいろ]のアクセサリー",
-   "en": "",
+   "en": "Yellow Accessory",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccGold="
   },
   {
@@ -2804,10 +2804,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ピンクのアクセサリー",
-   "en": "",
+   "en": "Pink Accessory",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccPink="
   },
   {
@@ -2817,10 +2817,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[青/あお]いアクセサリー",
-   "en": "",
+   "en": "Blue Accessory",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressAccBlue="
   },
   {
@@ -2830,10 +2830,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[夏用制服/なつようせいふく]",
-   "en": "",
+   "en": "Summer Uniform",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRSummer="
   },
   {
@@ -2843,10 +2843,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[冬用制服/ふゆようせいふく]",
-   "en": "",
+   "en": "Winter Uniform",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRWinter="
   },
   {
@@ -2856,10 +2856,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[体操着/たいそうぎ]",
-   "en": "",
+   "en": "Gym Clothes",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRGym="
   },
   {
@@ -2869,10 +2869,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かわいい[春/はる]・[秋服/あきふく]",
-   "en": "",
+   "en": "Cute Spring/Fall Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCuteL="
   },
   {
@@ -2882,10 +2882,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かわいい[夏服/なつふく]",
-   "en": "",
+   "en": "Cute Summer Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCuteS="
   },
   {
@@ -2895,10 +2895,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かわいい[冬服/ふゆふく]",
-   "en": "",
+   "en": "Cute Winter Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCuteCoat="
   },
   {
@@ -2908,10 +2908,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かわいいパジャマ",
-   "en": "",
+   "en": "Cute Pajamas",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCutePajama="
   },
   {
@@ -2921,10 +2921,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かわいい[水着/みずぎ]",
-   "en": "",
+   "en": "Cute Swimsuit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCuteSwim="
   },
   {
@@ -2934,10 +2934,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カジュアルな[春/はる]・[秋服/あきふく]",
-   "en": "",
+   "en": "Casual Spring/Fall Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCasualL="
   },
   {
@@ -2947,10 +2947,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カジュアルな[夏服/なつふく]",
-   "en": "",
+   "en": "Casual Summer Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCasualS="
   },
   {
@@ -2960,10 +2960,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カジュアルな[冬服/ふゆふく]",
-   "en": "",
+   "en": "Casual Winter Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCasualCoat="
   },
   {
@@ -2973,10 +2973,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カジュアルなパジャマ",
-   "en": "",
+   "en": "Casual Pajamas",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCasualPajama="
   },
   {
@@ -2986,10 +2986,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "カジュアルな[水着/みずぎ]",
-   "en": "",
+   "en": "Casual Swimsuit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRCasualSwim="
   },
   {
@@ -2999,10 +2999,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[清楚/せいそ]な[春/はる]・[秋服/あきふく]",
-   "en": "",
+   "en": "Elegant Spring/Fall Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRNeatL="
   },
   {
@@ -3012,10 +3012,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[清楚/せいそ]な[夏服/なつふく]",
-   "en": "",
+   "en": "Elegant Summer Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRNeatS="
   },
   {
@@ -3025,10 +3025,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[清楚/せいそ]な[冬服/ふゆふく]",
-   "en": "",
+   "en": "Elegant Winter Outfit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRNeatCoat="
   },
   {
@@ -3038,10 +3038,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[清楚/せいそ]なパジャマ",
-   "en": "",
+   "en": "Elegant Pajamas",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRNeatPajama="
   },
   {
@@ -3051,10 +3051,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[清楚/せいそ]な[水着/みずぎ]",
-   "en": "",
+   "en": "Elegant Swimsuit",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRNeatSwim="
   },
   {
@@ -3064,10 +3064,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "バスタオル",
-   "en": "",
+   "en": "Bath Towel",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRBath="
   },
   {
@@ -3077,10 +3077,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "サンタコスチューム",
-   "en": "",
+   "en": "Santa Costume",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRSanta="
   },
   {
@@ -3090,10 +3090,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[浴衣/ゆかた]",
-   "en": "",
+   "en": "Yukata",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRYukata="
   },
   {
@@ -3103,10 +3103,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[晴着/はれぎ]",
-   "en": "",
+   "en": "Formal Kimono",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRHaregi="
   },
   {
@@ -3116,10 +3116,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[弓道着/きゅうどうぎ]",
-   "en": "",
+   "en": "Archery Uniform",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextDressWRClub="
   },
   {
@@ -3129,10 +3129,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "キャンセルして、メインメニューに[戻/もど]ります。\\n[変更/へんこう]は[反映/はんえい]されません。よろしいですか？",
-   "en": "",
+   "en": "Return to the Main Menu?\\nYour changes will not be applied.",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCstmBackDlg="
   },
   {
@@ -3142,10 +3142,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブデータを[削除/さくじょ]します。よろしいですか？",
-   "en": "",
+   "en": "This will delete the save data. Is this OK?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCstmDeleteDlg="
   },
   {
@@ -3155,10 +3155,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[本当/ほんとう]によろしいですか？",
-   "en": "",
+   "en": "Are you really sure?",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "cTextCstmComDlg="
   },
   {
@@ -3298,10 +3298,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "で",
-   "en": "",
+   "en": ",",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "this.string=this.string..cTextEventMkt..this.area.view.."
   },
   {
@@ -3311,10 +3311,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "で",
-   "en": "",
+   "en": ",",
    "max": null,
    "box": "phone_ui",
-   "status": "todo",
+   "status": "done",
    "notes": "this.string2=this.string2..cTextEventMkt..this.area.view.."
   },
   {
@@ -3324,10 +3324,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "企画・シナリオ原案",
-   "en": "",
+   "en": "Planning and Original Scenario",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3337,10 +3337,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "イシイジロウ",
-   "en": "",
+   "en": "Jiro Ishii",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3350,10 +3350,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "プロデューサー",
-   "en": "",
+   "en": "Producer",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3363,10 +3363,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "日野 晃博",
-   "en": "",
+   "en": "Akihiro Hino",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3376,10 +3376,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "マネージメント",
-   "en": "",
+   "en": "Management",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3389,10 +3389,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "須永 誠",
-   "en": "",
+   "en": "Makoto Sunaga",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3402,10 +3402,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "サブマネージメント",
-   "en": "",
+   "en": "Assistant Management",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3415,10 +3415,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "畠中 俊英",
-   "en": "",
+   "en": "Toshihide Hatanaka",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3428,10 +3428,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ディレクター",
-   "en": "",
+   "en": "Directors",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3441,10 +3441,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "足立 将大",
-   "en": "",
+   "en": "Masahiro Adachi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3454,10 +3454,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "内田 あすか",
-   "en": "",
+   "en": "Asuka Uchida",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3467,10 +3467,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "山本 祐馬",
-   "en": "",
+   "en": "Yuma Yamamoto",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3480,10 +3480,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "シナリオ",
-   "en": "",
+   "en": "Scenario",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3493,10 +3493,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "江本 佳隆",
-   "en": "",
+   "en": "Yoshitaka Emoto",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3506,10 +3506,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "北島 行徳",
-   "en": "",
+   "en": "Yukinori Kitajima",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3519,10 +3519,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "設定考証",
-   "en": "",
+   "en": "Setting Research",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3532,10 +3532,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "白土 晴一",
-   "en": "",
+   "en": "Seiichi Shirato",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3545,10 +3545,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "プランナー",
-   "en": "",
+   "en": "Planner",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3558,10 +3558,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "宮内 章太",
-   "en": "",
+   "en": "Shota Miyauchi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3571,10 +3571,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "テクニカルチーフ",
-   "en": "",
+   "en": "Technical Chief",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3584,10 +3584,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "薗部 祐一",
-   "en": "",
+   "en": "Yuichi Sonobe",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3597,10 +3597,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "プログラム",
-   "en": "",
+   "en": "Programming",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3610,10 +3610,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "大野 雅俊",
-   "en": "",
+   "en": "Masatoshi Ono",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3623,10 +3623,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "デザインチーフ",
-   "en": "",
+   "en": "Design Chief",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3636,10 +3636,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "紺野 格之",
-   "en": "",
+   "en": "Tadayuki Konno",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3649,10 +3649,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "キャラクターモデル",
-   "en": "",
+   "en": "Character Models",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3662,10 +3662,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "辻 彰彦",
-   "en": "",
+   "en": "Akihiko Tsuji",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3675,10 +3675,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "八木 司",
-   "en": "",
+   "en": "Tsukasa Yagi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3688,10 +3688,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "高橋 亨",
-   "en": "",
+   "en": "Toru Takahashi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3701,10 +3701,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "勝部 充",
-   "en": "",
+   "en": "Mitsuru Katsube",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3714,10 +3714,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "原 勇介",
-   "en": "",
+   "en": "Yusuke Hara",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3727,10 +3727,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ＵＩデザイン",
-   "en": "",
+   "en": "UI Design",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3740,10 +3740,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "坂上 智美",
-   "en": "",
+   "en": "Tomomi Sakagami",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3753,10 +3753,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "背景モデル",
-   "en": "",
+   "en": "Background Models",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3766,10 +3766,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "坂上 康仁",
-   "en": "",
+   "en": "Yasuhito Sakagami",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3779,10 +3779,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "モーションデザイン",
-   "en": "",
+   "en": "Motion Design",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3792,10 +3792,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "山田 悠貴",
-   "en": "",
+   "en": "Yuki Yamada",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3805,10 +3805,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "イベントスクリプト",
-   "en": "",
+   "en": "Event Scripts",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3818,10 +3818,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "江藤 裕介",
-   "en": "",
+   "en": "Yusuke Eto",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3831,10 +3831,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "古野 優一",
-   "en": "",
+   "en": "Yuichi Furuno",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3844,10 +3844,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "飯塚 智恵子",
-   "en": "",
+   "en": "Chieko Iizuka",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3857,10 +3857,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "作曲・編曲",
-   "en": "",
+   "en": "Composition and Arrangement",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3870,10 +3870,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "坂本 英城",
-   "en": "",
+   "en": "Hideki Sakamoto",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3883,10 +3883,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "音響監督",
-   "en": "",
+   "en": "Sound Director",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3896,10 +3896,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "三好 慶一郎",
-   "en": "",
+   "en": "Keiichiro Miyoshi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3909,10 +3909,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "効果音",
-   "en": "",
+   "en": "Sound Effects",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3922,10 +3922,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "中村 栄治",
-   "en": "",
+   "en": "Eiji Nakamura",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3935,10 +3935,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "嶺川 千春",
-   "en": "",
+   "en": "Chiharu Minekawa",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3948,10 +3948,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "齊藤 賢一",
-   "en": "",
+   "en": "Kenichi Saito",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3961,10 +3961,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "プランニングアドバイザー",
-   "en": "",
+   "en": "Planning Advisor",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3974,10 +3974,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "松浦 正尭",
-   "en": "",
+   "en": "Masataka Matsuura",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -3987,10 +3987,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "スクリプトアドバイザー",
-   "en": "",
+   "en": "Script Advisor",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4000,10 +4000,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "荒井 宏光",
-   "en": "",
+   "en": "Hiromitsu Arai",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4013,10 +4013,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "テクニカルアドバイザー",
-   "en": "",
+   "en": "Technical Advisors",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4026,10 +4026,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "金田 元貴",
-   "en": "",
+   "en": "Motoki Kaneda",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4039,10 +4039,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "阿部 敏昭",
-   "en": "",
+   "en": "Toshiaki Abe",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4052,10 +4052,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "木村 隆史",
-   "en": "",
+   "en": "Takashi Kimura",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4065,10 +4065,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "大石 悦生",
-   "en": "",
+   "en": "Etsuo Oishi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4078,10 +4078,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "デザインアドバイザー",
-   "en": "",
+   "en": "Design Advisors",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4091,10 +4091,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "俵 弘一",
-   "en": "",
+   "en": "Koichi Tawara",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4104,10 +4104,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "軽部 優",
-   "en": "",
+   "en": "Yu Karube",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4117,10 +4117,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "伊藤 正樹",
-   "en": "",
+   "en": "Masaki Ito",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4130,10 +4130,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "高橋 一彦",
-   "en": "",
+   "en": "Kazuhiko Takahashi",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4143,10 +4143,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "キャラクターデザイン",
-   "en": "",
+   "en": "Character Design",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4156,10 +4156,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "池田 奈緒",
-   "en": "",
+   "en": "Nao Ikeda",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4169,10 +4169,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "倉狩 健一",
-   "en": "",
+   "en": "Kenichi Kurakari",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4182,10 +4182,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "背景デザイン",
-   "en": "",
+   "en": "Background Design",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4195,10 +4195,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "梁井 信之",
-   "en": "",
+   "en": "Nobuyuki Yanai",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4208,10 +4208,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "開発協力",
-   "en": "",
+   "en": "Development Assistance",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4221,10 +4221,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "有限会社スタジオ斬",
-   "en": "",
+   "en": "Studio Zan Ltd.",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4234,10 +4234,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "株式会社サウンドレーサー",
-   "en": "",
+   "en": "Sound Racer Inc.",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4247,10 +4247,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "株式会社東北新社",
-   "en": "",
+   "en": "Tohokushinsha Film Corporation",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4260,10 +4260,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "株式会社デジタルハーツ",
-   "en": "",
+   "en": "Digital Hearts Co., Ltd.",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4273,10 +4273,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "株式会社ノイジークローク",
-   "en": "",
+   "en": "noisycroak Co., Ltd.",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4286,10 +4286,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "（50音順）",
-   "en": "",
+   "en": "(In Japanese alphabetical order)",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4299,10 +4299,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "制作・著作",
-   "en": "",
+   "en": "Produced and Copyrighted by",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4312,10 +4312,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "株式会社レベルファイブ",
-   "en": "",
+   "en": "LEVEL-5 Inc.",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4325,10 +4325,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "声の出演",
-   "en": "",
+   "en": "Voice Cast",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   },
   {
@@ -4338,10 +4338,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "沢城 みゆき",
-   "en": "",
+   "en": "Miyuki Sawashiro",
    "max": null,
    "box": "phone_credits",
-   "status": "todo",
+   "status": "done",
    "notes": "cStaffRoll="
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[正解/せいかい]だ。[君/きみ]のおかげで、[伏見/ふしみ][雛/ひな]にバスの[中/なか]の[様子/ようす]が[伝/つた]わった。[危機/きき]に[変/か]わりはないが、[俺/おれ]は[撃/う]たれずに[済/す]んだ。<I>",
-   "en": "",
+   "en": "That's right. Thanks to you, Hina Fushimi knows what's going on in the bus. We're still in danger, but I didn't get shot.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "このように、[俺/おれ]たちの[運命/うんめい]は[思/おも]わぬ[形/かたち]で[絡/から]み[合/あ]っている。[君/きみ]の[手/て]で[絡/から]み[合/あ]う[運命/うんめい]を[操/あやつ]りながら、[物語/ものがたり]を[進/すす]めてくれ。<I>",
-   "en": "",
+   "en": "Like this, our fates are tied together in ways you wouldn't expect. Guide those tangled fates and keep the story moving.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

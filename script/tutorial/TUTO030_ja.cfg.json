@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "１８[時以降/じいこう]は、このように[急/きゅう]に[物語/ものがたり]の[進行/しんこう]が\\nストップする[場合/ばあい]があります。\\nこれを『タイムロック』と[呼/よ]びます。<I>",
-   "en": "",
+   "en": "From 18:00 on, the story may suddenly stop like this. This is called a 'Time Lock'.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[先/さき]に[進/すす]むには、[他/ほか]の[主人公/しゅじんこう]の[物語/ものがたり]で、\\n[原因/げんいん]が[取/と]り[除/のぞ]かれるシーンまで[到達/とうたつ]してください。\\n『[ＴＩＭＥ　LOCK/タイムロック][解除/かいじょ]』の[表示/ひょうじ]が[出/で]ます。<I>",
-   "en": "",
+   "en": "To go on, reach the scene in another main character's story that removes the cause. 'TIME LOCK lifted!' will appear.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[誰/だれ]の[物語/ものがたり]に、[解除/かいじょ]の[鍵/かぎ]となるシーンがあるか、\\nあなたの[推理力/すいりりょく]が[試/ため]されます。<I>",
-   "en": "",
+   "en": "Whose story holds the key scene that will lift it? Your powers of deduction will be put to the test.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

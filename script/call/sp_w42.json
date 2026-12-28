@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "う～ん……なんかあったかなぁ……。",
-   "en": "",
+   "en": "Hmmm... Did anything happen...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[何/なに]も[無/な]いの？",
-   "en": "",
+   "en": "Nothing at all?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[何/なに]かあるでしょ",
-   "en": "",
+   "en": "There must be something",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "ごめん。ちょっと[思/おも]いつかない。",
-   "en": "",
+   "en": "Sorry. I can't think of anything.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

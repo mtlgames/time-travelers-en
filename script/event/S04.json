@@ -11,10 +11,10 @@
    "ptr": 584,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん！　[篠原/しのはら]さん！」",
-   "en": "",
+   "en": "Dad! Shinohara-san!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 604,
    "form": "nul",
    "jp": "[新道/しんどう]「よう、[我/わ]が[娘/むすめ]よ。[待/ま]たせたな」",
-   "en": "",
+   "en": "Hello, daughter of mine. Sorry to keep you waiting.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[篠原/しのはら]「みことさん、おかしなことはされてない？」",
-   "en": "",
+   "en": "Mikoto-san, they haven't done anything to you, have they?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 644,
    "form": "nul",
    "jp": "みこと「はい。[大丈夫/だいじょうぶ]です」",
-   "en": "",
+   "en": "No. I'm fine.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 664,
    "form": "nul",
    "jp": "[円城/えんじょう]「[金/かね]は[持/も]ってきたんだろうな」",
-   "en": "",
+   "en": "I trust you brought the money.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 684,
    "form": "nul",
    "jp": "[新道/しんどう]「いや、[金/かね]はない」",
-   "en": "",
+   "en": "No, there is no money.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[円城/えんじょう]「お[前/まえ]、ふざけているのか？」",
-   "en": "",
+   "en": "Is this your idea of a joke?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 724,
    "form": "nul",
    "jp": "[新道/しんどう]「[代/か]わりに１[枚/まい]のメモリーカードがある。こいつ\\nにはお[前/まえ]が[痛/いた]い[目/め]に[遭/あ]った[刑事/けいじ]の[弱/よわ]みが[収/おさ]め\\nられている」",
-   "en": "",
+   "en": "Instead, I have this memory card. On it is dirt on the detective who gave you such a hard time.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 744,
    "form": "nul",
    "jp": "[円城/えんじょう]「ほう、[興味深/きょうみぶか]い[代物/しろもの]だが……そいつに３０００[万/まん]もの[価値/かち]があるとは[思/おも]えんな」",
-   "en": "",
+   "en": "Ho. An interesting item... but I can't see that being worth 30 million.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 764,
    "form": "nul",
    "jp": "[新道/しんどう]「こいつは[賭/か]けのチップだ」",
-   "en": "",
+   "en": "This is my stake for a wager.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[円城/えんじょう]「[賭/か]け？」",
-   "en": "",
+   "en": "A wager?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 804,
    "form": "nul",
    "jp": "[新道/しんどう]「そうだ。[俺/おれ]が[賭/か]けに[勝/か]ったら、[娘/むすめ]を[返/かえ]して\\nもらう」",
-   "en": "",
+   "en": "Exactly. If I win the wager, I get my daughter back.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 824,
    "form": "nul",
    "jp": "[円城/えんじょう]「[俺/おれ]が[勝/か]ったら？」",
-   "en": "",
+   "en": "And if I win?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "＊もし[賭/か]けに[負/ま]けた[場合/ばあい]、カードと[一緒/いっしょ]に[円城/えんじょう]にくれてやるもの……。",
-   "en": "",
+   "en": "If I lose the wager, what I'll hand Enjo along with the card is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 2180,
    "form": "nul",
    "jp": "＊そいつは……。",
-   "en": "",
+   "en": "It's...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 2520,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]が[勝/か]ったら、このカードと[俺/おれ]の[命/いのち]をやる。<WV115>\\nそれでどうだ？<W20>」",
-   "en": "",
+   "en": "If you win, you get this card and my life. <WV115>How's that?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 2912,
    "form": "nul",
    "jp": "[新道/しんどう]「トランプ？　ポーカーでもやるのか？」",
-   "en": "",
+   "en": "Playing cards? What is it, poker?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 2932,
    "form": "nul",
    "jp": "[円城/えんじょう]「それじゃあ、ありきたりだ。[俺/おれ]の[考/かんが]えた\\n<TIP221>オリジナルのカードゲーム</TIP>で[勝負/しょうぶ]しよう」",
-   "en": "",
+   "en": "Too ordinary. We'll settle this with <TIP221>an original card game</TIP> I came up with.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 2952,
    "form": "nul",
    "jp": "[円城/えんじょう]「[使/つか]うのはこの１０[枚/まい]のカード……」",
-   "en": "",
+   "en": "We use these ten cards...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 2972,
    "form": "nul",
    "jp": "[円城/えんじょう]「そして、１５[枚/まい]のチップで[行/おこな]う」",
-   "en": "",
+   "en": "And we play for 15 chips.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 2992,
    "form": "nul",
    "jp": "[新道/しんどう]「ふん……」",
-   "en": "",
+   "en": "Hmph...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 3012,
    "form": "nul",
    "jp": "[円城/えんじょう]「それじゃ、ゲームの[前/まえ]に[親/おや]と[子/こ]を[決/き]める[必要/ひつよう]が\\nあるが……とりあえず[俺/おれ]が[親/おや]でいいな？」",
-   "en": "",
+   "en": "Now, before we play, we need to pick a dealer and a player... I'll be the dealer. Any objection?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 3032,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ。いいぞ<W7>」",
-   "en": "",
+   "en": "No. Go ahead.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 3052,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]、ちょっと[待/ま]ってください。ルールを[聞/き]いてから[決/き]めた[方/ほう]が……」",
-   "en": "",
+   "en": "Professor, please wait. Shouldn't you hear the rules before you decide...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 3072,
    "form": "nul",
    "jp": "みこと「そうだよ、お[父/とう]さん」",
-   "en": "",
+   "en": "Yeah, Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 3092,
    "form": "nul",
    "jp": "[新道/しんどう]「カードゲームだったら、[親/おや]でも[子/こ]でも[大/たい]して[変/か]わらん。[細/こま]かいことは[気/き]にするな」",
-   "en": "",
+   "en": "In a card game, dealer or player makes little difference. Don't sweat the details.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 3112,
    "form": "nul",
    "jp": "[円城/えんじょう]「それじゃ、[俺/おれ]が[親/おや]だな」",
-   "en": "",
+   "en": "Then I'm the dealer.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 3132,
    "form": "nul",
    "jp": "[円城/えんじょう]「[新道/しんどう]、お[前/まえ]はハートだ」",
-   "en": "",
+   "en": "Shindo, you get the hearts.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 3152,
    "form": "nul",
    "jp": "[円城/えんじょう]「ルールの[説明/せつめい]だ」",
-   "en": "",
+   "en": "Here are the rules.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 3172,
    "form": "nul",
    "jp": "＊[円城/えんじょう]の[提案/ていあん]した<TIP387>カードゲーム</TIP>のルールはこんなものだった。",
-   "en": "",
+   "en": "The rules of Enjo's <TIP387>card game</TIP> went something like this.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 3192,
    "form": "nul",
    "jp": "＊まず、[互/たが]いに[手札/てふだ]を[伏/ふ]せて１[枚/まい]ずつカードを[出/だ]していく。",
-   "en": "",
+   "en": "First, we each play one card at a time from our hands, face down.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 3212,
    "form": "nul",
    "jp": "＊[数字/すうじ]の[大/おお]きい[側/がわ]が[勝利/しょうり]となる。",
-   "en": "",
+   "en": "The higher number wins.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 3232,
    "form": "nul",
    "jp": "＊だが、[互/たが]いに[同/おな]じカードを[出/だ]した[場合/ばあい]は、[親/おや]の[勝利/しょうり]となる。\\n<B>カードが５[枚/まい]なので５[回戦/かいせん]まで[行/おこな]う。",
-   "en": "",
+   "en": "But if the cards match, the dealer wins. <B>With five cards each, we play five rounds.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 3252,
    "form": "nul",
    "jp": "＊[勝/か]った[側/がわ]はチップを[入手/にゅうしゅ]するが、もらえる[数/かず]は１[回戦/かいせん]は１[枚/まい]、２[回戦/かいせん]なら２[枚/まい]……[最後/さいご]の５[回戦/かいせん]は５[枚/まい]となる。",
-   "en": "",
+   "en": "The winner takes chips: 1 for round one, 2 for round two... and 5 for the fifth and final round.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 3272,
    "form": "nul",
    "jp": "＊５[回戦/かいせん]を[行/おこな]ってチップの[多/おお]い[方/ほう]……つまり、チップを８[枚以上/まいいじょう][取/と]った[者/もの]がゲームの[勝者/しょうしゃ]となる。",
-   "en": "",
+   "en": "After five rounds, the one with the most chips wins... In other words, 8 chips or more.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 3292,
    "form": "nul",
    "jp": "[円城/えんじょう]「ルールはわかったか？」",
-   "en": "",
+   "en": "Got the rules?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 3312,
    "form": "nul",
    "jp": "[篠原/しのはら]「……[博士/はかせ]、これって」",
-   "en": "",
+   "en": "...Professor, isn't this...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 5856,
    "form": "nul",
    "jp": "[篠原/しのはら]「それで[足/た]りなければ、[私/わたし]の[貯金/ちょきん]も[上乗/うわの]せします」",
-   "en": "",
+   "en": "If that isn't enough, I'll add my savings to the stake.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -505,10 +505,10 @@
    "ptr": 5876,
    "form": "nul",
    "jp": "みこと「[篠原/しのはら]さん、それは[結婚/けっこん][資金/しきん]じゃ」",
-   "en": "",
+   "en": "Shinohara-san, isn't that your wedding money?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,10 +518,10 @@
    "ptr": 5896,
    "form": "nul",
    "jp": "[篠原/しのはら]「いいのよ。[気/き]にしないで」",
-   "en": "",
+   "en": "It's all right. Don't worry about it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,10 +531,10 @@
    "ptr": 5916,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけるな！　こっちは３０００[万/まん][用意/ようい]しろって[言/い]ったはずだ！」",
-   "en": "",
+   "en": "Quit screwing around! We told you to bring 30 million!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,10 +544,10 @@
    "ptr": 5936,
    "form": "nul",
    "jp": "[円城/えんじょう]「まあいい。[新道/しんどう]……[賭/か]けってことは、[俺/おれ]とギャンブルで[勝負/しょうぶ]するってことだな？」",
-   "en": "",
+   "en": "Let it go. Shindo... By a wager, you mean you'll take me on in a gamble?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,10 +557,10 @@
    "ptr": 5956,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ、ギャンブルはお[前/まえ]が[好/す]きなものでいい」",
-   "en": "",
+   "en": "Yes. You can pick whatever game you like.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,10 +570,10 @@
    "ptr": 5976,
    "form": "nul",
    "jp": "[円城/えんじょう]「[俺/おれ]が<TIP220>ギャンブル[好/ず]き</TIP>と[知/し]った[上/うえ]での[挑発/ちょうはつ]か……。\\n[面白/おもしろ]い。[乗/の]ってやろう」",
-   "en": "",
+   "en": "You know <TIP220>I love to gamble</TIP>, so you're baiting me... Now you're talking. I'll bite.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,10 +583,10 @@
    "ptr": 5996,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]！」",
-   "en": "",
+   "en": "Boss!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,10 +596,10 @@
    "ptr": 6016,
    "form": "nul",
    "jp": "[円城/えんじょう]「[黙/だま]ってろ」",
-   "en": "",
+   "en": "Quiet.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,10 +609,10 @@
    "ptr": 6056,
    "form": "nul",
    "jp": "[円城/えんじょう]「せっかくの[勝負/しょうぶ]だ。[変/か]わったゲームでやろうじゃないか。[目崎/めざき]、あれを[用意/ようい]しろ」",
-   "en": "",
+   "en": "A match like this deserves an unusual game. Mezaki, get you-know-what ready.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,10 +622,10 @@
    "ptr": 6076,
    "form": "nul",
    "jp": "[目崎/めざき]「<WV25>……はい<W15>」",
-   "en": "",
+   "en": "<WV25>...Yes, sir.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,10 +635,10 @@
    "ptr": 6096,
    "form": "nul",
    "jp": "[円城/えんじょう]「なんだ？　おかしな[真似/まね]をするな」",
-   "en": "",
+   "en": "What is it? No funny business.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,10 +648,10 @@
    "ptr": 6116,
    "form": "nul",
    "jp": "[新道/しんどう]「[勝負/しょうぶ]の[前/まえ]に[話/はなし]ぐらいいいだろ」",
-   "en": "",
+   "en": "Surely I may talk to her before we play.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,10 +661,10 @@
    "ptr": 6136,
    "form": "nul",
    "jp": "[円城/えんじょう]「さっさと[済/す]ませろよ<W15>」",
-   "en": "",
+   "en": "Make it quick.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -674,10 +674,10 @@
    "ptr": 6156,
    "form": "nul",
    "jp": "[新道/しんどう]「みこと、[落/お]ち[着/つ]いて[聞/き]いてくれ……」",
-   "en": "",
+   "en": "Mikoto, stay calm and listen...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,10 +687,10 @@
    "ptr": 6176,
    "form": "nul",
    "jp": "みこと「[何/なに]？<W10>」",
-   "en": "",
+   "en": "What?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,10 +700,10 @@
    "ptr": 6196,
    "form": "nul",
    "jp": "[新道/しんどう]「[俺/おれ]はお[前/まえ]の[本当/ほんとう]の[父親/ちちおや]ではない。[俺/おれ]とお[前/まえ]は\\n[血/ち]が[繋/つな]がってないんだ」",
-   "en": "",
+   "en": "I'm not your real father. You and I are not related by blood.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,10 +713,10 @@
    "ptr": 6216,
    "form": "nul",
    "jp": "[篠原/しのはら]「えっ？<W10>」",
-   "en": "",
+   "en": "What?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,10 +726,10 @@
    "ptr": 6236,
    "form": "nul",
    "jp": "みこと「ふーん」",
-   "en": "",
+   "en": "Huh.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,10 +739,10 @@
    "ptr": 6256,
    "form": "nul",
    "jp": "[新道/しんどう]「[落/お]ち[着/つ]いているな。かなりショッキングなことを[言/い]ったつもりだが」",
-   "en": "",
+   "en": "You're taking this calmly. I thought I'd said something rather shocking.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,10 +752,10 @@
    "ptr": 6276,
    "form": "nul",
    "jp": "みこと「ずっとそうじゃないかなって[思/おも]ってたんだ。<WV135>でも\\n[関係/かんけい]ないよ。[私/わたし]にとっては、お[父/とう]さんはお[父/とう]さんだから<W17>」",
-   "en": "",
+   "en": "I always kinda figured. <WV135>But it doesn't matter. You're still my dad.<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,10 +765,10 @@
    "ptr": 6296,
    "form": "nul",
    "jp": "[新道/しんどう]「そうか」",
-   "en": "",
+   "en": "I see.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,10 +778,10 @@
    "ptr": 6316,
    "form": "nul",
    "jp": "みこと「その[代/か]わり、いろいろと[話/はな]してくれる？　[私/わたし]と\\n[血/ち]の[繋/つな]がったお[父/とう]さんとお[母/かあ]さんのこと」",
-   "en": "",
+   "en": "But in return, will you tell me things? About my birth parents?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,10 +791,10 @@
    "ptr": 6336,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ。このバカバカしい[勝負/しょうぶ]を[終/お]わらせたら、\\n[俺/おれ]の[知/し]っていることを[全部/ぜんぶ][話/はな]してやる」",
-   "en": "",
+   "en": "Yes. Once this ridiculous game is over, I'll tell you everything I know.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,10 +804,10 @@
    "ptr": 6376,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、[用意/ようい]できました」",
-   "en": "",
+   "en": "Boss, it's ready.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -817,10 +817,10 @@
    "ptr": 9080,
    "form": "nul",
    "jp": "＊[篠原君/しのはらくん]が[不安/ふあん]そうな[顔/かお]をしていた。\\n<B>そう、このルールは……。",
-   "en": "",
+   "en": "Shinohara-kun looked uneasy. <B>Yes, these rules are...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,10 +830,10 @@
    "ptr": 9364,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ。[随分/ずいぶん]と<TIP336>[親/おや]が[有利/ゆうり]</TIP>なルールだ」",
-   "en": "",
+   "en": "Yes. The rules heavily <TIP336>favor the dealer</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,10 +843,10 @@
    "ptr": 9384,
    "form": "nul",
    "jp": "みこと「うぅ。だから[篠原/しのはら]さんの[言/い]うこと[聞/き]けばよかったのに」",
-   "en": "",
+   "en": "Ugh. That's why you should've listened to Shinohara-san.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,10 +856,10 @@
    "ptr": 9912,
    "form": "nul",
    "jp": "＊さて、どうするか。\\n<B>ポイントになるのは、[引/ひ]き[分/わ]けは[親/おや]の[勝/か]ちというルールだな。",
-   "en": "",
+   "en": "Now, what to do? <B>The key point is the rule that the dealer wins ties.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,10 +869,10 @@
    "ptr": 9932,
    "form": "nul",
    "jp": "＊つまり、[親/おや]と[引/ひ]き[分/わ]けにならないように、[円城/えんじょう]の[手/て]を[読/よ]んで、カードを[出/だ]さなければならない。",
-   "en": "",
+   "en": "In other words, I must read Enjo's moves and play cards that won't tie with the dealer's.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,10 +882,10 @@
    "ptr": 9952,
    "form": "nul",
    "jp": "[円城/えんじょう]「さぁ、[始/はじ]めるぞ」",
-   "en": "",
+   "en": "All right, let's begin.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,10 +895,10 @@
    "ptr": 9972,
    "form": "nul",
    "jp": "＊まず、[一番/いちばん]やってはいけないのは、[円城/えんじょう]の『５』と[俺/おれ]の『５』をぶつけることだ。",
-   "en": "",
+   "en": "First, the one thing I must never do is run my 5 into Enjo's 5.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -908,10 +908,10 @@
    "ptr": 9992,
    "form": "nul",
    "jp": "＊せっかくの[最強/さいきょう]カードが[無駄/むだ]になってしまう。",
-   "en": "",
+   "en": "That would waste my strongest card.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,10 +921,10 @@
    "ptr": 10012,
    "form": "nul",
    "jp": "＊となると、[一番/いちばん][初/はじ]めに[出/だ]すカードは……。",
-   "en": "",
+   "en": "Which means the first card to play is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,10 +934,10 @@
    "ptr": 10032,
    "form": "nul",
    "jp": "＊１[回戦/かいせん]で[勝/か]ってもチップはたった１[枚/まい]。\\n<B>ということは、１[回戦/かいせん]で『５』を[使/つか]うのは、もったいない。",
-   "en": "",
+   "en": "Winning round one earns just 1 chip. <B>So it would be a waste to use my 5 there.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,10 +947,10 @@
    "ptr": 10052,
    "form": "nul",
    "jp": "＊できれば『５』は、４、５[回戦/かいせん]まで[温存/おんぞん]しておきたい。\\n<B>……それは[円城/えんじょう]も[考/かんが]えているはず。",
-   "en": "",
+   "en": "Ideally, I'd save the 5 for round four or five. <B>...Enjo must be thinking the same.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,10 +960,10 @@
    "ptr": 10072,
    "form": "nul",
    "jp": "＊となれば……。",
-   "en": "",
+   "en": "In that case...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,10 +973,10 @@
    "ptr": 10092,
    "form": "nul",
    "jp": "[円城/えんじょう]「よし。オープンだ」",
-   "en": "",
+   "en": "All right. Show your card.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,10 +986,10 @@
    "ptr": 10112,
    "form": "nul",
    "jp": "[新道/しんどう]「[俺/おれ]の[勝/か]ちだな」",
-   "en": "",
+   "en": "I win.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,10 +999,10 @@
    "ptr": 10172,
    "form": "nul",
    "jp": "[円城/えんじょう]「よし、[次/つぎ]だ」",
-   "en": "",
+   "en": "Fine. Next.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,10 +1012,10 @@
    "ptr": 10192,
    "form": "nul",
    "jp": "[円城/えんじょう]「オープン」",
-   "en": "",
+   "en": "Show your card.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,10 +1025,10 @@
    "ptr": 10232,
    "form": "nul",
    "jp": "[円城/えんじょう]「<TIP337>[今度/こんど]は[俺/おれ]の[勝/か]ちだ</TIP>」",
-   "en": "",
+   "en": "<TIP337>This time, I win.</TIP>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,10 +1038,10 @@
    "ptr": 10252,
    "form": "nul",
    "jp": "[篠原/しのはら]「……これはまずいわ」",
-   "en": "",
+   "en": "...This is bad.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,10 +1051,10 @@
    "ptr": 10272,
    "form": "nul",
    "jp": "みこと「どうしてですか？」",
-   "en": "",
+   "en": "Why's that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,10 +1064,10 @@
    "ptr": 10292,
    "form": "nul",
    "jp": "[篠原/しのはら]「[勝負/しょうぶ]に[勝/か]つためにはチップを８[枚/まい]とらなければ[駄目/だめ]でしょ？」",
-   "en": "",
+   "en": "To win the match, you need to take 8 chips, don't you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,10 +1077,10 @@
    "ptr": 10312,
    "form": "nul",
    "jp": "みこと「チップは[全部/ぜんぶ]で１５[枚/まい]だから……[半分以上/はんぶんいじょう]で[勝/か]ちだと、そうですね」",
-   "en": "",
+   "en": "There are 15 chips in all... and more than half wins, so, yeah.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,10 +1090,10 @@
    "ptr": 10332,
    "form": "nul",
    "jp": "[篠原/しのはら]「そう[考/かんが]えると[次/つぎ]の３[回戦/かいせん]、[博士/はかせ]は[絶対/ぜったい]に[勝/か]たないといけない」",
-   "en": "",
+   "en": "That means the Professor absolutely must win the next round, round three.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,10 +1103,10 @@
    "ptr": 10352,
    "form": "nul",
    "jp": "みこと「そうか。ここで[負/ま]けちゃうと[相手/あいて]のチップが[合計/ごうけい]で５[枚/まい]になるから、」",
-   "en": "",
+   "en": "Oh, right. If he loses here, the other guy will have 5 chips in all...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,10 +1116,10 @@
    "ptr": 10372,
    "form": "nul",
    "jp": "みこと「[今/いま]１[枚/まい]しかチップを[持/も]ってないお[父/とう]さんは、４[回戦/かいせん]と５[回戦/かいせん]を[連勝/れんしょう]して、[合計/ごうけい]９[枚/まい]のチップを[取/と]らなきゃいけなくなっちゃうんだ」",
-   "en": "",
+   "en": "Dad's only got 1 chip, so he'd have to win rounds four and five to get all 9 remaining chips!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,10 +1129,10 @@
    "ptr": 10392,
    "form": "nul",
    "jp": "[篠原/しのはら]「この３[回戦/かいせん]に[出/だ]すカードが[重要/じゅうよう]よ。これで[勝負/しょうぶ]が[決/き]まると[言/い]ってもいいぐらい」",
-   "en": "",
+   "en": "The card he plays in round three is crucial. You could say it decides the match.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,10 +1142,10 @@
    "ptr": 10412,
    "form": "nul",
    "jp": "＊<TIP338>ここで[負/ま]ければ</TIP>、[俺/おれ]はほぼお[仕舞/しま]いだ。",
-   "en": "",
+   "en": "<TIP338>If I lose here</TIP>, I'm all but finished.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,10 +1155,10 @@
    "ptr": 10432,
    "form": "nul",
    "jp": "＊さらに[問題/もんだい]なのは、[円城/えんじょう]はその[気/き]にさえなれば、[必/かなら]ずこの[回/かい]を[勝/か]つことができるからだ。",
-   "en": "",
+   "en": "Worse still, if Enjo feels like it, he can be certain of winning this round.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,10 +1168,10 @@
    "ptr": 10452,
    "form": "nul",
    "jp": "＊[奴/やつ]は<TIP339>[引/ひ]き[分/わ]けでも[勝/か]てる</TIP>『５』を[持/も]っている。",
-   "en": "",
+   "en": "He holds a 5, which <TIP339>wins even on a tie</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,10 +1181,10 @@
    "ptr": 10472,
    "form": "nul",
    "jp": "＊[奴/やつ]は『５』で[王手/おうて]をかけてくる[可能性/かのうせい]が[高/たか]い。\\n<B>それなら、[俺/おれ]はどうする？",
-   "en": "",
+   "en": "Odds are he'll use that 5 to put me in check. <B>In that case, what do I do?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1194,10 +1194,10 @@
    "ptr": 10492,
    "form": "nul",
    "jp": "＊どうせ[負/ま]けるのなら、『２』か。",
-   "en": "",
+   "en": "If I'm going to lose anyway, then my 2.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,10 +1207,10 @@
    "ptr": 10512,
    "form": "nul",
    "jp": "＊[奴/やつ]が『５』を[出/だ]せば、[残/のこ]りの[手札/てふだ]は、『３』、『４』。",
-   "en": "",
+   "en": "If he plays his 5, he's left with a 3 and a 4.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,10 +1220,10 @@
    "ptr": 10532,
    "form": "nul",
    "jp": "＊[俺/おれ]が『２』を[出/だ]せば、[残/のこ]りの[手札/てふだ]は、『４』、『５』。",
-   "en": "",
+   "en": "If I play my 2, I'm left with a 4 and a 5.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,10 +1233,10 @@
    "ptr": 10552,
    "form": "nul",
    "jp": "＊３[回戦/かいせん]を[落/お]としても[勝機/しょうき]は[残/のこ]る……。",
-   "en": "",
+   "en": "Even if I drop round three, I still have a chance...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,10 +1246,10 @@
    "ptr": 10572,
    "form": "nul",
    "jp": "＊……よし。",
-   "en": "",
+   "en": "...All right.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,10 +1259,10 @@
    "ptr": 10592,
    "form": "nul",
    "jp": "みこと「……この[場合/ばあい]、[最悪/さいあく]の[負/ま]けって、お[父/とう]さんが『２』で、[相手/あいて]が『３』の[場合/ばあい]だよね」",
-   "en": "",
+   "en": "...So the worst way to lose here is if Dad plays a 2 and the other guy plays a 3, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,10 +1272,10 @@
    "ptr": 10612,
    "form": "nul",
    "jp": "[篠原/しのはら]「えぇ。そうなると、[博士/はかせ]と[相手/あいて]の[残/のこ]りのカードが、『４』と『５』で[同/おな]じになる」",
-   "en": "",
+   "en": "Yes. Then the Professor and his opponent would have the same cards left, a 4 and a 5.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1285,10 +1285,10 @@
    "ptr": 10632,
    "form": "nul",
    "jp": "みこと「[親/おや]の『５』は[絶対/ぜったい]に[勝/か]てるカードだから、どんな[風/ふう]にカードを[出/だ]しても、お[父/とう]さんは[連勝/れんしょう]できなくなる……」",
-   "en": "",
+   "en": "The dealer's 5 can't lose, so no matter how he plays them, Dad can't win both rounds...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,10 +1298,10 @@
    "ptr": 10652,
    "form": "nul",
    "jp": "[篠原/しのはら]「この３[回戦/かいせん]で[勝負/しょうぶ]ありってことになるわ」",
-   "en": "",
+   "en": "The match would be decided right here in round three.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,10 +1311,10 @@
    "ptr": 10672,
    "form": "nul",
    "jp": "[円城/えんじょう]「よし。オープンだ」",
-   "en": "",
+   "en": "All right. Show your card.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,10 +1324,10 @@
    "ptr": 14832,
    "form": "nul",
    "jp": "[円城/えんじょう]「よく[読/よ]んだな」",
-   "en": "",
+   "en": "Good read.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1337,10 +1337,10 @@
    "ptr": 14852,
    "form": "nul",
    "jp": "[円城/えんじょう]「[俺/おれ]が『５』で[決/き]めにくるとは[思/おも]わなかったのか？」",
-   "en": "",
+   "en": "Didn't you think I'd go for the kill with my 5?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,10 +1350,10 @@
    "ptr": 14872,
    "form": "nul",
    "jp": "[新道/しんどう]「まったく[思/おも]わなかったな」",
-   "en": "",
+   "en": "The thought never crossed my mind.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,10 +1363,10 @@
    "ptr": 14892,
    "form": "nul",
    "jp": "＊……いやいやいやいや。<B>[今/いま]のは[危/あぶ]なかった。",
-   "en": "",
+   "en": "...No, no, no, no. <B>That was a close one.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1376,10 +1376,10 @@
    "ptr": 14912,
    "form": "nul",
    "jp": "＊[土壇場/どたんば]で[出/だ]すカードを[変/か]えてよかった。\\n<B>もうちょっとですべてが[終/お]わるところだった。",
-   "en": "",
+   "en": "Good thing I switched cards at the last second. <B>It was very nearly all over.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,10 +1389,10 @@
    "ptr": 14932,
    "form": "nul",
    "jp": "＊これで[俺/おれ]のチップは４[枚/まい]。\\n<B>[残/のこ]り２[回/かい]の[勝負/しょうぶ]のうち、<TIP342>どっちか</TIP>を[勝/か]てばいいんだ。",
-   "en": "",
+   "en": "That gives me 4 chips. <B>Of the two rounds left, I only need to win <TIP342>one or the other</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,10 +1402,10 @@
    "ptr": 14952,
    "form": "nul",
    "jp": "＊とは[言/い]え、[追/お]い[込/こ]まれてるのは[間違/まちが]いない。",
-   "en": "",
+   "en": "Even so, there's no doubt I'm cornered.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1415,10 +1415,10 @@
    "ptr": 14972,
    "form": "nul",
    "jp": "＊[俺/おれ]の[残/のこ]りの[手札/てふだ]は、『２』と『５』。",
-   "en": "",
+   "en": "The cards left in my hand: a 2 and a 5.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,10 +1428,10 @@
    "ptr": 14992,
    "form": "nul",
    "jp": "＊[円城/えんじょう]の[残/のこ]りの[手札/てふだ]は、『４』と『５』。",
-   "en": "",
+   "en": "The cards left in Enjo's hand: a 4 and a 5.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,10 +1441,10 @@
    "ptr": 15012,
    "form": "nul",
    "jp": "＊さて、どちらのカードで[勝負/しょうぶ]するか。\\n<B>[確率/かくりつ]だけを[考/かんが]えれば、２[分/ぶん]の１だが……。",
-   "en": "",
+   "en": "Now, which card do I play? <B>By probability alone, it's one in two, but...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1454,10 +1454,10 @@
    "ptr": 15032,
    "form": "nul",
    "jp": "[円城/えんじょう]「しかし、[新道/しんどう]。お[前/まえ]がここまで[子供/こども]のために[戦/たたか]うとはな」",
-   "en": "",
+   "en": "Still, Shindo, I never thought you'd fight this hard for your kid.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,10 +1467,10 @@
    "ptr": 15052,
    "form": "nul",
    "jp": "[新道/しんどう]「[意外/いがい]だったか？」",
-   "en": "",
+   "en": "Does it surprise you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,10 +1480,10 @@
    "ptr": 15072,
    "form": "nul",
    "jp": "[円城/えんじょう]「いや。[子供/こども]の[命/いのち]が[大事/だいじ]じゃない[親/おや]なんていや\\nしない。[俺/おれ]はそう[思/おも]っている」",
-   "en": "",
+   "en": "No. There's no parent who doesn't value his child's life. That's what I believe.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,10 +1493,10 @@
    "ptr": 15092,
    "form": "nul",
    "jp": "[新道/しんどう]「そういうお[前/まえ]は？　[子供/こども]はいないのか？」",
-   "en": "",
+   "en": "And what about you? No children?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,10 +1506,10 @@
    "ptr": 15112,
    "form": "nul",
    "jp": "[円城/えんじょう]「……[娘/むすめ]が[１人/ひとり]いる」",
-   "en": "",
+   "en": "...I've got one daughter.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,10 +1519,10 @@
    "ptr": 15132,
    "form": "nul",
    "jp": "[新道/しんどう]「へぇ」",
-   "en": "",
+   "en": "Oh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1532,10 +1532,10 @@
    "ptr": 15152,
    "form": "nul",
    "jp": "[円城/えんじょう]「[俺/おれ]はこう[見/み]えても、[若/わか]い[頃/ころ]は<TIP235>[根性/こんじょう]が[売/う]り</TIP>のプロ\\nボクサーだった」",
-   "en": "",
+   "en": "Might not look it, but when I was young, I was a pro boxer <TIP235>known for his guts</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,10 +1545,10 @@
    "ptr": 15172,
    "form": "nul",
    "jp": "[円城/えんじょう]「リングで[死/し]のうと[思/おも]っていたが、[娘/むすめ]が[生/う]まれた\\nことで<TIP236>[引退/いんたい]</TIP>したんだ」",
-   "en": "",
+   "en": "I meant to die in the ring. But then my daughter was born, and I <TIP236>retired</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "ptr": 15192,
    "form": "nul",
    "jp": "[新道/しんどう]「[賢/かしこ]い[選択/せんたく]だ」",
-   "en": "",
+   "en": "A wise choice.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,10 +1571,10 @@
    "ptr": 15212,
    "form": "nul",
    "jp": "[円城/えんじょう]「リングで[戦/たたか]って[勝/か]つのも[嬉/うれ]しかったが……[娘/むすめ]の[成長/せいちょう]を[見守/みまも]ることに[勝/まさ]る[喜/よろこ]びはなかったよ」",
-   "en": "",
+   "en": "Winning in the ring felt good... but nothing ever beat the joy of watching my daughter grow up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,10 +1584,10 @@
    "ptr": 15232,
    "form": "nul",
    "jp": "＊[俺/おれ]が[円城/えんじょう]に[勝/か]つためには、[奴/やつ]が『４』を[出/だ]したときに、『５』をぶつけるしかない。",
-   "en": "",
+   "en": "To beat Enjo, I have to hit him with my 5 when he plays his 4.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1597,10 +1597,10 @@
    "ptr": 15252,
    "form": "nul",
    "jp": "＊ここで、『５』に『５』をぶつけてしまったら、５[回戦/かいせん]に[行/い]くまでもなくアウトだ。",
-   "en": "",
+   "en": "If I run my 5 into his 5 now, I'm out before we even get to round five.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,10 +1610,10 @@
    "ptr": 15272,
    "form": "nul",
    "jp": "＊[奴/やつ]は[勝負/しょうぶ]を[焦/あせ]らず『４』を[先/さき]に[出/だ]すか？\\n<B>それとも[一気/いっき]に[決/き]めるために『５』を[先/さき]に[出/だ]すか？",
-   "en": "",
+   "en": "Will he take his time and play the 4 first? <B>Or go for the kill with the 5?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,10 +1623,10 @@
    "ptr": 15292,
    "form": "nul",
    "jp": "＊[奴/やつ]の[今/いま]までの[手/て]から、カードを[出/だ]す[傾向/けいこう]を[読/よ]むんだ。",
-   "en": "",
+   "en": "I must read his habits from the cards he's played so far.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1636,10 +1636,10 @@
    "ptr": 15312,
    "form": "nul",
    "jp": "＊[俺/おれ]は『２』と『５』、どっちを[出/だ]す？",
-   "en": "",
+   "en": "My 2 or my 5. Which do I play?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "ptr": 18360,
    "form": "nul",
    "jp": "[円城/えんじょう]「よし、[始/はじ]めようじゃないか」",
-   "en": "",
+   "en": "All right, let's get started.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,10 +1662,10 @@
    "ptr": 18380,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、まず１つ[目/め]の[質問/しつもん]だ。お[前/まえ]の[初恋/はつこい]の[相手/あいて]の[名前/なまえ]はなんだ？」",
-   "en": "",
+   "en": "Then here's my first question. What was the name of your first love?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,10 +1675,10 @@
    "ptr": 18400,
    "form": "nul",
    "jp": "[円城/えんじょう]「[初恋/はつこい]の[相手/あいて]？」",
-   "en": "",
+   "en": "My first love?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,10 +1688,10 @@
    "ptr": 18420,
    "form": "nul",
    "jp": "[新道/しんどう]「さっさと[頭/あたま]に[思/おも]い[浮/う]かべろ」",
-   "en": "",
+   "en": "Come on, get that name fixed in your mind.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,10 +1701,10 @@
    "ptr": 18460,
    "form": "nul",
    "jp": "[円城/えんじょう]「よし。[思/おも]い[浮/う]かべたぞ」",
-   "en": "",
+   "en": "All right. I've got it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,10 +1714,10 @@
    "ptr": 18480,
    "form": "nul",
    "jp": "[新道/しんどう]「よし」",
-   "en": "",
+   "en": "Good.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,10 +1727,10 @@
    "ptr": 18500,
    "form": "nul",
    "jp": "＊[新道/しんどう]は[紙/かみ]にペンをさらさらっと[走/はし]らせた。\\n<B>そして、[紙/かみ]を[半分/はんぶん]に[折/お]ると、[台/だい]の[上/うえ]の[缶/かん]の[中/なか]に[入/い]れる。",
-   "en": "",
+   "en": "Shindo's pen ran swiftly over the paper. <B>He folded it in half and put it in the can on the table.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,10 +1740,10 @@
    "ptr": 18520,
    "form": "nul",
    "jp": "[新道/しんどう]「これでもう[書/か]き[直/なお]しはできない。いいな」",
-   "en": "",
+   "en": "Now it can't be rewritten. Agreed?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,10 +1753,10 @@
    "ptr": 18540,
    "form": "nul",
    "jp": "[円城/えんじょう]「あぁ」",
-   "en": "",
+   "en": "Yeah.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1766,10 +1766,10 @@
    "ptr": 18560,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、[今/いま]の[答/こた]えを[言/い]え。[途中/とちゅう]で[変/か]えられたら[困/こま]るからな」",
-   "en": "",
+   "en": "Then tell me your answer. I can't have you changing it halfway.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1779,10 +1779,10 @@
    "ptr": 18580,
    "form": "nul",
    "jp": "[円城/えんじょう]「いいだろう。[俺/おれ]の[初恋/はつこい]の[相手/あいて]の[名前/なまえ]は、<WV150><TIP238>[明菜/あきな]</TIP>だ！<W2>」",
-   "en": "",
+   "en": "Fine. The name of my first love is <WV150><TIP238>Akina</TIP>!<W2>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,10 +1792,10 @@
    "ptr": 18600,
    "form": "nul",
    "jp": "[新道/しんどう]「”あきな”か」",
-   "en": "",
+   "en": "\"Akina,\" is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1805,10 +1805,10 @@
    "ptr": 18620,
    "form": "nul",
    "jp": "[円城/えんじょう]「おい。いいのか？」",
-   "en": "",
+   "en": "Hey. You sure about this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1818,10 +1818,10 @@
    "ptr": 18640,
    "form": "nul",
    "jp": "[新道/しんどう]「[何/なに]が？」",
-   "en": "",
+   "en": "About what?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,10 +1831,10 @@
    "ptr": 18660,
    "form": "nul",
    "jp": "[円城/えんじょう]「こんなもん、[当/あ]たるわけなかろう」",
-   "en": "",
+   "en": "There's no way you could guess that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,10 +1844,10 @@
    "ptr": 18680,
    "form": "nul",
    "jp": "[新道/しんどう]「どうして？」",
-   "en": "",
+   "en": "Why not?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,10 +1857,10 @@
    "ptr": 18700,
    "form": "nul",
    "jp": "[円城/えんじょう]「[明菜/あきな]のことは[誰/だれ]にも[話/はな]したことがない。[俺/おれ]の[小学校/しょうがっこう]の[頃/ころ]の[甘酸/あまず]っぱい[思/おも]い[出/で]なんだ。その\\nことをお[前/まえ]が……」",
-   "en": "",
+   "en": "I've never told a soul about Akina. She's a bittersweet memory from grade school. How could you...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,10 +1870,10 @@
    "ptr": 18720,
    "form": "nul",
    "jp": "[新道/しんどう]「[甘酸/あまず]っぱい[思/おも]い[出/で]に[興味/きょうみ]はない。さっさと[次/つぎ]の[質問/しつもん]に[行/い]くぞ。お[前/まえ]の[通帳/つうちょう]の[隠/かく]し[場所/ばしょ]は？」",
-   "en": "",
+   "en": "I have no interest in bittersweet memories. Next question. Where do you hide your bankbook?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1883,10 +1883,10 @@
    "ptr": 18740,
    "form": "nul",
    "jp": "[円城/えんじょう]「そんなもの[誰/だれ]にも[言/い]えるわけないだろ！」",
-   "en": "",
+   "en": "Like I'd ever tell anyone that!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1896,10 +1896,10 @@
    "ptr": 18760,
    "form": "nul",
    "jp": "[円城/えんじょう]「いや、[待/ま]てよ。だからこそ、[誰/だれ]も[知/し]っているわけがないのか」",
-   "en": "",
+   "en": "No, wait. That's exactly why nobody could know it, huh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,10 +1909,10 @@
    "ptr": 18780,
    "form": "nul",
    "jp": "[新道/しんどう]「そういうことだ。さぁ、[思/おも]い[浮/う]かべろ」",
-   "en": "",
+   "en": "Precisely. Now, picture it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1922,10 +1922,10 @@
    "ptr": 18820,
    "form": "nul",
    "jp": "＊[新道/しんどう]はじっと[円城/えんじょう]の[顔/かお]を[見/み]つめた。",
-   "en": "",
+   "en": "Shindo stared intently at Enjo's face.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,10 +1935,10 @@
    "ptr": 18840,
    "form": "nul",
    "jp": "＊ふいに[思/おも]い[付/つ]いたように[紙/かみ]に[何/なに]かを[書/か]く。\\n<B>[紙/かみ]を[半分/はんぶん]に[折/お]ると、また[缶/かん]の[中/なか]に[入/い]れた。",
-   "en": "",
+   "en": "As if struck by an idea, he wrote. <B>He folded the slip in half and put it in the can.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,10 +1948,10 @@
    "ptr": 18860,
    "form": "nul",
    "jp": "[新道/しんどう]「さぁ、[正解/せいかい]を[言/い]ってもらおう」",
-   "en": "",
+   "en": "Now, let's have the correct answer.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,10 +1961,10 @@
    "ptr": 18880,
    "form": "nul",
    "jp": "[円城/えんじょう]「<TIP239>[寝室/しんしつ]の[水槽/すいそう]</TIP>の[中/なか]に、ビニール[袋/ぶくろ]に[入/い]れて[沈/しず]めて\\nある」",
-   "en": "",
+   "en": "It's in a plastic bag, sunk in <TIP239>my bedroom fish tank</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,10 +1974,10 @@
    "ptr": 18900,
    "form": "nul",
    "jp": "[新道/しんどう]「ほう。[寝室/しんしつ]の[水槽/すいそう]か」",
-   "en": "",
+   "en": "Oh? The bedroom fish tank.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,10 +1987,10 @@
    "ptr": 21924,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん……」",
-   "en": "",
+   "en": "Dad...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,10 +2000,10 @@
    "ptr": 21944,
    "form": "nul",
    "jp": "[篠原/しのはら]「いくら[博士/はかせ]でも、こんなの[当/あ]たるわけない……」",
-   "en": "",
+   "en": "Not even the Professor could guess something like this...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,10 +2013,10 @@
    "ptr": 21964,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、[最後/さいご]の[質問/しつもん]だ」",
-   "en": "",
+   "en": "Now then, the last question.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2026,10 +2026,10 @@
    "ptr": 21984,
    "form": "nul",
    "jp": "[目崎/めざき]「ちょっと[待/ま]った！　お[前/まえ]の[質問/しつもん]だけじゃ、フェア\\nとは[言/い]えないだろ」",
-   "en": "",
+   "en": "Hold it right there! It ain't fair if you ask all the questions!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,10 +2039,10 @@
    "ptr": 22004,
    "form": "nul",
    "jp": "[新道/しんどう]「なんだと？」",
-   "en": "",
+   "en": "What's that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,10 +2052,10 @@
    "ptr": 22024,
    "form": "nul",
    "jp": "[目崎/めざき]「[事前/じぜん]に[社長/しゃちょう]のことを[調/しら]べ[上/あ]げてる[可能性/かのうせい]があるからな」",
-   "en": "",
+   "en": "You might've dug up everything about the boss beforehand.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,10 +2065,10 @@
    "ptr": 22044,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、どうしろと？」",
-   "en": "",
+   "en": "Then what do you suggest?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2078,10 +2078,10 @@
    "ptr": 22064,
    "form": "nul",
    "jp": "[目崎/めざき]「[最後/さいご]の[質問/しつもん]は[俺/おれ]がする」",
-   "en": "",
+   "en": "I ask the last question.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,10 +2091,10 @@
    "ptr": 22084,
    "form": "nul",
    "jp": "みこと「ず、ずるい！」",
-   "en": "",
+   "en": "Th-That's cheating!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2104,10 +2104,10 @@
    "ptr": 22104,
    "form": "nul",
    "jp": "[新道/しんどう]「みこと、[気/き]にするな。ここまできたら[誰/だれ]が[質問/しつもん]\\nしても[同/おな]じだ」",
-   "en": "",
+   "en": "Never mind, Mikoto. At this point, it makes no difference who asks.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2117,10 +2117,10 @@
    "ptr": 22124,
    "form": "nul",
    "jp": "[目崎/めざき]「それじゃ、[社長/しゃちょう]、[聞/き]きます。<WV75>[人生/じんせい]で[最高/さいこう]の[瞬間/しゅんかん]、\\nそう[聞/き]いて[思/おも]い[浮/う]かべる[光景/こうけい]はなんでしょう？<W10>」",
-   "en": "",
+   "en": "Then here's the question, Boss. <WV75>The greatest moment of your life. What scene comes to mind?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,10 +2130,10 @@
    "ptr": 22144,
    "form": "nul",
    "jp": "[円城/えんじょう]「[人生/じんせい]で[最高/さいこう]の[瞬間/しゅんかん]だな」",
-   "en": "",
+   "en": "The greatest moment of my life, eh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,10 +2143,10 @@
    "ptr": 22164,
    "form": "nul",
    "jp": "＊[円城/えんじょう]は[目/め]を[閉/と]じて[思/おも]いを[馳/は]せる。\\n<B>[新道/しんどう]は[迷/まよ]うことなく[紙/かみ]に[何/なに]かを[書/か]いた。",
-   "en": "",
+   "en": "Enjo closed his eyes and thought back. <B>Without hesitation, Shindo wrote something down.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,10 +2156,10 @@
    "ptr": 22184,
    "form": "nul",
    "jp": "＊そして、[静/しず]かに[最後/さいご]の１[枚/まい]を[缶/かん]に[入/い]れた。",
-   "en": "",
+   "en": "Then he quietly put the last slip in the can.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2169,10 +2169,10 @@
    "ptr": 22204,
    "form": "nul",
    "jp": "[新道/しんどう]「[最後/さいご]は[正解/せいかい]を[言/い]わなくてもいいぞ」",
-   "en": "",
+   "en": "You needn't tell me the answer to the last one.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,10 +2182,10 @@
    "ptr": 22224,
    "form": "nul",
    "jp": "[円城/えんじょう]「どうして？」",
-   "en": "",
+   "en": "Why not?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2195,10 +2195,10 @@
    "ptr": 22244,
    "form": "nul",
    "jp": "[新道/しんどう]「[自信/じしん]があるからに[決/き]まってるだろ。それじゃ、\\n[答/こた]えを[見/み]て[行/い]こうか」",
-   "en": "",
+   "en": "Because I'm confident, of course. Now, shall we check the answers?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2208,10 +2208,10 @@
    "ptr": 22264,
    "form": "nul",
    "jp": "[円城/えんじょう]「すり[替/か]えられては[困/こま]る。[俺/おれ]が[中/なか]を[見/み]る」",
-   "en": "",
+   "en": "I can't have you switching them. I'll check them myself.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2221,10 +2221,10 @@
    "ptr": 22284,
    "form": "nul",
    "jp": "[新道/しんどう]「ご[自由/じゆう]に。[紙/かみ]の[表/おもて]に[番号/ばんごう]が[書/か]いてあるから、それから[開/ひら]いていけ」",
-   "en": "",
+   "en": "Be my guest. They're numbered on the front, so open them in order.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,10 +2234,10 @@
    "ptr": 22304,
    "form": "nul",
    "jp": "＊[円城/えんじょう]が[缶/かん]の[中/なか]を[見/み]ると、[番号/ばんごう]が[書/か]かれた[紙/かみ]が３[枚入/まいはい]っていた。\\n<B>１と[書/か]かれた[紙/かみ]を[円城/えんじょう]は[手/て]にする。",
-   "en": "",
+   "en": "In the can, Enjo found three numbered slips. <B>He picked up the one marked 1.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,10 +2247,10 @@
    "ptr": 22324,
    "form": "nul",
    "jp": "[円城/えんじょう]「さて１[枚目/まいめ]だ。[俺/おれ]の[初恋/はつこい]の[相手/あいて]の[名前/なまえ]は……」",
-   "en": "",
+   "en": "Now, the first one. The name of my first love is...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,10 +2260,10 @@
    "ptr": 24992,
    "form": "nul",
    "jp": "[円城/えんじょう]「……オープンだ」",
-   "en": "",
+   "en": "...Show your card.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2273,10 +2273,10 @@
    "ptr": 25012,
    "form": "nul",
    "jp": "みこと「やった！」",
-   "en": "",
+   "en": "Yes!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2286,10 +2286,10 @@
    "ptr": 25032,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！」",
-   "en": "",
+   "en": "Professor!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,10 +2299,10 @@
    "ptr": 25052,
    "form": "nul",
    "jp": "[円城/えんじょう]「なに……？」",
-   "en": "",
+   "en": "What...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2312,10 +2312,10 @@
    "ptr": 25072,
    "form": "nul",
    "jp": "[新道/しんどう]「[俺/おれ]は[未来/みらい]を[知/し]っている。そう[言/い]っただろ。さぁ、[勝負/しょうぶ]は[俺/おれ]の[勝/か]ちだ。[娘/むすめ]は[返/かえ]してもらうぞ」",
-   "en": "",
+   "en": "I know the future. Didn't I say so? Now, I win. I'll be taking my daughter back.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2325,10 +2325,10 @@
    "ptr": 25092,
    "form": "nul",
    "jp": "[目崎/めざき]「そうはいかないな」",
-   "en": "",
+   "en": "Not so fast.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,10 +2338,10 @@
    "ptr": 25112,
    "form": "nul",
    "jp": "[新道/しんどう]「なんだと」",
-   "en": "",
+   "en": "What do you mean?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2351,10 +2351,10 @@
    "ptr": 25132,
    "form": "nul",
    "jp": "[目崎/めざき]「[今/いま]の[勝利/しょうり]は[元金/がんきん]の[分/ぶん]。まだ[利息/りそく]は[返/かえ]してもらってないぜ」",
-   "en": "",
+   "en": "That win just covers the principal. You still ain't paid the interest.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2364,10 +2364,10 @@
    "ptr": 25152,
    "form": "nul",
    "jp": "みこと「そ、そんな」",
-   "en": "",
+   "en": "N-No way...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2377,10 +2377,10 @@
    "ptr": 25172,
    "form": "nul",
    "jp": "[篠原/しのはら]「[卑怯/ひきょう]よ！　[急/きゅう]にそんなこと[言/い]い[出/だ]すなんて！」",
-   "en": "",
+   "en": "That's low! You can't spring that on us now!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2390,10 +2390,10 @@
    "ptr": 25192,
    "form": "nul",
    "jp": "[目崎/めざき]「[黙/だま]れ、[女/おんな]！」",
-   "en": "",
+   "en": "Shut up, woman!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2403,10 +2403,10 @@
    "ptr": 25212,
    "form": "nul",
    "jp": "[新道/しんどう]「[利息/りそく][分/ぶん]ってことはあと１[回/かい][勝/か]てばいいんだな」",
-   "en": "",
+   "en": "For the interest, I just have to win one more time, correct?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2416,10 +2416,10 @@
    "ptr": 25232,
    "form": "nul",
    "jp": "[目崎/めざき]「そうだ。その[通/とお]りだ」",
-   "en": "",
+   "en": "Yeah. That's right.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2429,10 +2429,10 @@
    "ptr": 25252,
    "form": "nul",
    "jp": "[新道/しんどう]「わかった。やってやるよ」",
-   "en": "",
+   "en": "Very well. I'll do it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,10 +2442,10 @@
    "ptr": 25272,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！　どうして？」",
-   "en": "",
+   "en": "Professor! Why?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2455,10 +2455,10 @@
    "ptr": 25292,
    "form": "nul",
    "jp": "[新道/しんどう]「その[代/か]わり、だ」",
-   "en": "",
+   "en": "But in return...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2468,10 +2468,10 @@
    "ptr": 25312,
    "form": "nul",
    "jp": "[新道/しんどう]「ギャンブルは[俺/おれ]が[用意/ようい]する」",
-   "en": "",
+   "en": "I choose the game.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2481,10 +2481,10 @@
    "ptr": 25332,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけるな！　どうしてお[前/まえ]が[用意/ようい]したものなんかを……」",
-   "en": "",
+   "en": "Don't screw with me! Why should we play some game you cooked up...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2494,10 +2494,10 @@
    "ptr": 25352,
    "form": "nul",
    "jp": "[円城/えんじょう]「まぁ、[待/ま]て。[面白/おもしろ]い。どんなギャンブルだ。[聞/き]か\\nせろ」",
-   "en": "",
+   "en": "Now, hold on. This is interesting. What kind of game? Let's hear it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2507,10 +2507,10 @@
    "ptr": 25372,
    "form": "nul",
    "jp": "[新道/しんどう]「[俺/おれ]がお[前/まえ]の[考/かんが]えていることを[当/あ]ててやる。３[回/かい][連続/れんぞく]で[当/あ]てれば[俺/おれ]の[勝/か]ち……ってのはどうだ？」",
-   "en": "",
+   "en": "I'll guess what you're thinking. If I'm right three times in a row, I win... How about it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,10 +2520,10 @@
    "ptr": 25392,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけるな。それがギャンブルか」",
-   "en": "",
+   "en": "Don't screw with me. You call that gambling?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2533,10 +2533,10 @@
    "ptr": 25412,
    "form": "nul",
    "jp": "[円城/えんじょう]「いや、そのギャンブルで[勝負/しょうぶ]しようじゃないか」",
-   "en": "",
+   "en": "No, let's play that game.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2546,10 +2546,10 @@
    "ptr": 25432,
    "form": "nul",
    "jp": "[円城/えんじょう]「[本当/ほんとう]にお[前/まえ]が[未来/みらい]を[知/し]っているのなら、[俺/おれ]の[考/かんが]えていることぐらい[当/あ]てられるはずだしな」",
-   "en": "",
+   "en": "If you really do know the future, guessing what's on my mind should be easy.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2559,10 +2559,10 @@
    "ptr": 25452,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、ルールの[説明/せつめい]だ」",
-   "en": "",
+   "en": "Then allow me to explain the rules.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2572,10 +2572,10 @@
    "ptr": 25472,
    "form": "nul",
    "jp": "＊[俺/おれ]はその[場/ば]にいる[者/もの]たちに[説明/せつめい]した。",
-   "en": "",
+   "en": "I explained them to everyone there.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,10 +2585,10 @@
    "ptr": 25492,
    "form": "nul",
    "jp": "＊まず[俺/おれ]が[円城/えんじょう]に[質問/しつもん]をする。\\n<B>[質問/しつもん]の[答/こた]えを[円城/えんじょう]が[思/おも]い[浮/う]かべる。",
-   "en": "",
+   "en": "First, I ask Enjo a question. <B>Enjo pictures the answer in his head.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2598,10 +2598,10 @@
    "ptr": 25512,
    "form": "nul",
    "jp": "＊[俺/おれ]がその[答/こた]えを[推理/すいり]して[紙/かみ]に[書/か]く。\\n<B>それを３[回/かい][続/つづ]け、[全部/ぜんぶ][当/あ]てれば[俺/おれ]の[勝/か]ちだ。",
-   "en": "",
+   "en": "I deduce it and write it down. <B>We do that three times. If I get them all, I win.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2611,10 +2611,10 @@
    "ptr": 25532,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]、ちょっと[待/ま]ってください」",
-   "en": "",
+   "en": "Professor, please wait a moment.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2624,10 +2624,10 @@
    "ptr": 25552,
    "form": "nul",
    "jp": "[新道/しんどう]「なんだ？」",
-   "en": "",
+   "en": "What is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,10 +2637,10 @@
    "ptr": 25572,
    "form": "nul",
    "jp": "[篠原/しのはら]「こんなルールで[大丈夫/だいじょうぶ]なんですか？」",
-   "en": "",
+   "en": "Are you sure these rules are all right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2650,10 +2650,10 @@
    "ptr": 25592,
    "form": "nul",
    "jp": "[新道/しんどう]「さぁ……？　どうだろうな。こんなギャンブルしか[思/おも]い[浮/う]かばなかったんだから[仕方/しかた]がない」",
-   "en": "",
+   "en": "Who knows...? It's the only game I could think of, so it can't be helped.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2663,10 +2663,10 @@
    "ptr": 28704,
    "form": "nul",
    "jp": "[円城/えんじょう]「あ……[明菜/あきな]」",
-   "en": "",
+   "en": "A... Akina.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2676,10 +2676,10 @@
    "ptr": 28724,
    "form": "nul",
    "jp": "＊[円城/えんじょう]は[紙/かみ]を[広/ひろ]げて[見/み]せた。\\n<B>そこには、あきなと[書/か]かれていた。",
-   "en": "",
+   "en": "Enjo unfolded the paper and held it up. <B>On it was written: Akina.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2689,10 +2689,10 @@
    "ptr": 28744,
    "form": "nul",
    "jp": "[目崎/めざき]「そ、そんな」",
-   "en": "",
+   "en": "N-No way...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,10 +2702,10 @@
    "ptr": 28764,
    "form": "nul",
    "jp": "みこと「うそ！」",
-   "en": "",
+   "en": "You're kidding!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2715,10 +2715,10 @@
    "ptr": 28784,
    "form": "nul",
    "jp": "[円城/えんじょう]「バ、バカな」",
-   "en": "",
+   "en": "Im-Impossible.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,10 +2728,10 @@
    "ptr": 28804,
    "form": "nul",
    "jp": "[新道/しんどう]「[驚/おどろ]くのはまだ[早/はや]い。さっさと[次/つぎ]を[開/あ]けろ」",
-   "en": "",
+   "en": "Save your amazement. Hurry up and open the next one.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2741,10 +2741,10 @@
    "ptr": 28824,
    "form": "nul",
    "jp": "[円城/えんじょう]「あっ」",
-   "en": "",
+   "en": "Ah.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2754,10 +2754,10 @@
    "ptr": 28844,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]……まさか……」",
-   "en": "",
+   "en": "Boss... Don't tell me...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2767,10 +2767,10 @@
    "ptr": 28864,
    "form": "nul",
    "jp": "＊[目崎/めざき]が[紙/かみ]を[覗/のぞ]き[込/こ]むと、[寝室/しんしつ]の[水槽/すいそう]と[書/か]かれていた。",
-   "en": "",
+   "en": "Mezaki peered at the paper. It read: The bedroom fish tank.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,10 +2780,10 @@
    "ptr": 28884,
    "form": "nul",
    "jp": "[目崎/めざき]「こんなことあるわけがない！」",
-   "en": "",
+   "en": "This can't be happening!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2793,10 +2793,10 @@
    "ptr": 28904,
    "form": "nul",
    "jp": "[新道/しんどう]「あるわけないって、[書/か]いてあるんだから、しょうがないだろ。さぁ、[最後/さいご]も[開/ひら]いてみろ」",
-   "en": "",
+   "en": "Can't be? It's right there in writing, so what can I say? Go on, open the last one, too.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2806,10 +2806,10 @@
    "ptr": 28924,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]、[待/ま]ってください。３[枚目/まいめ]は[答/こた]えを[聞/き]いて\\nいません。[先/さき]に[紙/かみ]を[開/ひら]かせたら、[答/こた]えを[変/か]え\\nられてしまうかも」",
-   "en": "",
+   "en": "Professor, wait. We haven't heard the third answer. If he opens the paper first, he could change it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2819,10 +2819,10 @@
    "ptr": 28944,
    "form": "nul",
    "jp": "[新道/しんどう]「[大丈夫/だいじょうぶ]。[円城/えんじょう]はそんなせこい[男/おとこ]じゃない」",
-   "en": "",
+   "en": "It's fine. Enjo isn't that petty a man.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2832,10 +2832,10 @@
    "ptr": 28964,
    "form": "nul",
    "jp": "[目崎/めざき]「[新道/しんどう]もそう[言/い]っています。さっさと[開/ひら]いてくだ\\nさい」",
-   "en": "",
+   "en": "Even Shindo says so. Hurry and open it, sir.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2845,10 +2845,10 @@
    "ptr": 28984,
    "form": "nul",
    "jp": "[円城/えんじょう]「あ、あぁ」",
-   "en": "",
+   "en": "Y-Yeah.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2858,10 +2858,10 @@
    "ptr": 30604,
    "form": "nul",
    "jp": "[新道/しんどう]「さぁ、[読/よ]んでみろよ。お[前/まえ]の[人生/じんせい]で[最高/さいこう]の[瞬間/しゅんかん]ってやつを」",
-   "en": "",
+   "en": "Go on, read it. The greatest moment of your life.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2871,10 +2871,10 @@
    "ptr": 30624,
    "form": "nul",
    "jp": "[円城/えんじょう]「……[孫/まご]がボクシンググローブで[遊/あそ]んでいるのを[見/み]たとき……」",
-   "en": "",
+   "en": "...When I saw my grandkid playing with a pair of boxing gloves...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,10 +2884,10 @@
    "ptr": 30644,
    "form": "nul",
    "jp": "みこと「それって[正解/せいかい]なの？」",
-   "en": "",
+   "en": "So is that right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2897,10 +2897,10 @@
    "ptr": 30664,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、[違/ちが]いますよね？　[正解/せいかい]じゃないですよね？」",
-   "en": "",
+   "en": "It's wrong, isn't it, Boss? That's not the answer, is it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2910,10 +2910,10 @@
    "ptr": 30684,
    "form": "nul",
    "jp": "みこと「ちょっと！　うるさい！<W7>」",
-   "en": "",
+   "en": "Hey! Pipe down!<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2923,10 +2923,10 @@
    "ptr": 30704,
    "form": "nul",
    "jp": "[目崎/めざき]「[誰/だれ]も[正解/せいかい]をしらないんだ！　[違/ちが]うって[言/い]ってしまえばいいんです！<W7>」",
-   "en": "",
+   "en": "Nobody knows the right answer! All you have to do is say it's wrong, Boss!<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2936,10 +2936,10 @@
    "ptr": 30724,
    "form": "nul",
    "jp": "みこと「そんな！　[卑怯/ひきょう]だよ！」",
-   "en": "",
+   "en": "What!? That's cheating!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2949,10 +2949,10 @@
    "ptr": 30744,
    "form": "nul",
    "jp": "[円城/えんじょう]「……[正解/せいかい]だ」",
-   "en": "",
+   "en": "...It's correct.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,10 +2962,10 @@
    "ptr": 30764,
    "form": "nul",
    "jp": "みこと「えっ？」",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2975,10 +2975,10 @@
    "ptr": 30784,
    "form": "nul",
    "jp": "[円城/えんじょう]「この[答/こた]えが[正解/せいかい]だ」",
-   "en": "",
+   "en": "This is the right answer.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2988,10 +2988,10 @@
    "ptr": 30804,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、どうして！？」",
-   "en": "",
+   "en": "Boss, why!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3001,10 +3001,10 @@
    "ptr": 30824,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]の[勝/か]ちです」",
-   "en": "",
+   "en": "The Professor wins.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3014,10 +3014,10 @@
    "ptr": 30844,
    "form": "nul",
    "jp": "みこと「やった！　お[父/とう]さん！」",
-   "en": "",
+   "en": "Yes! Dad!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3027,10 +3027,10 @@
    "ptr": 30864,
    "form": "nul",
    "jp": "[新道/しんどう]「[約束通/やくそくどお]り、[娘/むすめ]は[返/かえ]してもらうぞ」",
-   "en": "",
+   "en": "As promised, I'll be taking my daughter back.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3040,10 +3040,10 @@
    "ptr": 30884,
    "form": "nul",
    "jp": "[円城/えんじょう]「そんな[馬鹿/ばか]な……[初/はじ]めから[答/こた]えを[知/し]ってでも\\nいなければ[当/あ]たるはずがない……」",
-   "en": "",
+   "en": "Impossible... No one could guess that, not without knowing the answer from the start...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3053,10 +3053,10 @@
    "ptr": 30904,
    "form": "nul",
    "jp": "[円城/えんじょう]「[新道/しんどう]、[本当/ほんとう]にお[前/まえ]は[未来/みらい]を[知/し]っているんだな」",
-   "en": "",
+   "en": "Shindo, you really do know the future.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,10 +3066,10 @@
    "ptr": 30924,
    "form": "nul",
    "jp": "[新道/しんどう]「だから、[言/い]っただろ」",
-   "en": "",
+   "en": "That's what I've been telling you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3079,10 +3079,10 @@
    "ptr": 30944,
    "form": "nul",
    "jp": "[円城/えんじょう]「まさか……タイムマシンが[完成/かんせい]しているのか？」",
-   "en": "",
+   "en": "Don't tell me... Is the time machine finished?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3092,10 +3092,10 @@
    "ptr": 30964,
    "form": "nul",
    "jp": "[新道/しんどう]「さぁな」",
-   "en": "",
+   "en": "Who can say?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3105,10 +3105,10 @@
    "ptr": 30984,
    "form": "nul",
    "jp": "[円城/えんじょう]「だったら、[俺/おれ]を[過去/かこ]に[連/つ]れて[行/い]ってくれ！」",
-   "en": "",
+   "en": "Then take me to the past!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3118,10 +3118,10 @@
    "ptr": 31004,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、[落/お]ち[着/つ]いてください」",
-   "en": "",
+   "en": "Boss, calm down.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3131,10 +3131,10 @@
    "ptr": 31024,
    "form": "nul",
    "jp": "[円城/えんじょう]「[金/かね]はいくらでも[出/だ]す！　[頼/たの]む！　[新道/しんどう]、[頼/たの]む！　[俺/おれ]を[過去/かこ]に！」",
-   "en": "",
+   "en": "I'll pay any price! Please! Shindo, I'm begging you! Take me to the past!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3144,10 +3144,10 @@
    "ptr": 31044,
    "form": "nul",
    "jp": "[新道/しんどう]「[残念/ざんねん]だが[今日/きょう]は[無理/むり]だ。[俺/おれ]はシリンダーラボに\\n[行/い]かなきゃならないんだ」",
-   "en": "",
+   "en": "Sorry, but today's no good. I have to go to the Cylinder Lab.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3157,10 +3157,10 @@
    "ptr": 31064,
    "form": "nul",
    "jp": "[円城/えんじょう]「[新道/しんどう]を[逃/に]がすな！」",
-   "en": "",
+   "en": "Don't let Shindo get away!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,10 +3170,10 @@
    "ptr": 31084,
    "form": "nul",
    "jp": "[目崎/めざき]「お[前/まえ]ら、[囲/かこ]め！」",
-   "en": "",
+   "en": "Surround 'em, boys!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3183,10 +3183,10 @@
    "ptr": 31104,
    "form": "nul",
    "jp": "みこと「ずるい。[約束/やくそく]が[違/ちが]う！」",
-   "en": "",
+   "en": "No fair. You promised!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3196,10 +3196,10 @@
    "ptr": 33592,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！　みことさん！」",
-   "en": "",
+   "en": "Professor! Mikoto-san!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3209,10 +3209,10 @@
    "ptr": 33612,
    "form": "nul",
    "jp": "[篠原/しのはら]「[着/つ]けてください！<W20>」",
-   "en": "",
+   "en": "Put these on!<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,10 +3222,10 @@
    "ptr": 33920,
    "form": "nul",
    "jp": "＊サングラス……？\\n<B>なるほど、そういうことだな、[篠原君/しのはらくん]。",
-   "en": "",
+   "en": "Sunglasses...? <B>I see, so that's it, Shinohara-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3235,10 +3235,10 @@
    "ptr": 34204,
    "form": "nul",
    "jp": "＊<TIP254>サングラス</TIP>？\\n<B>なるほど。<B>そういうことか。",
-   "en": "",
+   "en": "<TIP254>Sunglasses</TIP>? <B>I see. <B>So that's it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,10 +3248,10 @@
    "ptr": 34224,
    "form": "nul",
    "jp": "[目崎/めざき]「それはなんの[真似/まね]だ？」",
-   "en": "",
+   "en": "What do you think you're doing?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3261,10 +3261,10 @@
    "ptr": 34244,
    "form": "nul",
    "jp": "[円城/えんじょう]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3274,10 +3274,10 @@
    "ptr": 34264,
    "form": "nul",
    "jp": "[目崎/めざき]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3287,10 +3287,10 @@
    "ptr": 34304,
    "form": "nul",
    "jp": "[篠原/しのはら]「[今/いま]のうちに！」",
-   "en": "",
+   "en": "Now's our chance!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,10 +3300,10 @@
    "ptr": 34816,
    "form": "nul",
    "jp": "[新道/しんどう]「[篠原君/しのはらくん]、いつの[間/ま]に[閃光弾/せんこうだん]なんか[用意/ようい]したんだ<W20>」",
-   "en": "",
+   "en": "Shinohara-kun, when did you get hold of a flashbang?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3313,10 +3313,10 @@
    "ptr": 34836,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]の[研究成果/けんきゅうせいか]が[狙/ねら]われたときのために[作/つく]っておきました<W20>」",
-   "en": "",
+   "en": "I made it in case anyone came after your research, Professor.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3326,10 +3326,10 @@
    "ptr": 34856,
    "form": "nul",
    "jp": "[新道/しんどう]「[手製/てせい]か。[実/じつ]に[君/きみ]は[頼/たよ]りになる<W20>」",
-   "en": "",
+   "en": "You made it yourself? You really are dependable.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3339,10 +3339,10 @@
    "ptr": 34876,
    "form": "nul",
    "jp": "[篠原/しのはら]「[予備/よび]もありますので。[必要/ひつよう]ならいくらでも[差/さ]し\\n[上/あ]げます<W20>」",
-   "en": "",
+   "en": "I have spares, too. You may have as many as you need.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3352,10 +3352,10 @@
    "ptr": 35568,
    "form": "nul",
    "jp": "みこと「そういえば、お[父/とう]さん。どうやってあの[人/ひと]の[考/かんが]えていることを[当/あ]てたの？<W15>」",
-   "en": "",
+   "en": "By the way, Dad, how did you guess what that man was thinking?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3365,10 +3365,10 @@
    "ptr": 35588,
    "form": "nul",
    "jp": "[新道/しんどう]「あれは[手品/てじな]だ<W20>」",
-   "en": "",
+   "en": "That was a magic trick.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3378,10 +3378,10 @@
    "ptr": 35608,
    "form": "nul",
    "jp": "みこと「[手品/てじな]？<W15>」",
-   "en": "",
+   "en": "A magic trick?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3391,10 +3391,10 @@
    "ptr": 35628,
    "form": "nul",
    "jp": "[新道/しんどう]「１[回目/かいめ]と２[回目/かいめ]は[絶対/ぜったい]に[当/あ]てられるようになっているんだ<W40>」",
-   "en": "",
+   "en": "It's set up so that I can't miss on the first and second questions.<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3404,10 +3404,10 @@
    "ptr": 35648,
    "form": "nul",
    "jp": "みこと「えっ？<W15>」",
-   "en": "",
+   "en": "Huh?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3417,10 +3417,10 @@
    "ptr": 35668,
    "form": "nul",
    "jp": "[新道/しんどう]「[難/むずか]しいのは[最後/さいご]の[質問/しつもん]なんだが、[俺/おれ]は[答/こた]えを[事前/じぜん]に[知/し]っていたからな<W40>」",
-   "en": "",
+   "en": "The hard one is the last question, but I knew that answer in advance.<W40>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,10 +3430,10 @@
    "ptr": 35688,
    "form": "nul",
    "jp": "みこと「ちょっと[待/ま]って。[意味/いみ]がわからないんだけど<W20>」",
-   "en": "",
+   "en": "Wait a sec. That doesn't make any sense.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3443,10 +3443,10 @@
    "ptr": 36588,
    "form": "nul",
    "jp": "＊タネを[明/あ]かせば[簡単/かんたん]だ。\\n<B>まず[事前/じぜん]に、[紙/かみ]の[表/おもて]に[番号/ばんごう]を[小/ちい]さく[書/か]いておく。",
-   "en": "",
+   "en": "The trick is simple, really. <B>First, I write a small number on the front of each slip beforehand.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3456,10 +3456,10 @@
    "ptr": 36608,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、まず１つ[目/め]の[質問/しつもん]だ。お[前/まえ]の[初恋/はつこい]の[相手/あいて]の[名前/なまえ]はなんだ？」",
-   "en": "",
+   "en": "Then here's my first question. What was the name of your first love?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3469,10 +3469,10 @@
    "ptr": 36628,
    "form": "nul",
    "jp": "＊１[番目/ばんめ]の[質問/しつもん]のときには、３[番/ばん]と[書/か]いた[紙/かみ]の[裏/うら]に、[事前/じぜん]に[知/し]っていた[答/こた]えを[書/か]く。",
-   "en": "",
+   "en": "For question one, on the back of slip 3, I write the answer I already knew.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3482,10 +3482,10 @@
    "ptr": 36648,
    "form": "nul",
    "jp": "[新道/しんどう]「それじゃ、[今/いま]の[答/こた]えを[言/い]え。[途中/とちゅう]で[変/か]えられたら[困/こま]るからな」",
-   "en": "",
+   "en": "Then tell me your answer. I can't have you changing it halfway.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3495,10 +3495,10 @@
    "ptr": 36668,
    "form": "nul",
    "jp": "[円城/えんじょう]「いいだろう。[俺/おれ]の[初恋/はつこい]の[相手/あいて]の[名前/なまえ]は、<WV150>[明菜/あきな]だ！」",
-   "en": "",
+   "en": "Fine. The name of my first love is <WV150>Akina!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,10 +3508,10 @@
    "ptr": 36688,
    "form": "nul",
    "jp": "＊これでこのトリックは[完成/かんせい]だ。",
-   "en": "",
+   "en": "And with that, the trick is complete.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3521,10 +3521,10 @@
    "ptr": 36708,
    "form": "nul",
    "jp": "＊２[番目/ばんめ]の[質問/しつもん]のときには、１[番/ばん]と[書/か]いた[紙/かみ]の[裏/うら]に、[円城/えんじょう]が[答/こた]えたばかりの『あきな』と[書/か]く。",
-   "en": "",
+   "en": "For question two, on the back of slip 1, I write what Enjo just told me: 'Akina.'",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3534,10 +3534,10 @@
    "ptr": 36728,
    "form": "nul",
    "jp": "[新道/しんどう]「さっさと[次/つぎ]の[質問/しつもん]に[行/い]くぞ。お[前/まえ]の[通帳/つうちょう]の[隠/かく]し[場所/ばしょ]は？」",
-   "en": "",
+   "en": "Next question. Where do you hide your bankbook?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3547,10 +3547,10 @@
    "ptr": 36748,
    "form": "nul",
    "jp": "[円城/えんじょう]「[寝室/しんしつ]の[水槽/すいそう]の[中/なか]に、ビニール[袋/ぶくろ]に[入/い]れて[沈/しず]めて\\nある」",
-   "en": "",
+   "en": "It's in a plastic bag, sunk in my bedroom fish tank.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3560,10 +3560,10 @@
    "ptr": 36768,
    "form": "nul",
    "jp": "＊そして、３[番目/ばんめ]の[質問/しつもん]のときには、２[番/ばん]と[書/か]いた[紙/かみ]の[裏/うら]に『[寝室/しんしつ]の[水槽/すいそう]』と[書/か]くわけだ。",
-   "en": "",
+   "en": "And for question three, on the back of slip 2, I write 'The bedroom fish tank.'",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3573,10 +3573,10 @@
    "ptr": 36788,
    "form": "nul",
    "jp": "みこと「そっか。[質問/しつもん]に[対/たい]して[答/こた]えをずらして[書/か]いて\\nいたってことか<W15>」",
-   "en": "",
+   "en": "Oh, I get it. You were writing the answers out of order.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3586,10 +3586,10 @@
    "ptr": 36808,
    "form": "nul",
    "jp": "[新道/しんどう]「[先/さき]に[答/こた]えを[聞/き]いているんだから[間違/まちが]えるわけ\\nない<W15>」",
-   "en": "",
+   "en": "I'd already heard the answers, so I couldn't get them wrong.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3599,10 +3599,10 @@
    "ptr": 36828,
    "form": "nul",
    "jp": "みこと「さすが、お[父/とう]さん。[詐欺師/さぎし]って[呼/よ]ばれるのもわかるわ<W15>」",
-   "en": "",
+   "en": "That's my dad. I can see why they call you a con artist.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3612,10 +3612,10 @@
    "ptr": 36848,
    "form": "nul",
    "jp": "[新道/しんどう]「まぁな<W15>」",
-   "en": "",
+   "en": "Naturally.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3625,10 +3625,10 @@
    "ptr": 36868,
    "form": "nul",
    "jp": "みこと「……あれ？<W15>」",
-   "en": "",
+   "en": "...Huh? Wait.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3638,10 +3638,10 @@
    "ptr": 38936,
    "form": "nul",
    "jp": "＊[能力/のうりょく]が[発動/はつどう]するための[条件/じょうけん]は、[自分/じぶん]の[身/み]に[危険/きけん]が[及/およ]ぶということ。",
-   "en": "",
+   "en": "The condition that triggers the ability is danger to one's own life and limb.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3651,10 +3651,10 @@
    "ptr": 38956,
    "form": "nul",
    "jp": "＊[時間/じかん]を[書/か]き[換/か]えてしまっているので、[過去/かこ]に[遡/さかのぼ]っているという[記憶/きおく]は[残/のこ]っていない。",
-   "en": "",
+   "en": "Because time itself is rewritten, no memory of having gone back into the past remains.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3664,10 +3664,10 @@
    "ptr": 38976,
    "form": "nul",
    "jp": "＊つまり、[自覚/じかく]なきタイムトラベラーというわけだ。",
-   "en": "",
+   "en": "Which is to say, we are time travelers who don't know it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3677,10 +3677,10 @@
    "ptr": 39548,
    "form": "nul",
    "jp": "[新道/しんどう]「ただし、[俺/おれ]たちとお[前/まえ]は[違/ちが]う」",
-   "en": "",
+   "en": "However, you are different from us.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,10 +3690,10 @@
    "ptr": 39568,
    "form": "nul",
    "jp": "みこと「[違/ちが]う？」",
-   "en": "",
+   "en": "Different?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3703,10 +3703,10 @@
    "ptr": 39588,
    "form": "nul",
    "jp": "[新道/しんどう]「あー、お[前/まえ]はどちらかというと……<WV90>うーん、\\nタイムマシンだな<W17>」",
-   "en": "",
+   "en": "Ah, you're more of a... <WV90>Hmm, a time machine.<W17>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3716,10 +3716,10 @@
    "ptr": 39608,
    "form": "nul",
    "jp": "みこと「え？　[私/わたし]、[機械/きかい]なの？<W10>」",
-   "en": "",
+   "en": "Huh? I'm a machine?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3729,10 +3729,10 @@
    "ptr": 39628,
    "form": "nul",
    "jp": "[新道/しんどう]「いや、そうじゃない。どういうことかは……<WV90>まあ、すぐにわかるだろう<W15>」",
-   "en": "",
+   "en": "No, not like that. As for what it means... <WV90>Well, you'll know soon enough.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3742,10 +3742,10 @@
    "ptr": 39648,
    "form": "nul",
    "jp": "[新道/しんどう]「それまでは……そいつを[大事/だいじ]に[扱/あつか]うんだ<W15>」",
-   "en": "",
+   "en": "Until then... take good care of that.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3755,10 +3755,10 @@
    "ptr": 39668,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん、[何/なに]、あの[光/ひかり]？」",
-   "en": "",
+   "en": "Dad, what's that light?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3768,10 +3768,10 @@
    "ptr": 39688,
    "form": "nul",
    "jp": "[新道/しんどう]「うむ……いずれわかる。とにかく[今/いま]は[急/いそ]ぐぞ！<W25>」",
-   "en": "",
+   "en": "Hmm... You'll know in time. For now, we have to hurry!<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3781,10 +3781,10 @@
    "ptr": 40640,
    "form": "nul",
    "jp": "みこと「でもどうやって３[回目/かいめ]の[質問/しつもん]の[答/こた]えを[知/し]ったの？<W15>」",
-   "en": "",
+   "en": "But how did you know the answer to the third question?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3794,10 +3794,10 @@
    "ptr": 40660,
    "form": "nul",
    "jp": "[新道/しんどう]「あぁ、そのことか<W20>」",
-   "en": "",
+   "en": "Ah, that.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3807,10 +3807,10 @@
    "ptr": 40680,
    "form": "nul",
    "jp": "みこと「あれって[事前/じぜん]に[調/しら]べようがない[答/こた]えだと[思/おも]うんだけど<W15>」",
-   "en": "",
+   "en": "I don't see how you could've looked that one up beforehand.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3820,10 +3820,10 @@
    "ptr": 40700,
    "form": "nul",
    "jp": "[新道/しんどう]「あの[答/こた]えはな、お[前/まえ]から[聞/き]いたんだよ<W15>」",
-   "en": "",
+   "en": "I heard that answer from you.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3833,10 +3833,10 @@
    "ptr": 40720,
    "form": "nul",
    "jp": "みこと「えっ？<W20>」",
-   "en": "",
+   "en": "Huh?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3846,10 +3846,10 @@
    "ptr": 40740,
    "form": "nul",
    "jp": "[新道/しんどう]「みこと。お[前/まえ]が[俺/おれ]に[教/おし]えたんだ。[俺/おれ]が[倉庫/そうこ]に[捕/つか]まる[前/まえ]にな<W45>」",
-   "en": "",
+   "en": "Mikoto, you told me. Before I was caught and taken to the warehouse.<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3859,10 +3859,10 @@
    "ptr": 40760,
    "form": "nul",
    "jp": "みこと「お[父/とう]さんが[捕/つか]まる[前/まえ]？　その[頃/ころ]、[私/わたし]、[学校/がっこう]に[行/い]ってたけど<W30>」",
-   "en": "",
+   "en": "Before you were caught? But I was at school then.<W30>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3872,10 +3872,10 @@
    "ptr": 40780,
    "form": "nul",
    "jp": "[新道/しんどう]「みこと、いいか。お[前/まえ]はもうすぐ[今日/きょう]の[午前/ごぜん]\\n１１[時/じ]に[戻/もど]ることになる<W45>」",
-   "en": "",
+   "en": "Mikoto, listen. Soon, you are going to go back to eleven o'clock this morning.<W45>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3885,10 +3885,10 @@
    "ptr": 40800,
    "form": "nul",
    "jp": "みこと「[戻/もど]る？<W15>」",
-   "en": "",
+   "en": "Go back?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3898,10 +3898,10 @@
    "ptr": 40820,
    "form": "nul",
    "jp": "[新道/しんどう]「なぜなら、お[前/まえ]はタイムトラベラーだからだ<W35>」",
-   "en": "",
+   "en": "Because you are a time traveler.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3911,10 +3911,10 @@
    "ptr": 40860,
    "form": "nul",
    "jp": "[新道/しんどう]「そして、お[前/まえ]だけじゃない<W35>」",
-   "en": "",
+   "en": "And you're not the only one.<W35>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3924,10 +3924,10 @@
    "ptr": 40880,
    "form": "nul",
    "jp": "[新道/しんどう]「ロストホールの[中心/ちゅうしん]にいた５[人/にん]……<WV114>つまり、[俺/おれ]もタイムトラベラーなんだ<W25>」",
-   "en": "",
+   "en": "The five at the center of the Lost Hole... <WV114>Which is to say, I'm a time traveler, too.<W25>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3937,10 +3937,10 @@
    "ptr": 40920,
    "form": "nul",
    "jp": "＊１８[年前/ねんまえ]のロストホールによって、この[世界/せかい]の<TIP256>タイムライン</TIP>は[変/か]わってしまった。",
-   "en": "",
+   "en": "The Lost Hole of 18 years ago changed this world's <TIP256>timeline</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3950,10 +3950,10 @@
    "ptr": 40940,
    "form": "nul",
    "jp": "＊ロストホールの[中心/ちゅうしん]にいた５[人/にん]は、[書/か]き[換/か]えられた[時間/じかん]の[象徴/しょうちょう]であり、[書/か]き[換/か]えられた[時間/じかん]の[中/なか]で[存在/そんざい]している。",
-   "en": "",
+   "en": "The five at the Lost Hole's center are symbols of that rewritten time, and exist within it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3963,10 +3963,10 @@
    "ptr": 40960,
    "form": "nul",
    "jp": "＊そのために５[人/にん]は[時間/じかん]を[書/か]き[換/か]える[能力/のうりょく]を[手/て]に[入/い]れた。",
-   "en": "",
+   "en": "That is how the five gained the power to rewrite time.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3976,10 +3976,10 @@
    "ptr": 42952,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]が[勝/か]ったら、カードに[加/くわ]えて……<WV93>[篠原君/しのはらくん]の[命/いのち]もやる<W15>」",
-   "en": "",
+   "en": "If you win, then along with the card... <WV93>you get Shinohara-kun's life.<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3989,10 +3989,10 @@
    "ptr": 43012,
    "form": "nul",
    "jp": "[目崎/めざき]「はあ？」",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4002,10 +4002,10 @@
    "ptr": 43032,
    "form": "nul",
    "jp": "[新道/しんどう]「[篠原君/しのはらくん]はこの[俺/おれ]の[助手/じょしゅ]を[完璧/かんぺき]にこなす<TIP213>[才女/さいじょ]</TIP>だ」",
-   "en": "",
+   "en": "Shinohara-kun is a <TIP213>gifted woman</TIP>, the perfect assistant to yours truly.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4015,10 +4015,10 @@
    "ptr": 43052,
    "form": "nul",
    "jp": "[目崎/めざき]「それがどうしたって……」",
-   "en": "",
+   "en": "And what the hell does that...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4028,10 +4028,10 @@
    "ptr": 43072,
    "form": "nul",
    "jp": "[新道/しんどう]「[掃除洗濯料理/そうじせんたくりょうり]だってお[手/て]のもの。おまけに\\n<TIP214>このスタイル</TIP>」",
-   "en": "",
+   "en": "Cleaning, laundry, cooking: she's a master of them all. And on top of that, <TIP214>this figure</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4041,10 +4041,10 @@
    "ptr": 43092,
    "form": "nul",
    "jp": "[新道/しんどう]「[年齢/ねんれい]はまあ、<TIP215>[賛否両論/さんぴりょうろん]</TIP>あるかと[思/おも]うが、それも[逆/ぎゃく]に[魅力/みりょく]と[言/い]うわけだ」",
-   "en": "",
+   "en": "As for her age, well, <TIP215>opinions may differ</TIP>, but that is all part of the charm.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,10 +4054,10 @@
    "ptr": 43112,
    "form": "nul",
    "jp": "[目崎/めざき]「だからそういう[問題/もんだい]じゃ……」",
-   "en": "",
+   "en": "Like I said, that ain't the...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4067,10 +4067,10 @@
    "ptr": 43132,
    "form": "nul",
    "jp": "[新道/しんどう]「[心配/しんぱい]なら[無用/むよう]だ。[彼女/かのじょ]は[清楚/せいそ]で[控/ひか]えめ、\\n<TIP216>さりげない[気遣/きづか]い</TIP>も[忘/わす]れない」",
-   "en": "",
+   "en": "Have no fear. She is modest and demure, and never forgets those <TIP216>subtle little kindnesses</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4080,10 +4080,10 @@
    "ptr": 43152,
    "form": "nul",
    "jp": "[篠原/しのはら]「……[博士/はかせ]」",
-   "en": "",
+   "en": "...Professor.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4093,10 +4093,10 @@
    "ptr": 43172,
    "form": "nul",
    "jp": "[新道/しんどう]「[才色兼備/さいしょくけんび]、[大和撫子/やまとなでしこ]、[眉目秀麗/びもくしゅうれい]、[純情可憐/じゅんじょうかれん]。<W110>\\nこれらの[言葉/ことば]は[彼女/かのじょ]のためにあると[言/い]っても\\n[過言/かごん]ではない！<W10>」",
-   "en": "",
+   "en": "Gifted, graceful, gorgeous, guileless. <W110>It's no exaggeration to say those words exist for her!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4106,10 +4106,10 @@
    "ptr": 43192,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！　[私/わたし]の[命/いのち]……ご[自由/じゆう]にお[使/つか]いください！」",
-   "en": "",
+   "en": "Professor! My life... is yours to do with as you please!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4119,10 +4119,10 @@
    "ptr": 43212,
    "form": "nul",
    "jp": "[新道/しんどう]「はっはっはっ、どうだ、[参/まい]ったか！」",
-   "en": "",
+   "en": "Ha ha ha! Well? Do you surrender?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4132,10 +4132,10 @@
    "ptr": 43232,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん、[篠原/しのはら]さん、[何/なに][言/い]ってんのよ！」",
-   "en": "",
+   "en": "Dad, Shinohara-san, what are you two talking about!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4145,10 +4145,10 @@
    "ptr": 43252,
    "form": "nul",
    "jp": "[円城/えんじょう]「[助手/じょしゅ]の[命/いのち]を[賭/か]けるとは、お[前/まえ]もなかなか[非道/ひどう]なやつだな、[新道/しんどう]」",
-   "en": "",
+   "en": "Betting your assistant's life? You're pretty heartless yourself, Shindo.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4158,10 +4158,10 @@
    "ptr": 43272,
    "form": "nul",
    "jp": "[新道/しんどう]「<WV30>やれやれ。ジョークの[通/つう]じない[奴/やつ]らだな<W7>」",
-   "en": "",
+   "en": "<WV30>Dear, dear. You people can't take a joke.<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4171,10 +4171,10 @@
    "ptr": 43292,
    "form": "nul",
    "jp": "[篠原/しのはら]「ジョークだったんですか……？<W10>」",
-   "en": "",
+   "en": "It was a joke...?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4184,10 +4184,10 @@
    "ptr": 43312,
    "form": "nul",
    "jp": "[新道/しんどう]「[当/あ]たり[前/まえ]だろう。[君/きみ]の[価値/かち]は、[言葉/ことば]では[表現/ひょうげん]\\n[不可能/ふかのう]だ」",
-   "en": "",
+   "en": "Of course it was. Your worth is beyond the power of words to express.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4197,10 +4197,10 @@
    "ptr": 43332,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]……」",
-   "en": "",
+   "en": "Professor...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4210,10 +4210,10 @@
    "ptr": 43352,
    "form": "nul",
    "jp": "＊メモリーカードと[一緒/いっしょ]に[円城/えんじょう]にくれてやるもの。\\n<B>それは１つしかない。",
-   "en": "",
+   "en": "What I'll hand Enjo along with the memory card... <B>There's only one thing it can be.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4223,10 +4223,10 @@
    "ptr": 45916,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]が[勝/か]ったら、カードに[加/くわ]えて……<WV90>[目崎/めざき]の[命/いのち]もやる！<W15>」",
-   "en": "",
+   "en": "If you win, then along with the card... <WV90>you get Mezaki's life!<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4236,10 +4236,10 @@
    "ptr": 45976,
    "form": "nul",
    "jp": "[円城/えんじょう]「[命/いのち]か。まあいいだろう……<WV105>ん？<W12>」",
-   "en": "",
+   "en": "A life, huh? Well, fine by me... <WV105>Hm?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4249,10 +4249,10 @@
    "ptr": 45996,
    "form": "nul",
    "jp": "[目崎/めざき]「おい、[今/いま]、[俺/おれ]の[命/いのち]と[言/い]わなかったか？」",
-   "en": "",
+   "en": "Hey, did you just say my life?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4262,10 +4262,10 @@
    "ptr": 46016,
    "form": "nul",
    "jp": "[新道/しんどう]「ん？　あぁ？　[言/い]ってないだろ」",
-   "en": "",
+   "en": "Hm? What? No, I didn't.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4275,10 +4275,10 @@
    "ptr": 46036,
    "form": "nul",
    "jp": "[目崎/めざき]「[言/い]った！」",
-   "en": "",
+   "en": "You did!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4288,10 +4288,10 @@
    "ptr": 46056,
    "form": "nul",
    "jp": "[新道/しんどう]「じゃ、そうかもしれんな。で、[円城/えんじょう]、それで\\nいいか？」",
-   "en": "",
+   "en": "Then perhaps I did. So, Enjo, do we have a deal?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4301,10 +4301,10 @@
    "ptr": 46076,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけるな！」",
-   "en": "",
+   "en": "Don't screw with me!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4314,10 +4314,10 @@
    "ptr": 46096,
    "form": "nul",
    "jp": "[新道/しんどう]「やれやれ。<TIP217>[大人/おとな]げない</TIP>やつだな」",
-   "en": "",
+   "en": "Dear, dear. How <TIP217>childish</TIP> of you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4327,10 +4327,10 @@
    "ptr": 46116,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけるな！　◎φ♂×▲￥♪＆」",
-   "en": "",
+   "en": "Don't screw with me! @#$%&*!?@",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4340,10 +4340,10 @@
    "ptr": 46136,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]、[何/なに][言/い]ってるのかわからんぞ」",
-   "en": "",
+   "en": "I can't understand a word you're saying.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4379,10 +4379,10 @@
    "ptr": 46196,
    "form": "nul",
    "jp": "[目崎/めざき]「[日本人/にほんじん]なら[日本語/にほんご]で……<W15>」",
-   "en": "",
+   "en": "If you're Japanese, speak Japanese...<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4392,10 +4392,10 @@
    "ptr": 46216,
    "form": "nul",
    "jp": "[円城/えんじょう]「[落/お]ち[着/つ]け、[目崎/めざき]」",
-   "en": "",
+   "en": "Calm down, Mezaki.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4405,10 +4405,10 @@
    "ptr": 46236,
    "form": "nul",
    "jp": "[新道/しんどう]「ん？　[今/いま]……」",
-   "en": "",
+   "en": "Hm? Just now...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4418,10 +4418,10 @@
    "ptr": 46256,
    "form": "nul",
    "jp": "[目崎/めざき]「ふ～！　ふ～！　♀●￡♪＃≧」",
-   "en": "",
+   "en": "Hff! Hff! $%@&#!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4431,10 +4431,10 @@
    "ptr": 46276,
    "form": "nul",
    "jp": "[新道/しんどう]「こいつ、[今/いま]『<TIP218>ヨークシャテリア</TIP>』って[言/い]わなかっ\\nたか？」",
-   "en": "",
+   "en": "Did he just say '<TIP218>Yorkshire Terrier</TIP>'?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4444,10 +4444,10 @@
    "ptr": 46296,
    "form": "nul",
    "jp": "[円城/えんじょう]「あ！？」",
-   "en": "",
+   "en": "Huh!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4457,10 +4457,10 @@
    "ptr": 46316,
    "form": "nul",
    "jp": "[新道/しんどう]「いやだから『ヨークシャテリア』って[言/い]わなかったか？」",
-   "en": "",
+   "en": "I mean, didn't he just say 'Yorkshire Terrier'?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4470,10 +4470,10 @@
    "ptr": 46336,
    "form": "nul",
    "jp": "[円城/えんじょう]「[言/い]うはずねぇだろ」",
-   "en": "",
+   "en": "Like hell he did.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4509,10 +4509,10 @@
    "ptr": 46396,
    "form": "nul",
    "jp": "[新道/しんどう]「ほら『ヨークシャテリア』って[言/い]っただろ」",
-   "en": "",
+   "en": "There, you said 'Yorkshire Terrier'!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4522,10 +4522,10 @@
    "ptr": 46416,
    "form": "nul",
    "jp": "[円城/えんじょう]「[言/い]ってねぇ！」",
-   "en": "",
+   "en": "No, I didn't!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4535,10 +4535,10 @@
    "ptr": 46436,
    "form": "nul",
    "jp": "[新道/しんどう]「いや、[絶対/ぜったい]『ヨークシャテリア』って[言/い]っただろ」",
-   "en": "",
+   "en": "No, you definitely said 'Yorkshire Terrier.'",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4548,10 +4548,10 @@
    "ptr": 46456,
    "form": "nul",
    "jp": "[円城/えんじょう]「だから[言/い]ってねぇ！」",
-   "en": "",
+   "en": "I'm telling you, I didn't!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4561,10 +4561,10 @@
    "ptr": 46476,
    "form": "nul",
    "jp": "[新道/しんどう]「お[前/まえ]、[絶対/ぜったい]『ヨークシャテリア』って[言/い]ったろ」",
-   "en": "",
+   "en": "You definitely said 'Yorkshire Terrier.'",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4574,10 +4574,10 @@
    "ptr": 46496,
    "form": "nul",
    "jp": "[目崎/めざき]「いいかげん♂￡φ□＆♯λ▼￥♀υ♭」",
-   "en": "",
+   "en": "That's enough, you @$&#%*!?@#",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4587,10 +4587,10 @@
    "ptr": 46516,
    "form": "nul",
    "jp": "＊やっぱりヨークシャテリアって[言/い]ったよなぁ。",
-   "en": "",
+   "en": "He did say Yorkshire Terrier, didn't he?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4600,10 +4600,10 @@
    "ptr": 46536,
    "form": "nul",
    "jp": "ヨークシャテリア「ワン！」",
-   "en": "",
+   "en": "Arf!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4613,10 +4613,10 @@
    "ptr": 46556,
    "form": "nul",
    "jp": "ヨークシャテリア「ワン！」",
-   "en": "",
+   "en": "Arf!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4626,10 +4626,10 @@
    "ptr": 49140,
    "form": "nul",
    "jp": "＊[待/ま]てよ。\\n<B>チップが[複数/ふくすう]ある[場合/ばあい]、[何/なん]と[呼/よ]ぶ？",
-   "en": "",
+   "en": "Wait a moment. <B>When there's more than one chip, what do you call them?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4639,10 +4639,10 @@
    "ptr": 49160,
    "form": "nul",
    "jp": "＊……[普通/ふつう]に[考/かんが]えれば、チップスだ。",
-   "en": "",
+   "en": "...Normally, you'd call them chips.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4652,10 +4652,10 @@
    "ptr": 49180,
    "form": "nul",
    "jp": "＊だとすると、メモリーカードと[一緒/いっしょ]に[魚/さかな]をくれてやれば……。",
-   "en": "",
+   "en": "In that case, if I were to throw in a fish along with the memory card...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4665,10 +4665,10 @@
    "ptr": 49200,
    "form": "nul",
    "jp": "＊<TIP219>フィッシュアンドチップス</TIP>じゃないか！？",
-   "en": "",
+   "en": "We'd have <TIP219>fish and chips</TIP>!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4678,10 +4678,10 @@
    "ptr": 49220,
    "form": "nul",
    "jp": "＊……。\\n<B>まぁ、だからどうということもないのだが。",
-   "en": "",
+   "en": "... <B>Well, not that it gets me anywhere.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4691,10 +4691,10 @@
    "ptr": 49240,
    "form": "nul",
    "jp": "[円城/えんじょう]「どうした[新道/しんどう]？　まさかチップはカードだけとは[言/い]わんよな？」",
-   "en": "",
+   "en": "What's wrong, Shindo? Don't tell me that card's the only chip you've got.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4704,10 +4704,10 @@
    "ptr": 49260,
    "form": "nul",
    "jp": "[新道/しんどう]「ああ、もちろんだ<W20>」",
-   "en": "",
+   "en": "Oh, of course not.<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4717,10 +4717,10 @@
    "ptr": 49280,
    "form": "nul",
    "jp": "＊[俺/おれ]の[答/こた]えは[初/はじ]めから[決/き]まっていた。",
-   "en": "",
+   "en": "I'd had my answer from the start.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4730,10 +4730,10 @@
    "ptr": 50168,
    "form": "nul",
    "jp": "[新道/しんどう]「[随分/ずいぶん]と[子/こ]が[有利/ゆうり]なルールだ」",
-   "en": "",
+   "en": "These rules heavily favor the player.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4743,10 +4743,10 @@
    "ptr": 50188,
    "form": "nul",
    "jp": "みこと「[全然/ぜんぜん][有利/ゆうり]じゃないよ。めちゃくちゃ[不利/ふり]！　お[父/とう]\\nさん、ルールわかってないでしょ」",
-   "en": "",
+   "en": "They do not! You're at a huge disadvantage! Dad, you don't get the rules, do you?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4756,10 +4756,10 @@
    "ptr": 50208,
    "form": "nul",
    "jp": "＊なんだと……！？",
-   "en": "",
+   "en": "What...!?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4769,10 +4769,10 @@
    "ptr": 50228,
    "form": "nul",
    "jp": "[新道/しんどう]「そ、そんなことはないぞ」",
-   "en": "",
+   "en": "Th-That's not true.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4782,10 +4782,10 @@
    "ptr": 50248,
    "form": "nul",
    "jp": "[篠原/しのはら]「では[私/わたし]が[軽/かる]く[整理/せいり]します」",
-   "en": "",
+   "en": "Then allow me to sum them up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4795,10 +4795,10 @@
    "ptr": 50268,
    "form": "nul",
    "jp": "[篠原/しのはら]「それぞれ[手札/てふだ]は５[枚/まい]。お[互/たが]いカードを[出/だ]して、[数字/すうじ]の[大/おお]きい[方/ほう]の[勝/か]ち。[同/おな]じ[数/かず]だった[場合/ばあい]は\\n[親/おや]の[勝/か]ちです」",
-   "en": "",
+   "en": "You each hold five cards. You each play one, and the higher number wins. If they match, the dealer wins.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4808,10 +4808,10 @@
    "ptr": 50288,
    "form": "nul",
    "jp": "＊[篠原君/しのはらくん]、わかりやすい[説明/せつめい]だ。\\n<B>[君/きみ]は[実/じつ]に[頼/たよ]りになる。",
-   "en": "",
+   "en": "A nice, clear explanation, Shinohara-kun. <B>You really are dependable.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4821,10 +4821,10 @@
    "ptr": 50308,
    "form": "nul",
    "jp": "[新道/しんどう]「ふむ。つまり、[親/おや]が[圧倒的/あっとうてき]に[有利/ゆうり]だってことか」",
-   "en": "",
+   "en": "Hmm. Which is to say, the dealer has an overwhelming edge.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4834,10 +4834,10 @@
    "ptr": 51384,
    "form": "nul",
    "jp": "[新道/しんどう]「さっぱりわからん」",
-   "en": "",
+   "en": "I haven't the foggiest.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4847,10 +4847,10 @@
    "ptr": 51404,
    "form": "nul",
    "jp": "みこと「ちょっと、お[父/とう]さん。しっかりしてよ！」",
-   "en": "",
+   "en": "Come on, Dad. Get it together!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4860,10 +4860,10 @@
    "ptr": 51424,
    "form": "nul",
    "jp": "＊むっ！",
-   "en": "",
+   "en": "Hrm!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4873,10 +4873,10 @@
    "ptr": 51444,
    "form": "nul",
    "jp": "＊[娘/むすめ]よ、お[前/まえ]は[理解/りかい]してるのか？",
-   "en": "",
+   "en": "Daughter of mine, do you mean to say you understand it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4886,10 +4886,10 @@
    "ptr": 51464,
    "form": "nul",
    "jp": "[篠原/しのはら]「では[私/わたし]が[軽/かる]く[整理/せいり]します」",
-   "en": "",
+   "en": "Then allow me to sum them up.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4899,10 +4899,10 @@
    "ptr": 51484,
    "form": "nul",
    "jp": "[篠原/しのはら]「それぞれ[手札/てふだ]は５[枚/まい]。お[互/たが]いカードを[出/だ]して、[数字/すうじ]の[大/おお]きい[方/ほう]の[勝/か]ち。[同/おな]じ[数/かず]だった[場合/ばあい]は\\n[親/おや]の[勝/か]ちです」",
-   "en": "",
+   "en": "You each hold five cards. You each play one, and the higher number wins. If they match, the dealer wins.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4912,10 +4912,10 @@
    "ptr": 51504,
    "form": "nul",
    "jp": "みこと「そうそう。さすが[篠原/しのはら]さん、わかってるー」",
-   "en": "",
+   "en": "Yeah, exactly. That's Shinohara-san for you. She gets it!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4925,10 +4925,10 @@
    "ptr": 51524,
    "form": "nul",
    "jp": "[新道/しんどう]「そうやって[聞/き]くと[単純/たんじゅん]な[話/はなし]だ。しかし……[随分/ずいぶん]と[親/おや]が[有利/ゆうり]なルールだな」",
-   "en": "",
+   "en": "Put that way, it's quite simple. Still... these rules heavily favor the dealer.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4964,10 +4964,10 @@
    "ptr": 52572,
    "form": "nul",
    "jp": "[新道/しんどう]「ほら『ヨークシャテリア』って[言/い]っただろ<W12>」",
-   "en": "",
+   "en": "There, you said 'Yorkshire Terrier'!<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4977,10 +4977,10 @@
    "ptr": 52592,
    "form": "nul",
    "jp": "[円城/えんじょう]「[言/い]ってねぇ……<W12>」",
-   "en": "",
+   "en": "No, I didn't...<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4990,10 +4990,10 @@
    "ptr": 52612,
    "form": "nul",
    "jp": "[新道/しんどう]「いや、[絶対/ぜったい]『ヨークシャテリア』って[言/い]ったって<W12>」",
-   "en": "",
+   "en": "No, I'm telling you, you definitely said 'Yorkshire Terrier.'<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5003,10 +5003,10 @@
    "ptr": 52632,
    "form": "nul",
    "jp": "[円城/えんじょう]「だから[言/い]ってねぇ！<W12>」",
-   "en": "",
+   "en": "I'm telling you, I didn't!<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5016,10 +5016,10 @@
    "ptr": 52652,
    "form": "nul",
    "jp": "[新道/しんどう]「[言/い]ったよな？　『ヨークシャテリア』って[言/い]った\\nよな？<W12>」",
-   "en": "",
+   "en": "You said it, didn't you? You said 'Yorkshire Terrier,' didn't you?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5029,10 +5029,10 @@
    "ptr": 52712,
    "form": "nul",
    "jp": "[新道/しんどう]「[言/い]ったよな？　[言/い]ったよな？<W12>」",
-   "en": "",
+   "en": "You said it, didn't you? Didn't you?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5055,10 +5055,10 @@
    "ptr": 52772,
    "form": "nul",
    "jp": "[新道/しんどう]「『ヨークシャテリア』って[言/い]ったよな？　な？<W12>」",
-   "en": "",
+   "en": "You said 'Yorkshire Terrier,' didn't you? Hm?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5068,10 +5068,10 @@
    "ptr": 52792,
    "form": "nul",
    "jp": "[円城/えんじょう]「……[言/い]った、な……<W12>」",
-   "en": "",
+   "en": "...I said it... yeah...<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5081,10 +5081,10 @@
    "ptr": 52812,
    "form": "nul",
    "jp": "[新道/しんどう]「ほら『ヨークシャテリア』って[言/い]ったよな？　な？<W12>」",
-   "en": "",
+   "en": "There, you said 'Yorkshire Terrier,' didn't you? Hm?<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5094,10 +5094,10 @@
    "ptr": 52832,
    "form": "nul",
    "jp": "[円城/えんじょう]「……[言/い]った、な<W12>」",
-   "en": "",
+   "en": "...I said it, yeah.<W12>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5107,10 +5107,10 @@
    "ptr": 52852,
    "form": "nul",
    "jp": "[新道/しんどう]「ほら！　やっぱりお[前/まえ]『ヨークシャテリア』って\\n[言/い]って……」",
-   "en": "",
+   "en": "There! I knew you said 'Yorkshire Terrier'...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5133,10 +5133,10 @@
    "ptr": 52892,
    "form": "nul",
    "jp": "[新道/しんどう]「ほら！」",
-   "en": "",
+   "en": "There!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5146,10 +5146,10 @@
    "ptr": 52932,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん！<W10>」",
-   "en": "",
+   "en": "Dad!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5159,10 +5159,10 @@
    "ptr": 52952,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！<W10>」",
-   "en": "",
+   "en": "Professor!<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5172,10 +5172,10 @@
    "ptr": 54700,
    "form": "nul",
    "jp": "[円城/えんじょう]「……オープンだ<W13>」",
-   "en": "",
+   "en": "...Show your card.<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5185,10 +5185,10 @@
    "ptr": 54740,
    "form": "nul",
    "jp": "[円城/えんじょう]「[俺/おれ]の[勝/か]ちだな」",
-   "en": "",
+   "en": "I win.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5198,10 +5198,10 @@
    "ptr": 54760,
    "form": "nul",
    "jp": "[新道/しんどう]「……[今/いま]のは[練習/れんしゅう]だ。もうひと[勝負/しょうぶ]といこう」",
-   "en": "",
+   "en": "...That one was practice. Let's have another round.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5211,10 +5211,10 @@
    "ptr": 54780,
    "form": "nul",
    "jp": "[目崎/めざき]「そんな[屁理屈/へりくつ]、[通用/つうよう]すると[思/おも]うか？」",
-   "en": "",
+   "en": "You think you can weasel out of it like that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5224,10 +5224,10 @@
    "ptr": 54800,
    "form": "nul",
    "jp": "[新道/しんどう]「ま、[俺/おれ]は[未来/みらい]を[知/し]っているからな」",
-   "en": "",
+   "en": "Well, I do know the future, after all.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5237,10 +5237,10 @@
    "ptr": 54820,
    "form": "nul",
    "jp": "[目崎/めざき]「ふざけやがって！」",
-   "en": "",
+   "en": "Quit screwing around!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5250,10 +5250,10 @@
    "ptr": 54840,
    "form": "nul",
    "jp": "[目崎/めざき]「[俺/おれ]が<TIP237>[理科/りか]が[苦手/にがて]</TIP>だからって☆￡◎△×＄％♯＊」",
-   "en": "",
+   "en": "Just 'cause I'm <TIP237>lousy at science</TIP>, you @#$%&*!?@",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5276,10 +5276,10 @@
    "ptr": 54880,
    "form": "nul",
    "jp": "[新道/しんどう]「ん？　[今/いま]……」",
-   "en": "",
+   "en": "Hm? Just now...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5302,10 +5302,10 @@
    "ptr": 54920,
    "form": "nul",
    "jp": "[円城/えんじょう]「[落/お]ち[着/つ]け、[目崎/めざき]<W13>」",
-   "en": "",
+   "en": "Calm down, Mezaki.<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5315,10 +5315,10 @@
    "ptr": 54940,
    "form": "nul",
    "jp": "[目崎/めざき]「ふ～！　ふ～！　♀●￡♪＃≧<W7>」",
-   "en": "",
+   "en": "Hff! Hff! $%@&#!<W7>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5328,10 +5328,10 @@
    "ptr": 54960,
    "form": "nul",
    "jp": "[新道/しんどう]「こいつ、[今/いま]『ヨークシャテリア』って[言/い]わなかっ\\nたか？<W10>」",
-   "en": "",
+   "en": "Did he just say 'Yorkshire Terrier'?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5341,10 +5341,10 @@
    "ptr": 54980,
    "form": "nul",
    "jp": "[円城/えんじょう]「あ！？<W10>」",
-   "en": "",
+   "en": "Huh!?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5354,10 +5354,10 @@
    "ptr": 55000,
    "form": "nul",
    "jp": "[新道/しんどう]「いやだから『ヨークシャテリア』って[言/い]わなかったか？<W13>」",
-   "en": "",
+   "en": "I mean, didn't he just say 'Yorkshire Terrier'?<W13>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5367,10 +5367,10 @@
    "ptr": 55020,
    "form": "nul",
    "jp": "[円城/えんじょう]「[言/い]うはずねぇだろ<W10>」",
-   "en": "",
+   "en": "Like hell he did.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5380,10 +5380,10 @@
    "ptr": 56640,
    "form": "nul",
    "jp": "＊やはり、どちらの[可能性/かのうせい]も[否定/ひてい]できん。",
-   "en": "",
+   "en": "As I thought, I can't rule out either possibility.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5393,10 +5393,10 @@
    "ptr": 56660,
    "form": "nul",
    "jp": "＊どうする……。\\n<B>どっちを[先/さき]に[出/だ]す？",
-   "en": "",
+   "en": "What do I do...? <B>Which one should I play first?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5406,10 +5406,10 @@
    "ptr": 56680,
    "form": "nul",
    "jp": "[目崎/めざき]「[早/はや]く[出/だ]せ。いつまで[考/かんが]えている」",
-   "en": "",
+   "en": "Hurry up and play. How long are you gonna think about it?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5419,10 +5419,10 @@
    "ptr": 56700,
    "form": "nul",
    "jp": "＊こうなれば、イチかバチか[出/だ]すしかない。",
-   "en": "",
+   "en": "In that case, I'll just have to play one and take my chances.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5432,10 +5432,10 @@
    "ptr": 57220,
    "form": "nul",
    "jp": "＊サングラスには<TIP252>セレブっぽく[見/み]せる[効果/こうか]</TIP>がある。",
-   "en": "",
+   "en": "Sunglasses have <TIP252>the power to make you look rich</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5445,10 +5445,10 @@
    "ptr": 57240,
    "form": "nul",
    "jp": "＊それを[頭/あたま]に[着/つ]ければ、セレブっぽいおしゃれさんになれるというわけだ。",
-   "en": "",
+   "en": "Which is to say, perch these on my head and I look like a million bucks.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5458,10 +5458,10 @@
    "ptr": 57260,
    "form": "nul",
    "jp": "＊[円城/えんじょう]は[金持/かねも]ちだ。<B>その[金持/かねも]ちと[対等/たいとう]に[渡/わた]り[合/あ]うには、まず[形/かたち]から。<B>そういうことだろ？　[篠原君/しのはらくん]。",
-   "en": "",
+   "en": "Enjo is rich. <B>To face him as an equal, first look the part. <B>Right, Shinohara-kun?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5471,10 +5471,10 @@
    "ptr": 57280,
    "form": "nul",
    "jp": "[目崎/めざき]「それはなんの[真似/まね]だ？」",
-   "en": "",
+   "en": "What do you think you're doing?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5484,10 +5484,10 @@
    "ptr": 57300,
    "form": "nul",
    "jp": "[新道/しんどう]「セレブなおしゃれさんだ」",
-   "en": "",
+   "en": "Looking like a million bucks.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5497,10 +5497,10 @@
    "ptr": 57320,
    "form": "nul",
    "jp": "[円城/えんじょう]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5510,10 +5510,10 @@
    "ptr": 57340,
    "form": "nul",
    "jp": "[目崎/めざき]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5523,10 +5523,10 @@
    "ptr": 57380,
    "form": "nul",
    "jp": "[新道/しんどう]「わっ！」",
-   "en": "",
+   "en": "Whoa!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5536,10 +5536,10 @@
    "ptr": 57400,
    "form": "nul",
    "jp": "[篠原/しのはら]「[今/いま]のうちに！」",
-   "en": "",
+   "en": "Now's our chance!",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5549,10 +5549,10 @@
    "ptr": 57420,
    "form": "nul",
    "jp": "[新道/しんどう]「<TIP253>[目/め]がぁー！　[目/め]がぁー！！</TIP><W15>」",
-   "en": "",
+   "en": "<TIP253>My eyes! My eyeees!!</TIP><W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5562,10 +5562,10 @@
    "ptr": 57440,
    "form": "nul",
    "jp": "みこと「お[父/とう]さん！？<W15>」",
-   "en": "",
+   "en": "Dad!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5575,10 +5575,10 @@
    "ptr": 57460,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]！？<W15>」",
-   "en": "",
+   "en": "Professor!?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5588,10 +5588,10 @@
    "ptr": 58600,
    "form": "nul",
    "jp": "[新道/しんどう]「やれやれ。ようやく[視力/しりょく]が[戻/もど]ってきたぞ」",
-   "en": "",
+   "en": "Dear, dear. My sight is coming back at last.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5601,10 +5601,10 @@
    "ptr": 58620,
    "form": "nul",
    "jp": "みこと「なんであそこでサングラスを[頭/あたま]に[乗/の]せるかなあ」",
-   "en": "",
+   "en": "Who puts sunglasses on top of his head at a time like that?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5614,10 +5614,10 @@
    "ptr": 58640,
    "form": "nul",
    "jp": "[新道/しんどう]「[篠原君/しのはらくん]のしたかったことは、[今/いま][理解/りかい]した」",
-   "en": "",
+   "en": "I now understand what Shinohara-kun was trying to do.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5627,10 +5627,10 @@
    "ptr": 58660,
    "form": "nul",
    "jp": "みこと「[遅/おそ]いよ、お[父/とう]さん」",
-   "en": "",
+   "en": "Too late, Dad.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5640,10 +5640,10 @@
    "ptr": 58680,
    "form": "nul",
    "jp": "[新道/しんどう]「それにしても[篠原君/しのはらくん]、いつの[間/ま]に<TIP255>[閃光弾/せんこうだん]</TIP>なんか[用意/ようい]したんだ」",
-   "en": "",
+   "en": "That aside, Shinohara-kun, when did you get hold of a <TIP255>flashbang</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5653,10 +5653,10 @@
    "ptr": 58700,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]の[研究成果/けんきゅうせいか]が[狙/ねら]われたときのために[作/つく]っておきました<W5>」",
-   "en": "",
+   "en": "I made it in case anyone came after your research, Professor.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5666,10 +5666,10 @@
    "ptr": 58720,
    "form": "nul",
    "jp": "[新道/しんどう]「[手製/てせい]か。[実/じつ]に[君/きみ]は[頼/たよ]りになる<W5>」",
-   "en": "",
+   "en": "You made it yourself? You really are dependable.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5679,10 +5679,10 @@
    "ptr": 58740,
    "form": "nul",
    "jp": "[篠原/しのはら]「[予備/よび]もありますので。[必要/ひつよう]ならいくらでも[差/さ]し\\n[上/あ]げます<W5>」",
-   "en": "",
+   "en": "I have spares, too. You may have as many as you need.<W5>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5692,10 +5692,10 @@
    "ptr": 59836,
    "form": "nul",
    "jp": "＊よし、[篠原君/しのはらくん]にサングラスを[着/つ]けてあげよう。",
-   "en": "",
+   "en": "All right, I'll put the sunglasses on Shinohara-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5705,10 +5705,10 @@
    "ptr": 59856,
    "form": "nul",
    "jp": "[新道/しんどう]「[篠原君/しのはらくん]、[着/つ]けてくれと[言/い]っておきながら、[君/きみ]は\\nもうサングラスを[着/つ]けてるじゃないか」",
-   "en": "",
+   "en": "Shinohara-kun, you said 'Put these on,' yet you're already wearing a pair.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5718,10 +5718,10 @@
    "ptr": 59876,
    "form": "nul",
    "jp": "[篠原/しのはら]「え？」",
-   "en": "",
+   "en": "Pardon?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5731,10 +5731,10 @@
    "ptr": 59896,
    "form": "nul",
    "jp": "[新道/しんどう]「[仕方/しかた]がない、まずは[外/はず]してから[着/つ]けるとしよう」",
-   "en": "",
+   "en": "No matter. First I'll take those off, then put these on.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5744,10 +5744,10 @@
    "ptr": 59916,
    "form": "nul",
    "jp": "[篠原/しのはら]「あの、[博士/はかせ]、いったい[何/なに]を……」",
-   "en": "",
+   "en": "Um, Professor, what on earth are you...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5757,10 +5757,10 @@
    "ptr": 59936,
    "form": "nul",
    "jp": "[目崎/めざき]「[何/なに]をしてるんだ？」",
-   "en": "",
+   "en": "What are you doing?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5770,10 +5770,10 @@
    "ptr": 59956,
    "form": "nul",
    "jp": "[新道/しんどう]「[見/み]ればわかるだろう、[篠原君/しのはらくん]にサングラスを[着/つ]けてあげてるんだ」",
-   "en": "",
+   "en": "Isn't it obvious? I'm putting sunglasses on Shinohara-kun.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5783,10 +5783,10 @@
    "ptr": 59976,
    "form": "nul",
    "jp": "[篠原/しのはら]「[私/わたし]にサングラスを[着/つ]けてくださるなんて……」",
-   "en": "",
+   "en": "To think you would put sunglasses on me...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5796,10 +5796,10 @@
    "ptr": 59996,
    "form": "nul",
    "jp": "[篠原/しのはら]「[博士/はかせ]……ありがとうございます」",
-   "en": "",
+   "en": "Professor... Thank you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5809,10 +5809,10 @@
    "ptr": 60016,
    "form": "nul",
    "jp": "[新道/しんどう]「お[安/やす]いご[用/よう]だ」",
-   "en": "",
+   "en": "Think nothing of it.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5822,10 +5822,10 @@
    "ptr": 60036,
    "form": "nul",
    "jp": "[篠原/しのはら]「あの、じゃあ、[私/わたし]が[博士/はかせ]に……」",
-   "en": "",
+   "en": "Um, then let me put yours on you, Professor...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5835,10 +5835,10 @@
    "ptr": 60056,
    "form": "nul",
    "jp": "[目崎/めざき]「[社長/しゃちょう]、こいつらが[本当/ほんとう]にタイムトラベラーなら、これから[先/さき]に[起/お]こることも[知/し]っているはず」",
-   "en": "",
+   "en": "Boss, if they're really time travelers, they should know what's going to happen next.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5848,10 +5848,10 @@
    "ptr": 60076,
    "form": "nul",
    "jp": "[円城/えんじょう]「[何/なに]が[言/い]いたい？」",
-   "en": "",
+   "en": "What are you getting at?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5861,10 +5861,10 @@
    "ptr": 60096,
    "form": "nul",
    "jp": "[目崎/めざき]「つまり、ここで[死/し]ねばタイムマシンの[話/はなし]は[嘘/うそ]と\\nいうことです」",
-   "en": "",
+   "en": "I mean, if they die here, that time machine story was a lie.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5874,10 +5874,10 @@
    "ptr": 60116,
    "form": "nul",
    "jp": "[円城/えんじょう]「[確/たし]かにそうだな。お[前/まえ]の[好/す]きにしてみろ」",
-   "en": "",
+   "en": "You've got a point. Do as you like.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5887,10 +5887,10 @@
    "ptr": 60136,
    "form": "nul",
    "jp": "＊……[篠原君/しのはらくん]……<B>そういうことなら……<B>[早/はや]く[言/い]ってくれ……。",
-   "en": "",
+   "en": "...Shinohara-kun... <B>If that's what you meant... <B>you should have said so sooner...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5900,10 +5900,10 @@
    "ptr": 61852,
    "form": "nul",
    "jp": "＊レンズは２つなのにサングラスとはこれいかに……。",
-   "en": "",
+   "en": "If this is a pair of sunglasses, where's the other one...?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5926,10 +5926,10 @@
    "ptr": 61892,
    "form": "nul",
    "jp": "＊[駄目/だめ]だ。\\n<B>[篠原君/しのはらくん]の[意図/いと]がさっぱりわからん。",
-   "en": "",
+   "en": "It's no use. <B>I haven't the foggiest what Shinohara-kun is getting at.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[雛/ひな]は[ＳＩＦ/シフ]のことを「[警察/けいさつ]」と[呼/よ]んでいますが、[彼/かれ]らは[警察庁管轄/けいさつちょうかんかつ]ではなく、[国家/こっか][特殊/とくしゅ][事案/じあん][対策/たいさく][本部/ほんぶ]の[治安/ちあん][部隊/ぶたい]です。ある[種/しゅ]の[法/ほう][執行/しっこう][機関/きかん]で[間違/まちが]いはないですが、[日本/にほん]の[警察/けいさつ]や[自衛隊/じえいたい]とは[全/まった]く[異質/いしつ]な[組織/そしき]となっております。\\n【[白土/しらと]】",
-   "en": "",
+   "en": "Hina calls SIF the \"police,\" but they do not come under the National Police Agency. They are the security force of the National Special Incident Response Headquarters. They are certainly a law enforcement body of a kind, but an organization completely different in nature from Japan's police or Self-Defense Forces. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

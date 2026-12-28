@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "２０１０[年代後半/ねんだいこうはん]のネット[規制/きせい]に[伴/ともな]い、[海外/かいがい]にサーバーを[置/お]いた[過激/かげき]なサイトも[閲覧/えつらん]が[困難/こんなん]な[状況/じょうきょう]が[続/つづ]いている。[現在/げんざい]の[規制回避/きせいかいひ]のハッキング[手法/しゅほう]の[多/おお]くが、[隠/かく]されたものを[見/み]んとする[男/おとこ]たちの[熱/あつ]い[思/おも]いによって[支/ささ]えられてきたことは[言/い]うまでもないだろう。",
-   "en": "",
+   "en": "Since the internet regulations of the late 2010s, even the more extreme sites with servers overseas have been difficult to view. It goes without saying that most of today's hacking techniques for getting around the restrictions owe their existence to the burning passion of men determined to see what is hidden.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

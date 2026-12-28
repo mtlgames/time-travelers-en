@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "このみことはタイムトラベル４[周/しゅう][目/め]です。【[北島/きたじま]】",
-   "en": "",
+   "en": "This Mikoto is on her 4th time travel loop. -- Kitajima",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

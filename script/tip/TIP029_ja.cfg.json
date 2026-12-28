@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":movie=#/mov/tip0300.moflex:pos=32,40:テロの[多発/たはつ]により、[政府/せいふ]が\\nアメリカの[国土安全保障/こくどあんぜんほしょう]\\n[勧告/かんこく]システムをモデルに[構築/こうちく]した、[警報/けいほう]ネットワークシステム。[最/もっと]も[深刻/しんこく]な[場合/ばあい]は[赤/あか]、[以降/いこう]はオレンジ、[黄/き]、[青/あお]、[緑/みどり]とレベルが[下/さ]がる。",
-   "en": "",
+   "en": "A warning network built by the government in response to frequent terror attacks, modeled on America's Homeland Security Advisory System. Red is the most serious level, followed in descending order by orange, yellow, blue and green.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

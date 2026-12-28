@@ -9,10 +9,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もしもーし。[今日/きょう]から３[学期/がっき]なんだ。",
-   "en": "",
+   "en": "Hellooo. The third term starts today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[久/ひさ]しぶりの[友達/ともだち]はどう？",
-   "en": "",
+   "en": "Good seeing friends again?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[久/ひさ]しぶりの[学校/がっこう]はどう？",
-   "en": "",
+   "en": "How's being back at school?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[冬休/ふゆやす]みは[短/みじか]いから、\n[久/ひさ]しぶりって[感/かん]じもしなかったかな。",
-   "en": "",
+   "en": "Winter break's short, so it didn't really feel like it'd been that long.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "でも、１[年生/ねんせい]もあとちょっとで[終/お]わり。\n３[年生/ねんせい]の[今頃/いまごろ]になったら、\nみんな[受験勉強/じゅけんべんきょう]で[遊/あそ]ばなくなるんだろうな。",
-   "en": "",
+   "en": "But first year's almost over. By this time in third year, it'll be all exams and no fun.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[受験勉強/じゅけんべんきょう]しないの？",
-   "en": "",
+   "en": "Not studying for exams?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "[自分/じぶん]も[遊/あそ]べなくなるんじゃ？",
-   "en": "",
+   "en": "Won't you be busy too?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "えっ、[私/わたし]？\n[受験/じゅけん]の[為/ため]に[勉強/べんきょう]する[時間/じかん]を\n[増/ふ]やす[気/き]はないなぁ。",
-   "en": "",
+   "en": "Huh? Me? I'm not planning to study any more than I do now just for exams.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[私/わたし]は[受験/じゅけん]のための[勉強/べんきょう]なんて\n[意味/いみ]ないって[思/おも]ってるから、\n[勉強/べんきょう]する[時間/じかん]を[増/ふ]やす[気/き]はないよ。",
-   "en": "",
+   "en": "Studying just for exams is pointless, I think, so I won't spend more time on it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[受験/じゅけん]も[大学/だいがく]も[通過点/つうかてん]。\n[本当/ほんとう]の[目標/もくひょう]はもっと[先/さき]だから。",
-   "en": "",
+   "en": "Exams and college are just stops on the way. My real goal's much further ahead.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[目標/もくひょう]って[何/なに]？",
-   "en": "",
+   "en": "What's your goal?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[油断/ゆだん]してるんじゃない？",
-   "en": "",
+   "en": "Aren't you overconfident?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[自然科学系/しぜんかがくけい]の[大学/だいがく]に[入/はい]ったら\n[博士号/はくしごう]を[取/と]って、[ＭＩＴ/エムアイティ]に[留学/りゅうがく]するでしょ？",
-   "en": "",
+   "en": "I'll study natural science in college, earn my doctorate, then study at MIT, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "それで[ＮＡＳＤＡ/ナスダ]か[ＩＳＡＳ/アイサス]に[入/はい]って\n[宇宙開発/うちゅうかいはつ]の[一端/いったん]を[担/にな]いたいと[思/おも]ってる。",
-   "en": "",
+   "en": "Then I want to join NASDA or ISAS and play a part in space development.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[油断/ゆだん]してないってば！",
-   "en": "",
+   "en": "I am not overconfident!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "それに、[大学/だいがく]に[行/い]けば[忙/いそが]しくなるから\n[今/いま]のうちにキミという[研究対象/けんきゅうたいしょう]を\n[調/しら]べるための[時間/じかん]も[欲/ほ]しいしね。",
-   "en": "",
+   "en": "Plus, college will be busy, so I want time now to study my research subject: you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "それに、[大学/だいがく]に[行/い]けば[忙/いそが]しくなるから\n[今/いま]のうちにキミという[研究対象/けんきゅうたいしょう]を\n[調/しら]べるための[時間/じかん]も[欲/ほ]しいしね。",
-   "en": "",
+   "en": "Plus, college will be busy, so I want time now to study my research subject: you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "とにかく！\n[受験/じゅけん]シーズンじゃなくても\n[私/わたし]は[常/つね]に[忙/いそが]しいってこと。",
-   "en": "",
+   "en": "Anyway! Exam season or not, I'm always busy. That's my point.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

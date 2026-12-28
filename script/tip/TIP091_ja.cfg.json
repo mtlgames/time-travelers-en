@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ルサンチ☆マンの[実家/じっか]は[宮城県/みやぎけん][仙台市/せんだいし]にある『[犬山/いぬやま]\\n[病院/びょういん]』という[病院/びょういん]である。[院長/いんちょう]は[父/ちち]の[史郎/しろう]で、[診療/しんりょう]\\n[科目/かもく]は[胃腸科/いちょうか]、[内科/ないか]、[外科/げか]、[整形外科/せいけいげか]。[丁寧/ていねい]で[親切/しんせつ]な[診療/しんりょう]で[地域/ちいき]の[人々/ひとびと]のかかりつけ[医/い]として[信頼/しんらい]されている。",
-   "en": "",
+   "en": "Ressenti☆Man's family home is 'Inuyama Hospital' in Sendai, Miyagi Prefecture. The director is his father, Shiro, and its departments are gastroenterology, internal medicine, surgery and orthopedics. Known for its careful and kind treatment, it is the first place the people of the area turn to when they fall ill.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ここです！　ここで[私/わたし]が[判断/はんだん]を[間違/まちが]えた\\nばかりに、[蔵元/くらもと]さんが[刑事/けいじ]さんを[轢/ひ]いて\\nしまったんです。<I>",
-   "en": "",
+   "en": "This is it! I made the wrong call right here, and that's why Kuramoto-san hit the detective.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[私/わたし]に[正/ただ]しい[行動/こうどう]をとらせて、[刑事/けいじ]さんと\\n[私/わたし]の[運命/うんめい]を[変/か]えてください。<I>",
-   "en": "",
+   "en": "Please help me do the right thing, and change the detective's fate and mine.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

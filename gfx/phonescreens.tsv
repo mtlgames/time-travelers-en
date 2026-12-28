@@ -1,0 +1,200 @@
+# The farewell mail: one row per line of the letter, centred as in the original
+@letter	-	-	font=sans-s size=16 min=13 fill=ffffff shadow=2,2:000000a0	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,0,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,37,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,99,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,136,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,172,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,212,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,13,480,24	@letter clear=none	It's Makoto.
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,49,480,24	@letter clear=none	I wonder if this mail is reaching you.
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,112,480,24	@letter clear=none	I have no way of checking,
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,147,480,24	@letter clear=none	so I'll try sending it again today.
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,183,480,24	@letter clear=none	If you've been getting the same mail over and over,
+sep/TTP/psp/ttp/call/sp_d0x/mail01.xa	000	0,219,480,24	@letter clear=none	sorry about that.
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,0,480,40	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,41,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,76,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,112,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,174,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,210,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,16,480,24	@letter clear=none	Quite a lot of time has passed
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,51,480,24	@letter clear=none	since our phone call suddenly cut off.
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,87,480,24	@letter clear=none	One week from now, carrying my CubeSat,
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,124,480,24	@letter clear=none	an H-IIA rocket is going to lift off.
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,186,480,24	@letter clear=none	I'm thinking of taking the memory card in this phone
+sep/TTP/psp/ttp/call/sp_d0x/mail02.xa	000	0,222,480,24	@letter clear=none	and launching it up into space.
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,20,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,56,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,91,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,153,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,190,480,36	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,31,480,24	@letter clear=none	I'm sure my CubeSat
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,67,480,24	@letter clear=none	will break into pieces, and the memory card
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,103,480,24	@letter clear=none	will find its way to you, there in the future.
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,165,480,24	@letter clear=none	The reason you and I could talk across space and time
+sep/TTP/psp/ttp/call/sp_d0x/mail03.xa	000	0,201,480,24	@letter clear=none	was that it was the very same memory card...
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,36,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,73,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,134,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,171,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,49,480,24	@letter clear=none	It's not very scientific,
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,85,480,24	@letter clear=none	but for now that explanation somehow satisfies me.
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,147,480,24	@letter clear=none	And even without the memory card,
+sep/TTP/psp/ttp/call/sp_d0x/mail04.xa	000	0,183,480,24	@letter clear=none	I mean to find a way for us to meet.
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,53,480,38	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,113,480,38	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,151,480,38	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,65,480,24	@letter clear=none	No matter how long it takes.
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,127,480,24	@letter clear=none	If it's research toward that,
+sep/TTP/psp/ttp/call/sp_d0x/mail05.xa	000	0,163,480,24	@letter clear=none	I don't mind staking my whole life on it.
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,46,480,41	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,101,480,41	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,160,480,41	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,59,480,24	@letter clear=none	I want to see you again.
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,116,480,24	@letter clear=none	I want to hear your voice.
+sep/TTP/psp/ttp/call/sp_d0x/mail05a.xa	000	0,174,480,24	@letter clear=none	I want to walk along side by side with you.
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,14,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,50,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,86,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,146,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,202,480,34	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,24,480,24	@letter clear=none	In my whole life up to now,
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,60,480,24	@letter clear=none	I'd never had so much fun every single day.
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,96,480,24	@letter clear=none	You made me feel glad I was born.
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,155,480,24	@letter clear=none	And that's all because you were there.
+sep/TTP/psp/ttp/call/sp_d0x/mail06.xa	000	0,212,480,24	@letter clear=none	Thank you, truly.
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,0,480,37	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,39,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,75,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,110,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,146,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,182,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,219,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,13,480,24	@letter clear=none	But I'm selfish, and I want too much,
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,49,480,24	@letter clear=none	so I want to be with you more and more.
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,85,480,24	@letter clear=none	At 18, at 19, at 20...
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,121,480,24	@letter clear=none	I want to stay with you always, always.
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,157,480,24	@letter clear=none	So the words I wanted to tell you,
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,193,480,24	@letter clear=none	I'm going to save them
+sep/TTP/psp/ttp/call/sp_d0x/mail07.xa	000	0,229,480,24	@letter clear=none	for when we meet again.
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,14,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,50,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,108,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,165,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,201,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,25,480,24	@letter clear=none	Those words are precious to me,
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,61,480,24	@letter clear=none	so I want to say them properly, face to face.
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,119,480,24	@letter clear=none	And so, there'll be no 'goodbye.'
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,176,480,24	@letter clear=none	We're going to meet again for sure,
+sep/TTP/psp/ttp/call/sp_d0x/mail08.xa	000	0,212,480,24	@letter clear=none	so I have just one thing to say to you now.
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,32,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,68,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,132,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,168,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,42,480,24	@letter clear=none	...That's right.
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,78,480,24	@letter clear=none	Just like always.
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,143,480,24	@letter clear=none	Like when a fun date is over
+sep/TTP/psp/ttp/call/sp_d0x/mail09.xa	000	0,179,480,24	@letter clear=none	and it's time for us to part...
+sep/TTP/psp/ttp/call/sp_d0x/mail09a.xa	000	0,101,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09a.xa	000	0,213,480,35	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_d0x/mail09a.xa	000	0,109,480,24	@letter clear=none	...Well, see you.
+sep/TTP/psp/ttp/call/sp_d0x/mail09a.xa	000	0,224,436,24	@letter clear=none align=r	Makoto Satomi
+# The same letter as full-screen captions, left aligned at x=34
+@cap	-	-	@letter align=l clear=none	-
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	0,0,480,200	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	34,29,436,26	@cap	This memory card was launched into space
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	34,65,436,26	@cap	aboard an H-IIA rocket in 2002.
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	34,100,436,26	@cap	What year is it now, where you are?
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	34,136,436,26	@cap	If this experiment has worked,
+sep/TTP/psp/ttp/call/sp_m0x/telephone.xa	001	34,172,436,26	@cap	it should have reached you about 10 years later.
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	0,0,480,204	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	34,29,436,26	@cap	If the time you live in isn't 2002,
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	34,65,436,26	@cap	could you please visit the website below?
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	34,101,436,26	@cap	It will tell you the details of this experiment.
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	34,136,436,26	@cap	Teito University website
+sep/TTP/psp/ttp/call/sp_m0x/telop01.xa	000	34,172,436,26	@cap	Teito University   Department of Aerospace Engineering
+sep/TTP/psp/ttp/call/sp_m0x/telop02.xa	000	0,210,480,46	clear=alpha	-
+sep/TTP/psp/ttp/call/sp_m0x/telop02.xa	000	0,230,480,24	@letter clear=none	...If it's Teito University, it's probably safe to click... right?
+# PC windows on the event screen: tiny text on flat panels; op_window2 shares every texture but 006
+@win	-	-	font=cond-m size=9 min=7 fill=e0e8f0 align=l clear=rows	-
+@menu	-	-	@win fill=a0a8b0 align=c	-
+@link	-	-	@win fill=2a48a8	-
+@web	-	-	@win fill=404040	-
+@warn	-	-	@win fill=f08008 spacing=-1	-
+@button	-	-	@win align=c	-
+@off	-	-	@win align=c fill=606468	-
+# Progress dialog (PATHS TO OTHERWHERE / DELETE)
+sep/TTP/psp/ttp/call/sp_m0x/op_window*.xc	006	5,39,70,12	@win	Progress:
+sep/TTP/psp/ttp/call/sp_m0x/op_window*.xc	006	188,81,51,8	@off	Cancel
+sep/TTP/psp/ttp/call/sp_m0x/op_window*.xc	006	36,102,213,21	@warn	This file may cause problems with your computer.\nOnly run applications from publishers you trust.
+# Folder window
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	009	14,27,31,11	@menu	Data
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	009	51,27,40,11	@menu	Edit
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	009	97,27,28,11	@menu	View
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	009	133,27,32,11	@menu	Other
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	009	25,42,130,11	@win	To the Stranger Who Found This
+# Text editor with the letter
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	23,11,180,12	@win	To the Stranger Who Found This  - text edit -
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	16,23,29,11	@menu	Save
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	51,23,40,11	@menu	Edit
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	97,23,28,11	@menu	View
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	133,23,32,11	@menu	Other
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,37,231,13	@win	In 2002, an H-IIA rocket carried this memory card into space.
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,51,231,13	@win	What year is it now, where you are?
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,65,231,13	@win	If this experiment worked, it should have reached you in 201X.
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,93,231,13	@win	If the time you live in isn't 2002,
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,107,231,13	@win	could you please visit the website below?
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,121,231,13	@win	It will tell you the details of this experiment.
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,149,231,13	@win	Teito University website
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	010	13,163,231,13	@win	Teito University   Department of Aerospace Engineering
+# Security warning
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	28,4,140,13	@win	Run File  - Security Warning -
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	29,19,140,11	@win	Do you want to run this file?
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	53,35,39,9	@win align=r	Name:
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	53,44,39,9	@win align=r	Publisher:
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	53,52,39,9	@win align=r	Type:
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	93,52,62,9	@win	Application
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	124,67,40,9	@button	Run (R)
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	175,67,40,9	@off	Cancel
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	45,78,130,11	@win	Always run files of this type
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	013	54,95,179,21	@warn	This file may cause problems with your computer.\nOnly run applications from publishers you trust.
+# Installer
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	28,4,150,13	@win size=10	Teito Online Setup Wizard
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	30,20,150,12	@win fill=0a1828 clear=cols	Installing Teito Online Setup
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	32,43,195,18	@win spacing=-1	The setup program is installing Teito Online Setup.\nThis process may take a few minutes.
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	36,63,50,11	@win	Progress:
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	60,103,40,9	@off	<< Back
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	113,103,40,9	@off	Next >>
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	014	165,103,40,9	@button	Cancel
+# Web page: the Lorenz equations
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	7,27,34,11	@menu	Favorites
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	48,27,35,11	@menu	Search
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	92,27,28,11	@menu	Tools
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	126,27,30,11	@menu	Help
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	65,42,40,10	@win fill=a0a0a0	Search
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	204,39,35,10	@link align=r	>>Log In
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	57,67,130,12	@web font=sans-s size=11 min=9	Lorenz Equations
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	57,84,140,12	@web font=sans-s size=9	Lorenz system (Lorenz equations)
+# Web page lines sit 9 px apart: clear the block, then set each line in an 11 px box over it
+@side	-	-	@link font=xcond-s size=9 min=7 clear=none	-
+@body	-	-	@web font=xcond-m size=8 min=7 clear=none	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	7,104,43,27	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	7,140,43,9	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	7,159,43,9	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	7,185,43,41	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,103,45,11	@side	Main Page
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,112,45,11	@side	Search Page
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,121,45,11	@side	My Page
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,139,45,11	@side	Latest Updates
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,158,45,11	@side	Image Search
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,184,45,11	@side	Sports
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,193,45,11	@side	Entertainment
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,202,45,11	@side	Science
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	6,211,45,11	@side	Politics
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	159,149,68,5	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	159,139,70,10	@web font=cond-m size=8 fill=ffffff clear=none	Lorenz attractor
+# The article: one line beside the picture box, then one wrapped block under it
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	57,155,99,9	clear=rows	-
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	57,154,99,11	@body font=cond-m size=9	Equations in x, y and z.
+sep/TTP/psp/ttp/call/sp_m0x/op_window.xc	015	57,164,180,61	@web font=cond-m size=9 min=8 wrap=1 spacing=-2 valign=t	The constants p, r and b determine how the system behaves.\nEquations presented by Edward N. Lorenz, a meteorologist at the Massachusetts Institute of Technology (1963). Lorenz, who was studying models of atmospheric change, set them out in his paper "Deterministic Nonperiodic Flow."

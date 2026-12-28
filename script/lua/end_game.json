@@ -11,10 +11,10 @@
    "ptr": null,
    "form": "char",
    "jp": "「タイムトラベラーズフォン（ＴＴフォン）」を\\\\n[遊/あそ]べるようになりました！\\\\nクリアデータをロードするとモードを[選択/せんたく]できます。",
-   "en": "",
+   "en": "The 'Time Travelers Phone (TT Phone)' is now available! Load your clear data to choose a mode.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": null,
    "form": "char",
    "jp": "「アバンタイトル＆[予告編/よこくへん]リスト」が\\\\n[解放/かいほう]されました！\\\\nゲーム[中/ちゅう]のメインメニューから[見/み]ることができます。",
-   "en": "",
+   "en": "The 'Avant-Title & Preview List' is now available! You can open it from the Main Menu during the game.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": null,
    "form": "char",
    "jp": "「[裏話/うらばなし]（コメンタリー）」[系/けい]ＴＩＰＳが[解放/かいほう]されました！\\\\nＴＩＰＳは、[物語/ものがたり]の[至/いた]る[所/ところ]に[隠/かく]されています。\\\\nクリアデータをロードして[探/さが]してみましょう。",
-   "en": "",
+   "en": "The 'Secrets (Commentary)' TIPS are now available! They are hidden all over the story. Load your clear data and look for them.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": null,
    "form": "char",
    "jp": "セーブせずにタイトルへ[戻/もど]りますか？",
-   "en": "",
+   "en": "Return to the title screen without saving?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   },
   {
@@ -63,10 +63,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   },
   {
@@ -76,10 +76,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   }
  ]

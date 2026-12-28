@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[陶芸/とうげい]や[木工/もっこう]に[使/つか]われる[器械/きかい]。[回転可能/かいてんかのう]な[円形/えんけい]の[台/だい]の[上/うえ]に[粘土/ねんど]をのせ、[回転/かいてん]させつつ[手/て]で[成形/せいけい]する。[手/て]の[位置/いち]に[合/あ]わせて[粘土/ねんど]が[変形/へんけい]するため、[極端/きょくたん]に[手/て]が[動/うご]くと[当然台/とうぜんだい]の[粘土/ねんど]は[崩/くず]れてしまう。なお、ドクロとの[関係性/かんけいせい]はまったくない。",
-   "en": "",
+   "en": "A device used in pottery and woodworking. Clay is placed on a rotating platform and shaped by hand as it spins. Move your hands too abruptly and the clay will naturally collapse. The Japanese word for a potter's wheel, rokuro, has absolutely nothing to do with dokuro, meaning skull.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

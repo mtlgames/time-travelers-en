@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip0310.xa:pos=32,40:かつてこの[交差点/こうさてん]で[凶悪/きょうあく]な\\nウイルステロが[実行/じっこう]されよう\\nとした。このテロは[御法川/みのりかわ]というライターによって『４２８[事件/じけん]』として[世/よ]に[明/あき]らかにされた。[記事/きじ]によると、そのテロは、[数人/すうにん]の[勇敢/ゆうかん]な[者/もの]たちにより[阻止/そし]されたらしい。",
-   "en": "",
+   "en": "A deadly virus attack was once nearly carried out at this crossing. It was a writer named Minorikawa who brought it to the world's attention as the '428 Incident.' According to his article, the attack was stopped by a handful of brave people.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

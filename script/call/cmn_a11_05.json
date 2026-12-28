@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ああ、キミか……",
-   "en": "",
+   "en": "Oh, it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "あのね？",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ちょっと[聞/き]きたいんだけど、\nキミってクレープ[派/は]？\nそれともお[好/この]み[焼/や]き[派/は]？",
-   "en": "",
+   "en": "I've got a question for you. Are you a crepe person? Or an okonomiyaki person?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "これは[大真面目/おおまじめ]な[質問/しつもん]だから。",
-   "en": "",
+   "en": "And I'm asking this in all seriousness.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "いい？\n[粉物/こなもの]の[絶対王者/ぜったいおうじゃ]と[言/い]えば、\nお[好/この]み[焼/や]きなんですわ。",
-   "en": "",
+   "en": "Got that? When it comes to batter, okonomiyaki's the undisputed champ, see?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "だいたいでんな、\nお[好/この]み[焼/や]きをうすーく[焼/や]けば、\nそれでもうクレープみたいなもんでしゃろ？",
-   "en": "",
+   "en": "Lemme tell ya, pal, fry an okonomiyaki reeeal thin and ya basically got a crepe, no?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "すべてはお[好/この]み[焼/や]きに\n[通/つう]じとるっちゅーわけや。",
-   "en": "",
+   "en": "All roads lead to okonomiyaki, is what I'm tellin' ya.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "……って、ことでどっち！？\nお[好/この]み[焼/や]き！？　クレープ！？\nええい！　お[好/この]み[焼/や]きって[答/こた]えなさい！",
-   "en": "",
+   "en": "...So, which is it!? Okonomiyaki!? Crepes!? Argh! Just say okonomiyaki!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "お[好/この]み[焼/や]き[派/は]",
-   "en": "",
+   "en": "Okonomiyaki person",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "クレープ[派/は]",
-   "en": "",
+   "en": "Crepe person",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "まぁ、いいや……。",
-   "en": "",
+   "en": "Oh, whatever...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

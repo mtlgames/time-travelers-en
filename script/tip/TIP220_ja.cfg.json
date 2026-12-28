@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[円城/えんじょう]はギャンブル[好/ず]きであって、ギャンブル[中毒/ちゅうどく]ではない。[前者/ぜんしゃ]は[純粋/じゅんすい]に[勝負/しょうぶ]を[楽/たの]しんでいるが、[後者/こうしゃ]は[脳内/のうない]から[出/で]る[快楽/かいらく][物質/ぶっしつ]を[求/もと]めて[依存/いぞん]している。",
-   "en": "",
+   "en": "Enjo loves gambling, but he is not addicted to it. A gambling lover purely enjoys the contest, while an addict depends on it for the pleasure chemicals released in the brain.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

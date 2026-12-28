@@ -11,10 +11,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ゲームを[続/つづ]けますか？",
-   "en": "",
+   "en": "Continue the game?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game = global.Dialog"
   },
   {
@@ -24,10 +24,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game = global.Dialog"
   },
   {
@@ -37,10 +37,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game = global.Dialog"
   },
   {
@@ -50,10 +50,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "セーブせずにゲームを[終了/しゅうりょう]しますか？",
-   "en": "",
+   "en": "Quit the game without saving?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   },
   {
@@ -63,10 +63,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   },
   {
@@ -76,10 +76,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "local ret_game_save = global.Dialog"
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "も、もしもーし……。\nちょっと……[怖/こわ]いんですけど。",
-   "en": "",
+   "en": "H-Hellooo... I'm kind of... scared here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[台風/たいふう]で……[窓/まど]がすごい[音/おと][立/た]ててる……。\nあと、[停電/ていでん]して[電気/でんき]も[点/つ]かない。",
-   "en": "",
+   "en": "There's a typhoon... The windows are rattling like crazy... And the power's out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "お[母/かあ]さんも[仕事/しごと]でいないし。\nこんな[日/ひ]に[限/かぎ]って[一人/ひとり]って[怖/こわ]すぎるよ。",
-   "en": "",
+   "en": "Mom's away at work, too. Being alone on a day like this is way too scary.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ねぇ、どうしたらいい？ [怖/こわ]くて[眠/ねむ]れないよ。\n[眠/ねむ]くなるまで[切/き]らないでいてくれる？",
-   "en": "",
+   "en": "Hey, what do I do? I'm too scared to sleep. Will you stay on till I get sleepy?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "わかった",
-   "en": "",
+   "en": "Got it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]だよ",
-   "en": "",
+   "en": "It's going to be okay",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あれ？[聞/き]いてる？",
-   "en": "",
+   "en": "Huh? Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "わかった",
-   "en": "",
+   "en": "Got it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]だよ",
-   "en": "",
+   "en": "It's going to be okay",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ありがと……。",
-   "en": "",
+   "en": "Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

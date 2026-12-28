@@ -9,10 +9,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もしもし。お[待/ま]たせ！ どうかした？",
-   "en": "",
+   "en": "Hello? Thanks for waiting! What's up?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[今日/きょう]は[帰/かえ]ったほうがいい",
-   "en": "",
+   "en": "You should go home today",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "いや、[別/べつ]に[何/なに]でもない",
-   "en": "",
+   "en": "No, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[帰/かえ]ったほうがいいって……[何/なに]で？",
-   "en": "",
+   "en": "I should go home...? Why?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "[今日/きょう]じゃなくても[服/ふく]は[買/か]えるだろ？",
-   "en": "",
+   "en": "Can't the clothes wait a day?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[理由/りゆう]は[特/とく]にない",
-   "en": "",
+   "en": "No particular reason",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "ん？ [何/なに]それ。わざわざ[折/お]り[返/かえ]したのに？",
-   "en": "",
+   "en": "Hm? What's that about? And after I went and called you back?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "……ま、いいや。\nキミ、[明日/あした]は[楽/たの]しみにしてて。\nきっとびっくりすると[思/おも]うよ。",
-   "en": "",
+   "en": "...Oh, well. Look forward to tomorrow, okay? You're in for a big surprise, I bet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "それじゃね～。",
-   "en": "",
+   "en": "Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "もぉ……せっかくかけ[直/なお]したのに[何/なん]なの？\n[意味/いみ]わかんない。",
-   "en": "",
+   "en": "Geez... I go and call you back, and what is this? You make no sense.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[用事/ようじ]ないなら、[切/き]るよ。じゃあね。",
-   "en": "",
+   "en": "If you don't need anything, I'm hanging up. Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "えっ？ なんで、[服/ふく][買/か]いにきたの[知/し]ってるの？\nあ……この[前/まえ]、[好/この]みを[聞/き]いたからか……。",
-   "en": "",
+   "en": "Huh? How'd you know I'm out buying clothes? Oh... 'cause I asked what you like...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "キミ、[案外鋭/あんがいするど]いんだねぇ……。\nせっかくキミ[好/この]みに[着飾/きかざ]って\n[喜/よろこ]ばせてあげようとしてるのに。",
-   "en": "",
+   "en": "You're sharper than I thought... And here I was, dressing up just how you like.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "なんでそんなに[帰/かえ]らせようとするの？\nなんかわけでもあるの？",
-   "en": "",
+   "en": "Why are you so set on sending me home? Is there some reason?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "[俺/おれ]の[好/この]みはコロコロ[変/か]わるから",
-   "en": "",
+   "en": "My tastes change all the time",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "そんなに[死/し]にたきゃ[勝手/かって]にしろ",
-   "en": "",
+   "en": "If you want to die, go ahead",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "えー！ コロコロ[変/か]わるって……[何/なに]それ。\nキミってそんないい[加減/かげん]な[奴/やつ]だったの？",
-   "en": "",
+   "en": "Whaaat!? They change all the time...? What's that? Are you really that flaky?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "……はぁ。[一生懸命/いっしょうけんめい]、キミに[合/あ]わせようとした\n[私/わたし]がバカみたい。",
-   "en": "",
+   "en": "...*Sigh*. I feel like an idiot for trying so hard to suit your tastes.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "わかったよ。じゃあ、[今日/きょう]は[帰/かえ]るね……。",
-   "en": "",
+   "en": "All right. I'll go home for today, then...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "……[今日/きょう]のキミ、わけわかんないよ。",
-   "en": "",
+   "en": "...I don't get you at all today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "もぉ、[何黙/なにだま]ってるの？ わけわかんない。\nじゃ、もう[切/き]るよ。",
-   "en": "",
+   "en": "Geez, why so quiet? I don't get you. Okay, I'm hanging up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "……あ、そうそう。\nキミ、[明日/あした]は[楽/たの]しみにしてて。\nきっとびっくりすると[思/おも]うよ。",
-   "en": "",
+   "en": "...Oh, right. Look forward to tomorrow, okay? You're in for a big surprise, I bet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

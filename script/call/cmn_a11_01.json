@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "あっ！もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "キミから[電話/でんわ][来/き]たら\n[言/い]おうと[思/おも]ってたんだけど……",
-   "en": "",
+   "en": "There's something I wanted to ask you next time you called...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "キミってイヌ[派/は]？　ネコ[派/は]？\n[私/わたし]はやっぱネコかな？\nあー、ネコ[飼/か]いたいなあ。",
-   "en": "",
+   "en": "Are you a dog person or a cat person? I'm a cat person, I guess. Ahh, I want a cat.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "もし、ネコ[飼/か]えたら、もう[名前/なまえ]は[決/き]めてるんだ。\nへへ。どんな[名前/なまえ]だと[思/おも]う？",
-   "en": "",
+   "en": "If I ever get one, I've already picked a name. Hehe. Can you guess what it is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[教/おし]えてあげようか。ネコの[名前/なまえ]はね\n『アービター・ペトロニウス』\n略して『ピート』っていうの。",
-   "en": "",
+   "en": "Shall I tell you? The cat's name is 'Arbiter Petronius.' 'Pete' for short.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "やっぱ、ネコって[言/い]ったら\n『ピート』でしょ。",
-   "en": "",
+   "en": "I mean, if it's a cat, it's got to be 'Pete.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "えっ？\nなんでネコで『ピート』かって？\nそのぐらい[自分/じぶん]で[調/しら]べなさい。",
-   "en": "",
+   "en": "Huh? Why 'Pete' for a cat? Look that up yourself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そっちはネットも[発達/はったつ]してるんでしょ。",
-   "en": "",
+   "en": "Your internet's pretty advanced over there, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "そうだね",
-   "en": "",
+   "en": "That's true",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[別/べつ]に",
-   "en": "",
+   "en": "Not really",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "もしもーし！",
-   "en": "",
+   "en": "Hellooo!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "あれ？[誰/だれ]か[来/き]たみたい。",
-   "en": "",
+   "en": "Huh? I think someone's here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "じゃあ、[今日/きょう]はこの[辺/へん]で。\nまたね。",
-   "en": "",
+   "en": "Okay, that's it for today. Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

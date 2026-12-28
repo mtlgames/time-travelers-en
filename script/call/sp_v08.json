@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "あっ！ もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "あのさ、[今日/きょう]はバレンタインじゃない？",
-   "en": "",
+   "en": "So, um, today's Valentine's Day, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "キミにチョコをあげるのは[不可能/ふかのう]だけど、\nもともとセントバレンタインデーって\n[感謝/かんしゃ]の[気持/きも]ちを[贈/おく]る[日/ひ]だし……",
-   "en": "",
+   "en": "I can't give you chocolate, but Valentine's was always a day for showing gratitude...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "だ、だから、[気持/きも]ちだけね。",
-   "en": "",
+   "en": "S-So, it's just the thought, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "……。\n……ありがとう。\nキミと[会/あ]えて[本当/ほんとう]によかった。",
-   "en": "",
+   "en": "... ...Thank you. I'm really glad I met you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "これからも、いつまでも[一緒/いっしょ]にいたいです。",
-   "en": "",
+   "en": "I'd like to stay with you, from now on and always.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ありがとう",
-   "en": "",
+   "en": "Thank you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[同/おな]じ[気持/きも]ちだよ",
-   "en": "",
+   "en": "I feel the same way",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "……。\n……じゃあ、またね。",
-   "en": "",
+   "en": "... ...Okay, see you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

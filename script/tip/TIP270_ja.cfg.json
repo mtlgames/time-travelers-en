@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[新道/しんどう]はどうやって２４という[数字/すうじ]を[割/わ]り[出/だ]したのか。その[崇高/すうこう]なる[計算式/けいさんしき]は、とてもこの[文字数/もじすう]では[説明/せつめい]し[切/き]れない。",
-   "en": "",
+   "en": "How did Shindo arrive at the number 24? His sublime formula could never be fully explained in the space available here.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

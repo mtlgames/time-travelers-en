@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "これが[運命/うんめい]の[分岐点/ぶんきてん]『[選択肢/せんたくし]』だ。もし、\\nここで[選択/せんたく]を[誤/あやま]れば、[俺/おれ]は[悲惨/ひさん]な[運命/うんめい]を\\nたどることになるらしい。<I>",
-   "en": "",
+   "en": "This is where my fate splits: a 'choice'. Pick wrong here, and it looks like I'm in for a miserable end.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[俺/おれ]が[晴美/はるみ]と[陽太/ようた]に[会/あ]えるように、[次/つぎ]の[行動/こうどう]\\nを、[君/きみ]の[手/て]で[選/えら]んでくれ。[方向/ほうこう]キーの[上下/じょうげ]で\\n[選/えら]び、<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]だ。<I>",
-   "en": "",
+   "en": "Choose what I do next, so I can see Harumi and Yota again. Pick with up and down on the D-Pad and confirm with the <ICON\"font_18\"><BLANK18> button.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ちょっと[聞/き]いてよ……。",
-   "en": "",
+   "en": "Listen to this...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[私/わたし]さ、[絵/え]の[才能/さいのう]が[絶望的/ぜつぼうてき]にないの。\n[今日/きょう]、[美術/びじゅつ]の[時間/じかん]に[描/か]いた[絵/え]……。\nああ……[思/おも]い[出/だ]すだけで[恥/は]ずかしい。",
-   "en": "",
+   "en": "I'm hopeless at drawing. The one I did in art today... Ugh, I cringe thinking of it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[笑/わら]わないから[見/み]せて",
-   "en": "",
+   "en": "Show me. I won't laugh",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "えっ？\n[笑/わら]わないから[見/み]せてほしい？",
-   "en": "",
+   "en": "Huh? You want me to show you, and you won't laugh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ムリ。\nだって、[絶対/ぜったい]に[笑/わら]うってわかってるし。",
-   "en": "",
+   "en": "No way. I just know you're going to laugh.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "なんか[言/い]いたい[事/こと]でもある[訳/わけ]？",
-   "en": "",
+   "en": "What, have you got something to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "いいもん！",
-   "en": "",
+   "en": "Fine, see if I care!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "はぁ。",
-   "en": "",
+   "en": "*Sigh*.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "もう[切/き]るね？",
-   "en": "",
+   "en": "I'm hanging up now, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "おやすみ。",
-   "en": "",
+   "en": "Good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[物語/ものがたり]の[途中/とちゅう]で[方向/ほうこう]キーの[上/うえ]を[押/お]すと、これまで\\nプレイした[物語/ものがたり]のテキストを[読/よ]み[戻/もど]すことができ\\nます。これをテキストログと[言/い]います。",
-   "en": "",
+   "en": "Press up on the D-Pad during the story to reread the story you have played so far. This is called the Text Log.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "テキストログの[中/なか]で、<ICON\"font_27\"><BLANK18>のアイコンが[表示/ひょうじ]されて\\nいる[行/ぎょう]があります。\\nアイコンが[出/で]ている[行/ぎょう]にカーソルを[合/あ]わせて\\n<ICON\"font_18\"><BLANK18>ボタンを[押/お]すと、そのシーンから[物語/ものがたり]を[再開/さいかい]\\nすることができます。",
-   "en": "",
+   "en": "Some lines in the Text Log have the <ICON\"font_27\"><BLANK18> icon. Move the cursor to one of these lines and press the <ICON\"font_18\"><BLANK18> button to resume the story from that scene.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

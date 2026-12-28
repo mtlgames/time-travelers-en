@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[友/とも]だちがね、ある[先生/せんせい]に\n[目/め]をつけられちゃってるみたいで。",
-   "en": "",
+   "en": "I think one of the teachers has it in for a friend of mine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[何/なん]かクラスで[問題/もんだい]が[起/お]こると\nその[子/こ]は[関係/かんけい]ないのに、\n[悪者/わるもの]にされたり[大変/たいへん]みたいで……",
-   "en": "",
+   "en": "If anything goes wrong in class, they get blamed, with nothing to do with it...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "もしかして[先生/せんせい]、[嫌/いや]がらせで\nやってるんじゃないかってすごく[悩/なや]んでて……。",
-   "en": "",
+   "en": "They're really worried the teacher might be doing it just to be mean...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "どうしてあげたらいいかな？",
-   "en": "",
+   "en": "What can I do to help?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[校長/こうちょう]か[教頭/きょうとう]に[言/い]えば？",
-   "en": "",
+   "en": "Tell the principal or the VP?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "もしかして[被害妄想/ひがいもうそう]かも",
-   "en": "",
+   "en": "Maybe they're imagining it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "やっぱりキミもそう[思/おも]うよね！　ただね……。",
-   "en": "",
+   "en": "I knew you'd think so too! It's just...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "その[子/こ]はさ、\n[言/い]ったら[仕返/しかえ]しにもっとひどいこと\nされるんじゃないかって[怖/こわ]がってて。",
-   "en": "",
+   "en": "They're scared that if they tell, the teacher will do something even worse.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "もし[本当/ほんとう]にそうなったら、かわいそうだし。",
-   "en": "",
+   "en": "And if that happened, I'd feel awful for them.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "うーん……かも[知/し]れないけど……。\n[気/き]のせいでしょ、なんて[言/い]えないし。",
-   "en": "",
+   "en": "Mmm... Maybe, but... I can't exactly say, 'You're just imagining it.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うーん……。\nキミの[周/まわ]りではそんなことってなかった？",
-   "en": "",
+   "en": "Hmmm... Has anything like that ever happened around you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[校長/こうちょう]か[教頭/きょうとう]に[言/い]えば？",
-   "en": "",
+   "en": "Tell the principal or the VP?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "もしかして[被害妄想/ひがいもうそう]かも",
-   "en": "",
+   "en": "Maybe they're imagining it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "そうだなぁ……とりあえず、[他/ほか]の[先生/せんせい]に\nそれとなく[話/はなし]を[聞/き]いてみようか。",
-   "en": "",
+   "en": "Let's see... For now, maybe I'll casually sound out some of the other teachers.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[今/いま]、[私/わたし]にできることってそれぐらいだし。\nごめんね。[変/へん]なこと[聞/き]いて。",
-   "en": "",
+   "en": "That's about all I can do right now. Sorry for asking you something weird.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

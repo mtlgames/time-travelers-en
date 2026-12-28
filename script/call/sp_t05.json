@@ -9,10 +9,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "[手/て]がかりになる[事例/じれい]とかないの？",
-   "en": "",
+   "en": "Any cases that might help?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1184,
    "form": "nul",
    "jp": "[手/て]がかりになる[事例/じれい]とかないの？",
-   "en": "",
+   "en": "Any cases that might help?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[確/たし]か[去年/きょねん]……２００１[年/ねん]だったかな。",
-   "en": "",
+   "en": "I think it was last year... 2001.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "アメリカのインターネット[上/じょう]に\nジョン・タイターと[名乗/なの]る[未来人/みらいじん]が\n[書/か]き[込/こ]みをしていたことがあるの。",
-   "en": "",
+   "en": "A guy calling himself John Titor from the future once posted on the US internet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "[聞/き]いたことある",
-   "en": "",
+   "en": "I've heard of that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1232,
    "form": "nul",
    "jp": "まさか[本気/ほんき]にしてるの？",
-   "en": "",
+   "en": "You don't buy that, do you?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[有名/ゆうめい]だもんね。",
-   "en": "",
+   "en": "Yeah, he's famous.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "まぁ……[嘘/うそ]だとしてもよく[出来/でき]た[話/はなし]だったし。",
-   "en": "",
+   "en": "Well... even if it was a lie, it was a pretty clever story.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "してないよ。",
-   "en": "",
+   "en": "No, I don't.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "でも、[不思議/ふしぎ]だよね。\n[目/め]の[前/まえ]に『[未来人/みらいじん]です』って[人/ひと]が\nいたら[変/へん]な[奴/やつ]って[終/お]わるでしょ。",
-   "en": "",
+   "en": "Funny, huh? If someone said 'I'm from the future' in person, you'd think, 'Weirdo.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "それが、インターネット[上/じょう]だと\nみんな[全力/ぜんりょく]で[相手/あいて]しはじめるんだよね。\n……あ、[話/はなし][逸/そ]れちゃった。",
-   "en": "",
+   "en": "But online, everyone jumps in with all they've got. ...Oh, I'm getting off track.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "その[人/ひと]の[説明/せつめい]する\nタイムトラベルっていうのが、\nちょっと[興味深/きょうみぶか]くて。",
-   "en": "",
+   "en": "The way he explained time travel was kinda interesting.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "まず[人工的/じんこうてき]にミクロ[特異点/とくいてん]を２つ[生成/せいせい]して、\nそこに[電子/でんし]を[荷電注入/かでんちゅうにゅう]するでしょう。",
-   "en": "",
+   "en": "First you create two artificial microsingularities and inject electrons into them.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "それで、[質量/しつりょう]と[重力場/じゅうりょくば]をコントロールして\n[超光速回転/ちょうこうそくかいてん]させて[局所重力正弦波/きょくしょじゅうりょくせいげんは]を\n[発生/はっせい]させるの。",
-   "en": "",
+   "en": "Control mass and gravity, spin them past light speed, and get local gravity sine waves.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "で、カー＝ニューマン・ブラックホールの\nリング[特異点/とくいてん]でタイムトラベルするって\n[話/はなし]なんだけど……",
-   "en": "",
+   "en": "Then you time travel through the ring singularity of a Kerr-Newman black hole...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "リング[特異点/とくいてん]って[何/なん]のこと？",
-   "en": "",
+   "en": "What's a ring singularity?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1280,
    "form": "nul",
    "jp": "カーニューマン……[何/なん]だっけ？",
-   "en": "",
+   "en": "Kerr-Newman... what was it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "……ん？ [言葉/ことば]の[意味/いみ]がよくわからない？\nまあ、[聞/き]いてよ。",
-   "en": "",
+   "en": "...Hm? You don't really get the words? Well, just listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "[私/わたし]、その[人/ひと]の[話/はなし]を[信/しん]じるわけじゃないけどキミ\nとの[電話/でんわ]が、そのリング[特異点/とくいてん]で[繋/つな]がってると\n[考/かんが]えたら[面白/おもしろ]いかなって[思/おも]ったの。",
-   "en": "",
+   "en": "I don't believe him, but wouldn't it be fun if a ring singularity linked our calls?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "あ、でもキミの[携帯/けいたい]、\n[家/いえ]のコンセントからの[充電/じゅうでん]で\n[動/うご]いてるんでしょ？",
-   "en": "",
+   "en": "Oh, but your phone runs on power from a wall outlet at home, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 1312,
    "form": "nul",
    "jp": "アダプターで[充電/じゅうでん]",
-   "en": "",
+   "en": "I charge it with an adapter",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1328,
    "form": "nul",
    "jp": "ソーラーチャージャーで[充電/じゅうでん]",
-   "en": "",
+   "en": "I use a solar charger",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "うん。だからコンセントからだよね。",
-   "en": "",
+   "en": "Yeah. So, from an outlet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "ふーん。そんなのあるんだ。\nちょっと[便利/べんり]そうだね。",
-   "en": "",
+   "en": "Huh. They have those? Sounds pretty handy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "それにしても……",
-   "en": "",
+   "en": "Even so...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "あれ？ [聞/き]こえなかった？",
-   "en": "",
+   "en": "Huh? Didn't you hear me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 1056,
    "form": "nul",
    "jp": "キミの[携帯/けいたい]、コンセントから\n[充電/じゅうでん]してるんじゃないの？",
-   "en": "",
+   "en": "Don't you charge your phone from a wall outlet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 1360,
    "form": "nul",
    "jp": "アダプターで[充電/じゅうでん]",
-   "en": "",
+   "en": "I charge it with an adapter",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 1376,
    "form": "nul",
    "jp": "ソーラーチャージャーで[充電/じゅうでん]",
-   "en": "",
+   "en": "I use a solar charger",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "その[程度/ていど]のエネルギーで\nブラックホールが[作/つく]れるとも[思/おも]えないし……。",
-   "en": "",
+   "en": "I doubt that little energy could make a black hole...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "うーん、やっぱり[行/い]き[詰/づ]まりか……。",
-   "en": "",
+   "en": "Hmmm, so it's another dead end...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

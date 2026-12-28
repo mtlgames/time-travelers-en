@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1130.xc:pos=50,80:　　　　　　　　　　　　　　イチゴが[乗/の]った[日本/にほん]で[最/もっと]もポピュラーなケーキ。ファイブレベルンのショートケーキを[監修/かんしゅう]しているパティシエ・[白土/しらと][精二/せいじ]はフランスのコンクールで[優勝経験/ゆうしょうけいけん]もある[一流職人/いちりゅうしょくにん]だ。",
-   "en": "",
+   "en": "Topped with strawberries, this is the most popular cake in Japan. Seiji Shirato, the pastry chef who supervised Five Leven's shortcake, is a first-rate artisan who has even won a competition in France.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "サンプル再生中",
-   "en": "",
+   "en": "Sample playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "サンプル再生中",
-   "en": "",
+   "en": "Sample playing",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "選択肢１",
-   "en": "",
+   "en": "Choice 1",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "選択肢２",
-   "en": "",
+   "en": "Choice 2",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "選択肢１回答",
-   "en": "",
+   "en": "Answer to choice 1",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "選択肢２回答",
-   "en": "",
+   "en": "Answer to choice 2",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "無言・時間切れ回答",
-   "en": "",
+   "en": "Answer to silence / time-out",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "収束",
-   "en": "",
+   "en": "Wrap-up",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "会話終了",
-   "en": "",
+   "en": "End of call",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

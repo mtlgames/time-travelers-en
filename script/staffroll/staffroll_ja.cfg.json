@@ -22,10 +22,10 @@
    "ptr": 360,
    "form": "nul",
    "jp": "企画・原案・監督",
-   "en": "",
+   "en": "Planning, Original Concept & Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 380,
    "form": "nul",
    "jp": "イシイジロウ",
-   "en": "",
+   "en": "Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 600,
    "form": "nul",
    "jp": "プロデューサー",
-   "en": "",
+   "en": "Producer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 620,
    "form": "nul",
    "jp": "日野 晃博",
-   "en": "",
+   "en": "Akihiro Hino",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 840,
    "form": "nul",
    "jp": "脚本",
-   "en": "",
+   "en": "Screenplay",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 860,
    "form": "nul",
    "jp": "北島 行徳",
-   "en": "",
+   "en": "Yukinori Kitajima",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 940,
    "form": "nul",
    "jp": "音楽",
-   "en": "",
+   "en": "Music",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "坂本 英城",
-   "en": "",
+   "en": "Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "演出",
-   "en": "",
+   "en": "Staging",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1060,
    "form": "nul",
    "jp": "飯野 歩",
-   "en": "",
+   "en": "Ayumu Iino",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1140,
    "form": "nul",
    "jp": "リードプログラマー",
-   "en": "",
+   "en": "Lead Programmer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 1160,
    "form": "nul",
    "jp": "金田 元貴",
-   "en": "",
+   "en": "Motoki Kaneda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 1240,
    "form": "nul",
    "jp": "グラフィックディレクション",
-   "en": "",
+   "en": "Graphics Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 1260,
    "form": "nul",
    "jp": "俵 弘一",
-   "en": "",
+   "en": "Koichi Tawara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1320,
    "form": "nul",
    "jp": "スクリプトディレクション",
-   "en": "",
+   "en": "Script Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 1340,
    "form": "nul",
    "jp": "荒井 宏光",
-   "en": "",
+   "en": "Hiromitsu Arai",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 1400,
    "form": "nul",
    "jp": "キャラクターデザイン＆イラストレーション",
-   "en": "",
+   "en": "Character Design & Illustration",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 1420,
    "form": "nul",
    "jp": "池田 奈緒",
-   "en": "",
+   "en": "Nao Ikeda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1480,
    "form": "nul",
    "jp": "キャラクターデザイン",
-   "en": "",
+   "en": "Character Design",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1500,
    "form": "nul",
    "jp": "倉狩 健一",
-   "en": "",
+   "en": "Kenichi Kurakari",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1540,
    "form": "nul",
    "jp": "背景デザイン",
-   "en": "",
+   "en": "Background Design",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1560,
    "form": "nul",
    "jp": "梁井 信之　高橋 一彦",
-   "en": "",
+   "en": "Nobuyuki Yanai, Kazuhiko Takahashi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 1620,
    "form": "nul",
    "jp": "音響監督",
-   "en": "",
+   "en": "Sound Director",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 1640,
    "form": "nul",
    "jp": "三好 慶一郎",
-   "en": "",
+   "en": "Keiichiro Miyoshi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 1720,
    "form": "nul",
    "jp": "―声の出演―",
-   "en": "",
+   "en": "-- Voice Cast --",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1760,
    "form": "nul",
    "jp": "新道 みこと",
-   "en": "",
+   "en": "Mikoto Shindo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 1780,
    "form": "nul",
    "jp": "沢城 みゆき",
-   "en": "",
+   "en": "Miyuki Sawashiro",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1840,
    "form": "nul",
    "jp": "甲斐 駿介（スケルトン）",
-   "en": "",
+   "en": "Shunsuke Kai (Skeleton)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1860,
    "form": "nul",
    "jp": "東地 宏樹",
-   "en": "",
+   "en": "Hiroki Tochi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1920,
    "form": "nul",
    "jp": "深瀬 有理",
-   "en": "",
+   "en": "Yuri Fukase",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1940,
    "form": "nul",
    "jp": "細谷 佳正",
-   "en": "",
+   "en": "Yoshimasa Hosoya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 2000,
    "form": "nul",
    "jp": "ルサンチ☆マン（犬山かける）",
-   "en": "",
+   "en": "Ressenti☆Man (Kakeru Inuyama)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 2020,
    "form": "nul",
    "jp": "丸山 壮史",
-   "en": "",
+   "en": "Takeshi Maruyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 2080,
    "form": "nul",
    "jp": "神谷 壮馬",
-   "en": "",
+   "en": "Soma Kamiya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 2100,
    "form": "nul",
    "jp": "宮内 敦士",
-   "en": "",
+   "en": "Atsushi Miyauchi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "伏見 雛",
-   "en": "",
+   "en": "Hina Fushimi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 2180,
    "form": "nul",
    "jp": "新谷 良子",
-   "en": "",
+   "en": "Ryoko Shintani",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 2240,
    "form": "nul",
    "jp": "新道 究悟",
-   "en": "",
+   "en": "Kyugo Shindo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 2260,
    "form": "nul",
    "jp": "平田 広明",
-   "en": "",
+   "en": "Hiroaki Hirata",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 2340,
    "form": "nul",
    "jp": "アービター・ぺトロニウス",
-   "en": "",
+   "en": "Arbiter Petronius",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 2360,
    "form": "nul",
    "jp": "東條 加那子",
-   "en": "",
+   "en": "Kanako Tojo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 2400,
    "form": "nul",
    "jp": "小暮 修一郎",
-   "en": "",
+   "en": "Shuichiro Kogure",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 2420,
    "form": "nul",
    "jp": "中川 慶一",
-   "en": "",
+   "en": "Keiichi Nakagawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 2440,
    "form": "nul",
    "jp": "中山 雅人",
-   "en": "",
+   "en": "Masato Nakayama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 2460,
    "form": "nul",
    "jp": "興津 和幸",
-   "en": "",
+   "en": "Kazuyuki Okitsu",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 2500,
    "form": "nul",
    "jp": "糸山 純子",
-   "en": "",
+   "en": "Junko Itoyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": 2520,
    "form": "nul",
    "jp": "田中 理恵",
-   "en": "",
+   "en": "Rie Tanaka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": 2560,
    "form": "nul",
    "jp": "篠原 桃香",
-   "en": "",
+   "en": "Momoka Shinohara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -646,10 +646,10 @@
    "ptr": 2580,
    "form": "nul",
    "jp": "山田 みほ",
-   "en": "",
+   "en": "Miho Yamada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,10 +659,10 @@
    "ptr": 2620,
    "form": "nul",
    "jp": "円城 義樹",
-   "en": "",
+   "en": "Yoshiki Enjo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,10 +672,10 @@
    "ptr": 2640,
    "form": "nul",
    "jp": "浦山 迅",
-   "en": "",
+   "en": "Jin Urayama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": 2660,
    "form": "nul",
    "jp": "目崎 要",
-   "en": "",
+   "en": "Kaname Mezaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": 2680,
    "form": "nul",
    "jp": "水内 清光",
-   "en": "",
+   "en": "Kiyomitsu Mizuuchi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": 2720,
    "form": "nul",
    "jp": "山吹 千里子（ルサンチレディー）",
-   "en": "",
+   "en": "Chiriko Yamabuki (Ressenti☆Lady)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": 2740,
    "form": "nul",
    "jp": "宍戸 留美",
-   "en": "",
+   "en": "Rumi Shishido",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,10 +737,10 @@
    "ptr": 2780,
    "form": "nul",
    "jp": "本間 春人（ビッグハンド）",
-   "en": "",
+   "en": "Haruto Honma (Big Hand)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": 2800,
    "form": "nul",
    "jp": "乃村 健次",
-   "en": "",
+   "en": "Kenji Nomura",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": 2840,
    "form": "nul",
    "jp": "鯉村 卓（マジコンプレックス）",
-   "en": "",
+   "en": "Suguru Koimura (Magicom Plex)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -776,10 +776,10 @@
    "ptr": 2860,
    "form": "nul",
    "jp": "下和田 ヒロキ",
-   "en": "",
+   "en": "Hiroki Shimowada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,10 +789,10 @@
    "ptr": 2880,
    "form": "nul",
    "jp": "速水 護（青年マッハ）",
-   "en": "",
+   "en": "Mamoru Hayami (Youth Mach)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,10 +802,10 @@
    "ptr": 2900,
    "form": "nul",
    "jp": "木内 秀信",
-   "en": "",
+   "en": "Hidenobu Kiuchi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,10 +815,10 @@
    "ptr": 2940,
    "form": "nul",
    "jp": "ナパ・ポーパオイン",
-   "en": "",
+   "en": "Napa Popaoin",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,10 +828,10 @@
    "ptr": 2960,
    "form": "nul",
    "jp": "川原 慶久",
-   "en": "",
+   "en": "Yoshihisa Kawahara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,10 +841,10 @@
    "ptr": 2980,
    "form": "nul",
    "jp": "田中 善雄",
-   "en": "",
+   "en": "Yoshio Tanaka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,10 +854,10 @@
    "ptr": 3000,
    "form": "nul",
    "jp": "斎藤 志郎",
-   "en": "",
+   "en": "Shiro Saito",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,10 +867,10 @@
    "ptr": 3020,
    "form": "nul",
    "jp": "御手洗 登喜雄",
-   "en": "",
+   "en": "Tokio Mitarai",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,10 +880,10 @@
    "ptr": 3040,
    "form": "nul",
    "jp": "檀 臣幸",
-   "en": "",
+   "en": "Tomoyuki Dan",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,10 +893,10 @@
    "ptr": 3060,
    "form": "nul",
    "jp": "鈴川 数美",
-   "en": "",
+   "en": "Kazumi Suzukawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,10 +906,10 @@
    "ptr": 3080,
    "form": "nul",
    "jp": "土田 大",
-   "en": "",
+   "en": "Hiroshi Tsuchida",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,10 +919,10 @@
    "ptr": 3120,
    "form": "nul",
    "jp": "沢木 深",
-   "en": "",
+   "en": "Shin Sawaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,10 +932,10 @@
    "ptr": 3140,
    "form": "nul",
    "jp": "成田 剣",
-   "en": "",
+   "en": "Ken Narita",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,10 +945,10 @@
    "ptr": 3180,
    "form": "nul",
    "jp": "野中 譲二",
-   "en": "",
+   "en": "Joji Nonaka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,10 +958,10 @@
    "ptr": 3200,
    "form": "nul",
    "jp": "谷 昌樹",
-   "en": "",
+   "en": "Masaki Tani",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,10 +971,10 @@
    "ptr": 3220,
    "form": "nul",
    "jp": "神谷 陽太",
-   "en": "",
+   "en": "Yota Kamiya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,10 +984,10 @@
    "ptr": 3240,
    "form": "nul",
    "jp": "石田 嘉代",
-   "en": "",
+   "en": "Kayo Ishida",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,10 +997,10 @@
    "ptr": 3260,
    "form": "nul",
    "jp": "神谷 晴美",
-   "en": "",
+   "en": "Harumi Kamiya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1010,10 +1010,10 @@
    "ptr": 3280,
    "form": "nul",
    "jp": "まつだ 志緒理",
-   "en": "",
+   "en": "Shiori Matsuda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": 3320,
    "form": "nul",
    "jp": "緒方首相",
-   "en": "",
+   "en": "Prime Minister Ogata",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": 3340,
    "form": "nul",
    "jp": "原 康義",
-   "en": "",
+   "en": "Yasuyoshi Hara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,10 +1049,10 @@
    "ptr": 3360,
    "form": "nul",
    "jp": "光岡 邦雄",
-   "en": "",
+   "en": "Kunio Mitsuoka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": 3380,
    "form": "nul",
    "jp": "遠藤 大智",
-   "en": "",
+   "en": "Daichi Endo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": 3420,
    "form": "nul",
    "jp": "蔵元 源",
-   "en": "",
+   "en": "Gen Kuramoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": 3440,
    "form": "nul",
    "jp": "咲野 俊介",
-   "en": "",
+   "en": "Shunsuke Sakuya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": 3480,
    "form": "nul",
    "jp": "只野 英雄",
-   "en": "",
+   "en": "Hideo Tadano",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,10 +1114,10 @@
    "ptr": 3500,
    "form": "nul",
    "jp": "佐藤 せつじ",
-   "en": "",
+   "en": "Setsuji Sato",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": 3520,
    "form": "nul",
    "jp": "北条 百合華",
-   "en": "",
+   "en": "Yurika Hojo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": 3540,
    "form": "nul",
    "jp": "新井 里美",
-   "en": "",
+   "en": "Satomi Arai",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": 3580,
    "form": "nul",
    "jp": "高井戸 盛人",
-   "en": "",
+   "en": "Morito Takaido",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": 3600,
    "form": "nul",
    "jp": "落合 弘治",
-   "en": "",
+   "en": "Koji Ochiai",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1179,10 +1179,10 @@
    "ptr": 3620,
    "form": "nul",
    "jp": "伏見 明",
-   "en": "",
+   "en": "Akira Fushimi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1192,10 +1192,10 @@
    "ptr": 3640,
    "form": "nul",
    "jp": "玉野井 直樹",
-   "en": "",
+   "en": "Naoki Tamanoi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": 3680,
    "form": "nul",
    "jp": "みことの女友達（ユーリャ）",
-   "en": "",
+   "en": "Mikoto's Friend (Yulya)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": 3700,
    "form": "nul",
    "jp": "ジェーニャ",
-   "en": "",
+   "en": "Jenya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1231,10 +1231,10 @@
    "ptr": 3720,
    "form": "nul",
    "jp": "みこと（子供時代）",
-   "en": "",
+   "en": "Mikoto (Childhood)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1244,10 +1244,10 @@
    "ptr": 3740,
    "form": "nul",
    "jp": "佐々木 りお",
-   "en": "",
+   "en": "Rio Sasaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,10 +1257,10 @@
    "ptr": 3760,
    "form": "nul",
    "jp": "かける（12歳）",
-   "en": "",
+   "en": "Kakeru (Age 12)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1270,10 +1270,10 @@
    "ptr": 3780,
    "form": "nul",
    "jp": "優希",
-   "en": "",
+   "en": "Yuki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,10 +1283,10 @@
    "ptr": 3800,
    "form": "nul",
    "jp": "みこと（小学生）",
-   "en": "",
+   "en": "Mikoto (Grade School)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1296,10 +1296,10 @@
    "ptr": 3820,
    "form": "nul",
    "jp": "半場 友恵",
-   "en": "",
+   "en": "Tomoe Hanba",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,10 +1309,10 @@
    "ptr": 3840,
    "form": "nul",
    "jp": "有理（小学生）",
-   "en": "",
+   "en": "Yuri (Grade School)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1322,10 +1322,10 @@
    "ptr": 3860,
    "form": "nul",
    "jp": "瀧本 富士子",
-   "en": "",
+   "en": "Fujiko Takimoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1335,10 +1335,10 @@
    "ptr": 3880,
    "form": "nul",
    "jp": "ドクロの運転手",
-   "en": "",
+   "en": "Skull Driver",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,10 +1348,10 @@
    "ptr": 3900,
    "form": "nul",
    "jp": "いずみ 尚",
-   "en": "",
+   "en": "Sho Izumi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1361,10 +1361,10 @@
    "ptr": 3920,
    "form": "nul",
    "jp": "有理を庇った男性の妻",
-   "en": "",
+   "en": "Wife of the Man Who Shielded Yuri",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1374,10 +1374,10 @@
    "ptr": 3940,
    "form": "nul",
    "jp": "岡田 恵",
-   "en": "",
+   "en": "Megumi Okada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1387,10 +1387,10 @@
    "ptr": 3960,
    "form": "nul",
    "jp": "ＳＩＦ隊長",
-   "en": "",
+   "en": "SIF Captain",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,10 +1400,10 @@
    "ptr": 3980,
    "form": "nul",
    "jp": "広田 みのる",
-   "en": "",
+   "en": "Minoru Hirota",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1413,10 +1413,10 @@
    "ptr": 4020,
    "form": "nul",
    "jp": "宗川 めぐみ　志田 有彩　一杉 佳澄",
-   "en": "",
+   "en": "Megumi Munakawa, Arisa Shida, Kasumi Hitosugi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1426,10 +1426,10 @@
    "ptr": 4040,
    "form": "nul",
    "jp": "杉村 憲司　　樋口 智透　かぬか 光明",
-   "en": "",
+   "en": "Kenji Sugimura, Tomoyuki Higuchi, Mitsuaki Kanuka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1439,10 +1439,10 @@
    "ptr": 4060,
    "form": "nul",
    "jp": "粟野 志門　松本 忍　新田 英人",
-   "en": "",
+   "en": "Shimon Awano, Shinobu Matsumoto, Hideto Nitta",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,10 +1452,10 @@
    "ptr": 4080,
    "form": "nul",
    "jp": "青木 強　慶長 佑香　宮本 崇弘　近藤 浩徳",
-   "en": "",
+   "en": "T. Aoki, Y. Keicho, T. Miyamoto, H. Kondo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1465,10 +1465,10 @@
    "ptr": 4140,
    "form": "nul",
    "jp": "シナリオプランナー",
-   "en": "",
+   "en": "Scenario Planner",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1478,10 +1478,10 @@
    "ptr": 4160,
    "form": "nul",
    "jp": "足立 将大",
-   "en": "",
+   "en": "Masahiro Adachi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1491,10 +1491,10 @@
    "ptr": 4200,
    "form": "nul",
    "jp": "シナリオ協力",
-   "en": "",
+   "en": "Scenario Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1504,10 +1504,10 @@
    "ptr": 4220,
    "form": "nul",
    "jp": "北原 杏子",
-   "en": "",
+   "en": "Kyoko Kitahara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1517,10 +1517,10 @@
    "ptr": 4260,
    "form": "nul",
    "jp": "プランナー",
-   "en": "",
+   "en": "Planners",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1530,10 +1530,10 @@
    "ptr": 4280,
    "form": "nul",
    "jp": "内田 あすか　松浦 正尭",
-   "en": "",
+   "en": "Asuka Uchida, Masataka Matsuura",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,10 +1543,10 @@
    "ptr": 4320,
    "form": "nul",
    "jp": "設定考証",
-   "en": "",
+   "en": "Setting Research",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,10 +1556,10 @@
    "ptr": 4340,
    "form": "nul",
    "jp": "白土 晴一",
-   "en": "",
+   "en": "Seiichi Shirato",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1569,10 +1569,10 @@
    "ptr": 4380,
    "form": "nul",
    "jp": "サウンドディレクション",
-   "en": "",
+   "en": "Sound Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,10 +1582,10 @@
    "ptr": 4400,
    "form": "nul",
    "jp": "齊藤 賢一",
-   "en": "",
+   "en": "Kenichi Saito",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,10 +1595,10 @@
    "ptr": 4440,
    "form": "nul",
    "jp": "サウンドエディター",
-   "en": "",
+   "en": "Sound Editors",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1608,10 +1608,10 @@
    "ptr": 4460,
    "form": "nul",
    "jp": "中村 栄治　嶺川 千春",
-   "en": "",
+   "en": "Eiji Nakamura, Chiharu Minekawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1621,10 +1621,10 @@
    "ptr": 4500,
    "form": "nul",
    "jp": "プログラム",
-   "en": "",
+   "en": "Programming",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1634,10 +1634,10 @@
    "ptr": 4520,
    "form": "nul",
    "jp": "阿部 敏昭　木村 隆史",
-   "en": "",
+   "en": "Toshiaki Abe, Takashi Kimura",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,10 +1647,10 @@
    "ptr": 4540,
    "form": "nul",
    "jp": "大石 悦生　高橋 邦裕",
-   "en": "",
+   "en": "Etsuo Oishi, Kunihiro Takahashi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1660,10 +1660,10 @@
    "ptr": 4580,
    "form": "nul",
    "jp": "プログラムサポート",
-   "en": "",
+   "en": "Programming Support",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1673,10 +1673,10 @@
    "ptr": 4600,
    "form": "nul",
    "jp": "熊谷 宇祐　板垣 衛",
-   "en": "",
+   "en": "Yusuke Kumagai, Mamoru Itagaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1686,10 +1686,10 @@
    "ptr": 4620,
    "form": "nul",
    "jp": "樋口 厚志　安達 圭司",
-   "en": "",
+   "en": "Atsushi Higuchi, Keiji Adachi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1699,10 +1699,10 @@
    "ptr": 4640,
    "form": "nul",
    "jp": "山楯 知己　益田 和典",
-   "en": "",
+   "en": "Tomoki Yamadate, Kazunori Masuda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1712,10 +1712,10 @@
    "ptr": 4660,
    "form": "nul",
    "jp": "牧 直司　荒川 正行",
-   "en": "",
+   "en": "Naoji Maki, Masayuki Arakawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1725,10 +1725,10 @@
    "ptr": 4680,
    "form": "nul",
    "jp": "田中 智規　山内 英行",
-   "en": "",
+   "en": "Tomonori Tanaka, Hideyuki Yamauchi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,10 +1738,10 @@
    "ptr": 4720,
    "form": "nul",
    "jp": "背景モデリングディレクション",
-   "en": "",
+   "en": "Background Modeling Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1751,10 +1751,10 @@
    "ptr": 4740,
    "form": "nul",
    "jp": "軽部 優",
-   "en": "",
+   "en": "Yu Karube",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1764,10 +1764,10 @@
    "ptr": 4780,
    "form": "nul",
    "jp": "背景モデリング",
-   "en": "",
+   "en": "Background Modeling",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1777,10 +1777,10 @@
    "ptr": 4800,
    "form": "nul",
    "jp": "マツダタケシ",
-   "en": "",
+   "en": "Takeshi Matsuda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1790,10 +1790,10 @@
    "ptr": 4820,
    "form": "nul",
    "jp": "上村　寛子　河村　真亜耶　福富　綾子　",
-   "en": "",
+   "en": "Hiroko Uemura, Maaya Kawamura, Ayako Fukutomi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1803,10 +1803,10 @@
    "ptr": 4840,
    "form": "nul",
    "jp": "羽鳥　信浩　小林　朱里　阿部　智広",
-   "en": "",
+   "en": "Nobuhiro Hatori, Akari Kobayashi, Tomohiro Abe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1816,10 +1816,10 @@
    "ptr": 4860,
    "form": "nul",
    "jp": "宮田 瑛児　吉田 奈未　木村 孝史",
-   "en": "",
+   "en": "Eiji Miyata, Nami Yoshida, Takashi Kimura",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1829,10 +1829,10 @@
    "ptr": 4880,
    "form": "nul",
    "jp": "宮 弘美　綿貫 剛一　前田 恭伸　植木 裕介",
-   "en": "",
+   "en": "H. Miya, K. Watanuki, Y. Maeda, Y. Ueki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,10 +1842,10 @@
    "ptr": 4900,
    "form": "nul",
    "jp": "杉山 るな　藤木 亮　岡本 守弘",
-   "en": "",
+   "en": "Runa Sugiyama, Ryo Fujiki, Morihiro Okamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1855,10 +1855,10 @@
    "ptr": 4940,
    "form": "nul",
    "jp": "エフェクトディレクション",
-   "en": "",
+   "en": "Effects Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1868,10 +1868,10 @@
    "ptr": 4960,
    "form": "nul",
    "jp": "幸谷 賢明",
-   "en": "",
+   "en": "Takaaki Kotani",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,10 +1881,10 @@
    "ptr": 5000,
    "form": "nul",
    "jp": "エフェクト",
-   "en": "",
+   "en": "Effects",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1894,10 +1894,10 @@
    "ptr": 5020,
    "form": "nul",
    "jp": "小林 諒　森 直子　中所 光仁",
-   "en": "",
+   "en": "Ryo Kobayashi, Naoko Mori, Mitsuhito Nakasho",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1907,10 +1907,10 @@
    "ptr": 5040,
    "form": "nul",
    "jp": "横山 稔典　桝田 将史　関内 朋哉",
-   "en": "",
+   "en": "Toshinori Yokoyama, Masashi Masuda, Tomoya Sekiuchi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1920,10 +1920,10 @@
    "ptr": 5080,
    "form": "nul",
    "jp": "モーションディレクション",
-   "en": "",
+   "en": "Motion Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1933,10 +1933,10 @@
    "ptr": 5100,
    "form": "nul",
    "jp": "伊藤 正樹",
-   "en": "",
+   "en": "Masaki Ito",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,10 +1946,10 @@
    "ptr": 5140,
    "form": "nul",
    "jp": "イベントモーションディレクション",
-   "en": "",
+   "en": "Event Motion Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1959,10 +1959,10 @@
    "ptr": 5160,
    "form": "nul",
    "jp": "嶋田 淑人",
-   "en": "",
+   "en": "Yoshihito Shimada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1972,10 +1972,10 @@
    "ptr": 5200,
    "form": "nul",
    "jp": "イベントモーション",
-   "en": "",
+   "en": "Event Motion",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1985,10 +1985,10 @@
    "ptr": 5220,
    "form": "nul",
    "jp": "鴻上 崇史",
-   "en": "",
+   "en": "Takashi Kogami",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1998,10 +1998,10 @@
    "ptr": 5240,
    "form": "nul",
    "jp": "遠藤 数幸　上田 智恵　図師 直嗣",
-   "en": "",
+   "en": "Kazuyuki Endo, Tomoe Ueda, Naotsugu Zushi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2011,10 +2011,10 @@
    "ptr": 5260,
    "form": "nul",
    "jp": "伊東 悠美　大澤 眞史　津川 桃子",
-   "en": "",
+   "en": "Yumi Ito, Masashi Osawa, Momoko Tsugawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,10 +2024,10 @@
    "ptr": 5280,
    "form": "nul",
    "jp": "三ヶ田 純久　大坪 隆仁　藤川 望美",
-   "en": "",
+   "en": "Yoshihisa Mikada, Takahito Otsubo, Nozomi Fujikawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2037,10 +2037,10 @@
    "ptr": 5300,
    "form": "nul",
    "jp": "石川 智丈　松尾 憲宏",
-   "en": "",
+   "en": "Tomotake Ishikawa, Norihiro Matsuo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2050,10 +2050,10 @@
    "ptr": 5340,
    "form": "nul",
    "jp": "杉山　篤司",
-   "en": "",
+   "en": "Atsushi Sugiyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2063,10 +2063,10 @@
    "ptr": 5360,
    "form": "nul",
    "jp": "阿部　貴裕　南雲　鷹久",
-   "en": "",
+   "en": "Takahiro Abe, Takahisa Nagumo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2076,10 +2076,10 @@
    "ptr": 5380,
    "form": "nul",
    "jp": "中泉 智絵　大木 玲奈　佐藤 康明　福田 大輔",
-   "en": "",
+   "en": "C. Nakaizumi, R. Oki, Y. Sato, D. Fukuda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2089,10 +2089,10 @@
    "ptr": 5400,
    "form": "nul",
    "jp": "加藤 英理子　田中 一平　伊達 有希",
-   "en": "",
+   "en": "Eriko Kato, Ippei Tanaka, Yuki Date",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2102,10 +2102,10 @@
    "ptr": 5440,
    "form": "nul",
    "jp": "モーションデザイン制作進行",
-   "en": "",
+   "en": "Motion Design Production Management",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2115,10 +2115,10 @@
    "ptr": 5460,
    "form": "nul",
    "jp": "鈴木 正輝　戸川 奨",
-   "en": "",
+   "en": "Masaki Suzuki, Susumu Togawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,10 +2128,10 @@
    "ptr": 5500,
    "form": "nul",
    "jp": "スクリプト",
-   "en": "",
+   "en": "Script",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2141,10 +2141,10 @@
    "ptr": 5520,
    "form": "nul",
    "jp": "江藤 裕介　新夕 優子　星澤 亜実",
-   "en": "",
+   "en": "Yusuke Eto, Yuko Shinyu, Ami Hoshizawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2154,10 +2154,10 @@
    "ptr": 5540,
    "form": "nul",
    "jp": "永森 慎一　村岡 美香　岡 真沙美",
-   "en": "",
+   "en": "Shinichi Nagamori, Mika Muraoka, Masami Oka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,10 +2167,10 @@
    "ptr": 5560,
    "form": "nul",
    "jp": "村上 恭兵　宇野 高史",
-   "en": "",
+   "en": "Kyohei Murakami, Takashi Uno",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2180,10 +2180,10 @@
    "ptr": 5580,
    "form": "nul",
    "jp": "野田 眞弘",
-   "en": "",
+   "en": "Masahiro Noda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2193,10 +2193,10 @@
    "ptr": 5620,
    "form": "nul",
    "jp": "モーションキャプチャー",
-   "en": "",
+   "en": "Motion Capture",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2206,10 +2206,10 @@
    "ptr": 5640,
    "form": "nul",
    "jp": "見戸 裕樹",
-   "en": "",
+   "en": "Hiroki Mito",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2219,10 +2219,10 @@
    "ptr": 5660,
    "form": "nul",
    "jp": "榊原 優　田中 康陽　岩神 崇博",
-   "en": "",
+   "en": "Yu Sakakibara, Yasuharu Tanaka, Takahiro Iwagami",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2232,10 +2232,10 @@
    "ptr": 5700,
    "form": "nul",
    "jp": "モーションアクター",
-   "en": "",
+   "en": "Motion Capture Actors",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2245,10 +2245,10 @@
    "ptr": 5720,
    "form": "nul",
    "jp": "東 沙耶香　薦田 裕子　雪竹 舞子",
-   "en": "",
+   "en": "Sayaka Higashi, Yuko Komoda, Maiko Yukitake",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2258,10 +2258,10 @@
    "ptr": 5740,
    "form": "nul",
    "jp": "石丸 明裕　大城 真和　福澤 究",
-   "en": "",
+   "en": "Akihiro Ishimaru, Masakazu Oshiro, Kiwamu Fukuzawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2271,10 +2271,10 @@
    "ptr": 5760,
    "form": "nul",
    "jp": "寺崎 索　中村 卓二　古賀 亘",
-   "en": "",
+   "en": "Saku Terasaki, Takuji Nakamura, Wataru Koga",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2284,10 +2284,10 @@
    "ptr": 5780,
    "form": "nul",
    "jp": "屋敷 紘子　神戸 豊",
-   "en": "",
+   "en": "Hiroko Yashiki, Yutaka Kanbe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2297,10 +2297,10 @@
    "ptr": 5820,
    "form": "nul",
    "jp": "アクションコーディネイター",
-   "en": "",
+   "en": "Action Coordinator",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,10 +2310,10 @@
    "ptr": 5840,
    "form": "nul",
    "jp": "杉原　明",
-   "en": "",
+   "en": "Akira Sugihara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2323,10 +2323,10 @@
    "ptr": 5880,
    "form": "nul",
    "jp": "アクションモーションアクター",
-   "en": "",
+   "en": "Action Motion Capture Actors",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2336,10 +2336,10 @@
    "ptr": 5900,
    "form": "nul",
    "jp": "神戸 豊　屋敷 紘子　古賀 亘",
-   "en": "",
+   "en": "Yutaka Kanbe, Hiroko Yashiki, Wataru Koga",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2349,10 +2349,10 @@
    "ptr": 5940,
    "form": "nul",
    "jp": "アクションクオリティーマネージャー",
-   "en": "",
+   "en": "Action Quality Manager",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2362,10 +2362,10 @@
    "ptr": 5960,
    "form": "nul",
    "jp": "川名 求己",
-   "en": "",
+   "en": "Motoki Kawana",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2375,10 +2375,10 @@
    "ptr": 6000,
    "form": "nul",
    "jp": "モーションキャプチャー軍事アドバイザー",
-   "en": "",
+   "en": "Motion Capture Military Adviser",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2388,10 +2388,10 @@
    "ptr": 6020,
    "form": "nul",
    "jp": "松本 喜与志",
-   "en": "",
+   "en": "Kiyoshi Matsumoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2401,10 +2401,10 @@
    "ptr": 6060,
    "form": "nul",
    "jp": "キャラクターモデリング",
-   "en": "",
+   "en": "Character Modeling",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2414,10 +2414,10 @@
    "ptr": 6080,
    "form": "nul",
    "jp": "山田　康太　中原　丈暁",
-   "en": "",
+   "en": "Kota Yamada, Takeaki Nakahara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2427,10 +2427,10 @@
    "ptr": 6100,
    "form": "nul",
    "jp": "田渕　裕美　菅頭　圭佑",
-   "en": "",
+   "en": "Hiromi Tabuchi, Keisuke Kanto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2440,10 +2440,10 @@
    "ptr": 6120,
    "form": "nul",
    "jp": "阿部 伸吾　綿貫 寛",
-   "en": "",
+   "en": "Shingo Abe, Hiroshi Watanuki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2453,10 +2453,10 @@
    "ptr": 6140,
    "form": "nul",
    "jp": "井川 広宣　原 祐太",
-   "en": "",
+   "en": "Hironobu Igawa, Yuta Hara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2466,10 +2466,10 @@
    "ptr": 6180,
    "form": "nul",
    "jp": "アイテムモデリング",
-   "en": "",
+   "en": "Item Modeling",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2479,10 +2479,10 @@
    "ptr": 6200,
    "form": "nul",
    "jp": "宍倉 崇　中山 直之　古野 優一",
-   "en": "",
+   "en": "Takashi Shishikura, Naoyuki Nakayama, Yuichi Furuno",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2492,10 +2492,10 @@
    "ptr": 6240,
    "form": "nul",
    "jp": "移植グラフィック",
-   "en": "",
+   "en": "Port Graphics",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2505,10 +2505,10 @@
    "ptr": 6260,
    "form": "nul",
    "jp": "丹羽 浩　藤松 隆広",
-   "en": "",
+   "en": "Hiroshi Niwa, Takahiro Fujimatsu",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2518,10 +2518,10 @@
    "ptr": 6280,
    "form": "nul",
    "jp": "重藤 明子　次本 康人",
-   "en": "",
+   "en": "Akiko Shigeto, Yasuto Tsugimoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2531,10 +2531,10 @@
    "ptr": 6320,
    "form": "nul",
    "jp": "イラストレーション",
-   "en": "",
+   "en": "Illustration",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2544,10 +2544,10 @@
    "ptr": 6340,
    "form": "nul",
    "jp": "荒川 直樹",
-   "en": "",
+   "en": "Naoki Arakawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2557,10 +2557,10 @@
    "ptr": 6380,
    "form": "nul",
    "jp": "アクション絵コンテ",
-   "en": "",
+   "en": "Action Storyboards",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2570,10 +2570,10 @@
    "ptr": 6400,
    "form": "nul",
    "jp": "安藤 真裕",
-   "en": "",
+   "en": "Masahiro Ando",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2583,10 +2583,10 @@
    "ptr": 6440,
    "form": "nul",
    "jp": "絵コンテ制作進行",
-   "en": "",
+   "en": "Storyboard Production Management",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2596,10 +2596,10 @@
    "ptr": 6460,
    "form": "nul",
    "jp": "小笠原 宗紀",
-   "en": "",
+   "en": "Muneki Ogasawara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2609,10 +2609,10 @@
    "ptr": 6480,
    "form": "nul",
    "jp": "岡田 邦彦",
-   "en": "",
+   "en": "Kunihiko Okada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,10 +2622,10 @@
    "ptr": 6520,
    "form": "nul",
    "jp": "絵コンテ",
-   "en": "",
+   "en": "Storyboards",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2635,10 +2635,10 @@
    "ptr": 6540,
    "form": "nul",
    "jp": "小島 正幸　小美野 雅彦",
-   "en": "",
+   "en": "Masayuki Kojima, Masahiko Komino",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2648,10 +2648,10 @@
    "ptr": 6560,
    "form": "nul",
    "jp": "迫井 政行　橘 正紀",
-   "en": "",
+   "en": "Masayuki Sakoi, Masaki Tachibana",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2661,10 +2661,10 @@
    "ptr": 6580,
    "form": "nul",
    "jp": "諸貫 哲朗　横山 彰利",
-   "en": "",
+   "en": "Tetsuro Moronuki, Akitoshi Yokoyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2674,10 +2674,10 @@
    "ptr": 6620,
    "form": "nul",
    "jp": "アバンタイトル・予告編演出",
-   "en": "",
+   "en": "Avant-Title & Trailer Direction",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2687,10 +2687,10 @@
    "ptr": 6640,
    "form": "nul",
    "jp": "武藤　健司",
-   "en": "",
+   "en": "Kenji Muto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2700,10 +2700,10 @@
    "ptr": 6660,
    "form": "nul",
    "jp": "藤田　周文",
-   "en": "",
+   "en": "Chikafumi Fujita",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2713,10 +2713,10 @@
    "ptr": 6700,
    "form": "nul",
    "jp": "アバンタイトル・予告編制作",
-   "en": "",
+   "en": "Avant-Title & Trailer Production",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2726,10 +2726,10 @@
    "ptr": 6720,
    "form": "nul",
    "jp": "井上　美弦",
-   "en": "",
+   "en": "Mitsuru Inoue",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2739,10 +2739,10 @@
    "ptr": 6740,
    "form": "nul",
    "jp": "作田　ハズム　青木 康浩",
-   "en": "",
+   "en": "Hazumu Sakuta, Yasuhiro Aoki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2752,10 +2752,10 @@
    "ptr": 6760,
    "form": "nul",
    "jp": "湯浅　史子　久保　公人",
-   "en": "",
+   "en": "Fumiko Yuasa, Kimito Kubo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2765,10 +2765,10 @@
    "ptr": 6780,
    "form": "nul",
    "jp": "東地　和生　白石　誠",
-   "en": "",
+   "en": "Kazuki Higashiji, Makoto Shiraishi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2778,10 +2778,10 @@
    "ptr": 6820,
    "form": "nul",
    "jp": "グラフィックスペシャルサンクス",
-   "en": "",
+   "en": "Graphics Special Thanks",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2791,10 +2791,10 @@
    "ptr": 6840,
    "form": "nul",
    "jp": "武田　哲也　",
-   "en": "",
+   "en": "Tetsuya Takeda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2804,10 +2804,10 @@
    "ptr": 6860,
    "form": "nul",
    "jp": "山路 和紀　原田 敏夫　高橋 鮎美",
-   "en": "",
+   "en": "Kazunori Yamaji, Toshio Harada, Ayumi Takahashi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2817,10 +2817,10 @@
    "ptr": 6900,
    "form": "nul",
    "jp": "音声収録コーディネーター",
-   "en": "",
+   "en": "Voice Recording Coordinators",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2830,10 +2830,10 @@
    "ptr": 6920,
    "form": "nul",
    "jp": "岡野 晃二　北條 雅也　栗崎 智子",
-   "en": "",
+   "en": "Koji Okano, Masaya Hojo, Tomoko Kurisaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2843,10 +2843,10 @@
    "ptr": 6960,
    "form": "nul",
    "jp": "音声収録スタジオ",
-   "en": "",
+   "en": "Voice Recording Studios",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2856,10 +2856,10 @@
    "ptr": 6980,
    "form": "nul",
    "jp": "東北新社　等々力スタジオ",
-   "en": "",
+   "en": "Tohokushinsha Film, Todoroki Studio",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2869,10 +2869,10 @@
    "ptr": 7000,
    "form": "nul",
    "jp": "オムニバス・ジャパン　三分坂スタジオ",
-   "en": "",
+   "en": "Omnibus Japan, Sanpunzaka Studio",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2882,10 +2882,10 @@
    "ptr": 7020,
    "form": "nul",
    "jp": "オムニバスジャパン　ＴＦＣスタジオセンター",
-   "en": "",
+   "en": "Omnibus Japan, TFC Studio Center",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2895,10 +2895,10 @@
    "ptr": 7040,
    "form": "nul",
    "jp": "東北新社　新宿スタジオ",
-   "en": "",
+   "en": "Tohokushinsha Film, Shinjuku Studio",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2908,10 +2908,10 @@
    "ptr": 7080,
    "form": "nul",
    "jp": "挿入歌",
-   "en": "",
+   "en": "Insert Songs",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2934,10 +2934,10 @@
    "ptr": 7120,
    "form": "nul",
    "jp": "歌：Sarah Alainn",
-   "en": "",
+   "en": "Vocals: Sarah Alainn",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2947,10 +2947,10 @@
    "ptr": 7140,
    "form": "nul",
    "jp": "作曲：坂本英城",
-   "en": "",
+   "en": "Music: Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2960,10 +2960,10 @@
    "ptr": 7160,
    "form": "nul",
    "jp": "日本語詞：イシイジロウ",
-   "en": "",
+   "en": "Japanese Lyrics: Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2973,10 +2973,10 @@
    "ptr": 7180,
    "form": "nul",
    "jp": "英語詞：Sarah Alainn",
-   "en": "",
+   "en": "English Lyrics: Sarah Alainn",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2999,10 +2999,10 @@
    "ptr": 7240,
    "form": "nul",
    "jp": "歌：やなぎなぎ",
-   "en": "",
+   "en": "Vocals: Nagi Yanagi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3012,10 +3012,10 @@
    "ptr": 7260,
    "form": "nul",
    "jp": "作曲：坂本 英城",
-   "en": "",
+   "en": "Music: Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3025,10 +3025,10 @@
    "ptr": 7280,
    "form": "nul",
    "jp": "日本語詞：イシイジロウ",
-   "en": "",
+   "en": "Japanese Lyrics: Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3038,10 +3038,10 @@
    "ptr": 7300,
    "form": "nul",
    "jp": "英訳：SAK.",
-   "en": "",
+   "en": "English Translation: SAK.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3064,10 +3064,10 @@
    "ptr": 7360,
    "form": "nul",
    "jp": "歌：尾島 梨絵",
-   "en": "",
+   "en": "Vocals: Rie Ojima",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3077,10 +3077,10 @@
    "ptr": 7380,
    "form": "nul",
    "jp": "作曲：坂本 英城",
-   "en": "",
+   "en": "Music: Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3090,10 +3090,10 @@
    "ptr": 7400,
    "form": "nul",
    "jp": "日本語詞：イシイジロウ",
-   "en": "",
+   "en": "Japanese Lyrics: Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3103,10 +3103,10 @@
    "ptr": 7420,
    "form": "nul",
    "jp": "英訳：SAK.",
-   "en": "",
+   "en": "English Translation: SAK.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3129,10 +3129,10 @@
    "ptr": 7480,
    "form": "nul",
    "jp": "歌：Satsy",
-   "en": "",
+   "en": "Vocals: Satsy",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3142,10 +3142,10 @@
    "ptr": 7500,
    "form": "nul",
    "jp": "作曲：坂本 英城",
-   "en": "",
+   "en": "Music: Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3155,10 +3155,10 @@
    "ptr": 7520,
    "form": "nul",
    "jp": "日本語詞：北島行徳・イシイジロウ",
-   "en": "",
+   "en": "Japanese Lyrics: Yukinori Kitajima, Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3168,10 +3168,10 @@
    "ptr": 7540,
    "form": "nul",
    "jp": "英訳：SAK.",
-   "en": "",
+   "en": "English Translation: SAK.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3194,10 +3194,10 @@
    "ptr": 7600,
    "form": "nul",
    "jp": "歌：Satsy",
-   "en": "",
+   "en": "Vocals: Satsy",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3207,10 +3207,10 @@
    "ptr": 7620,
    "form": "nul",
    "jp": "作曲：坂本 英城",
-   "en": "",
+   "en": "Music: Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3220,10 +3220,10 @@
    "ptr": 7640,
    "form": "nul",
    "jp": "日本語詞：イシイジロウ",
-   "en": "",
+   "en": "Japanese Lyrics: Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3233,10 +3233,10 @@
    "ptr": 7660,
    "form": "nul",
    "jp": "英訳：SAK.",
-   "en": "",
+   "en": "English Translation: SAK.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3246,10 +3246,10 @@
    "ptr": 7700,
    "form": "nul",
    "jp": "“ミライノウタニノセ”",
-   "en": "",
+   "en": "\"Riding on a Song of the Future\"",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3259,10 +3259,10 @@
    "ptr": 7720,
    "form": "nul",
    "jp": "歌：宍戸 留美",
-   "en": "",
+   "en": "Vocals: Rumi Shishido",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3272,10 +3272,10 @@
    "ptr": 7740,
    "form": "nul",
    "jp": "作曲：坂本 英城　作詞：イシイジロウ",
-   "en": "",
+   "en": "Music: Hideki Sakamoto, Lyrics: Jiro Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3285,10 +3285,10 @@
    "ptr": 7780,
    "form": "nul",
    "jp": "“全日本電力CMソング”",
-   "en": "",
+   "en": "\"All Japan Electric Commercial Song\"",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3298,10 +3298,10 @@
    "ptr": 7800,
    "form": "nul",
    "jp": "歌：青木 春子",
-   "en": "",
+   "en": "Vocals: Haruko Aoki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3311,10 +3311,10 @@
    "ptr": 7820,
    "form": "nul",
    "jp": "作曲：坂本 英城　作詞：足立 将大",
-   "en": "",
+   "en": "Music: Hideki Sakamoto, Lyrics: Masahiro Adachi",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3324,10 +3324,10 @@
    "ptr": 7880,
    "form": "nul",
    "jp": "ヴァイオリン",
-   "en": "",
+   "en": "Violin",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3337,10 +3337,10 @@
    "ptr": 7900,
    "form": "nul",
    "jp": "今野均",
-   "en": "",
+   "en": "Hitoshi Konno",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3350,10 +3350,10 @@
    "ptr": 7920,
    "form": "nul",
    "jp": "徳永 友美　藤堂 昌彦　漆原 直美",
-   "en": "",
+   "en": "Tomomi Tokunaga, Masahiko Todo, Naomi Urushibara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3363,10 +3363,10 @@
    "ptr": 7940,
    "form": "nul",
    "jp": "桐山 なぎさ　伊能 修　岡部 磨知",
-   "en": "",
+   "en": "Nagisa Kiriyama, Osamu Ino, Machi Okabe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3376,10 +3376,10 @@
    "ptr": 7960,
    "form": "nul",
    "jp": "柳原 有弥　石橋 尚子　田島 朗子",
-   "en": "",
+   "en": "Yuya Yanagihara, Naoko Ishibashi, Akiko Tajima",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3389,10 +3389,10 @@
    "ptr": 7980,
    "form": "nul",
    "jp": "ヴィオラ",
-   "en": "",
+   "en": "Viola",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3402,10 +3402,10 @@
    "ptr": 8000,
    "form": "nul",
    "jp": "渡辺 一雄　渡部 安見子　大沼 幸江　岡 さおり",
-   "en": "",
+   "en": "K. Watanabe, A. Watabe, S. Onuma, S. Oka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3415,10 +3415,10 @@
    "ptr": 8020,
    "form": "nul",
    "jp": "チェロ",
-   "en": "",
+   "en": "Cello",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3428,10 +3428,10 @@
    "ptr": 8040,
    "form": "nul",
    "jp": "堀沢 真己　江口 心一　結城 貴弘",
-   "en": "",
+   "en": "Masami Horisawa, Shinichi Eguchi, Takahiro Yuki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3441,10 +3441,10 @@
    "ptr": 8060,
    "form": "nul",
    "jp": "コントラバス",
-   "en": "",
+   "en": "Double Bass",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3454,10 +3454,10 @@
    "ptr": 8080,
    "form": "nul",
    "jp": "一本 茂樹",
-   "en": "",
+   "en": "Shigeki Ippon",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3467,10 +3467,10 @@
    "ptr": 8100,
    "form": "nul",
    "jp": "フルート",
-   "en": "",
+   "en": "Flute",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3480,10 +3480,10 @@
    "ptr": 8120,
    "form": "nul",
    "jp": "高桑 英世　浅尾 真実",
-   "en": "",
+   "en": "Hideyo Takakuwa, Mami Asao",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3493,10 +3493,10 @@
    "ptr": 8140,
    "form": "nul",
    "jp": "オーボエ",
-   "en": "",
+   "en": "Oboe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3506,10 +3506,10 @@
    "ptr": 8160,
    "form": "nul",
    "jp": "庄司 知史",
-   "en": "",
+   "en": "Satoshi Shoji",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3519,10 +3519,10 @@
    "ptr": 8180,
    "form": "nul",
    "jp": "クラリネット",
-   "en": "",
+   "en": "Clarinet",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3532,10 +3532,10 @@
    "ptr": 8200,
    "form": "nul",
    "jp": "山根 公男　白石 幸司　畑中 真理",
-   "en": "",
+   "en": "Kimio Yamane, Koji Shiraishi, Mari Hatanaka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3545,10 +3545,10 @@
    "ptr": 8220,
    "form": "nul",
    "jp": "ファゴット",
-   "en": "",
+   "en": "Bassoon",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3558,10 +3558,10 @@
    "ptr": 8240,
    "form": "nul",
    "jp": "前田 正志　井上 俊次",
-   "en": "",
+   "en": "Masashi Maeda, Toshitsugu Inoue",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3571,10 +3571,10 @@
    "ptr": 8260,
    "form": "nul",
    "jp": "サックス",
-   "en": "",
+   "en": "Saxophone",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3597,10 +3597,10 @@
    "ptr": 8300,
    "form": "nul",
    "jp": "トランペット",
-   "en": "",
+   "en": "Trumpet",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3610,10 +3610,10 @@
    "ptr": 8320,
    "form": "nul",
    "jp": "奥村 晶　石井 憲一",
-   "en": "",
+   "en": "Akira Okumura, Kenichi Ishii",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3623,10 +3623,10 @@
    "ptr": 8340,
    "form": "nul",
    "jp": "トロンボーン",
-   "en": "",
+   "en": "Trombone",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3636,10 +3636,10 @@
    "ptr": 8360,
    "form": "nul",
    "jp": "中川 英二郎　野々下 興一　奥村 晃　星野 舞子",
-   "en": "",
+   "en": "Nakagawa, Nonoshita, Okumura, Hoshino",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3649,10 +3649,10 @@
    "ptr": 8380,
    "form": "nul",
    "jp": "ホルン",
-   "en": "",
+   "en": "Horn",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3662,10 +3662,10 @@
    "ptr": 8400,
    "form": "nul",
    "jp": "藤田 乙比古　岸上 穣　今井 仁志　野見山 和子",
-   "en": "",
+   "en": "O. Fujita, J. Kishigami, H. Imai, K. Nomiyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3675,10 +3675,10 @@
    "ptr": 8420,
    "form": "nul",
    "jp": "ハーモニカ",
-   "en": "",
+   "en": "Harmonica",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3701,10 +3701,10 @@
    "ptr": 8460,
    "form": "nul",
    "jp": "アコースティック＆エレクトリックギター",
-   "en": "",
+   "en": "Acoustic & Electric Guitar",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3714,10 +3714,10 @@
    "ptr": 8480,
    "form": "nul",
    "jp": "浅田 靖",
-   "en": "",
+   "en": "Yasushi Asada",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3727,10 +3727,10 @@
    "ptr": 8500,
    "form": "nul",
    "jp": "ティンパニ",
-   "en": "",
+   "en": "Timpani",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3740,10 +3740,10 @@
    "ptr": 8520,
    "form": "nul",
    "jp": "小竹 満里",
-   "en": "",
+   "en": "Mari Kotake",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3753,10 +3753,10 @@
    "ptr": 8540,
    "form": "nul",
    "jp": "ドラム＆スネアドラム",
-   "en": "",
+   "en": "Drums & Snare Drum",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3766,10 +3766,10 @@
    "ptr": 8560,
    "form": "nul",
    "jp": "川越 康弘",
-   "en": "",
+   "en": "Yasuhiro Kawagoe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3779,10 +3779,10 @@
    "ptr": 8580,
    "form": "nul",
    "jp": "ピアノ",
-   "en": "",
+   "en": "Piano",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3792,10 +3792,10 @@
    "ptr": 8600,
    "form": "nul",
    "jp": "坂本 英城",
-   "en": "",
+   "en": "Hideki Sakamoto",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3805,10 +3805,10 @@
    "ptr": 8640,
    "form": "nul",
    "jp": "楽譜制作",
-   "en": "",
+   "en": "Sheet Music Preparation",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3818,10 +3818,10 @@
    "ptr": 8660,
    "form": "nul",
    "jp": "瀬尾 高康",
-   "en": "",
+   "en": "Takayasu Seo",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3831,10 +3831,10 @@
    "ptr": 8680,
    "form": "nul",
    "jp": "エンジニア",
-   "en": "",
+   "en": "Engineer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3844,10 +3844,10 @@
    "ptr": 8700,
    "form": "nul",
    "jp": "河野 真人",
-   "en": "",
+   "en": "Masato Kono",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3857,10 +3857,10 @@
    "ptr": 8720,
    "form": "nul",
    "jp": "レコーディングエンジニア",
-   "en": "",
+   "en": "Recording Engineers",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3870,10 +3870,10 @@
    "ptr": 8740,
    "form": "nul",
    "jp": "藤巻 兄将",
-   "en": "",
+   "en": "Keisuke Fujimaki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3883,10 +3883,10 @@
    "ptr": 8760,
    "form": "nul",
    "jp": "高村 政貴",
-   "en": "",
+   "en": "Masaki Takamura",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3896,10 +3896,10 @@
    "ptr": 8800,
    "form": "nul",
    "jp": "アシスタントエンジニア",
-   "en": "",
+   "en": "Assistant Engineers",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3909,10 +3909,10 @@
    "ptr": 8820,
    "form": "nul",
    "jp": "込山 拓哉　井出 環　小塩 真徳　勝又 紀彦",
-   "en": "",
+   "en": "T.Komiyama, T.Ide, M.Koshio, N.Katsumata",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3948,10 +3948,10 @@
    "ptr": 8920,
    "form": "nul",
    "jp": "ミュージシャンコーディネイト",
-   "en": "",
+   "en": "Musician Coordination",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3961,10 +3961,10 @@
    "ptr": 8940,
    "form": "nul",
    "jp": "里見 勉　戸澤 亜沙香",
-   "en": "",
+   "en": "Tsutomu Satomi, Asaka Tozawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3974,10 +3974,10 @@
    "ptr": 8980,
    "form": "nul",
    "jp": "音楽アシスタントプロデューサー",
-   "en": "",
+   "en": "Assistant Music Producer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3987,10 +3987,10 @@
    "ptr": 9000,
    "form": "nul",
    "jp": "加藤 浩義",
-   "en": "",
+   "en": "Hiroyoshi Kato",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4000,10 +4000,10 @@
    "ptr": 9040,
    "form": "nul",
    "jp": "音楽アシスタントディレクター",
-   "en": "",
+   "en": "Assistant Music Director",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4013,10 +4013,10 @@
    "ptr": 9060,
    "form": "nul",
    "jp": "川越 康弘",
-   "en": "",
+   "en": "Yasuhiro Kawagoe",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4026,10 +4026,10 @@
    "ptr": 9100,
    "form": "nul",
    "jp": "BGMスペシャルサンクス",
-   "en": "",
+   "en": "BGM Special Thanks",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4039,10 +4039,10 @@
    "ptr": 9120,
    "form": "nul",
    "jp": "ユニバーサル ミュージック",
-   "en": "",
+   "en": "Universal Music",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4052,10 +4052,10 @@
    "ptr": 9140,
    "form": "nul",
    "jp": "ムジカキアラ",
-   "en": "",
+   "en": "Musica Chiara",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4065,10 +4065,10 @@
    "ptr": 9160,
    "form": "nul",
    "jp": "株式会社M&C Saatchi",
-   "en": "",
+   "en": "M&C Saatchi Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4078,10 +4078,10 @@
    "ptr": 9200,
    "form": "nul",
    "jp": "越野 民雄　羽太 こさち　広田 公",
-   "en": "",
+   "en": "Tamio Koshino, Kosachi Hata, Isao Hirota",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4091,10 +4091,10 @@
    "ptr": 9220,
    "form": "nul",
    "jp": "篠原 良　堀口 恵里　須永 優子",
-   "en": "",
+   "en": "Ryo Shinohara, Eri Horiguchi, Yuko Sunaga",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4104,10 +4104,10 @@
    "ptr": 9240,
    "form": "nul",
    "jp": "草野 洋秋　佐藤 聡　小野 加奈代",
-   "en": "",
+   "en": "Hiroaki Kusano, Satoshi Sato, Kanayo Ono",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4117,10 +4117,10 @@
    "ptr": 9300,
    "form": "nul",
    "jp": "制作協力",
-   "en": "",
+   "en": "Production Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4130,10 +4130,10 @@
    "ptr": 9320,
    "form": "nul",
    "jp": "アーク・クリエイション",
-   "en": "",
+   "en": "Arc Creation",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4143,10 +4143,10 @@
    "ptr": 9340,
    "form": "nul",
    "jp": "株式会社アーゼスト",
-   "en": "",
+   "en": "Arzest Corporation",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4156,10 +4156,10 @@
    "ptr": 9360,
    "form": "nul",
    "jp": "株式会社アバン",
-   "en": "",
+   "en": "Avant Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4169,10 +4169,10 @@
    "ptr": 9380,
    "form": "nul",
    "jp": "株式会社イッタロ",
-   "en": "",
+   "en": "Ittaro Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4182,10 +4182,10 @@
    "ptr": 9400,
    "form": "nul",
    "jp": "株式会社活劇座",
-   "en": "",
+   "en": "Katsugekiza Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4195,10 +4195,10 @@
    "ptr": 9420,
    "form": "nul",
    "jp": "株式会社キネマシトラス",
-   "en": "",
+   "en": "Kinema Citrus Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4208,10 +4208,10 @@
    "ptr": 9440,
    "form": "nul",
    "jp": "株式会社SoundRacer",
-   "en": "",
+   "en": "SoundRacer Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4221,10 +4221,10 @@
    "ptr": 9460,
    "form": "nul",
    "jp": "株式会社ジンテーゼ",
-   "en": "",
+   "en": "Synthese Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4234,10 +4234,10 @@
    "ptr": 9480,
    "form": "nul",
    "jp": "株式会社テコ",
-   "en": "",
+   "en": "Teco Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4247,10 +4247,10 @@
    "ptr": 9500,
    "form": "nul",
    "jp": "株式会社東北新社",
-   "en": "",
+   "en": "Tohokushinsha Film Corporation",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4260,10 +4260,10 @@
    "ptr": 9520,
    "form": "nul",
    "jp": "株式会社ノイジークローク",
-   "en": "",
+   "en": "noisycroak Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4273,10 +4273,10 @@
    "ptr": 9540,
    "form": "nul",
    "jp": "株式会社プレミアムエージェンシー",
-   "en": "",
+   "en": "Premium Agency Inc.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4286,10 +4286,10 @@
    "ptr": 9560,
    "form": "nul",
    "jp": "シュガーレスファクトリー",
-   "en": "",
+   "en": "Sugarless Factory",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4299,10 +4299,10 @@
    "ptr": 9580,
    "form": "nul",
    "jp": "有限会社青空商会",
-   "en": "",
+   "en": "Aozora Shokai Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4312,10 +4312,10 @@
    "ptr": 9600,
    "form": "nul",
    "jp": "有限会社クオン",
-   "en": "",
+   "en": "Quon Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4325,10 +4325,10 @@
    "ptr": 9620,
    "form": "nul",
    "jp": "有限会社スタジオ斬",
-   "en": "",
+   "en": "Studio Zan Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4338,10 +4338,10 @@
    "ptr": 9640,
    "form": "nul",
    "jp": "有限会社ハッピーハプニング",
-   "en": "",
+   "en": "Happy Happening Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4351,10 +4351,10 @@
    "ptr": 9660,
    "form": "nul",
    "jp": "（50音順）",
-   "en": "",
+   "en": "(In Japanese alphabetical order)",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4364,10 +4364,10 @@
    "ptr": 9700,
    "form": "nul",
    "jp": "QA協力",
-   "en": "",
+   "en": "QA Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4377,10 +4377,10 @@
    "ptr": 9720,
    "form": "nul",
    "jp": "株式会社デジタルハーツ",
-   "en": "",
+   "en": "Digital Hearts Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4390,10 +4390,10 @@
    "ptr": 9760,
    "form": "nul",
    "jp": "スペシャルサンクス",
-   "en": "",
+   "en": "Special Thanks",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4403,10 +4403,10 @@
    "ptr": 9780,
    "form": "nul",
    "jp": "株式会社スパイク・チュンソフト",
-   "en": "",
+   "en": "Spike Chunsoft Co., Ltd.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4416,10 +4416,10 @@
    "ptr": 9820,
    "form": "nul",
    "jp": "ＴＩＰＳスペシャルサンクス",
-   "en": "",
+   "en": "TIPS Special Thanks",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4429,10 +4429,10 @@
    "ptr": 9840,
    "form": "nul",
    "jp": "松野 泰己",
-   "en": "",
+   "en": "Yasumi Matsuno",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4442,10 +4442,10 @@
    "ptr": 9880,
    "form": "nul",
    "jp": "英訳協力",
-   "en": "",
+   "en": "English Translation Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4468,10 +4468,10 @@
    "ptr": 9940,
    "form": "nul",
    "jp": "アシスタントプロデューサー",
-   "en": "",
+   "en": "Assistant Producer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4481,10 +4481,10 @@
    "ptr": 9960,
    "form": "nul",
    "jp": "高平 香",
-   "en": "",
+   "en": "Kaori Takahira",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4494,10 +4494,10 @@
    "ptr": 10000,
    "form": "nul",
    "jp": "法務",
-   "en": "",
+   "en": "Legal Affairs",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4507,10 +4507,10 @@
    "ptr": 10020,
    "form": "nul",
    "jp": "金森 勝利　香月 麻見",
-   "en": "",
+   "en": "Katsutoshi Kanamori, Asami Katsuki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4520,10 +4520,10 @@
    "ptr": 10060,
    "form": "nul",
    "jp": "タイトルデザイン",
-   "en": "",
+   "en": "Title Design",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4533,10 +4533,10 @@
    "ptr": 10080,
    "form": "nul",
    "jp": "丸屋　教子",
-   "en": "",
+   "en": "Kyoko Maruya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4546,10 +4546,10 @@
    "ptr": 10120,
    "form": "nul",
    "jp": "パッケージデザイン／ソフトウェアマニュアル制作",
-   "en": "",
+   "en": "Package Design & Software Manual",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4559,10 +4559,10 @@
    "ptr": 10140,
    "form": "nul",
    "jp": "古田 真一",
-   "en": "",
+   "en": "Shinichi Furuta",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4572,10 +4572,10 @@
    "ptr": 10180,
    "form": "nul",
    "jp": "宣伝ディレクター",
-   "en": "",
+   "en": "Advertising Director",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4585,10 +4585,10 @@
    "ptr": 10200,
    "form": "nul",
    "jp": "臼杵 照裕",
-   "en": "",
+   "en": "Teruhiro Usuki",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4598,10 +4598,10 @@
    "ptr": 10240,
    "form": "nul",
    "jp": "広報・宣伝スタッフ",
-   "en": "",
+   "en": "PR & Advertising Staff",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4611,10 +4611,10 @@
    "ptr": 10260,
    "form": "nul",
    "jp": "平塚 浩志　大塚 七奈",
-   "en": "",
+   "en": "Hiroshi Hiratsuka, Nana Otsuka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4624,10 +4624,10 @@
    "ptr": 10280,
    "form": "nul",
    "jp": "丸屋 教子　上野 ユミ",
-   "en": "",
+   "en": "Kyoko Maruya, Yumi Ueno",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4637,10 +4637,10 @@
    "ptr": 10300,
    "form": "nul",
    "jp": "上田 圭介",
-   "en": "",
+   "en": "Keisuke Ueda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4650,10 +4650,10 @@
    "ptr": 10340,
    "form": "nul",
    "jp": "WEBサイト制作",
-   "en": "",
+   "en": "Website Production",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4663,10 +4663,10 @@
    "ptr": 10360,
    "form": "nul",
    "jp": "黒津 裕司　河野 翔",
-   "en": "",
+   "en": "Yuji Kurotsu, Sho Kono",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4676,10 +4676,10 @@
    "ptr": 10400,
    "form": "nul",
    "jp": "WEBサイト制作協力",
-   "en": "",
+   "en": "Website Production Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4689,10 +4689,10 @@
    "ptr": 10420,
    "form": "nul",
    "jp": "小平 麻美",
-   "en": "",
+   "en": "Asami Kodaira",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4702,10 +4702,10 @@
    "ptr": 10460,
    "form": "nul",
    "jp": "ソフトウェアマニュアル制作協力",
-   "en": "",
+   "en": "Software Manual Assistance",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4715,10 +4715,10 @@
    "ptr": 10480,
    "form": "nul",
    "jp": "木下 なつ美　宮佐 梨絵",
-   "en": "",
+   "en": "Natsumi Kinoshita, Rie Miyasa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4728,10 +4728,10 @@
    "ptr": 10520,
    "form": "nul",
    "jp": "営業・企画スタッフ",
-   "en": "",
+   "en": "Sales & Planning Staff",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4741,10 +4741,10 @@
    "ptr": 10540,
    "form": "nul",
    "jp": "楽山 克己 ",
-   "en": "",
+   "en": "Katsumi Rakuyama",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4754,10 +4754,10 @@
    "ptr": 10560,
    "form": "nul",
    "jp": "百田 純則　神林 友子　斎藤 圭",
-   "en": "",
+   "en": "Suminori Momota, Tomoko Kanbayashi, Kei Saito",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4767,10 +4767,10 @@
    "ptr": 10580,
    "form": "nul",
    "jp": "小栗 崇裕 　安田 未由紀　小川 理恵　",
-   "en": "",
+   "en": "Takahiro Oguri, Miyuki Yasuda, Rie Ogawa",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4780,10 +4780,10 @@
    "ptr": 10600,
    "form": "nul",
    "jp": "平田 道明　松岡 壮",
-   "en": "",
+   "en": "Michiaki Hirata, So Matsuoka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4793,10 +4793,10 @@
    "ptr": 10620,
    "form": "nul",
    "jp": "李 静佳　秋谷 紘香",
-   "en": "",
+   "en": "Jingjia Li, Hiroka Akiya",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4806,10 +4806,10 @@
    "ptr": 10680,
    "form": "nul",
    "jp": "グラフィックスーパーバイザー",
-   "en": "",
+   "en": "Graphics Supervisor",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4819,10 +4819,10 @@
    "ptr": 10700,
    "form": "nul",
    "jp": "楠田 芳晃",
-   "en": "",
+   "en": "Yoshiaki Kusuda",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4832,10 +4832,10 @@
    "ptr": 10760,
    "form": "nul",
    "jp": "テクニカルスーパーバイザー",
-   "en": "",
+   "en": "Technical Supervisor",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4845,10 +4845,10 @@
    "ptr": 10780,
    "form": "nul",
    "jp": "赤坂 泰洋",
-   "en": "",
+   "en": "Yasuhiro Akasaka",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4858,10 +4858,10 @@
    "ptr": 10900,
    "form": "nul",
    "jp": "エグゼクティブプロデューサー",
-   "en": "",
+   "en": "Executive Producer",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4871,10 +4871,10 @@
    "ptr": 10920,
    "form": "nul",
    "jp": "日野 晃博",
-   "en": "",
+   "en": "Akihiro Hino",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4884,10 +4884,10 @@
    "ptr": 11140,
    "form": "nul",
    "jp": "制作・著作",
-   "en": "",
+   "en": "Production & Copyright",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4897,10 +4897,10 @@
    "ptr": 11160,
    "form": "nul",
    "jp": "株式会社レベルファイブ",
-   "en": "",
+   "en": "LEVEL-5 Inc.",
    "max": null,
    "box": "staffroll",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

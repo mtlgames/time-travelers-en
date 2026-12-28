@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[統計/とうけい]によれば、[無職/むしょく]の[中年男性/ちゅうねんだんせい]の８９％が[過去/かこ]に[戻/もど]りたがっているらしい。ソースはネットリークス。",
-   "en": "",
+   "en": "According to statistics, 89% of unemployed middle-aged men want to go back to the past. Source: Netleaks.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

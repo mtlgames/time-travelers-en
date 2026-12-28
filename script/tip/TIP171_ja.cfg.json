@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ここでは[温度/おんど]の[低/ひく]いレーザーのことではなく、レーザー[光/こう]で[気体分子/きたいぶんし]を[絶対零度/ぜったいれいど][近/ちか]くまで[冷却/れいきゃく]することを[指/さ]している。[分子/ぶんし]などが[絶対零度/ぜったいれいど][近/ちか]くとなると、[量子/りょうし]の[特徴/とくちょう]がきわめて[顕著/けんちょ]となり、[新/あたら]しい[理論/りろん]や[実験方法/じっけんほうほう]が[発見/はっけん]される[可能性/かのうせい]がある。",
-   "en": "",
+   "en": "Here, this does not mean a laser with a low temperature, but the use of laser light to cool gas molecules to nearly absolute zero. When molecules and the like come close to absolute zero, their quantum characteristics become extremely pronounced, which may lead to the discovery of new theories and experimental methods.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

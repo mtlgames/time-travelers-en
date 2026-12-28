@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[友/とも]だちがね、[通学/つうがく]の[電車/でんしゃ]で\n[毎日/まいにち][痴漢/ちかん]に[遭/あ]って[困/こま]ってるんだって。\nなんとか[助/たす]けてあげる[方法/ほうほう]ないかな？",
-   "en": "",
+   "en": "My friend gets groped by a pervert on the train every day. How can I help her?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[捕/つか]まえて[駅員/えきいん]に[突/つ]き[出/だ]す",
-   "en": "",
+   "en": "Hand him to station staff",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[見/み]つからないよう[男装/だんそう]する",
-   "en": "",
+   "en": "Dress as a boy to hide",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "うーん……それができればいいんだけど、\nその[子/こ]、ちょっと[気/き]が[弱/よわ]いんだよね。",
-   "en": "",
+   "en": "Mmm... It'd be great if she could, but she's a bit timid.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うーん。でも、その[友/とも]だちって\nすごく[女/おんな]の[子/こ]らしい[雰囲気/ふんいき]なんだよね。",
-   "en": "",
+   "en": "Mmm. But my friend's a really girly kind of girl.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[男装/だんそう]してもバレちゃうんじゃないかな。",
-   "en": "",
+   "en": "I think they'd see through it even if she dressed as a boy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[助/たす]ける[方法/ほうほう]はないってこと？",
-   "en": "",
+   "en": "You mean there's no way to help her?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[捕/つか]まえて[駅員/えきいん]に[突/つ]き[出/だ]す",
-   "en": "",
+   "en": "Hand him to station staff",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[見/み]つからないよう[男装/だんそう]する",
-   "en": "",
+   "en": "Dress as a boy to hide",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "うーん。こうなったら[私/わたし]が[同/おな]じ[電車/でんしゃ]に[乗/の]って\n[痴漢/ちかん]を[捕/つか]まえるしかないか。",
-   "en": "",
+   "en": "Hmmm. Then I'll just have to ride the same train and catch the pervert myself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

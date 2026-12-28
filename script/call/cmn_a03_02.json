@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "やっほー！　[今/いま]、[休/やす]み[時間/じかん]なんだ。",
-   "en": "",
+   "en": "Heeey! I'm on break between classes.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "なんか[今日/きょう]、\nいつもより[頭/あたま]が[冴/さ]えてるんだよね。\nキミはどう？",
-   "en": "",
+   "en": "You know, my brain's extra sharp today. How about you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[冴/さ]えてる！",
-   "en": "",
+   "en": "Sharp as ever!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[疲/つか]れてる",
-   "en": "",
+   "en": "I'm worn out",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "そっちも[無理/むり]しないで[頑張/がんば]ってね。\nじゃあ、そろそろチャイムが[鳴/な]るから。\nまたね～。",
-   "en": "",
+   "en": "Well, do your best, but don't overdo it. The bell's about to ring. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

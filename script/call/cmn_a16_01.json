@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "あっ！ もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[友/とも]だちが[彼/かれ]と[喧嘩/けんか]したんだって。",
-   "en": "",
+   "en": "My friend had a fight with her boyfriend.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "なんかいつも[喧嘩/けんか]してるみたいなんだけど、\nそんなに[合/あ]わないなら[別/わか]れちゃえばいいのに。\nそう[思/おも]わない？",
-   "en": "",
+   "en": "They're always fighting. If they're that bad a match, why not break up? Right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[確/たし]かに",
-   "en": "",
+   "en": "Good point",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "させとけばいいんじゃない？",
-   "en": "",
+   "en": "Why not just let them fight?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ええーっ……。",
-   "en": "",
+   "en": "Whaaat...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ちゃんと[聞/き]いてよ！",
-   "en": "",
+   "en": "Listen to me, will you!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "じゃあね……。",
-   "en": "",
+   "en": "See ya...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？ [何/なに]？ どうかした？",
-   "en": "",
+   "en": "Hello? What? What's up?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "タイムトラベルの[話/はなし]だけど……",
-   "en": "",
+   "en": "About time travel...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "ロケットのことなんだけど……",
-   "en": "",
+   "en": "About rockets...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "２００２[年/ねん]の[様子/ようす]は？",
-   "en": "",
+   "en": "How are things in 2002?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "みことにお[願/ねが]い",
-   "en": "",
+   "en": "Mikoto, can I ask a favor?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[声/こえ]が[聞/き]きたくなって……",
-   "en": "",
+   "en": "Wanted to hear your voice...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ちょっと[立/た]って[見/み]せてよ",
-   "en": "",
+   "en": "Stand up and let me see",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "[何/なに]？ [話題/わだい]がないって？",
-   "en": "",
+   "en": "What? You've got nothing to talk about?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "はいはい。すいませんね。\nどうせ[私/わたし]はつまらない[人間/にんげん]ですよ。\nじゃ[話題/わだい]が[出来/でき]たらまた[電話/でんわ]してくださいな。",
-   "en": "",
+   "en": "Yeah, yeah. Sorry I'm so boring. Do call again when you've got something to say.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

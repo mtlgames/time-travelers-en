@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[今日/きょう]は[楽/たの]しかったよ。\nありがと。",
-   "en": "",
+   "en": "I had fun today. Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[楽/たの]しくなかった",
-   "en": "",
+   "en": "I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[来年/らいねん]も[一緒/いっしょ]に[行/い]けるといいね。",
-   "en": "",
+   "en": "I hope we can go together next year, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "え……そっか……。\n[付/つ]きあわせちゃったみたいで……ごめんね。",
-   "en": "",
+   "en": "Oh... I see... Sorry... for dragging you along with me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "うん。じゃあ[帰/かえ]るね。\nホントにごめん。じゃ……",
-   "en": "",
+   "en": "Yeah. I'll go home, then. I'm really sorry. Bye...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ちょっと……なんとか[言/い]ってよ！",
-   "en": "",
+   "en": "Hey... Say something!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "こちらこそ",
-   "en": "",
+   "en": "Thank you, too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[楽/たの]しくなかった",
-   "en": "",
+   "en": "I didn't have fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "（欠伸）",
-   "en": "",
+   "en": "(yawn)",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "あっ！　ごめん。さすがに[眠/ねむ]くて……。",
-   "en": "",
+   "en": "Oh! Sorry. I'm just really sleepy...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "キミもちゃんと[休/やす]むんだよ。\nあと、お[正月/しょうがつ]だからって\n[自堕落/じだらく]な[生活/せいかつ]してちゃダメだからね。",
-   "en": "",
+   "en": "You get some proper rest, too. And no lazing around just because it's New Year's.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "……じゃあ、[今日/きょう]は[本当/ほんとう]にありがとう。またね。",
-   "en": "",
+   "en": "...Well, thank you so much for today. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

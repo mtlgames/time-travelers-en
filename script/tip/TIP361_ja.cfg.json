@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "タイムトラベルが[不可能/ふかのう]であるという[証明/しょうめい]に『[現代/げんだい]に[未来/みらい]からのタイムトラベラーが[来/き]ていないから』という[説/せつ]があります。[対/たい]する[反論/はんろん]は『タイムマシンが[発明/はつめい]された[以前/いぜん]の[時間/じかん]にタイムトラベルできない。よって[現在/げんざい]に[未来/みらい]からのタイムトラベラーが[来/こ]ないのは[当然/とうぜん]である』というものです。【イシイ】",
-   "en": "",
+   "en": "One argument offered as proof that time travel is impossible goes, \"No time travelers from the future have come to the present day.\" The counterargument is, \"You cannot time travel to a time before the time machine was invented. It is therefore only natural that no time travelers from the future come to the present.\" -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

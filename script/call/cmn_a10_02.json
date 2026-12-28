@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもしぃ……。どうしたの？\n[怖/こわ]い[夢/ゆめ]でも[見/み]たの？",
-   "en": "",
+   "en": "Hellooo...? What's wrong? Did you have a bad dream?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "うん",
-   "en": "",
+   "en": "Yeah",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[別/べつ]に",
-   "en": "",
+   "en": "Not really",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]だって。[夢/ゆめ]なんて[脳/のう]がデフラグ[作業/さぎょう]\nしてるだけなんだから。ってことで、おやすみ。",
-   "en": "",
+   "en": "You'll be fine. Dreams are just your brain defragging itself. So, good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

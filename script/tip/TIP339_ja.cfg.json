@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[親/おや]は『５』を[出/だ]せば[必/かなら]ず[勝/か]てます。[逆/ぎゃく]に[子/こ]は『１』を[出/だ]せば[必/かなら]ず[負/ま]けます。[子/こ]が[親/おや]のハンデを[消/け]すには[親/おや]の『５』に『１』をぶつければ[良/よ]いのです。これを[失敗/しっぱい]すると、[子/こ]は[最大/さいだい]でも３[勝/しょう]しか[出来/でき]ません。【イシイ】",
-   "en": "",
+   "en": "The dealer always wins by playing a '5.' The player, on the other hand, always loses by playing a '1.' To cancel out the handicap, the player just has to throw that '1' at the dealer's '5.' Fail to do so, and the player can win 3 rounds at most. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

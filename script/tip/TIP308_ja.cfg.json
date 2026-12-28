@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ヒュー・エヴェレットによって[提唱/ていしょう]された[量子/りょうし][力学/りきがく]の[解釈/かいしゃく]のひとつ。[世界/せかい]はいくつか[異/こと]なる[状態/じょうたい]の[重/かさ]ね[合/あ]わせの[多/た][世界/せかい]で[成/な]り[立/た]っているが、[観測者/かんそくしゃ][自身/じしん]もそうした[世界/せかい]に[属/ぞく]しており、[自/じ][世界/せかい]と[多/た][世界/せかい]の[区別/くべつ]を[認識/にんしき]できないという[解釈/かいしゃく]。",
-   "en": "",
+   "en": "One of the interpretations of quantum mechanics, proposed by Hugh Everett. It holds that the world consists of many worlds, a superposition of a number of different states, but that the observer also belongs to one of those worlds and cannot perceive any distinction between their own world and the others.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

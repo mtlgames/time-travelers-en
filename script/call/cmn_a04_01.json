@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "もしもし？\n[今/いま]はお[昼休/ひるやす]み。[今日/きょう]はお[弁当/べんとう]なんだ。\nちゃんと[早起/はやお]きして[自分/じぶん]で[作/つく]ったんだよ。",
-   "en": "",
+   "en": "Hello? It's lunch break. I brought my own today. Got up early and made it myself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "お[母/かあ]さんは[旅行/りょこう]？",
-   "en": "",
+   "en": "Is your mom on a trip?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "お[母/かあ]さんは[寝坊/ねぼう]？",
-   "en": "",
+   "en": "Did your mom oversleep?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "えっ？　ちがうちがう。\nうちのお[母/かあ]さん、[料理/りょうり][下手/へた]なの。",
-   "en": "",
+   "en": "Huh? No, no. My mom's a terrible cook.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "っていうか、[仕事/しごと]ばっかりで\nあんまり[家/いえ]のことしなくてさ。",
-   "en": "",
+   "en": "I mean, she's always working, so she doesn't do much around the house.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "なんで[意外/いがい]そうな[目/め]で[見/み]るの？　[失礼/しつれい]だなぁ。\n[料理/りょうり]くらい[出来/でき]ます！",
-   "en": "",
+   "en": "Why do you look so surprised? How rude. I can cook, thank you very much!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "キミも[料理/りょうり]ぐらい[作/つく]れるようになってた[方/ほう]が\nいいよ。じゃ、またね～。",
-   "en": "",
+   "en": "You should learn to cook a little yourself. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

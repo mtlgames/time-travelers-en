@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[大山/おおやま]",
-   "en": "",
+   "en": "Oyama",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[太山/ふとやま]",
-   "en": "",
+   "en": "Futoyama",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[犬山/いぬやま]",
-   "en": "",
+   "en": "Inuyama",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "[天山/てんざん]",
-   "en": "",
+   "en": "Tenzan",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   }
  ]

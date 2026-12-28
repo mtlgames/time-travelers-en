@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[交番勤務時代/こうばんきんむじだい]、[神谷/かみや]は[速水/はやみ]・[鯉/こい][村/むら]のような[明/あき]らかに[怪/あや]しい[風体/ふうてい]の[男/おとこ]たちをよく[捕/つか]まえては、[職務質問/しょくむしつもん]や[所持品/しょじひん]\\n[検査/けんさ]をしていた。[見/み]た[目/め]の[怪/あや]しさや、おどおどした[応対/おうたい]の[割/わり]には、[事件/じけん]に[繋/つな]がりそうな[所持品/しょじひん]が[出/で]てくるケースは、[意外/いがい]なほど[少/すく]なかったという。",
-   "en": "",
+   "en": "In his days at a police box, Kamiya often stopped obviously suspicious-looking men like Hayami and Koimura to question them and check their belongings. For all their shady looks and nervous answers, it was surprisingly rare for them to be carrying anything that might be connected to a crime.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

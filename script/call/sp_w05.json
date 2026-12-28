@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[ＭＰ３/エムピースリー]プレーヤーって[言/い]うのが\n[流行/はや]ってるんだよ。２、３[年前/ねんまえ]から\nいろいろ[出/で]てたんだけどね。",
-   "en": "",
+   "en": "MP3 players are in right now. There've been a bunch over the last two or three years.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[去年/きょねん]の[年末/ねんまつ]にハードディスクを[搭載/とうさい]してて\nすごく[軽/かる]いやつが[発売/はつばい]されてね。",
-   "en": "",
+   "en": "Late last year, a super light one with a hard disk in it went on sale.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "クラスでみんな[欲/ほ]しがってるよ。",
-   "en": "",
+   "en": "Everyone in my class wants one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[私/わたし]もちょっと[欲/ほ]しいなって[思/おも]ったり。",
-   "en": "",
+   "en": "I'm kinda thinking I'd like one, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[主流/しゅりゅう]になるから[買/か]った[方/ほう]がいいよ",
-   "en": "",
+   "en": "Buy it. They'll be the norm",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[今/いま]は[携帯電話/けいたいでんわ]でも[音楽/おんがく]を[聞/き]けるよ",
-   "en": "",
+   "en": "Now phones play music too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "え！？ ちょっと！\nぽろっと[未来/みらい]の[情報/じょうほう][漏/も]らさないでよ。",
-   "en": "",
+   "en": "Huh!? Hey! Don't just let info about the future slip out like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うーん……。どうしようかなぁ。",
-   "en": "",
+   "en": "Hmmm... What should I do?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "でもあれ[買/か]ったら、[私/わたし]の[ＭＤ/エムディー]ライブラリ、\nどうしたらいいんだろう……。",
-   "en": "",
+   "en": "But if I buy one, what am I supposed to do with my MiniDisc library...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

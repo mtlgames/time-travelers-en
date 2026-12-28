@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ああ、キミか……。",
-   "en": "",
+   "en": "Oh, it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "さっき[取寄/とりよ]せしてた[本/ほん]が[届/とど]いたって\n[連絡/れんらく]があったんだ！",
-   "en": "",
+   "en": "I just heard that the book I ordered has come in!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "それがね？",
-   "en": "",
+   "en": "So, get this...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "あっ、ご[飯/はん]できたみたい。",
-   "en": "",
+   "en": "Oh, sounds like dinner's ready.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

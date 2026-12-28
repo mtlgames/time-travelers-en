@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "キャプチャーモードを[起動/きどう]すると、[画面/がめん][写真/しゃしん]を[撮影/さつえい]\\nすることができます。\\n[物語/ものがたり]を[進/すす]める[途中/とちゅう]、<ICON\"font_22\"><BLANK18>ボタンでモードを[起動/きどう]し、\\n<ICON\"font_22\"><BLANK18>ボタンを[押/お]したまま、<ICON\"font_18\"><BLANK18>ボタンで[撮影/さつえい]します。\\n",
-   "en": "",
+   "en": "Capture Mode lets you take screenshots. Press the <ICON\"font_22\"><BLANK18> button during the story to start it. Then, while holding the <ICON\"font_22\"><BLANK18> button, press the <ICON\"font_18\"><BLANK18> button to take a screenshot.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[撮影/さつえい]された[画面写真/がめんしゃしん]は、メモリースティックスロット\\nに[差/さ]し[込/こ]まれているメモリースティックに[保存/ほぞん]され、\\n”[ＸＭＢ/クロスメディアバー]”の「フォト」から[閲覧/えつらん]できます。\\nキャプチャーモードは<ICON\"font_22\"><BLANK18>ボタンから[手/て]を[放/はな]すと、\\n[終了/しゅうりょう]します。",
-   "en": "",
+   "en": "Screenshots are saved to the Memory Stick in the Memory Stick slot. You can view them under Photo in the XMB menu. Release the <ICON\"font_22\"><BLANK18> button to exit Capture Mode.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

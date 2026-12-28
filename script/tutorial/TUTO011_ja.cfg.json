@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ああ……また[前回/ぜんかい]と[同/おな]じように、[刑事/けいじ]さん\\nを[轢/ひ]いてしまいました。<I>",
-   "en": "",
+   "en": "Oh, no... We hit the detective again, just like last time.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "もう[一度/いちど]、[時間/じかん]を[巻/ま]き[戻/もど]しましょう。[今度/こんど]\\nこそ[蔵元/くらもと]さんにちゃんと[注意/ちゅうい]するように\\n[私/わたし]の[行動/こうどう]を[選/えら]んでください。<I>",
-   "en": "",
+   "en": "Let's turn back time once more. This time, please choose my actions so that I give Kuramoto-san a proper warning.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

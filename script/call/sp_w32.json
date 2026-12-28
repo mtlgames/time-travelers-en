@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "いやあ、よかった。よかった。",
-   "en": "",
+   "en": "Phew, what a relief. What a relief.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[何/なに]を[喜/よろこ]んでるの？",
-   "en": "",
+   "en": "What are you so glad about?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "いいことでもあった？",
-   "en": "",
+   "en": "Did something good happen?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "それがね。",
-   "en": "",
+   "en": "Well, get this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ねぇねぇ[聞/き]いて！",
-   "en": "",
+   "en": "Hey, hey, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "２０１９[年/ねん]に[小惑星/しょうわくせい]が[地球/ちきゅう]に[激突/げきとつ]するって\n[言/い]われてて、[ＮＡＳＡ/ナサ]が[観測/かんそく]と[分析/ぶんせき]を\n[続/つづ]けてたらしいんだけど。",
-   "en": "",
+   "en": "They said an asteroid would hit Earth in 2019, and NASA's been studying it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "その[結果/けっか]、[激突/げきとつ]する[可能性/かのうせい]は\nないってわかったんだって！\nいやあ、ほんとによかった。",
-   "en": "",
+   "en": "And they found there's no chance of it hitting! Phew, what a relief.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

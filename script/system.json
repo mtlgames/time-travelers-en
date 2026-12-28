@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "SAVEするための容量が足りません。\n可能ならばすでに不要なデータを削除して、\n%dkByteの空容量をつくってください。",
-   "en": "",
+   "en": "Not enough free space to save. If possible, delete data you no longer need to free up %d KB.",
    "max": 109,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "TIME TRAVELERSのシステムデータ。",
-   "en": "",
+   "en": "TIME TRAVELERS System Data",
    "max": 32,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "セーブできませんが、このままゲームを続けますか？",
-   "en": "",
+   "en": "Unable to save. Continue the game anyway?",
    "max": 48,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "タイトル画面へ戻りますか？",
-   "en": "",
+   "en": "Return to title screen?",
    "max": 26,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "TIME TRAVELERSのインストールデータ。",
-   "en": "",
+   "en": "TIME TRAVELERS Install Data",
    "max": 36,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "インストールデータの読み込みに失敗しました。\nインストールデータの使用をＯＦＦにして、\nゲーム本体データが含まれるメディアから読み込みます。",
-   "en": "",
+   "en": "Failed to load the install data. Install data will be turned OFF, and the game will load from its original media instead.",
    "max": 138,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "閉じる",
-   "en": "",
+   "en": "Close",
    "max": 6,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "正常に終了しました。",
-   "en": "",
+   "en": "Operation complete.",
    "max": 20,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "記録メディアの空き容量が不足しています。このゲームのデータをセーブするには空き容量が%dKB以上必要です。",
-   "en": "",
+   "en": "Not enough free space on the storage media. At least %d KB is required to save data for this game.",
    "max": 102,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "記録メディアの空き容量が不足しています。このゲームのデータをセーブするには空き容量があと%dKB以上必要です。",
-   "en": "",
+   "en": "Not enough free space on the storage media. At least %d KB more is required to save data for this game.",
    "max": 106,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "ユーティリティサービスの処理が強制終了されました。(00000002)",
-   "en": "",
+   "en": "The utility service was forced to quit. (00000002)",
    "max": 85,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "メモリースティック™が入っていません。(801103C1)",
-   "en": "",
+   "en": "No Memory Stick is inserted. (801103C1)",
    "max": 67,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "メモリースティック™が抜かれました。(801103C2)",
-   "en": "",
+   "en": "The Memory Stick was removed. (801103C2)",
    "max": 64,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "メモリースティック™にアクセスできません。(801103C5)",
-   "en": "",
+   "en": "Unable to access the Memory Stick. (801103C5)",
    "max": 73,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "データが壊れています。(801103C6)",
-   "en": "",
+   "en": "The data is corrupted. (801103C6)",
    "max": 43,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "データがありません。(801103C7)",
-   "en": "",
+   "en": "There is no data. (801103C7)",
    "max": 40,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": null,
    "form": "utf8",
    "jp": "メモリースティック™が抜かれました。",
-   "en": "",
+   "en": "The Memory Stick was removed.",
    "max": 54,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 4,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 6,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "スクリーン",
-   "en": "",
+   "en": "Screen",
    "max": 10,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "セーブデータが[壊/こわ]れています。\nデータを[初期化/しょきか]します。",
-   "en": "",
+   "en": "The save data is corrupted. The data will be initialized.",
    "max": 69,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[初期化/しょきか]しています。",
-   "en": "",
+   "en": "Initializing data.",
    "max": 29,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "データを[読/よ]めませんでした。\n[電源/でんげん]をＯＦＦにして、カードを[差/さ]し[込/こ]み[直/なお]してください。",
-   "en": "",
+   "en": "Unable to read the data. Turn off the power, then remove and reinsert the card.",
    "max": 112,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ロードに[失敗/しっぱい]しました。\nセーブデータが[壊/こわ]れているか、\n[別/べつ]のゲームデータです。\nデータを[消去/しょうきょ]しますか？",
-   "en": "",
+   "en": "Load failed. The save data is corrupted or belongs to another game. Delete the data?",
    "max": 135,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ロードに[失敗/しっぱい]しました。\nシステムデータが[壊/こわ]れています。\n[壊/こわ]れたデータを[消去/しょうきょ]して\nゲームを[開始/かいし]します。",
-   "en": "",
+   "en": "Load failed. The system data is corrupted. The corrupted data will be deleted and the game will start.",
    "max": 144,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "データを[書/か]けませんでした。\n[電源/でんげん]をＯＦＦにして、カードを[差/さ]し[込/こ]み[直/なお]してください。",
-   "en": "",
+   "en": "Unable to write the data. Turn off the power, then remove and reinsert the card.",
    "max": 112,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[時空混濁/じくうこんだく]を[調整中/ちょうせいちゅう]のため、\nタイムトラベルチャートとテキストログを[開/ひら]けません。\n[物語/ものがたり]を[進/すす]めてください。",
-   "en": "",
+   "en": "The Time Travel Chart and Text Log cannot be opened while the spacetime turbidity is being adjusted. Please continue the story.",
    "max": 161,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ロードに失敗しました。TT-PHONEデータが壊れています。壊れたデータを消去してゲームを開始します。",
-   "en": "",
+   "en": "Load failed. The TT Phone data is corrupted. It will be deleted and the game will start.",
    "max": 94,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "TTフォンのセーブデータ",
-   "en": "",
+   "en": "TT Phone Save Data",
    "max": 22,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "セーブしますか？",
-   "en": "",
+   "en": "Save the game?",
    "max": 16,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 4,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 6,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "テキストログはありません。",
-   "en": "",
+   "en": "The Text Log is empty.",
    "max": 26,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[保存/ほぞん]が[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Save complete.",
    "max": 42,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[保存/ほぞん]に[失敗/しっぱい]しました。",
-   "en": "",
+   "en": "Save failed.",
    "max": 40,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードの[画像/がぞう]がいっぱいなので\n[保存/ほぞん]できません。",
-   "en": "",
+   "en": "Unable to save. The SD card cannot hold any more images.",
    "max": 67,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードの[空/あ]き[容量/ようりょう]が[足/た]りません。",
-   "en": "",
+   "en": "Not enough free space on the SD card.",
    "max": 57,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードが[差/さ]されていません。",
-   "en": "",
+   "en": "No SD card is inserted.",
    "max": 35,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードが[書/か]き[込/こ]み[禁止/きんし]になっています。",
-   "en": "",
+   "en": "The SD card is write-protected.",
    "max": 59,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードを[認識/にんしき]できませんでした",
-   "en": "",
+   "en": "Unable to recognize the SD card.",
    "max": 43,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードスロットに[差/さ]されているものは\n[使/つか]えません。",
-   "en": "",
+   "en": "The card in the SD card slot cannot be used.",
    "max": 63,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ＳＤカードを[認識/にんしき]できませんでした。",
-   "en": "",
+   "en": "Unable to recognize the SD card.",
    "max": 45,
    "box": "system",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[刑事編/けいじへん]",
-   "en": "",
+   "en": "Detective",
    "max": 19,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キャスター[編/へん]",
-   "en": "",
+   "en": "Newscaster",
    "max": 19,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ルサンチ☆マン[編/へん]",
-   "en": "",
+   "en": "Ressenti☆Man",
    "max": 23,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[詐欺師編/さぎしへん]",
-   "en": "",
+   "en": "Con Artist",
    "max": 21,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[高校生編/こうこうせいへん]",
-   "en": "",
+   "en": "Student",
    "max": 27,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -646,10 +646,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "タイムトラベラー[編/へん]",
-   "en": "",
+   "en": "Time Traveler",
    "max": 25,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,10 +659,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[刑事/けいじ][編/へん]",
-   "en": "",
+   "en": "Detective",
    "max": 22,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,10 +672,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キャスター[編/へん]",
-   "en": "",
+   "en": "Newscaster",
    "max": 19,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "ルサンチ[編/へん]",
-   "en": "",
+   "en": "Ressenti",
    "max": 17,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[詐欺師/さぎし][編/へん]",
-   "en": "",
+   "en": "Con Artist",
    "max": 24,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[高校生/こうこうせい][編/へん]",
-   "en": "",
+   "en": "Student",
    "max": 30,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "タイムトラベラー[編/へん]",
-   "en": "",
+   "en": "Time Traveler",
    "max": 25,
    "box": "chapter",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,10 +737,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[神谷壮馬/かみやそうま]の[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Soma Kamiya",
    "max": 38,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[伏見雛/ふしみひな]の[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Hina Fushimi",
    "max": 34,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[犬山/いぬやま]かけるの[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Kakeru Inuyama",
    "max": 36,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -776,10 +776,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[新道究悟/しんどうきゅうご]の[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Kyugo Shindo",
    "max": 42,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,10 +789,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[深瀬有理/ふかせゆうり]の[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Yuri Fukase",
    "max": 38,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,10 +802,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[新道/しんどう]みことの[場合/ばあい]",
-   "en": "",
+   "en": "The Case of Mikoto Shindo",
    "max": 36,
    "box": "character",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,10 +828,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[運命/うんめい]の[分岐点/ぶんきてん]への\nナビゲーションを[表示/ひょうじ]しました。\n[矢印/やじるし]の[指/さ]し[示/しめ]す[方向/ほうこう]へ[行/い]ってみましょう。",
-   "en": "",
+   "en": "The way to the turning point of fate is now shown. Follow the arrow.",
    "max": 160,
    "box": "navigation",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,10 +841,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "18[時/じ][以降/いこう]は、ナビゲーションはありません。",
-   "en": "",
+   "en": "There is no navigation from 18:00 on.",
    "max": 54,
    "box": "navigation",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,10 +854,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[社会/しゃかい]",
-   "en": "",
+   "en": "Society",
    "max": 15,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,10 +867,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[科学/かがく]",
-   "en": "",
+   "en": "Science",
    "max": 13,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,10 +880,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[豆知識/まめちしき]",
-   "en": "",
+   "en": "Trivia",
    "max": 19,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,10 +893,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[流行/りゅうこう]",
-   "en": "",
+   "en": "Trends",
    "max": 17,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,10 +906,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キャラ",
-   "en": "",
+   "en": "Cast",
    "max": 6,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,10 +919,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[裏話/うらばなし]",
-   "en": "",
+   "en": "Secrets",
    "max": 17,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,10 +932,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[社会/しゃかい]",
-   "en": "",
+   "en": "Society",
    "max": 15,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,10 +945,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[科学/かがく]",
-   "en": "",
+   "en": "Science",
    "max": 13,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,10 +958,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[豆知識/まめちしき]",
-   "en": "",
+   "en": "Trivia",
    "max": 19,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,10 +971,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[流行/りゅうこう]",
-   "en": "",
+   "en": "Trends",
    "max": 17,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,10 +984,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "キャラ",
-   "en": "",
+   "en": "Cast",
    "max": 6,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,10 +997,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "[裏話/うらばなし]",
-   "en": "",
+   "en": "Secrets",
    "max": 17,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": null,
    "form": "nul",
    "jp": "いいえすえす",
-   "en": "",
+   "en": "ESS",
    "max": 12,
    "box": "tip_category",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

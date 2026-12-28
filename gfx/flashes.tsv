@@ -1,0 +1,181 @@
+# The skull's riddle and its five answers. Cells measured from the textures (the quads are stored at 1.25x or 0.5x)
+@red	-	-	font=sans-x size=23 min=18 fill=ff0000 glow=2:ff0000 clear=none	-
+@word	-	-	font=sans-x size=46 min=30 fill=ffffff glow=3:ffffffb0 tracking=2 clear=none	-
+sep/I02/psp/telop/i02a_0000_c3.xa	002	0,0,512,256	clear=alpha	-
+sep/I02/psp/telop/i02a_0000_c3.xa	002	71,0,263,29	@red size=21 tracking=2 fill=ff0000 glow=1.5:ff0000	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0000_c3.xa	002	71,30,263,29	@red size=21 tracking=2 fill=f20808 glow=1.5:f20808	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0000_c3.xa	002	71,206,263,29	@red size=21 tracking=2 fill=e01212 glow=1.5:e01212	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0000_c3.xa	002	7,77,153,63	@word fill=ffffff	WORK
+sep/I02/psp/telop/i02a_0000_c3.xa	002	7,141,153,63	@word fill=f0f0f2	WORK
+sep/I02/psp/telop/i02a_0000_c3.xa	002	167,141,153,63	@word fill=e0e0e4	WORK
+sep/I02/psp/telop/i02a_0030_c3.xa	002	0,0,512,256	clear=alpha	-
+sep/I02/psp/telop/i02a_0030_c3.xa	002	71,0,263,29	@red size=21 tracking=2 fill=ff0000 glow=1.5:ff0000	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0030_c3.xa	002	71,30,263,29	@red size=21 tracking=2 fill=f20808 glow=1.5:f20808	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0030_c3.xa	002	71,206,263,29	@red size=21 tracking=2 fill=e01212 glow=1.5:e01212	WHAT DID YOU LOSE?
+sep/I02/psp/telop/i02a_0030_c3.xa	002	7,77,153,63	@word fill=ffffff	HOPE
+sep/I02/psp/telop/i02a_0030_c3.xa	002	7,141,153,63	@word fill=f0f0f2	HOPE
+sep/I02/psp/telop/i02a_0030_c3.xa	002	167,141,153,63	@word fill=e0e0e4	HOPE
+sep/I02/psp/telop/i02a_0010_c2.xa	001	0,0,512,256	clear=alpha	-
+sep/I02/psp/telop/i02a_0010_c2.xa	001	5,5,28,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	W
+sep/I02/psp/telop/i02a_0010_c2.xa	001	26,8,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	H
+sep/I02/psp/telop/i02a_0010_c2.xa	001	41,10,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	A
+sep/I02/psp/telop/i02a_0010_c2.xa	001	55,12,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	T
+sep/I02/psp/telop/i02a_0010_c2.xa	001	76,16,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	92,17,14,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	I
+sep/I02/psp/telop/i02a_0010_c2.xa	001	100,19,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	122,23,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	Y
+sep/I02/psp/telop/i02a_0010_c2.xa	001	137,25,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	154,27,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	U
+sep/I02/psp/telop/i02a_0010_c2.xa	001	176,31,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	L
+sep/I02/psp/telop/i02a_0010_c2.xa	001	188,33,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	204,35,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	S
+sep/I02/psp/telop/i02a_0010_c2.xa	001	219,37,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	E
+sep/I02/psp/telop/i02a_0010_c2.xa	001	231,39,19,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	?
+sep/I02/psp/telop/i02a_0010_c2.xa	001	5,69,28,25	@red size=21 min=21 fill=f20808 glow=2:f20808	W
+sep/I02/psp/telop/i02a_0010_c2.xa	001	26,72,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	H
+sep/I02/psp/telop/i02a_0010_c2.xa	001	41,74,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	A
+sep/I02/psp/telop/i02a_0010_c2.xa	001	55,76,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	T
+sep/I02/psp/telop/i02a_0010_c2.xa	001	76,80,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	92,81,14,25	@red size=21 min=21 fill=f20808 glow=2:f20808	I
+sep/I02/psp/telop/i02a_0010_c2.xa	001	100,83,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	122,87,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	Y
+sep/I02/psp/telop/i02a_0010_c2.xa	001	137,89,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	154,91,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	U
+sep/I02/psp/telop/i02a_0010_c2.xa	001	176,95,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	L
+sep/I02/psp/telop/i02a_0010_c2.xa	001	188,97,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	204,99,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	S
+sep/I02/psp/telop/i02a_0010_c2.xa	001	219,101,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	E
+sep/I02/psp/telop/i02a_0010_c2.xa	001	231,103,19,25	@red size=21 min=21 fill=f20808 glow=2:f20808	?
+sep/I02/psp/telop/i02a_0010_c2.xa	001	5,133,28,25	@red size=21 min=21 fill=e01212 glow=2:e01212	W
+sep/I02/psp/telop/i02a_0010_c2.xa	001	26,136,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	H
+sep/I02/psp/telop/i02a_0010_c2.xa	001	41,138,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	A
+sep/I02/psp/telop/i02a_0010_c2.xa	001	55,140,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	T
+sep/I02/psp/telop/i02a_0010_c2.xa	001	76,144,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	92,145,14,25	@red size=21 min=21 fill=e01212 glow=2:e01212	I
+sep/I02/psp/telop/i02a_0010_c2.xa	001	100,147,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0010_c2.xa	001	122,151,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	Y
+sep/I02/psp/telop/i02a_0010_c2.xa	001	137,153,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	154,155,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	U
+sep/I02/psp/telop/i02a_0010_c2.xa	001	176,159,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	L
+sep/I02/psp/telop/i02a_0010_c2.xa	001	188,161,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0010_c2.xa	001	204,163,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	S
+sep/I02/psp/telop/i02a_0010_c2.xa	001	219,165,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	E
+sep/I02/psp/telop/i02a_0010_c2.xa	001	231,167,19,25	@red size=21 min=21 fill=e01212 glow=2:e01212	?
+sep/I02/psp/telop/i02a_0010_c2.xa	001	264,2,92,46	@word size=28 min=18 tracking=0 fill=ffffff	TIME
+sep/I02/psp/telop/i02a_0010_c2.xa	001	264,50,92,46	@word size=28 min=18 tracking=0 fill=f0f0f2	TIME
+sep/I02/psp/telop/i02a_0010_c2.xa	001	264,98,92,46	@word size=28 min=18 tracking=0 fill=e0e0e4	TIME
+sep/I02/psp/telop/i02a_0020_c4.xa	001	0,0,512,256	clear=alpha	-
+sep/I02/psp/telop/i02a_0020_c4.xa	001	5,5,28,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	W
+sep/I02/psp/telop/i02a_0020_c4.xa	001	26,8,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	H
+sep/I02/psp/telop/i02a_0020_c4.xa	001	41,10,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	A
+sep/I02/psp/telop/i02a_0020_c4.xa	001	55,12,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	T
+sep/I02/psp/telop/i02a_0020_c4.xa	001	76,16,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	92,17,14,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	I
+sep/I02/psp/telop/i02a_0020_c4.xa	001	100,19,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	122,23,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	Y
+sep/I02/psp/telop/i02a_0020_c4.xa	001	137,25,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	154,27,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	U
+sep/I02/psp/telop/i02a_0020_c4.xa	001	176,31,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	L
+sep/I02/psp/telop/i02a_0020_c4.xa	001	188,33,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	204,35,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	S
+sep/I02/psp/telop/i02a_0020_c4.xa	001	219,37,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	E
+sep/I02/psp/telop/i02a_0020_c4.xa	001	231,39,19,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	?
+sep/I02/psp/telop/i02a_0020_c4.xa	001	5,69,28,25	@red size=21 min=21 fill=f20808 glow=2:f20808	W
+sep/I02/psp/telop/i02a_0020_c4.xa	001	26,72,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	H
+sep/I02/psp/telop/i02a_0020_c4.xa	001	41,74,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	A
+sep/I02/psp/telop/i02a_0020_c4.xa	001	55,76,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	T
+sep/I02/psp/telop/i02a_0020_c4.xa	001	76,80,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	92,81,14,25	@red size=21 min=21 fill=f20808 glow=2:f20808	I
+sep/I02/psp/telop/i02a_0020_c4.xa	001	100,83,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	122,87,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	Y
+sep/I02/psp/telop/i02a_0020_c4.xa	001	137,89,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	154,91,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	U
+sep/I02/psp/telop/i02a_0020_c4.xa	001	176,95,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	L
+sep/I02/psp/telop/i02a_0020_c4.xa	001	188,97,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	204,99,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	S
+sep/I02/psp/telop/i02a_0020_c4.xa	001	219,101,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	E
+sep/I02/psp/telop/i02a_0020_c4.xa	001	231,103,19,25	@red size=21 min=21 fill=f20808 glow=2:f20808	?
+sep/I02/psp/telop/i02a_0020_c4.xa	001	5,133,28,25	@red size=21 min=21 fill=e01212 glow=2:e01212	W
+sep/I02/psp/telop/i02a_0020_c4.xa	001	26,136,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	H
+sep/I02/psp/telop/i02a_0020_c4.xa	001	41,138,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	A
+sep/I02/psp/telop/i02a_0020_c4.xa	001	55,140,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	T
+sep/I02/psp/telop/i02a_0020_c4.xa	001	76,144,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	92,145,14,25	@red size=21 min=21 fill=e01212 glow=2:e01212	I
+sep/I02/psp/telop/i02a_0020_c4.xa	001	100,147,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0020_c4.xa	001	122,151,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	Y
+sep/I02/psp/telop/i02a_0020_c4.xa	001	137,153,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	154,155,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	U
+sep/I02/psp/telop/i02a_0020_c4.xa	001	176,159,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	L
+sep/I02/psp/telop/i02a_0020_c4.xa	001	188,161,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0020_c4.xa	001	204,163,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	S
+sep/I02/psp/telop/i02a_0020_c4.xa	001	219,165,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	E
+sep/I02/psp/telop/i02a_0020_c4.xa	001	231,167,19,25	@red size=21 min=21 fill=e01212 glow=2:e01212	?
+sep/I02/psp/telop/i02a_0020_c4.xa	001	264,2,92,46	@word size=28 min=18 tracking=0 fill=ffffff	FREEDOM
+sep/I02/psp/telop/i02a_0020_c4.xa	001	264,50,92,46	@word size=28 min=18 tracking=0 fill=f0f0f2	FREEDOM
+sep/I02/psp/telop/i02a_0020_c4.xa	001	264,98,92,46	@word size=28 min=18 tracking=0 fill=e0e0e4	FREEDOM
+sep/I02/psp/telop/i02a_0040_c2.xa	001	0,0,512,256	clear=alpha	-
+sep/I02/psp/telop/i02a_0040_c2.xa	001	5,5,28,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	W
+sep/I02/psp/telop/i02a_0040_c2.xa	001	26,8,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	H
+sep/I02/psp/telop/i02a_0040_c2.xa	001	41,10,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	A
+sep/I02/psp/telop/i02a_0040_c2.xa	001	55,12,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	T
+sep/I02/psp/telop/i02a_0040_c2.xa	001	76,16,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	92,17,14,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	I
+sep/I02/psp/telop/i02a_0040_c2.xa	001	100,19,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	122,23,23,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	Y
+sep/I02/psp/telop/i02a_0040_c2.xa	001	137,25,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	154,27,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	U
+sep/I02/psp/telop/i02a_0040_c2.xa	001	176,31,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	L
+sep/I02/psp/telop/i02a_0040_c2.xa	001	188,33,24,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	204,35,22,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	S
+sep/I02/psp/telop/i02a_0040_c2.xa	001	219,37,20,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	E
+sep/I02/psp/telop/i02a_0040_c2.xa	001	231,39,19,25	@red size=21 min=21 fill=ff0000 glow=2:ff0000	?
+sep/I02/psp/telop/i02a_0040_c2.xa	001	5,69,28,25	@red size=21 min=21 fill=f20808 glow=2:f20808	W
+sep/I02/psp/telop/i02a_0040_c2.xa	001	26,72,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	H
+sep/I02/psp/telop/i02a_0040_c2.xa	001	41,74,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	A
+sep/I02/psp/telop/i02a_0040_c2.xa	001	55,76,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	T
+sep/I02/psp/telop/i02a_0040_c2.xa	001	76,80,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	92,81,14,25	@red size=21 min=21 fill=f20808 glow=2:f20808	I
+sep/I02/psp/telop/i02a_0040_c2.xa	001	100,83,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	122,87,23,25	@red size=21 min=21 fill=f20808 glow=2:f20808	Y
+sep/I02/psp/telop/i02a_0040_c2.xa	001	137,89,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	154,91,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	U
+sep/I02/psp/telop/i02a_0040_c2.xa	001	176,95,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	L
+sep/I02/psp/telop/i02a_0040_c2.xa	001	188,97,24,25	@red size=21 min=21 fill=f20808 glow=2:f20808	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	204,99,22,25	@red size=21 min=21 fill=f20808 glow=2:f20808	S
+sep/I02/psp/telop/i02a_0040_c2.xa	001	219,101,20,25	@red size=21 min=21 fill=f20808 glow=2:f20808	E
+sep/I02/psp/telop/i02a_0040_c2.xa	001	231,103,19,25	@red size=21 min=21 fill=f20808 glow=2:f20808	?
+sep/I02/psp/telop/i02a_0040_c2.xa	001	5,133,28,25	@red size=21 min=21 fill=e01212 glow=2:e01212	W
+sep/I02/psp/telop/i02a_0040_c2.xa	001	26,136,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	H
+sep/I02/psp/telop/i02a_0040_c2.xa	001	41,138,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	A
+sep/I02/psp/telop/i02a_0040_c2.xa	001	55,140,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	T
+sep/I02/psp/telop/i02a_0040_c2.xa	001	76,144,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	92,145,14,25	@red size=21 min=21 fill=e01212 glow=2:e01212	I
+sep/I02/psp/telop/i02a_0040_c2.xa	001	100,147,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	D
+sep/I02/psp/telop/i02a_0040_c2.xa	001	122,151,23,25	@red size=21 min=21 fill=e01212 glow=2:e01212	Y
+sep/I02/psp/telop/i02a_0040_c2.xa	001	137,153,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	154,155,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	U
+sep/I02/psp/telop/i02a_0040_c2.xa	001	176,159,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	L
+sep/I02/psp/telop/i02a_0040_c2.xa	001	188,161,24,25	@red size=21 min=21 fill=e01212 glow=2:e01212	O
+sep/I02/psp/telop/i02a_0040_c2.xa	001	204,163,22,25	@red size=21 min=21 fill=e01212 glow=2:e01212	S
+sep/I02/psp/telop/i02a_0040_c2.xa	001	219,165,20,25	@red size=21 min=21 fill=e01212 glow=2:e01212	E
+sep/I02/psp/telop/i02a_0040_c2.xa	001	231,167,19,25	@red size=21 min=21 fill=e01212 glow=2:e01212	?
+sep/I02/psp/telop/i02a_0040_c2.xa	001	264,2,92,46	@word size=28 min=18 tracking=0 fill=ffffff	FUTURE
+sep/I02/psp/telop/i02a_0040_c2.xa	001	264,50,92,46	@word size=28 min=18 tracking=0 fill=f0f0f2	FUTURE
+sep/I02/psp/telop/i02a_0040_c2.xa	001	264,98,92,46	@word size=28 min=18 tracking=0 fill=e0e0e4	FUTURE
+# Countdown strip: the riddle and the cage line; the digits stay
+sep/C03/psp/telop/c03a_3000_c5.xa	002	0,0,400,192	clear=alpha	-
+sep/C03/psp/telop/c03a_3000_c5.xa	002	22,0,314,32	@red size=23 tracking=2 fill=ff0000 glow=2:ff0000	WHAT DID YOU LOSE?
+sep/C03/psp/telop/c03a_3000_c5.xa	002	5,96,349,32	@red size=23 tracking=1.5 fill=ff0000 glow=2:ff0000	YOU ARE BIRDS IN A CAGE
+sep/C03/psp/telop/c03a_3000_c5.xa	002	22,32,314,32	@red size=23 tracking=2 fill=e80404 glow=2:e80404	WHAT DID YOU LOSE?
+sep/C03/psp/telop/c03a_3000_c5.xa	002	5,128,349,32	@red size=23 tracking=1.5 fill=e80404 glow=2:e80404	YOU ARE BIRDS IN A CAGE
+sep/C03/psp/telop/c03a_3000_c5.xa	002	22,64,314,32	@red size=23 tracking=2 fill=d00808 glow=2:d00808	WHAT DID YOU LOSE?
+sep/C03/psp/telop/c03a_3000_c5.xa	002	5,160,349,32	@red size=23 tracking=1.5 fill=d00808 glow=2:d00808	YOU ARE BIRDS IN A CAGE
+# Monitor screens of the effect files
+@screen	-	-	font=sans-b size=28 min=18 fill=ffffff glow=3:ffffffa0	-
+sep/M07/psp/effect/event/st07/ef_M07A_5000/ef_M07A_5000_c00300/ef_M07A_5000_c00300.xc	002	2,2,252,60	@screen	ALL SYSTEMS NORMAL
+sep/M07/psp/effect/event/st07/ef_M07A_5000/ef_M07A_5000_c00300/ef_M07A_5000_c00300.xc	001	2,2,252,60	@screen	TEST RUN IN PROGRESS
+sep/A01/psp/effect/event/st01/ef_A01A_0030/ef_A01A_0030_c05100/ef_A01A_0030_c05100.xc	008	0,33,64,31	clear=alpha	-
+sep/A01/psp/effect/event/st01/ef_A01A_0030/ef_A01A_0030_c05100/ef_A01A_0030_c05100.xc	008	0,33,64,9	font=xcond-b size=8 min=6 fill=ffffff	EVACUATION NOTICE
+sep/A01/psp/effect/event/st01/ef_A01A_0030/ef_A01A_0030_c05100/ef_A01A_0030_c05100.xc	008	0,43,64,6	font=xcond-s size=5 min=3 fill=ffffff	A serious accident may have occurred.
+sep/A01/psp/effect/event/st01/ef_A01A_0030/ef_A01A_0030_c05100/ef_A01A_0030_c05100.xc	008	0,50,64,6	font=xcond-s size=5 min=3 fill=ffffff	Follow the emergency commander's
+sep/A01/psp/effect/event/st01/ef_A01A_0030/ef_A01A_0030_c05100/ef_A01A_0030_c05100.xc	008	0,57,64,6	font=xcond-s size=5 min=3 fill=ffffff	orders and evacuate at once.

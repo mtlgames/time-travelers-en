@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "すでに[観/み]たことのあるシーンで、オートプレイを\\n[起動/きどう]した[場合/ばあい]、スキッププレイという[機能/きのう]を[使/つか]う\\nことができます。",
-   "en": "",
+   "en": "If you start Auto Play in a scene you have already seen, you can use a feature called Skip Play.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "スキッププレイを[起動/きどう]すると、まだ[観/み]たことのない\\nシーンが[出/で]てくるまで、[高速/こうそく]で[早送/はやおく]りすることが\\nできます。オートプレイが[起動/きどう]している[状態/じょうたい]で、\\n[方向/ほうこう]キーの[右/みぎ]を[押/お]し、[目盛/めもり]を４つめまで[点灯/てんとう]させて\\nください。",
-   "en": "",
+   "en": "Skip Play fast-forwards at high speed until it reaches a scene you have not seen yet. While Auto Play is ON, press right on the D-Pad until the fourth bar of the gauge lights up.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[友/とも]だちがムリなダイエットしててね。\nもうガリガリなのに、まだやめないんだよ。",
-   "en": "",
+   "en": "My friend's on a crazy diet. She's already skin and bones, and she still won't stop.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[体調/たいちょう]を[崩/くず]しそうで[心配/しんぱい]してるんだけど。",
-   "en": "",
+   "en": "I'm worried she's going to make herself sick.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "なんとかして、ご[飯/はん]とか\n[食/た]べさせるアイデアないかな？",
-   "en": "",
+   "en": "Got any ideas for getting her to eat a meal or something?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ガリガリはかわいくないと[言/い]えば？",
-   "en": "",
+   "en": "Say skin and bones isn't cute",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[美味/おい]しそうな[匂/にお]いを[嗅/か]がせれば？",
-   "en": "",
+   "en": "Let her smell something tasty",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "うーん。\nまあ、それはそうなんだけど……。\nそこは[女/おんな]の[子/こ]だからさ、やっぱり。",
-   "en": "",
+   "en": "Mmm. Well, that's true, but... She's a girl, so, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ああ。[確/たし]かに[食/た]べ[物/もの]のにおいって、\nつい[釣/つ]られちゃうよね。",
-   "en": "",
+   "en": "Ahh. True, the smell of food does tend to reel you in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "うーん。[男/おとこ]の[子/こ]にはわからない[問題/もんだい]かなあ。",
-   "en": "",
+   "en": "Hmmm. Maybe this is a girl thing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ガリガリはかわいくないと[言/い]えば？",
-   "en": "",
+   "en": "Say skin and bones isn't cute",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[美味/おい]しそうなにおいを[嗅/か]がせれば？",
-   "en": "",
+   "en": "Let her smell something tasty",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "まずは[本人/ほんにん]をその[気/き]にさせないとね。",
-   "en": "",
+   "en": "First we have to get her to want to eat.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[無理矢理/むりやり][食/た]べさせるわけにはいかないし。",
-   "en": "",
+   "en": "It's not like we can force her to eat.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "キミの[意見/いけん]も[参考/さんこう]になったよ。\n[私/わたし]、[友/とも]だちとじっくり[話/はな]してみる。",
-   "en": "",
+   "en": "Your opinion was a help, too. I'll have a good long talk with her.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 64,
    "form": "nul",
    "jp": "やっ……やめて。",
-   "en": "",
+   "en": "S-Stop... Stop it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

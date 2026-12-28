@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[一定/いってい]の[割合/わりあい]で[加速/かそく]が[増加/ぞうか]する[直線/ちょくせん]の[運動/うんどう]のこと。[等速/とうそく]\\n[直線運動/ちょくせんうんどう]は、[同/おな]じ[速度/そくど]で[動/うご]く[直線/ちょくせん]の[運動/うんどう]のことだが、[似/に]たような[言葉/ことば]なのでややこしい！",
-   "en": "",
+   "en": "Motion in a straight line in which speed increases at a constant rate. Uniform motion, on the other hand, is motion in a straight line at a constant speed. The two terms are so alike that it gets confusing!",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

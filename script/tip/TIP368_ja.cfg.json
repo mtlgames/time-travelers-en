@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ＰＣＥが[入/はい]るとすごくゲームっぽくなりますよね。でも、ＰＣＥの[導入/どうにゅう]って、かなりシナリオを[書/か]いてから[決/き]まったんです。それまでは[選択肢/せんたくし]のみのゲームでした。\\n【[北島/きたじま]】",
-   "en": "",
+   "en": "Add PCEs and it feels so much more like a game, doesn't it? But the decision to bring in PCEs actually came after a good deal of the scenario had been written. Until then, it was a game with nothing but choices. -- Kitajima",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

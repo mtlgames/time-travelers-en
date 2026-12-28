@@ -1,0 +1,21 @@
+# Boot cards (full screen, flat paper) and the title menu buttons
+@card	-	-	font=sans-m size=14 fill=ffffff align=c valign=m spacing=5 clear=fill:000000	-
+umd/psp/menu/caution.xa	000	10,100,460,150	@card	Distributing game software over the Internet\nwithout the permission of the rights holder,\nor downloading software that you know was\ndistributed illegally, is strictly prohibited by law.\nThank you for your understanding and cooperation.
+umd/psp/menu/autosave_caution.xa	000	10,110,460,130	@card fill=000000 clear=fill:ffffff	This game has an auto save feature.\nThe Memory Stick™ access lamp blinks while the game is saving.\nDo not remove the storage media or turn off\nthe power while the lamp is blinking.
+mem/psp/menu/fiction.xa	000	10,50,460,170	@card size=15	This story is a work of fiction.\nIt has no connection to any real person, organization,\ncompany, product or place.
+mem/psp/menu/a_story_with_you.xa	000	10,100,460,32	@card size=12	Produced and copyrighted by
+mem/psp/menu/a_story_with_you.xa	000	10,132,460,34	@card font=sans-s size=20	LEVEL-5 Inc.
+@button	-	-	font=sans-b size=14 fill=ffffff clear=rows	-
+@dim	-	-	@button fill=ffffff80	-
+@on	-	-	@button fill=6b6528	-
+mem/psp/menu/title_new.xa	001	72,34,124,20	@button	New Game
+mem/psp/menu/title_new.xa	001	72,62,124,20	@button	Continue
+mem/psp/menu/title_new.xa	001	72,90,124,20	@dim	New Game
+mem/psp/menu/title_new.xa	001	72,118,124,20	@dim	Continue
+mem/psp/menu/title_new.xa	001	72,146,124,20	@on	New Game
+mem/psp/menu/title_new.xa	001	72,174,124,20	@on	Continue
+mem/psp/menu/title_new.xa	001	72,206,124,20	@button	Continue
+mem/psp/menu/title_new.xa	001	72,234,124,20	@button	Install Data
+mem/psp/menu/title_new.xa	001	72,266,124,20	@dim	Continue
+mem/psp/menu/title_new.xa	001	72,294,124,20	@dim	Install Data
+mem/psp/menu/title_new.xa	001	72,325,124,20	@on	Install Data

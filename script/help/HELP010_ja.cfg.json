@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "オートセーブ[機能/きのう]をＯＮにしていた[場合/ばあい]、ゲームの\\n[進行/しんこう]が[自動/じどう]で[保存/ほぞん]されます。\\nオートセーブが[行/おこな]われているときは、[画面右上/がめんみぎうえ]に\\n<ICON\"font_25\"><BLANK48>アイコンが[表示/ひょうじ]されます。",
-   "en": "",
+   "en": "When Auto Save is ON, your progress is saved automatically. The <ICON\"font_25\"><BLANK48> icon appears at the top right of the screen during an Auto Save.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[初期状態/しょきじょうたい]ではオートセーブ[機能/きのう]はＯＮになっています。\\nセーブ[中/ちゅう]は[絶対/ぜったい]に[本体/ほんたい]の[電源/でんげん]をＯＦＦにしないよう、\\nご[注意/ちゅうい]ください。",
-   "en": "",
+   "en": "Auto Save is ON by default. Please make sure you never turn off the power while the game is saving.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

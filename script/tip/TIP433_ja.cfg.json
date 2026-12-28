@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "このブロックは、シリンダーラボの[実験/じっけん]で[発生/はっせい]するガンマ[線/せん]・[中性子線/ちゅうせいしせん]などを[遮蔽/しゃへい]するコンクリートという[設定/せってい]です。[実際/じっさい]の[粒子加速器/りゅうしかそくき]などにも[放射線/ほうしゃせん]を[遮蔽/しゃへい]するために、[鉛/なまり]のブロックなどが[準備/じゅんび]されています。【[白土/しらと]】",
-   "en": "",
+   "en": "In our setting, these blocks are concrete that shields against the gamma rays, neutron radiation and so on produced by the Cylinder Lab's experiments. Real particle accelerators and the like also have lead blocks and such on hand to shield against radiation. -- Shirato",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

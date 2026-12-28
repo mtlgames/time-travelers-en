@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "なんかアメリカで２４[時間/じかん]リアルタイムの\nテレビドラマが[話題/わだい]になってるらしいよ。",
-   "en": "",
+   "en": "Apparently there's a 24-hour real-time TV drama that's big in America.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "でもさ、２４[時間続/じかんつづ]けて[見/み]られる[人/ひと]って、\nそんなにいないんじゃない？",
-   "en": "",
+   "en": "But how many people can actually watch for 24 hours straight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[俺/おれ]は[見/み]る！！",
-   "en": "",
+   "en": "I'd watch it!!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[耐/た]えられない……",
-   "en": "",
+   "en": "I couldn't take it...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "マジ？",
-   "en": "",
+   "en": "Seriously?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そうだよね？",
-   "en": "",
+   "en": "I know, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[考/かんが]えてるの？",
-   "en": "",
+   "en": "Are you thinking about it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ばいばーい。",
-   "en": "",
+   "en": "Bye-byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

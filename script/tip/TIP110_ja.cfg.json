@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ログは[元々/もともと][航海/こうかい][日誌/にっし]のことだが、コンピューターにおいてはデータ[通信/つうしん]の[記録/きろく]や[利用/りよう]の[状況/じょうきょう]を[指/さ]す。ネットワークに[不正/ふせい]アクセスした[場合/ばあい]もログが[残/のこ]るため、ハッカーはこの[痕跡/こんせき]を[消/け]す[作業/さぎょう]を[行/おこな]うことがある。",
-   "en": "",
+   "en": "A log was originally the journal kept on a ship's voyage, but with computers it means a record of data communications or of how a system was used. Unauthorized access to a network leaves a log as well, so hackers sometimes set about erasing these traces.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

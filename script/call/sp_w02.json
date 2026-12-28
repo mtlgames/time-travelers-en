@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[静/しず]かな[日/ひ]だなぁ……。",
-   "en": "",
+   "en": "What a quiet day...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "なんかあったのか？",
-   "en": "",
+   "en": "Did something happen?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[暇/ひま]なのか？",
-   "en": "",
+   "en": "Got nothing to do?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "まあ、うちのお[正月/しょうがつ]って\n[毎年/まいとし]こんな[感/かん]じなんだけどね。",
-   "en": "",
+   "en": "Well, New Year's at my house is like this every year.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

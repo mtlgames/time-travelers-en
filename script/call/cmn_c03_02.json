@@ -9,10 +9,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ああ、キミか。",
-   "en": "",
+   "en": "Oh, it's you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ちょっと[聞/き]いてよ。",
-   "en": "",
+   "en": "Listen to this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[昨日/きのう]、[ＳＦ映画/エスエフえいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a sci-fi movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[昨日/きのう]、[恋愛映画/れんあいえいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a romance movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[昨日/きのう]、ホラー[映画/えいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a horror movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[昨日/きのう]、[戦争映画/せんそうえいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a war movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[昨日/きのう]、アクション[映画/えいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched an action movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "[昨日/きのう]、[刑事物/けいじもの]の[映画/えいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a cop movie yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[昨日/きのう]、サスペンス[映画/えいが]を[観/み]たんだけどさ。",
-   "en": "",
+   "en": "I watched a thriller yesterday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[全然/ぜんぜん]、[意味/いみ]が[分/わ]からなかったよ。",
-   "en": "",
+   "en": "It made no sense to me at all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "[全然/ぜんぜん]、[意味/いみ]が[分/わ]からなかったよ。",
-   "en": "",
+   "en": "It made no sense to me at all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "そんなに[面白/おもしろ]くなかったんだ。",
-   "en": "",
+   "en": "It wasn't all that good.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "もう、すっごいつまんなかったんだ。",
-   "en": "",
+   "en": "It was sooo boring.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "[私/わたし]にセンスが[無/な]いのかな？",
-   "en": "",
+   "en": "Do I just have no taste?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "ネットで[評判/ひょうばん]でも[調/しら]べてみようかな？",
-   "en": "",
+   "en": "Maybe I'll check the reviews online.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "もう[一回/いっかい][観/み]れば[良/よ]さが[分/わ]かるかな？",
-   "en": "",
+   "en": "Would I get it if I watched it again?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "なけなしのお[小遣/こづか]いはたいて[借/か]りたのに。",
-   "en": "",
+   "en": "And I spent the last of my allowance renting it, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[時間/じかん]の[無駄/むだ]だったな。",
-   "en": "",
+   "en": "What a waste of time.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "まぁ、いいや……。",
-   "en": "",
+   "en": "Oh, whatever...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "じゃあ[今日/きょう]はもう[切/き]るね。\n……はぁ。",
-   "en": "",
+   "en": "Okay, I'm hanging up for today. ...*Sigh*.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

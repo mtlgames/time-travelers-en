@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1930.xc:pos=65,48:　　　　　　ヒーローとして[当然/とうぜん]の[心得/こころえ]。ヒーローはいつでもサインができるようにしておかないといけないんだ！",
-   "en": "",
+   "en": "Common sense for any hero. A hero's got to be ready to sign autographs at all times!",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

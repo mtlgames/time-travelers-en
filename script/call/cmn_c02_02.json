@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "なんかさぁ……。",
-   "en": "",
+   "en": "You know...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うちのお[母/かあ]さんてさ。",
-   "en": "",
+   "en": "You know, my mom...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ニュース[番組/ばんぐみ]が[始/はじ]まると\n[目/め]がキラキラするんだよね。",
-   "en": "",
+   "en": "Her eyes light up whenever the news comes on.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[昔/むかし]の[記憶/きおく]が[無/な]いんだよ。",
-   "en": "",
+   "en": "She's got no memory of her past.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "なんか[寄付/きふ]とかすごく[沢山/たくさん]してるみたい。",
-   "en": "",
+   "en": "She seems to give an awful lot of money to charity.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "お[母/かあ]さんの[過去/かこ]に[何/なに]かあったのかな？\nタイムトラベルできたら、\nお[母/かあ]さんの[過去/かこ]を[見/み]てみたいな。",
-   "en": "",
+   "en": "Did something happen to Mom back then? If I could time travel, I'd go and see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

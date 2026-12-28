@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[馬鹿/ばか]な！　これから[家族/かぞく]を[助/たす]けに[向/む]かうのに\\nなぜ、こんな[理不尽/りふじん]な[事故/じこ]で[死/し]ななければ\\nならないんだ！<I>",
-   "en": "",
+   "en": "No way! I'm on my way to save my family! Why do I have to die in some senseless accident!?<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[神谷/かみや]の[物語/ものがたり]が[突然/とつぜん][終/お]わってしまいました。\\nですがこれは、あなたの[選択/せんたく]やＰＣＥでの\\n[操作/そうさ]のせいではありません。<I>",
-   "en": "",
+   "en": "Kamiya's story has suddenly ended. But this is not because of your choices or how you did in the PCE.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[主人公/しゅじんこう]が[複数/ふくすう]いるこのゲームでは、[１人/ひとり]\\nの[主人公/しゅじんこう]の[行動/こうどう]が、[他/ほか]の[主人公/しゅじんこう]の[運命/うんめい]に\\n[影響/えいきょう]してる[場合/ばあい]があります。<I>",
-   "en": "",
+   "en": "In this game with several main characters, the actions of one can affect the fate of another.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "[実/じつ]はこの『タイムストップ』、[原因/げんいん]は[神谷/かみや]を\\n[轢/ひ]いた[車/くるま]に[乗/の]っていたもう[１人/ひとり]の[主人公/しゅじんこう]、\\n[雛/ひな]の[行動/こうどう]にあったのです。<I>",
-   "en": "",
+   "en": "What Hina did in the van that hit Kamiya caused this 'Time Stop'. She's another main character.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "こんなときは[同/おな]じ[時間帯/じかんたい]のキャスター[編/へん]に\\nタイムトラベルしてみましょう。<I>",
-   "en": "",
+   "en": "When this happens, time travel to the Newscaster route at the same time of day.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

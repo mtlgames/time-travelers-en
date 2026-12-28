@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ねぇねぇ？\n[今日/きょう][何/なん]の[日/ひ]か[覚/おぼ]えてる？",
-   "en": "",
+   "en": "Hey, hey. Do you remember what day it is today?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[敬老/けいろう]の[日/ひ]",
-   "en": "",
+   "en": "Respect for the Aged Day",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "みことの[誕生日/たんじょうび]",
-   "en": "",
+   "en": "Your birthday, Mikoto",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "……うん、そう。\nおじいさんとおばあさんを[大切/たいせつ]にね。\nじゃあ……そう[言/い]うことで！",
-   "en": "",
+   "en": "...Yeah, that's right. Be good to your grandparents. Okay... that's that, then!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[覚/おぼ]えててくれたんだ。[嬉/うれ]しい。\nそれで[電話/でんわ]くれたんだね。",
-   "en": "",
+   "en": "You remembered. I'm so happy. So that's why you called.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "おめでとう",
-   "en": "",
+   "en": "Congratulations",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "いくつになった？",
-   "en": "",
+   "en": "How old are you now?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ううん……。なんでもない。\nじゃあ、[今日/きょう]は[切/き]るね。また。",
-   "en": "",
+   "en": "No... It's nothing. Okay, I'm hanging up for today. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "うん。ありがとう。これからもよろしくね。",
-   "en": "",
+   "en": "Yeah. Thank you. I hope you'll keep sticking with me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ん？ １７だけど。それが[何/なに]？",
-   "en": "",
+   "en": "Hm? I'm 17. What about it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "どうしたの？ [何/なん]か[言/い]いたげだけど。",
-   "en": "",
+   "en": "What's wrong? You look like you want to say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "おめでとう",
-   "en": "",
+   "en": "Congratulations",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "いくつになった？",
-   "en": "",
+   "en": "How old are you now?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[何/なに]？ ちょっと[待/ま]って！",
-   "en": "",
+   "en": "What? Hold on a sec!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "ごめん。\n[何/なん]か[呼/よ]んでるからもう[切/き]るね。",
-   "en": "",
+   "en": "Sorry. Someone's calling me, so I'm hanging up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

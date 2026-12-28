@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[主人公/しゅじんこう]の[身/み]に[何/なん]らかのトラブルが[起/お]きて、タイム\\nストップで[物語/ものがたり]が[中断/ちゅうだん]されたときなどに、[時間/じかん]を\\n[巻/ま]き[戻/もど]せるのが、この『タイムトラベルチャート』\\n[画面/がめん]です。",
-   "en": "",
+   "en": "The 'Time Travel Chart' screen lets you turn back time, for example when a main character runs into trouble and a Time Stop interrupts the story.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "タイムトラベルチャートは、[物語/ものがたり]を[進/すす]めている\\n[途中/とちゅう]で<ICON\"font_20\"><BLANK18>ボタンを[押/お]せば、いつでも[開/ひら]くこと\\nができます。",
-   "en": "",
+   "en": "You can open the Time Travel Chart at any time during the story by pressing the <ICON\"font_20\"><BLANK18> button.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[方向/ほうこう]キーでカーソルを[動/うご]かし、[次/つぎ]にプレイする\\n[主人公/しゅじんこう]と[時間/じかん]を[選/えら]びます。\\n[上下/じょうげ]で[時間/じかん]が、[左右/さゆう]で[主人公/しゅじんこう]が[切/き]り[替/か]わります。",
-   "en": "",
+   "en": "Move the cursor with the D-Pad to select the main character and time to play next. Up and down change the time, and left and right change the main character.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "タイムストップの[原因/げんいん]がどの[主人公/しゅじんこう]の、どの[時間/じかん]\\nの[行動/こうどう]にあったのかを[推理/すいり]しながら、[移動先/いどうさき]を\\n[選/えら]んでみましょう。",
-   "en": "",
+   "en": "Work out which main character did what, and when, to cause the Time Stop, then choose where to go.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

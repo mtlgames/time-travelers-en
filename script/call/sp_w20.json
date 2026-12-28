@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[銀行/ぎんこう]の[ＡＴＭ/エーティーエム]のトラブルであちこちでお[金/かね]が\n[引出/ひきだ]せなくなって[大変/たいへん]だったみたい。",
-   "en": "",
+   "en": "Bank ATMs broke down, so people all over couldn't get their money out. What a mess.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[例/たと]えば[大規模/だいきぼ]な[停電/ていでん]とかで、\nこういうことが[全/すべ]ての[銀行/ぎんこう]で[起/お]こったら\nどうなっちゃうんだろ。",
-   "en": "",
+   "en": "What if this happened to every bank, like in a massive blackout or something?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "うーん、ちょっと[怖/こわ]くなったよ。",
-   "en": "",
+   "en": "Mmm, now I'm a little scared.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

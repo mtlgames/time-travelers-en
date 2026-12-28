@@ -11,10 +11,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "スケルトン「[俺/おれ]の[名/な]は<TIP385>スケルトン</TIP>」",
-   "en": "",
+   "en": "My name is <TIP385>Skeleton</TIP>.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "＊……スケルトン？",
-   "en": "",
+   "en": "...Skeleton?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 500,
    "form": "nul",
    "jp": "スケルトン「[偽/いつわ]りの[象徴/しょうちょう]である<TIP334>[宇宙/うちゅう]エレベーター</TIP>は[破壊/はかい]させてもらった」",
-   "en": "",
+   "en": "I have destroyed the <TIP334>space elevator</TIP>, that symbol of lies.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 520,
    "form": "nul",
    "jp": "＊こいつが[宇宙/うちゅう]エレベーターを[爆破/ばくは]したのか……。",
-   "en": "",
+   "en": "So he's the one who blew up the space elevator...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 956,
    "form": "nul",
    "jp": "スケルトン「[東京/とうきょう]に[電力/でんりょく]を[供給/きょうきゅう]しているはずの[宇宙/うちゅう]エレベーターがなくなったのに、<WV140>[反吐/へど]が[出/で]るようなネオンはまだこの[街/まち]から[消/き]えてはいない<W10>」",
-   "en": "",
+   "en": "The space elevator that supposedly powers Tokyo is gone, <WV140>yet this city's sickening neon still hasn't gone out.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "スケルトン「おかしいと[思/おも]わないか？<W20>」",
-   "en": "",
+   "en": "Don't you find that strange?<W20>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 1460,
    "form": "nul",
    "jp": "＊……なに？",
-   "en": "",
+   "en": "...What?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 1808,
    "form": "nul",
    "jp": "[男/おとこ]「[新道/しんどう]、お[前/まえ]はあの[宇宙/うちゅう]エレベーターとやらが[電力/でんりょく]を[供給/きょうきゅう]していると[本当/ほんとう]に[信/しん]じているのか？」",
-   "en": "",
+   "en": "Shindo, do you really believe that so-called space elevator is supplying the power?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 2172,
    "form": "nul",
    "jp": "＊まさか……こいつ……。\\n<B>いや……そんな……。",
-   "en": "",
+   "en": "It can't be... Is he... <B>No... Surely not...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 2192,
    "form": "nul",
    "jp": "スケルトン「お[前/まえ]たちは[籠/かご]の[中/なか]の[鳥/とり]だ。[間違/まちが]った[世界/せかい]の[最後/さいご]の[夜/よる]を、ともに[楽/たの]しもうじゃないか」",
-   "en": "",
+   "en": "You are birds in a cage. Let's enjoy the last night of a world gone wrong, together.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 2616,
    "form": "nul",
    "jp": "スケルトン「[無知/むち]であることは[罪/つみ]だ。ならば、[罪/つみ]は[償/つぐな]わなけ\\nればならない」",
-   "en": "",
+   "en": "Ignorance is a sin. And sins must be atoned for.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 2636,
    "form": "nul",
    "jp": "スケルトン「[大切/たいせつ]なものを[失/うしな]った[者/もの]たちが、[今/いま]からお[前/まえ]たちに[最後/さいご]の[審判/しんぱん]を[下/くだ]す」",
-   "en": "",
+   "en": "Those who lost what mattered to them will now pass final judgment on you.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 3104,
    "form": "nul",
    "jp": "[男/おとこ]「[新道/しんどう]、[気付/きづ]いていないのか？　[俺/おれ]たちは[籠/かご]の[中/なか]の[鳥/とり]だ」",
-   "en": "",
+   "en": "Shindo, haven't you noticed? We're birds in a cage.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 3400,
    "form": "nul",
    "jp": "スケルトン「[今日/きょう]は[世界/せかい]が[終/お]わるにはいい[日/ひ]だ」",
-   "en": "",
+   "en": "Today is a good day for the world to end.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 3668,
    "form": "nul",
    "jp": "[新道/しんどう]「<WV25>……[生/い]きていたのか<W10>」",
-   "en": "",
+   "en": "<WV25>...So you survived.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 3688,
    "form": "nul",
    "jp": "＊……[甲斐/かい]だ。\\n<B>あいつは[甲斐/かい][駿介/しゅんすけ]に[間違/まちが]いない。",
-   "en": "",
+   "en": "...It's Kai. <B>That is Shunsuke Kai, without a doubt.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 3708,
    "form": "nul",
    "jp": "＊しかし、[一体/いったい]、どうして？",
-   "en": "",
+   "en": "But why? How?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "テレビ[業界/ぎょうかい]の[好不況/こうふきょう]にかかわらず、[下請/したう]け[製作会社/せいさくがいしゃ]の[収益/しゅうえき]は[毎年/まいとし][過去/かこ][最低/さいてい][記録/きろく]を[更新/こうしん]し[続/つづ]けている。",
-   "en": "",
+   "en": "Whether the TV industry is booming or in a slump, the earnings of its subcontracted production companies go on setting new record lows every year.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

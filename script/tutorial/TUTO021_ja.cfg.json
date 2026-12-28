@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "なんてことだ……。ここまで[来/き]て[爆破/ばくは]テロ\\nを[止/と]められないなんて……。<I>",
-   "en": "",
+   "en": "Damn it all... We made it this far, and I can't stop the bombing...<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[一瞬/いっしゅん]でいい。[突入前/とつにゅうまえ]にハンドルを[奪/うば]うよう\\nに[操作/そうさ]してくれ。そうすれば[次/つぎ]は[犠牲者/ぎせいしゃ]を\\n[出/だ]さずにバスを[止/と]めてやる！<I>",
-   "en": "",
+   "en": "Just for a second. Have me grab the wheel before we hit. Then I'll stop this bus without a single victim!<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

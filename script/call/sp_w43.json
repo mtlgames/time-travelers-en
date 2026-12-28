@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "ない！ [何/なん]にもない。",
-   "en": "",
+   "en": "Nope! Not a thing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "……でも、[今日/きょう]この[後/あと]、\n[何/なに]も[起/お]こらないとも[限/かぎ]らないけどね。",
-   "en": "",
+   "en": "...But who's to say nothing will happen later today?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

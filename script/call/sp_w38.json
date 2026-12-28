@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[副担任/ふくたんにん]の[先生/せんせい]が[産休/さんきゅう]に[入/はい]ったんだけどさ。\n[聞/き]いてよ。",
-   "en": "",
+   "en": "So, our assistant homeroom teacher went on maternity leave. Listen to this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[代/か]わりにきた[先生/せんせい]の[声/こえ]が[α波/アルファは]みたいでさ。",
-   "en": "",
+   "en": "The teacher who came in to cover has a voice like alpha waves.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[抑揚/よくよう]のない[低/ひく]い[声/こえ]で、[聞/き]いているうちに、\nうとうと、うとうとって。\n[猛烈/もうれつ]な[睡魔/すいま]に[襲/おそ]われちゃうんだよね。",
-   "en": "",
+   "en": "It's so low and flat, I start nodding off... nodding off... I can barely keep my eyes open!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "もう……[困/こま]っちゃうよ。あの[声/こえ]。",
-   "en": "",
+   "en": "Geez... What am I supposed to do with that voice?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

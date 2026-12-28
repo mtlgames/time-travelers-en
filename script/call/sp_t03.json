@@ -9,10 +9,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "[何/なに]か[手/て]がかりになる[論文/ろんぶん]とかない？",
-   "en": "",
+   "en": "Any papers that might help?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1296,
    "form": "nul",
    "jp": "[何/なに]か[手/て]がかりになる[論文/ろんぶん]とかない？",
-   "en": "",
+   "en": "Any papers that might help?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "[時間/じかん]と[空間/くうかん]を[考/かんが]える[上/うえ]でアインシュタインの\n[相対性理論/そうたいせいりろん]は[無視/むし]できないの。",
-   "en": "",
+   "en": "When it comes to time and space, you can't ignore Einstein's theory of relativity.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1328,
    "form": "nul",
    "jp": "なんで？",
-   "en": "",
+   "en": "Why?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1344,
    "form": "nul",
    "jp": "そうだよね",
-   "en": "",
+   "en": "Yeah, you're right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "おっ！ キミ[判/わか]ってるね。",
-   "en": "",
+   "en": "Ooh! You know your stuff.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "んー、[難/むずか]しいかな？",
-   "en": "",
+   "en": "Mmm, is this too hard?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "まぁ、ちょっと[聞/き]いて。",
-   "en": "",
+   "en": "Well, just listen for a bit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "ニュートン[力学/りきがく]では[宇宙/うちゅう]のどこでも\n[時間/じかん]の[流/なが]れは[同/おな]じだった。",
-   "en": "",
+   "en": "In Newtonian mechanics, time flowed the same everywhere in the universe.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "でも、アインシュタインは、\n[真空中/しんくうちゅう]の[光速/こうそく]こそが[不変/ふへん]で、[時間/じかん]と[空間/くうかん]は\nそれに[合/あ]わせて[変換/へんかん]されると[考/かんが]えたの。",
-   "en": "",
+   "en": "But Einstein said light speed in a vacuum is constant, and time and space adjust to it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "それで[時空/じくう]の[概念/がいねん]が[大/おお]きく[変/か]わったわけ。",
-   "en": "",
+   "en": "That's what totally changed the concept of spacetime.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1376,
    "form": "nul",
    "jp": "アインシュタイン[天才/てんさい]！",
-   "en": "",
+   "en": "Einstein's a genius!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1392,
    "form": "nul",
    "jp": "ニュートンはバカ？",
-   "en": "",
+   "en": "So Newton was dumb?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "まぁね。[天才/てんさい]の[代名詞/だいめいし]みたいな[人/ひと]だし……。",
-   "en": "",
+   "en": "Well, yeah. His name's practically another word for genius...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "でもさ。",
-   "en": "",
+   "en": "But, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "……[私/わたし]が[言/い]いたいのは、\nそういうことじゃなくって。まあ、[聞/き]いて。",
-   "en": "",
+   "en": "...That's not what I'm trying to say. Just listen, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "でもさ。",
-   "en": "",
+   "en": "But, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "[相対性理論/そうたいせいりろん]だって、\n[何/なに]も[無/な]いところから\nポンと[出/で]たわけじゃないの。",
-   "en": "",
+   "en": "Even the theory of relativity didn't just pop up out of nothing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "ガリレオの[相対性原理/そうたいせいげんり]やニュートン[力学/りきがく]が\nしっかりあった[上/うえ]で、アインシュタインが\n[導/みちび]き[出/だ]したものなんだよ。",
-   "en": "",
+   "en": "Einstein worked it out by building on Galileo's principle of relativity and Newton.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "だからアインシュタインの[相対性理論/そうたいせいりろん]を[土台/どだい]に\n[過去/かこ]への[情報伝達/じょうほうでんたつ]やタイムトラベルを[可能/かのう]に\nする[理論/りろん]を[誰/だれ]かが[導/みちび]き[出/だ]すかもしれない。",
-   "en": "",
+   "en": "Building on Einstein, a theory for time travel or messages to the past may come.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "そんな[理論/りろん]が[生/う]まれたら、\n[私/わたし]たちのこの[時空/じくう]を[超/こ]えたやり[取/と]りも、\n[当/あ]たり[前/まえ]のことになるかもよ。",
-   "en": "",
+   "en": "If they do, our little chats across time and space might become totally normal.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 1056,
    "form": "nul",
    "jp": "[問題/もんだい]はまだそんな[理論/りろん]を、\n[人類/じんるい]が[導/みちび]きだしていないということで……",
-   "en": "",
+   "en": "The problem is, humanity hasn't come up with that theory yet...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "もしかしたら、この[携帯/けいたい]を[分解/ぶんかい]したら、\n[中/なか]から[超光速転送装置/ちょうこうそくてんそうそうち]が[出/で]てきたりするかも。",
-   "en": "",
+   "en": "Maybe if I took this phone apart, a faster-than-light transmitter would pop out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "そして、そこから[私/わたし]がタイムトラベル[理論/りろん]を\n[導/みちび]き[出/だ]すの！",
-   "en": "",
+   "en": "And from that, I'd work out the theory of time travel!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 1424,
    "form": "nul",
    "jp": "[頑張/がんば]って！",
-   "en": "",
+   "en": "You can do it!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1440,
    "form": "nul",
    "jp": "それは[無理/むり]じゃない？",
-   "en": "",
+   "en": "Isn't that impossible?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "うん。ありがと……。",
-   "en": "",
+   "en": "Yeah. Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "ふーんだ！",
-   "en": "",
+   "en": "Hmph!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "そんなのやってみないと[分/わ]からないじゃない！",
-   "en": "",
+   "en": "You never know until you try!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,10 +581,10 @@
    "ptr": 1184,
    "form": "nul",
    "jp": "……でも、この[携帯/けいたい]、[分解/ぶんかい]したら\n[絶対/ぜったい][元/もと]に[戻/もど]せないと[思/おも]うんだよね。",
-   "en": "",
+   "en": "...But if I took this phone apart, I bet I'd never get it back together.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "だから、[我慢/がまん]してるんだ。\nだって、[元/もと]に[戻/もど]せなくなったら、\nキミとも[話/はなし]ができなくなるし……",
-   "en": "",
+   "en": "So I'm holding back. I mean, if I couldn't fix it, I couldn't talk to you anymore...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

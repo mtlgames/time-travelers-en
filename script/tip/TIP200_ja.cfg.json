@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1900.xc:pos=50,50:[名前/なまえ]の[通/とお]り、カード[形状/けいじょう]の[鍵/かぎ]。[種類/しゅるい]は[様々/さまざま]だが、[代表的/だいひょうてき]なものとして、カードに[埋/う]め[込/こ]まれた[IC/アイシー]チップとドアの[鍵/かぎ][装置/そうち]で[情報/じょうほう]の[受/う]け[渡/わた]しを[行/おこな]うことで[開錠/かいじょう]を[行/おこな]うタイプがある。いくつかの[原理/げんり]を[複合/ふくごう]させて、セキュリティーを[高/たか]めたハイブリッド[型/がた]もある。",
-   "en": "",
+   "en": "As the name says, a key in the form of a card. There are various kinds, but in a typical one, an IC chip embedded in the card exchanges information with the lock on the door to open it. There are also hybrid types that combine several principles for greater security.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

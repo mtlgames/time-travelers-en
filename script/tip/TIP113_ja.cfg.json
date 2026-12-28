@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1070.xc:pos=60,50:[不景気/ふけいき]による[業績悪化/ぎょうせきあっか]を[受/う]け、テレビファイ　　ブは[経費/けいひ]でのタクシー[帰宅/きたく]を[全面禁止/ぜんめんきんし]にし\\n　　　た。[人気女子/にんきじょし]アナが[電車通勤/でんしゃつうきん]しているという[噂/うわさ]はすぐに[広/ひろ]まり、ストーカー[被害/ひがい]が[続出/ぞくしゅつ]。テレビファイブはスタンガンを[購入/こうにゅう]して[配布/はいふ]した。",
-   "en": "",
+   "en": "When business suffered in the recession, TV Five completely banned taking taxis home on expenses. Word quickly spread that popular announcers were commuting by train, and one after another fell victim to stalkers. TV Five bought stun guns and handed them out.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

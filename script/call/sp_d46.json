@@ -9,10 +9,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "わぁ……[結構/けっこう][人/ひと]いるね……",
-   "en": "",
+   "en": "Wow... There's quite a crowd...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "あっ！\nもうカウントダウンかぁ……。\nいいタイミングで[着/つ]いたね。",
-   "en": "",
+   "en": "Oh! The countdown already... We got here right on time.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "ハッピーニューイヤー！",
-   "en": "",
+   "en": "Happy New Year!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[明/あ]けましておめでとう",
-   "en": "",
+   "en": "Best wishes for the new year",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[珍/めずら]しくノリノリだね。",
-   "en": "",
+   "en": "You're really into it, for once.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ちょっとぉ～！\nタイミング[逃/のが]しちゃったじゃん！\nもう！　[仕方/しかた]ないなぁ……",
-   "en": "",
+   "en": "Heyyy! I missed my chance! Geez! Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[明/あ]けましておめでとう！　[今年/ことし]もよろしくね。",
-   "en": "",
+   "en": "Happy New Year! I'm looking forward to another year with you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "キミとの[非日常的/ひにちじょうてき]な[出会/であ]いから\nかなり[充実/じゅうじつ]した[日々/ひび]を[過/す]ごせてます。",
-   "en": "",
+   "en": "Ever since we met in such an unusual way, my life has been so much richer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thank you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "なんだよ、[急/きゅう]に[改/あらた]まって……",
-   "en": "",
+   "en": "Why so formal suddenly?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "こちらこそ、ありがとう",
-   "en": "",
+   "en": "I should be thanking you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "……あれ？　もしかして、[照/て]れてる？",
-   "en": "",
+   "en": "...Huh? Are you blushing, by any chance?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "そっかそっか……。\nお[互/たが]いに[感謝/かんしゃ]の[気持/きも]ちを[持/も]ってるなら\nそれは[幸/しあわ]せな[関係/かんけい]だよね。",
-   "en": "",
+   "en": "I see, I see... If we're both grateful to each other, that's a happy relationship.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ちょっと、[聞/き]いてる？\n[私/わたし]、[今/いま]すごくいいこと[言/い]ったんですけど？",
-   "en": "",
+   "en": "Hey, are you listening? I just said something really good, you know?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "ま、[感謝/かんしゃ]の[気持/きも]ちなんて\n[押/お]しつけたって[仕方/しかた]ないけどね……",
-   "en": "",
+   "en": "Well, there's no point forcing my gratitude on you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "さて……",
-   "en": "",
+   "en": "Now, then...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[初日/はつひ]の[出/で]を[見/み]るにはこの[長/なが]～い[階段/かいだん]を\n[登/のぼ]らないといけないわけですが……。",
-   "en": "",
+   "en": "To see the first sunrise, we have to climb this looong flight of stairs...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "まだまだ[時間/じかん]もあるしのんびり[登/のぼ]ろっか。",
-   "en": "",
+   "en": "We've still got plenty of time, so let's take it slow.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "　　フェードアウト→時間進行",
-   "en": "",
+   "en": "Fade out -> time passes",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

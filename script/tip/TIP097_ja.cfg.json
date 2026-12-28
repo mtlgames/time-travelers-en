@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "２０１２[年現在/ねんげんざい]の[道路交通法/どうろこうつうほう]では、[自転車/じてんしゃ]の[乗車人数/じょうしゃにんずう]は\\n[１人/ひとり]と[決/き]まっている。[２人/ふたり][乗/の]りは[危険/きけん]なので、[真似/まね]しな\\nいように！",
-   "en": "",
+   "en": "Under the Road Traffic Act as of 2012, only one person may ride on a bicycle. Riding double is dangerous, so do not try this yourself!",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

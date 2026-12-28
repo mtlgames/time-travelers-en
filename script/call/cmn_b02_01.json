@@ -9,10 +9,10 @@
    "ptr": 64,
    "form": "nul",
    "jp": "ちょっと！ やめてよ！\n[話/はなし][聞/き]く[気/き]ないでしょう？\nもういいよ！ じゃあね！",
-   "en": "",
+   "en": "Hey! Cut that out! You're not even listening, are you? That's it! Goodbye!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

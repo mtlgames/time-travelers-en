@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "はーい。",
-   "en": "",
+   "en": "Yeees?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[好/す]きなアーティストの[新/あたら]しいアルバムが\n[発売/はつばい]されたんだよね。\nこれから[買/か]いに[行/い]くんだ。",
-   "en": "",
+   "en": "An artist I like has a new album out. I'm just off to buy it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "よかったね",
-   "en": "",
+   "en": "That's great",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "うんっ。",
-   "en": "",
+   "en": "Yep.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ばいばい。",
-   "en": "",
+   "en": "Bye-bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

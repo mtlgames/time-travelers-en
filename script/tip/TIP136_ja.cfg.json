@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『ちょっとイタズラしちゃえ！』[程度/ていど]の、[軽/かる]い[出来心/できごころ]。\\nただし、[今回/こんかい]の[神谷/かみや]のように、[軽/かる]い[気持/きも]ちでやったことが[思/おも]わぬ[事態/じたい]を[招/まね]き、[更/さら]には[自分/じぶん]に[返/かえ]ってくることも\\nある。",
-   "en": "",
+   "en": "A passing whim, on the level of 'I'll just play a little prank!'\\nHowever, as with Kamiya this time, something done lightly can lead to an unexpected situation, and even come back to haunt you.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

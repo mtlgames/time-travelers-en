@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[警察/けいさつ]の[階級/かいきゅう]で、[現場/げんば]の[責任者的/せきにんしゃてき]なポジションを[担/にな]う[場合/ばあい]が[多/おお]い。[捜査経験/そうさけいけん]が[長/なが]いベテランの[野中/のなか]は[現場/げんば]に[対/たい]するこだわりが[強/つよ]く、[警部/けいぶ]への[昇任試験/しょうにんしけん]を[断/ことわ]り、[ＥＳＳ内/イーエスエスない]の[捜査班/そうさはん]のリーダーを[務/つと]めている。",
-   "en": "",
+   "en": "A police rank, often held by the person in charge at the scene. Nonaka, a veteran investigator, is so devoted to working in the field that he has turned down the promotion exam for inspector, and serves as the leader of an investigation squad within ESS.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

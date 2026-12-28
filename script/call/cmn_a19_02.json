@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "ふぉひもひ……？",
-   "en": "",
+   "en": "Hehwo...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ふぁ～……",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "なんか、いくら[寝/ね]ても[眠/ねむ]いんだよね。",
-   "en": "",
+   "en": "I'm sleepy no matter how much I sleep.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[無理/むり]しないで[寝/ね]れば？",
-   "en": "",
+   "en": "Don't push it. Get some sleep",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[緊張感/きんちょうかん]が[足/た]りないんじゃ？",
-   "en": "",
+   "en": "Maybe you're too relaxed?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "んーと……。",
-   "en": "",
+   "en": "Ummm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "そうかな？",
-   "en": "",
+   "en": "You think so?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ふぁ～ぁ……",
-   "en": "",
+   "en": "*Yaaa-awn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ハァ……",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ごめん。もう[眠/ねむ]いや。",
-   "en": "",
+   "en": "Sorry. I'm too sleepy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "また……ね。",
-   "en": "",
+   "en": "Talk to you... later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[本作/ほんさく]では、[１人/ひとり]の[主人公/しゅじんこう]の[行動/こうどう]が、[他/ほか]の[主人公/しゅじんこう]の\\n[運命/うんめい]に[影響/えいきょう]を[及/およ]ぼすことがあります。たとえば、\\n５[分前/ふんまえ]にキャスター[編/へん]で[雛/ひな]が[石/いし]を[蹴/け]ったせいで、\\n[刑事編/けいじへん]の[神谷/かみや]がその[石/いし]につまずき、[事故/じこ]に[遭/あ]う\\nといったことが[起/お]こるのです。",
-   "en": "",
+   "en": "One main character's actions can affect another's fate. If Hina kicks a stone in the Newscaster route, Kamiya may trip on it in the Detective route five minutes later and get hurt.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "このように、[他/ほか]の[主人公/しゅじんこう]からの[間接的/かんせつてき]な[影響/えいきょう]で、\\nそれまでにあなたが[選/えら]んだ[選択肢/せんたくし]やＰＣＥでの\\n[操作/そうさ]とは[無関係/むかんけい]に、[物語/ものがたり]が[突然/とつぜん]、[悲劇/ひげき]の[結末/けつまつ]を\\n[迎/むか]えてしまう[場合/ばあい]があります。\\n",
-   "en": "",
+   "en": "Because of such indirect effects from other main characters, the story may suddenly come to a tragic end, regardless of the choices you made or how you did in PCEs.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "そんなときはタイムトラベルチャートを[使/つか]い、\\n[他/ほか]の[主人公/しゅじんこう]の[物語/ものがたり]に[移動/いどう]しましょう。\\n[原因/げんいん]となった[他/ほか]の[主人公/しゅじんこう]の[行動/こうどう]を[正/ただ]しく[変更/へんこう]する\\nと、『[ＴＩＭＥ　ＳＴＯＰ/タイムストップ][解除/かいじょ]』と[表示/ひょうじ]され、\\n[物語/ものがたり]の[続/つづ]きが[楽/たの]しめるようになります。",
-   "en": "",
+   "en": "If so, use the Time Travel Chart to go to another main character's story. Correct the action that caused it, and 'TIME STOP lifted!' appears. You can then continue the story.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "[思/おも]わぬ[形/かたち]で[絡/から]みあう[主人公/しゅじんこう]たちの[運命/うんめい]の[糸/いと]を[操/あやつ]り\\nながら、[様々/さまざま]な[要因/よういん]で[発生/はっせい]するタイムストップを\\n[解決/かいけつ]していってください。",
-   "en": "",
+   "en": "Guide the threads of fate that tie the main characters together in unexpected ways, and resolve the Time Stops that arise from all kinds of causes.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

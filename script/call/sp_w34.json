@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "ベータのビデオテープがとうとう[生産終了/せいさんしゅうりょう]\nなんだって。[私/わたし]、ファンだったんだけどな……。",
-   "en": "",
+   "en": "They're finally ending production of Betamax tapes. And I was such a fan...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[性能/せいのう]よりも[普及率/ふきゅうりつ]とか[価格競争/かかくきょうそう]で\n[主流/しゅりゅう]が[決/き]まっちゃうのって、\n[開発者/かいはつしゃ]とか[研究者/けんきゅうしゃ]にとっては[寂/さび]しいよね。",
-   "en": "",
+   "en": "Share and price beat performance. That's sad for developers and researchers.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

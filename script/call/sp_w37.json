@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[私/わたし]がよく[行/い]く[喫茶店/きっさてん]で『パフェ２００２』って\n[新/しん]メニューが[出/で]てたんだよ。",
-   "en": "",
+   "en": "The cafe I always go to had a new item on the menu, the 'Parfait 2002.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "さっそく[食/た]べてきたんだけど\nさて、このパフェ、\nいったいどんなパフェでしょう？",
-   "en": "",
+   "en": "I went right ahead and tried it. So, what kind of parfait do you think it is?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "２００２[種/しゅ]のフルーツ？",
-   "en": "",
+   "en": "With 2002 kinds of fruit?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "２００２[円/えん]のパフェ？",
-   "en": "",
+   "en": "A parfait for 2002 yen?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "それは[凄/すご]く[魅力的/みりょくてき]だね。\nでも[果物/くだもの]って、そんなに[種類/しゅるい]あったっけ。",
-   "en": "",
+   "en": "That does sound super tempting. But are there even that many kinds of fruit?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[高/たか]い！ [私/わたし]のお[小遣/こづか]いじゃ[無理/むり]だよ。",
-   "en": "",
+   "en": "Expensive! I could never afford that on my allowance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[想像/そうぞう]も[付/つ]かないか……",
-   "en": "",
+   "en": "You can't even imagine, huh...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "……[正解/せいかい]は。\nただの[大盛/おおも]りフルーツパフェでした。",
-   "en": "",
+   "en": "...And the answer is: just an extra-large fruit parfait.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "えっ、[何/なに]？ ガッカリだって？\nそりゃそうだよ。\n[食/た]べた[私/わたし]もガッカリだったんだから。",
-   "en": "",
+   "en": "Huh, what? What a letdown? Well, yeah. I ate it, and I was let down, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

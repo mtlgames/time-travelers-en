@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[本来/ほんらい]は[恒星/こうせい]が[自/みずか]らの[重力/じゅうりょく]に[耐/た]え[切/き]れず、[崩壊/ほうかい]してしまう[現象/げんしょう]。ここでは[何/なん]らかの[重力異常/じゅうりょくいじょう]を[利用/りよう]して、ブラックホールのような[領域/りょういき]を[疑似的/ぎじてき]に[発生/はっせい]させることの[比喩的/ひゆてき][表現/ひょうげん]と[思/おも]われる。",
-   "en": "",
+   "en": "Properly speaking, the phenomenon in which a star can no longer bear its own gravity and collapses. Here it is probably a figure of speech for using some gravitational anomaly to artificially create a region resembling a black hole.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

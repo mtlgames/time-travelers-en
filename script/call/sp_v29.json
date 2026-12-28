@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "あっ！ もしもし？",
-   "en": "",
+   "en": "Oh! Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[今日/きょう]、うちの[学校/がっこう]、[文化祭/ぶんかさい]だったんだよ。",
-   "en": "",
+   "en": "Today was my school's culture festival.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[一般/いっぱん]の[人/ひと]たちが[校内/こうない]にたくさんいるって、\nすごい[不思議/ふしぎ]な[光景/こうけい]だよね。",
-   "en": "",
+   "en": "It's such a strange sight, having so many outsiders in the school.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "うちのクラスはお[化/ば]け[屋敷/やしき]を[出店/しゅってん]したんだけど\nこれが[大好評/だいこうひょう]で、[楽/たの]しかったなぁ。",
-   "en": "",
+   "en": "My class ran a haunted house, and it was a huge hit. That was so fun.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[文化祭/ぶんかさい]の[前後/ぜんご]って、\nクラスの[結束/けっそく]が[無駄/むだ]に[固/かた]まるんだよね。",
-   "en": "",
+   "en": "Around the culture festival, a class gets ridiculously close-knit, doesn't it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "でも、その[雰囲気/ふんいき]がなんか[好/す]きなんだよ。",
-   "en": "",
+   "en": "But I kinda like that mood.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "キミにもあった？ そういうこと。",
-   "en": "",
+   "en": "Did you ever have anything like that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "みんなで[学校/がっこう]に[泊/と]まった",
-   "en": "",
+   "en": "We all slept at school",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "あまり[協力/きょうりょく]しなかった",
-   "en": "",
+   "en": "I didn't help out much",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "やっぱり。\n[非日常/ひにちじょう]って、すごく[記憶/きおく]に[残/のこ]るよね。",
-   "en": "",
+   "en": "I knew it. Things out of the ordinary really stay in your memory, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[冷静/れいせい]に[見/み]ると\n『そこまで[頑張/がんば]ること？』って[感/かん]じなのにね。",
-   "en": "",
+   "en": "Even though, if you stop and look, it's like, 'Is this worth trying so hard for?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "でも[頑張/がんば]らなきゃいけないことより\nそうでもないことに[努力/どりょく]を[費/つい]やした[方/ほう]が\n[思/おも]い[出/で]に[残/のこ]る[気/き]がする。",
-   "en": "",
+   "en": "But I feel like working hard on things you don't have to do stays with you more.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "そっか……なんかもったいない[気/き]がするな。",
-   "en": "",
+   "en": "I see... That seems like kind of a waste.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "でも[周囲/しゅうい]の[環境/かんきょう]にもよるよね。\nうちのクラスはこういうの、みんな[好/す]きだから。",
-   "en": "",
+   "en": "But it depends on the people around you, too. My class all loves this stuff.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "あれ？ [思/おも]い[出/だ]してる？ どうだった？",
-   "en": "",
+   "en": "Huh? Are you thinking back? How was it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "みんなで[学校/がっこう]に[泊/と]まった",
-   "en": "",
+   "en": "We all slept at school",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "あまり[協力/きょうりょく]しなかった",
-   "en": "",
+   "en": "I didn't help out much",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "あ、そろそろ[後夜祭/こうやさい]が[始/はじ]まるよ。\n[行/い]かなきゃ。またね。",
-   "en": "",
+   "en": "Oh, the closing party's about to start. I've gotta go. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip2710.xc:pos=50,36:コンポジション[４/フォー]。アメリカ\\n　[軍/ぐん]を[始/はじ]めとして、[世界/せかい][中/じゅう]の[軍隊/ぐんたい]で[使用/しよう]されている[可塑性/かそせい][混合/こんごう][爆薬/ばくやく]（プラスチック[爆薬/ばくやく]）。[極/きわ]めて[威力/いりょく]が[高/たか]く、[信頼性/しんらいせい]・[安定性/あんていせい]も[実証/じっしょう]されている。[起爆/きばく][装置/そうち]が[無/な]い[限/かぎ]り、[爆発/ばくはつ]させるのは[難/むずか]しい。",
-   "en": "",
+   "en": "Composition 4. A plastic explosive used by the US military and armed forces all over the world. It is extremely powerful, and its reliability and stability are well proven. Without a detonator, it is difficult to set off.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

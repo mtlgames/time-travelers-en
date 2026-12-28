@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ああ、キミか。",
-   "en": "",
+   "en": "Oh, it's you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[本屋/ほんや]さんから[電話/でんわ]があってさ……",
-   "en": "",
+   "en": "I got a call from the bookstore...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[取寄/とりよ]せて[貰/もら]った[専門書/せんもんしょ]が[入荷/にゅうか]したんだって。",
-   "en": "",
+   "en": "The technical book I had them order has come in.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[読/よ]んでみようかな",
-   "en": "",
+   "en": "Maybe I'll read it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[面白/おもしろ]くなさそう",
-   "en": "",
+   "en": "Sounds boring",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "本当に！？",
-   "en": "",
+   "en": "Really!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ふぅん……。\nま、[向上心/こうじょうしん]があるのはいいかも\nしれないけどさ。",
-   "en": "",
+   "en": "Hmmm... Well, I guess it's good that you want to better yourself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "そんなことないよ！",
-   "en": "",
+   "en": "That's not true!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "あれ？ [前/まえ]にもこの[話/はなし]したっけ？",
-   "en": "",
+   "en": "Huh? Have I told you this before?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "ごめんね。[切/き]るね？",
-   "en": "",
+   "en": "Sorry. I'm hanging up, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ばいばーい。",
-   "en": "",
+   "en": "Bye-byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

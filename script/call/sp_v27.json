@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもし？ [知/し]ってる？\n９[月/がつ]１２[日/にち]って『[宇宙/うちゅう]の[日/ひ]』なんだよ。",
-   "en": "",
+   "en": "Hello? Did you know? September 12th is 'Space Day.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "どうして[宇宙/うちゅう]の[日/ひ]かわかる？",
-   "en": "",
+   "en": "Do you know why it's Space Day?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[宇宙/うちゅう]が[出来/でき]た[日/ひ]？",
-   "en": "",
+   "en": "The day space was born?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[宇宙/うちゅう]でなにかあった[日/ひ]？",
-   "en": "",
+   "en": "Did something happen there?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[正解/せいかい]は、１９９２[年/ねん]の[今日/きょう]、\n[毛利/もうり]さんが[初/はじ]めてシャトルで[宇宙/うちゅう]に[飛/と]び\n[立/た]ったから。ちょっと[苦/くる]しい[理由/りゆう]だけどね。",
-   "en": "",
+   "en": "Today in 1992, Mohri-san first went up on the shuttle. Bit of a stretch, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "でも[宇宙開発/うちゅうかいはつ]の[仕事/しごと]ってさ、[直接/ちょくせつ]の\n[利益/りえき]が[見/み]えにくいから、[今/いま]の[子/こ]たちは\nあまり[興味/きょうみ]を[持/も]たないと[思/おも]うんだよね。",
-   "en": "",
+   "en": "But it's hard to see what space work does for us, so I doubt kids now care much.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "だから、[無理/むり]やりでもこじつけでも\n『[宇宙/うちゅう]の[日/ひ]』に[宇宙/うちゅう]のことを\n[知/し]ってもらうのはいいかも。",
-   "en": "",
+   "en": "So even if it's forced, a 'Space Day' to teach people about space might be good.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[宇宙/うちゅう]に[興味/きょうみ]を[持/も]つ[子/こ]とか、\n[宇宙飛行士/うちゅうひこうし]になりたいって[思/おも]う[子/こ]が\n[増/ふ]えるかもしれないじゃん？",
-   "en": "",
+   "en": "More kids might get interested in space, or want to be astronauts, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "９[月/がつ]１２[日/にち]が[宇宙/うちゅう]の[日/ひ]なのは[強引/ごういん]",
-   "en": "",
+   "en": "That date's a real stretch",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[夢/ゆめ]があっていいね",
-   "en": "",
+   "en": "Nice. It gets kids dreaming",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そう？",
-   "en": "",
+   "en": "You think so?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "うん、そうだよね。",
-   "en": "",
+   "en": "Yeah, you're right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[私/わたし]は[大賛成/だいさんせい]だな『[宇宙/うちゅう]の[日/ひ]』。\n[私/わたし]も[友/とも]だちに[広/ひろ]めようっと。\nじゃ、こんなところで。またね。",
-   "en": "",
+   "en": "I'm all for 'Space Day.' I'm gonna tell my friends, too. Okay, that's all. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

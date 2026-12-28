@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip0170.xc:pos=50,45:ベータカムの[略称/りゃくしょう]。８０～９０[年代/ねんだい]\\nに[広/ひろ]く[普及/ふきゅう]したカセット[方式/ほうしき]の[ＶＴＲ/ブイティーアール]で、[特/とく]に[放送業界/ほうそうぎょうかい]では[標準的/ひょうじゅんてき]な[記憶媒体/きおくばいたい]とされていた。その[後/ご]、デジタル[放送/ほうそう]に[対応/たいおう]するため、[ＨＤＤ・ＢＤ/ハードディスク　ブルーレイ]などに[移行/いこう]していった。",
-   "en": "",
+   "en": "'Bekamu' is Japanese shorthand for Betacam, a videocassette recording format widely used in the '80s and '90s. It was the standard recording medium in broadcasting. The industry later switched to hard drives and Blu-ray Discs to accommodate digital broadcasting.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

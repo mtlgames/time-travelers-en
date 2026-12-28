@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ナパのアクションシーンの[動/うご]きは、[全/すべ]てモーションキャプチャーです。アクション[専門/せんもん]のモーションアクター[集団/しゅうだん]\\n「[活劇/かつげき][座/ざ]」さんにお[願/ねが]いしました。ちなみにナパの[格闘/かくとう]スタイルはムエタイと[言/い]うよりエクストリームマーシャルアーツと[言/い]うジャンルだそうです。【イシイ】",
-   "en": "",
+   "en": "All of Napa's moves in the action scenes were motion-captured. We asked Katsugekiza, a troupe of motion capture performers who specialize in action. Incidentally, they tell me Napa's fighting style is less Muay Thai than a genre called extreme martial arts. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[学校/がっこう]の[近/ちか]くに。",
-   "en": "",
+   "en": "So, near my school.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "ハンバーガーショップがあるんだけど。",
-   "en": "",
+   "en": "There's this burger place.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "ハンバーガーショップがあるんだけど。",
-   "en": "",
+   "en": "There's this burger place.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "たこ[焼/や]きの[屋台/やたい]が[出/で]てたんだけど。",
-   "en": "",
+   "en": "There was a takoyaki stand.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "たい[焼/や]き[屋/や]さんがあるんだけど。",
-   "en": "",
+   "en": "There's this taiyaki shop.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "お[好/この]み[焼/や]き[屋/や]さんがあるんだけど。",
-   "en": "",
+   "en": "There's this okonomiyaki place.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "ドーナツ[屋/や]さんが[開店/かいてん]したんだけど。",
-   "en": "",
+   "en": "A new doughnut shop just opened.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "[新/あたら]しいメニューが[出/で]てたんだ。\nお[小遣/こづか]い[貰/もら]ったら[行/い]かなきゃ。",
-   "en": "",
+   "en": "They've got something new on the menu. I've gotta go once I get my allowance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[食/た]べたいものが、\nいつも[売/う]り[切/き]れなんだよね。",
-   "en": "",
+   "en": "Whatever I want is always sold out.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "うちの[部員/ぶいん]の[溜/た]まり[場/ば]みたいに\nなってるんだよね。\n[迷惑/めいわく]じゃないかなぁ。",
-   "en": "",
+   "en": "It's turned into a hangout for our club. I hope we're not a nuisance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "いつも[混/こ]んでるんだよね。",
-   "en": "",
+   "en": "It's always packed.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "あの[匂/にお]いって、たまらなくお[腹/なか]が[空/す]くよね。",
-   "en": "",
+   "en": "That smell makes you crazy hungry, doesn't it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "[作/つく]りたてって\nなんであんなに[美味/おい]しいんだろうね。",
-   "en": "",
+   "en": "Why does freshly made food taste so good?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[新/あたら]しいメニューが[出/で]てたんだ。\nお[小遣/こづか]い[貰/もら]ったら[行/い]かなきゃ。",
-   "en": "",
+   "en": "They've got something new on the menu. I've gotta go once I get my allowance.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "またね。",
-   "en": "",
+   "en": "Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

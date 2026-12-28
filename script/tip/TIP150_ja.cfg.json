@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[正規/せいき]の[電話番号/でんわばんごう]とＩＤを[持/も]ちながら、[正規/せいき]の[契約者以外/けいやくしゃいがい]\\nの[者/もの]が[使用/しよう]しているとされる[携帯電話/けいたいでんわ]。ただし、[携帯/けいたい]\\n[電話会社/でんわがいしゃ]は[端末/たんまつ]ＩＤ、[契約者/けいやくしゃ]の[固有/こゆう]ＩＤが[同一/どういつ]の[携帯/けいたい]\\n[電話/でんわ]が[複数/ふくすう]で[同時/どうじ]に[利用/りよう]された[場合/ばあい]、[即座/そくざ]に[検出/けんしゅつ]する\\nシステムを[有/ゆう]していると[述/の]べている。",
-   "en": "",
+   "en": "A mobile phone that has a legitimate number and ID but is said to be used by someone other than the legitimate subscriber. The phone companies, however, state that they have a system that instantly detects when several phones with the same handset ID and subscriber ID are in use at the same time.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

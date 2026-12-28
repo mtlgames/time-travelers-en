@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "[全国/ぜんこく]で[初/はじ]めて[歩/ある]きタバコ[禁止条例/きんしじょうれい]って\n[言/い]うのができたんだって。",
-   "en": "",
+   "en": "Japan just got its first ordinance banning smoking while walking.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "って[言/い]うか、[今/いま]までなかったのが\n[不思議/ふしぎ]じゃない？\n[歩/ある]きタバコは[危/あぶ]ないし[迷惑/めいわく]だし……。",
-   "en": "",
+   "en": "I mean, isn't it weird there wasn't one before? It's dangerous, and a nuisance...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

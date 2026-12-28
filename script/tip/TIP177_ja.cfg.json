@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip1760.xa:pos=32,40:[欧州原子核研究機構/おうしゅうげんしかくけんきゅうきこう]のこと。[世界最大級/せかいさいだいきゅう]の[素粒子/そりゅうし][物理学/ぶつりがく]\\nの[研究/けんきゅう][機関/きかん]であり、[世界/せかい][最大/さいだい]の[衝突型円型/しょうとつがたえんけい][加速器/かそくき]である[ＬＨＣ（大型/エルエイチシー　おおがた]ハドロン[衝突型/しょうとつがた][加速器/かそくき]）を[運用/うんよう]している。",
-   "en": "",
+   "en": "The European Organization for Nuclear Research. One of the world's largest research institutions for particle physics, it operates the world's largest circular collider, the LHC (Large Hadron Collider).",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

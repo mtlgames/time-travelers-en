@@ -9,10 +9,10 @@
    "ptr": 1392,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1408,
    "form": "nul",
    "jp": "ちょっと[聞/き]いてよ……。",
-   "en": "",
+   "en": "Listen to this...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 2560,
    "form": "nul",
    "jp": "なになに？",
-   "en": "",
+   "en": "What? What?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 2576,
    "form": "nul",
    "jp": "[聞/き]きたくない",
-   "en": "",
+   "en": "I don't want to hear it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1424,
    "form": "nul",
    "jp": "えっとね……。",
-   "en": "",
+   "en": "Well, see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 1440,
    "form": "nul",
    "jp": "[昨日/きのう]、[恋愛映画/れんあいえいが]を[観/み]たんだけどさ……。",
-   "en": "",
+   "en": "I watched a romance movie yesterday...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 2608,
    "form": "nul",
    "jp": "[面白/おもしろ]かった？",
-   "en": "",
+   "en": "Was it good?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 2624,
    "form": "nul",
    "jp": "[暇/ひま]なのか？",
-   "en": "",
+   "en": "Got nothing to do?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1456,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 1472,
    "form": "nul",
    "jp": "いいから[聞/き]いてってば！",
-   "en": "",
+   "en": "Just listen to me, would you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 2656,
    "form": "nul",
    "jp": "わかったよ",
-   "en": "",
+   "en": "All right, all right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 2672,
    "form": "nul",
    "jp": "[嫌/いや]なこった",
-   "en": "",
+   "en": "No way, no how",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1488,
    "form": "nul",
    "jp": "なんか[言/い]いたいことでもあるわけ？",
-   "en": "",
+   "en": "What, have you got something to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 2704,
    "form": "nul",
    "jp": "[最近/さいきん]、なにか[映画観/えいがみ]た？",
-   "en": "",
+   "en": "Seen any movies lately?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 2720,
    "form": "nul",
    "jp": "[買/か]い[食/ぐ]いってする？",
-   "en": "",
+   "en": "Buy snacks after school?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 1504,
    "form": "nul",
    "jp": "ええーっ。",
-   "en": "",
+   "en": "Whaaat?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 1520,
    "form": "nul",
    "jp": "もういいや。",
-   "en": "",
+   "en": "Ah, forget it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1536,
    "form": "nul",
    "jp": "もう[切/き]る！！",
-   "en": "",
+   "en": "I'm hanging up!!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1568,
    "form": "nul",
    "jp": "んーと……。",
-   "en": "",
+   "en": "Ummm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 1584,
    "form": "nul",
    "jp": "そうだなぁ……。",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 1600,
    "form": "nul",
    "jp": "[昨日/きのう]、[恋愛映画/れんあいえいが]を[観/み]たんだけどさ……。",
-   "en": "",
+   "en": "I watched a romance movie yesterday...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 2752,
    "form": "nul",
    "jp": "[面白/おもしろ]かった？",
-   "en": "",
+   "en": "Was it good?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 2768,
    "form": "nul",
    "jp": "[暇/ひま]なのか？",
-   "en": "",
+   "en": "Got nothing to do?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1616,
    "form": "nul",
    "jp": "あれ？ [聞/き]こえなかった？",
-   "en": "",
+   "en": "Huh? Didn't you hear me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1632,
    "form": "nul",
    "jp": "うんっ！",
-   "en": "",
+   "en": "Yeah!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 1648,
    "form": "nul",
    "jp": "[学校/がっこう]の[近/ちか]くに……。",
-   "en": "",
+   "en": "So, near my school...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 1664,
    "form": "nul",
    "jp": "[甘味処/かんみどころ]があるんだけど……。",
-   "en": "",
+   "en": "There's this Japanese sweets cafe...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 1680,
    "form": "nul",
    "jp": "[今度/こんど]のテストが[終/お]わったら\nみんなで[行/い]くんだ。\n[楽/たの]しみだなぁ……。",
-   "en": "",
+   "en": "We're all going once the next test's over. I can't wait...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 2800,
    "form": "nul",
    "jp": "[幸/しあわ]せそうだね",
-   "en": "",
+   "en": "You sound happy",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 2816,
    "form": "nul",
    "jp": "[不良/ふりょう]だね",
-   "en": "",
+   "en": "What a delinquent",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 1696,
    "form": "nul",
    "jp": "はぁ……",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 1712,
    "form": "nul",
    "jp": "[私/わたし]も[暇/ひま]じゃないんだよ？",
-   "en": "",
+   "en": "I'm a busy girl too, you know.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 1744,
    "form": "nul",
    "jp": "じゃ。",
-   "en": "",
+   "en": "Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 1776,
    "form": "nul",
    "jp": "そう。",
-   "en": "",
+   "en": "Right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 1792,
    "form": "nul",
    "jp": "うちのお[母/かあ]さんって、\n[家事/かじ]がまったくダメなの。",
-   "en": "",
+   "en": "My mom's completely hopeless at housework.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 1808,
    "form": "nul",
    "jp": "[洗濯機使/せんたくきつか]えないんだよ。",
-   "en": "",
+   "en": "She can't even work the washing machine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 2848,
    "form": "nul",
    "jp": "すごいな",
-   "en": "",
+   "en": "That's impressive",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 2864,
    "form": "nul",
    "jp": "[自分/じぶん]も[洗濯機使/せんたくきつか]えない",
-   "en": "",
+   "en": "I can't work one either",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,10 +594,10 @@
    "ptr": 1824,
    "form": "nul",
    "jp": "そう。",
-   "en": "",
+   "en": "Right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,10 +607,10 @@
    "ptr": 1840,
    "form": "nul",
    "jp": "[昔/むかし]の[記憶/きおく]が[無/な]いんだよ。",
-   "en": "",
+   "en": "She's got no memory of her past.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,10 +620,10 @@
    "ptr": 1856,
    "form": "nul",
    "jp": "お[母/かあ]さんの[過去/かこ]に[何/なに]かあったのかな？\nタイムトラベルできたら、\nお[母/かあ]さんの[過去/かこ]を[見/み]てみたいな。",
-   "en": "",
+   "en": "Did something happen to Mom back then? If I could time travel, I'd go and see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,10 +633,10 @@
    "ptr": 2896,
    "form": "nul",
    "jp": "お[母/かあ]さんが[大切/たいせつ]なんだな",
-   "en": "",
+   "en": "You care about your mom",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -646,10 +646,10 @@
    "ptr": 2912,
    "form": "nul",
    "jp": "[大変/たいへん]だな",
-   "en": "",
+   "en": "That must be hard",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,10 +672,10 @@
    "ptr": 1872,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,10 +685,10 @@
    "ptr": 1888,
    "form": "nul",
    "jp": "[簡単/かんたん]なのにね。",
-   "en": "",
+   "en": "And it's so easy, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -698,10 +698,10 @@
    "ptr": 1904,
    "form": "nul",
    "jp": "ええーっ。",
-   "en": "",
+   "en": "Whaaat?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,10 +711,10 @@
    "ptr": 1920,
    "form": "nul",
    "jp": "マジぃ？",
-   "en": "",
+   "en": "For reeeal?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,10 +724,10 @@
    "ptr": 1936,
    "form": "nul",
    "jp": "……もしかして、\n[私/わたし]の[話/はなし]、つまんない？",
-   "en": "",
+   "en": "...Am I boring you, by any chance?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,10 +737,10 @@
    "ptr": 1952,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,10 +750,10 @@
    "ptr": 1968,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,10 +763,10 @@
    "ptr": 1984,
    "form": "nul",
    "jp": "じゃあね。",
-   "en": "",
+   "en": "See ya.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -776,10 +776,10 @@
    "ptr": 2000,
    "form": "nul",
    "jp": "っ！ くしゅん！",
-   "en": "",
+   "en": "Ah--! *Achoo!*",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,10 +789,10 @@
    "ptr": 2016,
    "form": "nul",
    "jp": "ごめん、ごめん。",
-   "en": "",
+   "en": "Sorry, sorry.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,10 +802,10 @@
    "ptr": 2032,
    "form": "nul",
    "jp": "あっ、もうこんな[時間/じかん]か……。",
-   "en": "",
+   "en": "Oh, is that the time...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,10 +815,10 @@
    "ptr": 2048,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,10 +828,10 @@
    "ptr": 2064,
    "form": "nul",
    "jp": "ばいばーい。",
-   "en": "",
+   "en": "Bye-byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,10 +841,10 @@
    "ptr": 2080,
    "form": "nul",
    "jp": "まあね、でも、[私/わたし]、[家事/かじ]がダメでも\nお[母/かあ]さんのこと[大好/だいす]きだけどね。",
-   "en": "",
+   "en": "Still, even if she's hopeless at housework, I love my mom.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,10 +854,10 @@
    "ptr": 2096,
    "form": "nul",
    "jp": "そんなことないよ！",
-   "en": "",
+   "en": "That's not true!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,10 +867,10 @@
    "ptr": 2112,
    "form": "nul",
    "jp": "[私/わたし]がいなくなったら、\nお[母/かあ]さん[１人/ひとり]になっちゃうじゃん？",
-   "en": "",
+   "en": "If I were gone, Mom would be all alone, wouldn't she?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,10 +893,10 @@
    "ptr": 2144,
    "form": "nul",
    "jp": "ごめん。\nやっぱり、なんでもない。\n[忘/わす]れて。",
-   "en": "",
+   "en": "Sorry. Never mind, it's nothing. Forget it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,10 +906,10 @@
    "ptr": 2160,
    "form": "nul",
    "jp": "なかなか[面白/おもしろ]かったんだ。",
-   "en": "",
+   "en": "It was pretty good.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,10 +919,10 @@
    "ptr": 2176,
    "form": "nul",
    "jp": "[隠/かく]れた[名作/めいさく]って\n[発見/はっけん]した[時/とき]の[喜/よろこ]びが[半端/はんぱ]ないよね？",
-   "en": "",
+   "en": "There's nothing like the thrill of finding a hidden gem, is there?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,10 +932,10 @@
    "ptr": 2192,
    "form": "nul",
    "jp": "いつかキミと[一緒/いっしょ]に[観/み]たいなぁ……。",
-   "en": "",
+   "en": "I'd love to watch it with you someday...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,10 +945,10 @@
    "ptr": 2944,
    "form": "nul",
    "jp": "そうだね",
-   "en": "",
+   "en": "That's true",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,10 +958,10 @@
    "ptr": 2960,
    "form": "nul",
    "jp": "[無理/むり]でしょ",
-   "en": "",
+   "en": "Not gonna happen",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,10 +984,10 @@
    "ptr": 2208,
    "form": "nul",
    "jp": "うわっ。\n[私/わたし]、なんてこと[話/はな]そうとしてるの。\nあんまりうれしくてつい。[危/あぶ]ない、[危/あぶ]ない。",
-   "en": "",
+   "en": "Whoa! What am I saying!? I got so excited I almost let it slip. That was close!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,10 +997,10 @@
    "ptr": 2224,
    "form": "nul",
    "jp": "なし。\n[今/いま]のなしだから、[聞/き]かなかったことにして。",
-   "en": "",
+   "en": "Scratch that. I take it back, so pretend you never heard it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1010,10 +1010,10 @@
    "ptr": 2240,
    "form": "nul",
    "jp": "じゃあ……ねっ。",
-   "en": "",
+   "en": "Okay... bye!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,10 +1023,10 @@
    "ptr": 2272,
    "form": "nul",
    "jp": "そんなことないよ！",
-   "en": "",
+   "en": "That's not true!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,10 +1036,10 @@
    "ptr": 2288,
    "form": "nul",
    "jp": "でも……。",
-   "en": "",
+   "en": "But...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,10 +1049,10 @@
    "ptr": 2304,
    "form": "nul",
    "jp": "そんなに[面白/おもしろ]くなかったんだ。",
-   "en": "",
+   "en": "It wasn't all that good.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,10 +1062,10 @@
    "ptr": 2320,
    "form": "nul",
    "jp": "[時間/じかん]の[無駄/むだ]だったな……。",
-   "en": "",
+   "en": "What a waste of time...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,10 +1075,10 @@
    "ptr": 2336,
    "form": "nul",
    "jp": "……ん？\nなに、その[顔/かお]。",
-   "en": "",
+   "en": "...Hm? What's that look for?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,10 +1088,10 @@
    "ptr": 2352,
    "form": "nul",
    "jp": "そうよ、そうですよ。\n[私/わたし]の[頭/あたま]の[中/なか]は、[数式/すうしき]と[甘/あま]いものしか\n[入/はい]っていませんよ。",
-   "en": "",
+   "en": "Yes, yes, that's right. There's nothing in my head but equations and sweets.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,10 +1101,10 @@
    "ptr": 2368,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,10 +1114,10 @@
    "ptr": 2384,
    "form": "nul",
    "jp": "デリカシーないんだから……。",
-   "en": "",
+   "en": "You've got no tact, you know that...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,10 +1127,10 @@
    "ptr": 2400,
    "form": "nul",
    "jp": "そんなんじゃモテないぞ。",
-   "en": "",
+   "en": "You'll never get a date like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,10 +1140,10 @@
    "ptr": 2416,
    "form": "nul",
    "jp": "んなわけないじゃん。",
-   "en": "",
+   "en": "As if.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,10 +1153,10 @@
    "ptr": 2432,
    "form": "nul",
    "jp": "ふーん！ だ。",
-   "en": "",
+   "en": "Hmph! So there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,10 +1166,10 @@
    "ptr": 2448,
    "form": "nul",
    "jp": "いいもん！",
-   "en": "",
+   "en": "Fine, see if I care!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1179,10 +1179,10 @@
    "ptr": 2464,
    "form": "nul",
    "jp": "もう切る！！",
-   "en": "",
+   "en": "I'm hanging up!!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1192,10 +1192,10 @@
    "ptr": 2496,
    "form": "nul",
    "jp": "はーい。すぐ[行/い]く！",
-   "en": "",
+   "en": "Yeees. I'm coming!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1205,10 +1205,10 @@
    "ptr": 2512,
    "form": "nul",
    "jp": "ごめん。\nなんか[呼/よ]んでるからもう[切/き]るね。",
-   "en": "",
+   "en": "Sorry. Someone's calling me, so I'll hang up now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,10 +1218,10 @@
    "ptr": 2528,
    "form": "nul",
    "jp": "じゃあ……またね。",
-   "en": "",
+   "en": "Okay... talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

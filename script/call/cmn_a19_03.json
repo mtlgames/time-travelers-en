@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "はーい。",
-   "en": "",
+   "en": "Yeees?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あっ！ そうだ！",
-   "en": "",
+   "en": "Oh! That's right!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "っ！ くしゅん！",
-   "en": "",
+   "en": "Ah--! *Achoo!*",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あれ？ なんだっけ？\nまぁいっか。そのうち[思/おも]い[出/だ]すでしょ。\n[思/おも]い[出/だ]したら、その[時言/ときい]うよ。",
-   "en": "",
+   "en": "Huh? What was it? Oh, well. It'll come back to me. I'll tell you when it does.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[風邪/かぜ]か？",
-   "en": "",
+   "en": "Got a cold?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "くしゃみで[記憶/きおく]が[飛/と]んだ？",
-   "en": "",
+   "en": "Sneezed your memory out?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]！",
-   "en": "",
+   "en": "I'm okay!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ふーん！ だ。",
-   "en": "",
+   "en": "Hmph! So there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[話振/はなしふ]っておいて、[無視/むし]ですか！？",
-   "en": "",
+   "en": "You bring it up and then you ignore me!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "くしゅん……んん……",
-   "en": "",
+   "en": "*Achoo*... Mmh...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "……ううっ……[寒/さむ]いぃ……\nもうベッドに[入/はい]るね？",
-   "en": "",
+   "en": "...Ugh... I'm freeezing... I'm getting into bed now, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "また……ね。",
-   "en": "",
+   "en": "Talk to you... later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

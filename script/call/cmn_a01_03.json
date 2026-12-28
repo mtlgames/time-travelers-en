@@ -9,10 +9,10 @@
    "ptr": 64,
    "form": "nul",
    "jp": "もしもしごめんっ！\n[寝坊/ねぼう]しちゃって、[急/いそ]いでるんだ。\nじゃ、またねっ！",
-   "en": "",
+   "en": "Hello? Sorry! I overslept, so I'm in a rush. Talk to you later!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

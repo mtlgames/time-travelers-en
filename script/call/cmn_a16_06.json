@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "ああ、キミか……",
-   "en": "",
+   "en": "Oh, it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ねえ、[最近/さいきん]、ふと[気付/きづ]いたことがあってさ。\nこうやって、キミと[話/はなし]をしてるじゃない。",
-   "en": "",
+   "en": "Hey, something hit me recently. You know how you and I talk like this?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "……これってさ、[電話代大丈夫/でんわだいだいじょうぶ]かな？\nもし、[何十万も請求/なんじゅうまんせいきゅう]きたら……キミが[払/はら]ってね。\n[請求書/せいきゅうしょ]、そっちに[回/まわ]すから。",
-   "en": "",
+   "en": "...Is the phone bill okay? If it's hundreds of thousands, you pay. I'll forward it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "それは[困/こま]る！",
-   "en": "",
+   "en": "I can't afford that!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "いいよ！",
-   "en": "",
+   "en": "Sure!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ええーっ。",
-   "en": "",
+   "en": "Whaaat?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "どうにかならないかな？",
-   "en": "",
+   "en": "Can't you do something?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "え……[本気/ほんき]で[言/い]ってる？\nいやいや、まさか[冗談/じょうだん]だよね？",
-   "en": "",
+   "en": "Huh... You mean it? No, no, you've got to be joking, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "なんか[言/い]いたい[事/こと]でもある[訳/わけ]？",
-   "en": "",
+   "en": "What, have you got something to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ふーんだ！",
-   "en": "",
+   "en": "Hmph!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ふふっ。",
-   "en": "",
+   "en": "Hehe.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "なーんてね。じゃあ、またね。",
-   "en": "",
+   "en": "Just kidding. Okay, talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

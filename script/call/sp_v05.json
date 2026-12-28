@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[今日/きょう]さ、[友/とも]だちと[成人式/せいじんしき]のことを\n[話/はな]してたんだけど……",
-   "en": "",
+   "en": "So today, I was talking with my friends about the Coming of Age ceremony...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "みんな、[２０歳/はたち]になったら\n[人生/じんせい][終/お]わりって[言/い]うんだよ。",
-   "en": "",
+   "en": "And they all say that once you turn 20, your life is over.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "いや、これからだろ",
-   "en": "",
+   "en": "No, it's just beginning",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "１０[歳/さい]になった[時/とき][終/お]わってる",
-   "en": "",
+   "en": "It's over when you turn 10",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そうだよね。[私/わたし]もそう[思/おも]う。",
-   "en": "",
+   "en": "Right? I think so too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "だからさ。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "え……[本気/ほんき]で[言/い]ってる？\nいやいや、まさか[冗談/じょうだん]だよね？",
-   "en": "",
+   "en": "Huh... You mean it? No, no, you've got to be joking, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[深/ふか]く[考/かんが]えるのも[怖/こわ]いから\n[冗談/じょうだん]だと[仮定/かてい]して[話進/はなしすす]めるけど……",
-   "en": "",
+   "en": "It's scary to think too hard about that, so I'll assume it's a joke and move on...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "キミはどう[思/おも]う？",
-   "en": "",
+   "en": "What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[私/わたし]はそれはおかしいって[反論/はんろん]したの。\nそしたらみんな、\nおかしいのは[私/わたし]だって[言/い]うの。",
-   "en": "",
+   "en": "I argued that that's crazy. And then they all said I was the crazy one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そんなの[変/へん]じゃない？\n[若/わか]いってことしか[取/と]り[得/え]がない[人間/にんげん]には\nなっちゃダメだよ。",
-   "en": "",
+   "en": "Isn't that crazy? You can't turn into someone whose only selling point is being young.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "おっしゃる[通/とお]り",
-   "en": "",
+   "en": "You're absolutely right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "お[言葉/ことば]ですが……",
-   "en": "",
+   "en": "With all due respect...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "あーっ！ もう！ モヤモヤする！",
-   "en": "",
+   "en": "Aaagh! Geez! This is really bugging me!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "もう[一回/いっかい]、みんなと[話/はな]してくる。じゃ[切/き]るね。",
-   "en": "",
+   "en": "I'm going to go talk to them all again. Okay, I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

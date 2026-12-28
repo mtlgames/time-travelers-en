@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "もしもし？ どうしたの？\nこれから[電車/でんしゃ]に[乗/の]るんだけど、\nかけ[直/なお]していい？",
-   "en": "",
+   "en": "Hello? What's up? I'm about to get on a train. Can I call you back?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "また[明日/あした]かけ[直/なお]すよ",
-   "en": "",
+   "en": "I'll call you tomorrow",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[電車/でんしゃ][降/お]りたらすぐ[折/お]り[返/かえ]して",
-   "en": "",
+   "en": "Call me once you're off",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "うん、[了解/りょうかい]。\nキミ、[明日/あした]はきっとびっくりすると[思/おも]うよ。",
-   "en": "",
+   "en": "Okay, got it. You're in for a big surprise tomorrow, I bet.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "それじゃ、[電車/でんしゃ]くるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, the train's coming, so I'll hang up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "うん。わかった。じゃあ、またあとで。",
-   "en": "",
+   "en": "Yeah. Got it. Okay, talk to you in a bit.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "んー……なに[黙/だま]ってるの？\nこう[見/み]えて、[私忙/わたしいそが]しいんだけど。\nじゃ、もう[切/き]るね！",
-   "en": "",
+   "en": "Mmm... Why so quiet? I'm a busy girl, believe it or not. Okay, I'm hanging up!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

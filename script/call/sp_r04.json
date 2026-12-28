@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "カタパルトに[乗/の]せて[飛/と]ばせない？",
-   "en": "",
+   "en": "Can a catapult launch it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "カタパルトに[乗/の]せて[飛/と]ばせない？",
-   "en": "",
+   "en": "Can a catapult launch it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ジュール・ベルヌの『[月世界旅行/げっせかいりょこう]』みたいな？\nアイデア[自体/じたい]は１９[世紀/せいき]からあるね。",
-   "en": "",
+   "en": "Like Verne's 'From the Earth to the Moon'? The idea's been around since the 1800s.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ムカデ[砲/ほう]って[呼/よ]ばれる[特殊/とくしゅ]な[大砲/たいほう]なら\n[可能/かのう]かもしれないけど……。",
-   "en": "",
+   "en": "It might work with a special cannon called a multi-charge gun...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "そんな[大砲/たいほう]、あり[得/え]ないんじゃ？",
-   "en": "",
+   "en": "No such cannon, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "じゃあ、それ[使/つか]おう",
-   "en": "",
+   "en": "Then let's use that",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "そう。もちろん、[空想上/くうそうじょう]のお[話/はなし]。",
-   "en": "",
+   "en": "Right. It's pure fantasy, of course.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "だーかーらー！",
-   "en": "",
+   "en": "I'm TELLING you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "そんな[大/おお]きな[大砲/たいほう]、\nこの[世界/せかい]に[存在/そんざい]しないんだって。",
-   "en": "",
+   "en": "I'm telling you, no cannon that big exists anywhere!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[砲身/ほうしん]だけでもキロメートル[単位/たんい]だろうから、\nロケットを[飛/と]ばすより[予算/よさん]も[時間/じかん]も\nかかっちゃうよ……。",
-   "en": "",
+   "en": "The barrel alone would be kilometers long. A rocket takes less money and time...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

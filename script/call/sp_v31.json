@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもーし。[今日/きょう]ってさ、[埼玉県/さいたまけん]の[秩父郡/ちちぶぐん]で\n[龍勢祭/りゅうせいまつ]りってお[祭/まつ]りがあるんだ。",
-   "en": "",
+   "en": "Hellooo. There's a festival in Chichibu, Saitama today, the Ryusei Festival.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[別名/べつめい]ロケット[祭/まつ]り！\nロケットって[言/い]っても、\nロケット[花火/はなび]のことなんだけどね。",
-   "en": "",
+   "en": "Also known as the Rocket Festival! Well, by rockets, I mean firework rockets.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[起源/きげん]も[戦国時代/せんごくじだい]の[狼煙/のろし]とか、\n[手筒/てづつ][花火/はなび]らしいんだけど。",
-   "en": "",
+   "en": "It supposedly began with Warring States signal fires, or hand-held fireworks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "なぁんだ",
-   "en": "",
+   "en": "Oh, is that all?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[面白/おもしろ]そう",
-   "en": "",
+   "en": "Sounds fun",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[何/なに]、その[態度/たいど]～！",
-   "en": "",
+   "en": "What's with that attitude!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あのね。",
-   "en": "",
+   "en": "So, listen.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "でしょー。",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[何/なに][黙/だま]ってるわけ？",
-   "en": "",
+   "en": "What are you so quiet for?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もっと[高/たか]く、もっと[空/そら]の[彼方/かなた]へって[精神/せいしん]は\nきっと[今/いま]も[昔/むかし]も[変/か]わらないと[思/おも]うんだ。",
-   "en": "",
+   "en": "Higher, further beyond the sky... I bet that spirit's the same now as it was then.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "……[遠/とお]いよね、[宇宙/うちゅう]。\nでも、いつかきっと[行/い]けると[思/おも]うんだ。\nってことで、[今日/きょう]はこの[辺/へん]で。またね。",
-   "en": "",
+   "en": "...Space is far, huh. But I think we'll get there someday. Well, that's all. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

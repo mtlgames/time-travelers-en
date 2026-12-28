@@ -41,9 +41,9 @@ third-person line: follow the Japanese), `narration` = third-person narrator, pa
 | Prime Minister | 国民, 私, stiff | Politician's formality breaking into fear |
 | Skulls, thugs, punks | コケにしやがって, ぜ, テメェ | Rough: "ya", "ain't", "Shut yer trap" |
 | Newscaster, announcements | でございます, 発令 | Broadcast English, full sentences |
-| Makoto (TT Phone) | 私, キミ, ～だよ, ～かな, おはよ | Natural, teasing 17-year-old: "Mornin'.", "What, did ya miss me?" Shy when it counts |
+| Mikoto Fushimi (TT Phone) | 私, キミ, ～だよ, ～かな, おはよ | Natural, teasing 17-year-old: "Mornin'.", "What, did ya miss me?" Shy when it counts |
 | Player replies (TT Phone) | short, plain | Short, natural, no gender |
-| TIPS | dictionary tone with a dry joke at the end | Encyclopedia deadpan; keep the punchline last. 【イシイ】【白土】【解説】 become "-- Ishii", "-- Shirado", "-- Notes" at the end |
+| TIPS | dictionary tone with a dry joke at the end | Encyclopedia deadpan; keep the punchline last. 【イシイ】【白土】【解説】 become "-- Ishii", "-- Shirato", "-- Notes" at the end |
 | Help, system | です/ます manual | Clear, short manual English, second person |
 
 ## Approved pairs
@@ -57,7 +57,7 @@ third-person line: follow the Japanese), `narration` = third-person narrator, pa
 | Tanaka | 死ぬのは年寄りからと決まっておる | It's always the old who go first, sonny. That's the rule. |
 | Napa | ソンナノ、デキナイヨ。コレハ、オミセノ、オカネデス | No can do. This money, it is store money. |
 | Itoyama | 知ったことではありませんので、あ、し、か、ら、ず | is no concern of mine. No, hard, feel, ings. |
-| Shindo | 見ての通り、照れ屋さんだ | As you can see, she's the bashful type. |
+| Shindo | 見ての通り、照れ屋さんだ | As you can see, I'm the bashful type. |
 | Kamiya (thought) | そんなバカな！<B>あり得ない！ | No way! <B>That's impossible! |
 | Narrator | ふいにパトカーのサイレンが響く。<B>神谷の前をパトカーが囲むように塞いだ。 | A police siren wailed without warning. <B>Patrol cars closed in around Kamiya. |
 

@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし？　ごめん。[今授業中/いまじゅぎょうちゅう]……。",
-   "en": "",
+   "en": "Hello? Sorry. I'm in class...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "じゃあ……ねっ。",
-   "en": "",
+   "en": "Okay... bye!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[物語/ものがたり]を[進/すす]める[途中/とちゅう]で、[方向/ほうこう]キーの[右/みぎ]を[押/お]すと\\n[画面左上/がめんひだりうえ]に<ICON\"font_26\"><BLANK96>と[表示/ひょうじ]され、オート\\nプレイ（[自動/じどう][読/よ]み[進/すす]み）が[起動/きどう]します。\\nこの[状態/じょうたい]になると、[画面下/がめんした]のテキストがボタンを\\n[押/お]さなくても[自動/じどう]で[送/おく]られるようになります。",
-   "en": "",
+   "en": "Press right on the D-Pad during the story to start Auto Play. <ICON\"font_26\"><BLANK96> appears at the top left of the screen, and the text at the bottom advances without you pressing a button.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "オートプレイがＯＮになっている[状態/じょうたい]で、<ICON\"font_18\"><BLANK18>ボタン\\nを[押/お]すと、[自動/じどう][読/よ]み[進/すす]みを[一時停止/いちじていし]します。もう\\n[一度/いちど]、<ICON\"font_18\"><BLANK18>ボタンを[押/お]すと、[読/よ]み[進/すす]みを[再開/さいかい]します。",
-   "en": "",
+   "en": "While Auto Play is ON, press the <ICON\"font_18\"><BLANK18> button to pause it. Press the <ICON\"font_18\"><BLANK18> button again to resume.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[方向/ほうこう]キーの[左右/さゆう]で<ICON\"font_26\"><BLANK96>の[目盛/めもり]が[増減/ぞうげん]\\nし、テキストの[流/なが]れる[速/はや]さが３[段階/だんかい]で[変/か]わります。\\n[目盛/めもり]をゼロにするか、<ICON\"font_19\"><BLANK18>ボタンを[押/お]すと、オート\\nプレイが[解除/かいじょ]されます。",
-   "en": "",
+   "en": "Press left or right on the D-Pad to move the <ICON\"font_26\"><BLANK96> gauge and set the text to one of three speeds. To turn Auto Play off, set the gauge to zero or press the <ICON\"font_19\"><BLANK18> button.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,10 +11,10 @@
    "ptr": 900,
    "form": "nul",
    "jp": "ルサンチ「<TIP296>[ＳＩＦ/シフ]</TIP>って[何/なに]？<W15>」",
-   "en": "",
+   "en": "What's the <TIP296>SIF</TIP>?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "[神谷/かみや]「これは<TIP295>レッドショルダー</TIP>。<TIP431>[ＳＩＦ/シフ]</TIP>が[投入/とうにゅう]された\\nのか？」",
-   "en": "",
+   "en": "This is a <TIP295>Red Shoulder</TIP>. So they've sent in the <TIP431>SIF</TIP>?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 1172,
    "form": "nul",
    "jp": "ルサンチ「<TIP296>[ＳＩＦ/シフ]</TIP>って[何/なに]？<W15>」",
-   "en": "",
+   "en": "What's the <TIP296>SIF</TIP>?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 1616,
    "form": "nul",
    "jp": "[神谷/かみや]「<TIP297>[国家特殊事案対策本部/こっかとくしゅじあんたいさくほんぶ]</TIP>[所属/しょぞく]の<TIP432>[危険/きけん]な[連中/れんちゅう]</TIP>だ。[任務/にんむ]を[遂行/すいこう]するためなら[一般人/いっぱんじん]に[被害/ひがい]が[出/で]る\\nこともいとわない」",
-   "en": "",
+   "en": "A <TIP297>National Special Incident Response Headquarters</TIP> unit. <TIP432>Dangerous bunch</TIP>. Mission first, civilians be damned.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 1636,
    "form": "nul",
    "jp": "[新道/しんどう]「そんな[奴/やつ]らとドクロの[連中/れんちゅう]を[突破/とっぱ]しなければ、[最深部/さいしんぶ]には[辿/たど]り[着/つ]けないってわけだ」",
-   "en": "",
+   "en": "Which is to say, unless we break through that lot and the skulls, we'll never reach the deepest level.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,10 +76,10 @@
    "ptr": 1656,
    "form": "nul",
    "jp": "ルサンチ「じゃ、どうやって２[組/くみ]にわける？」",
-   "en": "",
+   "en": "So how do we split into two teams?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,10 +89,10 @@
    "ptr": 1676,
    "form": "nul",
    "jp": "[有理/ゆうり]「くじ[引/び]きでいいじゃないですか？」",
-   "en": "",
+   "en": "Why don't we just draw lots?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,10 +102,10 @@
    "ptr": 1776,
    "form": "nul",
    "jp": "[有理/ゆうり]「だって、[運命/うんめい]で[集/あつ]まったんでしょ？　[僕/ぼく]たち」",
-   "en": "",
+   "en": "I mean, fate brought us together, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,10 +115,10 @@
    "ptr": 1796,
    "form": "nul",
    "jp": "[新道/しんどう]「[違/ちが]いない」",
-   "en": "",
+   "en": "Can't argue with that.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -128,10 +128,10 @@
    "ptr": 3088,
    "form": "nul",
    "jp": "＊[監視/かんし]ルームに[集/あつ]まった[面々/めんめん]に、[新道/しんどう]が[今/いま]の[状況/じょうきょう]を[説明/せつめい]した。",
-   "en": "",
+   "en": "Shindo explained the situation to everyone gathered in the surveillance room.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,10 +141,10 @@
    "ptr": 3108,
    "form": "nul",
    "jp": "＊タイムトラベラーについてのこと……。\\n<B>スケルトンが[起/お]こそうとしている[東京消滅/とうきょうしょうめつ]について……。",
-   "en": "",
+   "en": "The time travelers... <B>Skeleton's plan to destroy Tokyo...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,10 +154,10 @@
    "ptr": 3128,
    "form": "nul",
    "jp": "＊シリンダーラボの[真実/しんじつ]……。",
-   "en": "",
+   "en": "The truth about the Cylinder Lab...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,10 +167,10 @@
    "ptr": 3148,
    "form": "nul",
    "jp": "＊[突拍子/とっぴょうし]もない[話/はなし]ばかりだったが、その[場/ば]にいる[者/もの]たちは[自然/しぜん]と[受/う]け[入/い]れていた。",
-   "en": "",
+   "en": "It was one wild story after another, but everyone there accepted it quite naturally.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,10 +180,10 @@
    "ptr": 3168,
    "form": "nul",
    "jp": "ルサンチ「……[自分/じぶん]がタイムトラベラーだなんて、なんだかピンとこないね」",
-   "en": "",
+   "en": "...Me, a time traveler? It doesn't really sink in, you know?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,10 +193,10 @@
    "ptr": 3188,
    "form": "nul",
    "jp": "[雛/ひな]「でも、その[力/ちから]をうまく[使/つか]えば……[私/わたし]たちでも\\n[駿介/しゅんすけ]さんを[止/と]められるかもしれない」",
-   "en": "",
+   "en": "But if we use that power well... maybe even we can stop Shunsuke-san.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,10 +206,10 @@
    "ptr": 3208,
    "form": "nul",
    "jp": "[有理/ゆうり]「……ちょっと[言/い]っておきたいことがあるんです<W10>」",
-   "en": "",
+   "en": "...There's something I should tell you all.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,10 +219,10 @@
    "ptr": 3228,
    "form": "nul",
    "jp": "[神谷/かみや]「どうした<W10>」",
-   "en": "",
+   "en": "What is it?<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,10 +232,10 @@
    "ptr": 3248,
    "form": "nul",
    "jp": "[有理/ゆうり]「[東京消滅/とうきょうしょうめつ]とは[別/べつ]に、[何/なに]かをやろうとしている[人/ひと]がいます<W10>」",
-   "en": "",
+   "en": "Apart from the annihilation of Tokyo, there's someone else here who's up to something.<W10>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,10 +245,10 @@
    "ptr": 3268,
    "form": "nul",
    "jp": "＊[有理/ゆうり]は[糸山/いとやま]が[地下/ちか]に[潜入/せんにゅう]したことを[話/はな]した。",
-   "en": "",
+   "en": "Yuri told them that Itoyama had slipped into the underground levels.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,10 +258,10 @@
    "ptr": 3288,
    "form": "nul",
    "jp": "＊[修一郎/しゅういちろう]たちを[撃/う]っていることから、[糸山/いとやま]はスケルトンの[仲間/なかま]ではないはずだ。",
-   "en": "",
+   "en": "Itoyama had shot Shuichiro and the others, so she couldn't be one of Skeleton's allies.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,10 +271,10 @@
    "ptr": 3308,
    "form": "nul",
    "jp": "＊とは[言/い]え、[東京消滅/とうきょうしょうめつ]を[止/と]めることが[目的/もくてき]とも[思/おも]えない。",
-   "en": "",
+   "en": "Even so, it was hard to believe she was there to stop the annihilation of Tokyo.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,10 +284,10 @@
    "ptr": 3328,
    "form": "nul",
    "jp": "＊[糸山/いとやま]はシリンダーラボの[奥/おく]で[何/なに]をしようとしているのだろう。\\n<B>[有理/ゆうり]と[雛/ひな]は[不安/ふあん]げに[表情/ひょうじょう]を[曇/くも]らせた。",
-   "en": "",
+   "en": "What was Itoyama after, deep in the Cylinder Lab? <B>Worry clouded Yuri's and Hina's faces.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,10 +297,10 @@
    "ptr": 3348,
    "form": "nul",
    "jp": "[新道/しんどう]「その[女/おんな]の[狙/ねら]いはともかく、[俺/おれ]たちはやらなきゃ\\nいけないことをするだけだ」",
-   "en": "",
+   "en": "Whatever that woman's after, we just do what we have to do.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,10 +310,10 @@
    "ptr": 3368,
    "form": "nul",
    "jp": "[神谷/かみや]「[同感/どうかん]だな」",
-   "en": "",
+   "en": "Agreed.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,10 +323,10 @@
    "ptr": 3388,
    "form": "nul",
    "jp": "ルサンチ「うん。[東京消滅/とうきょうしょうめつ]は[絶対/ぜったい]に[止/と]める」",
-   "en": "",
+   "en": "Yeah. We're going to stop the annihilation of Tokyo, no matter what.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,10 +336,10 @@
    "ptr": 3408,
    "form": "nul",
    "jp": "[雛/ひな]「ちょっと[待/ま]ってください。[私/わたし]たちはともかく、[有理君/ゆうりくん]はまだ[高校生/こうこうせい]なんですよ」",
-   "en": "",
+   "en": "Wait a minute, please. The rest of us are one thing, but Yuri-kun is still in high school.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,10 +349,10 @@
    "ptr": 3428,
    "form": "nul",
    "jp": "[雛/ひな]「いいんですか？　こんなことに[巻/ま]き[込/こ]まれて」",
-   "en": "",
+   "en": "Are you all right with this? Being dragged into something like this?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,10 +362,10 @@
    "ptr": 3468,
    "form": "nul",
    "jp": "[有理/ゆうり]「[東京消滅/とうきょうしょうめつ]が[起/お]きてしまえばどこにいても[一緒/いっしょ]\\nですよ」",
-   "en": "",
+   "en": "If they destroy Tokyo, it won't matter where I am.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,10 +375,10 @@
    "ptr": 3488,
    "form": "nul",
    "jp": "[新道/しんどう]「[決/き]まりだな」",
-   "en": "",
+   "en": "Then it's settled.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,10 +388,10 @@
    "ptr": 3508,
    "form": "nul",
    "jp": "[新道/しんどう]「[俺/おれ]たちが[目指/めざ]すのはここだ」",
-   "en": "",
+   "en": "This is where we're headed.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,10 +401,10 @@
    "ptr": 3528,
    "form": "nul",
    "jp": "[神谷/かみや]「スケルトンの[目的地/もくてきち]もそこか」",
-   "en": "",
+   "en": "So that's where Skeleton's going, too?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,10 +414,10 @@
    "ptr": 3548,
    "form": "nul",
    "jp": "[新道/しんどう]「そうだ。この[最深部/さいしんぶ]で[奴/やつ]を[止/と]めれば……」",
-   "en": "",
+   "en": "Correct. If we stop him here, on the deepest level...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,10 +427,10 @@
    "ptr": 3568,
    "form": "nul",
    "jp": "ルサンチ「[東京消滅/とうきょうしょうめつ]を[阻止/そし]できるんだね」",
-   "en": "",
+   "en": "We can prevent the annihilation of Tokyo, right?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,10 +440,10 @@
    "ptr": 6408,
    "form": "nul",
    "jp": "＊[新道/しんどう]がシリンダーラボの[最深部/さいしんぶ]に[向/む]かうルートを[検索/けんさく]した。\\n<B>すると[最短/さいたん]ルートが２[通/とお]り[表示/ひょうじ]された。",
-   "en": "",
+   "en": "Shindo looked up routes to the Cylinder Lab's deepest level. <B>Two came up, equally short.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,10 +453,10 @@
    "ptr": 6428,
    "form": "nul",
    "jp": "[雛/ひな]「ルートは２つですか」",
-   "en": "",
+   "en": "So there are two routes?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -466,10 +466,10 @@
    "ptr": 6448,
    "form": "nul",
    "jp": "ルサンチ「だったら２[組/くみ]になった[方/ほう]がいいね」",
-   "en": "",
+   "en": "Then we'd better split into two teams.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,10 +479,10 @@
    "ptr": 6468,
    "form": "nul",
    "jp": "[神谷/かみや]「そうだな」",
-   "en": "",
+   "en": "Right.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,10 +492,10 @@
    "ptr": 6488,
    "form": "nul",
    "jp": "[新道/しんどう]「……ただし」",
-   "en": "",
+   "en": "...However...",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

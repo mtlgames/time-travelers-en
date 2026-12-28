@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[後輩/こうはい]の[子/こ]が[悩/なや]んでるんだ。\nお[父/とう]さんと[何/なに]を[話/はな]せばいいのか\n[分/わ]からないんだって。",
-   "en": "",
+   "en": "A kid in the year below is struggling. They don't know what to say to their dad.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[別/べつ]にお[父/とう]さんのことを\n[嫌/きら]ってはいないみたいなんだけど……。",
-   "en": "",
+   "en": "It's not like they hate their dad or anything...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "お[父/とう]さんも[困/こま]ってるはず",
-   "en": "",
+   "en": "Their dad must be stuck too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "みことが[話題/わだい]を[作/つく]ってやれば？",
-   "en": "",
+   "en": "Give them a topic, Mikoto",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うーん。お[父/とう]さんの[方/ほう]はお[父/とう]さんの[方/ほう]で、\n[何/なに]を[話/はな]せばいいのかわからない……。",
-   "en": "",
+   "en": "Hmmm. So her dad doesn't know what to say to her, either...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "たしかにあり[得/え]る[話/はなし]だね。",
-   "en": "",
+   "en": "That could well be it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[問題/もんだい]は、この[不毛/ふもう]な[黙/だま]りこみを\nお[互/たが]いどうやったらやめられるかなんだよね。",
-   "en": "",
+   "en": "The question is how to get them both to quit this pointless silent treatment.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "え？　なにそれ。\n[私/わたし]が[体/からだ]を[張/は]って、[会話/かいわ]のネタを\n[毎日提供/まいにちていきょう]するってこと！？",
-   "en": "",
+   "en": "Huh? What? You mean I should lay down my life to feed them topics every day!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "まあ……それで[話/はな]すきっかけが[作/つく]れるなら\nやってもいいかもしれないけど……。",
-   "en": "",
+   "en": "Well... if it gets them talking, I guess I could do it...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ウチ、お[父/とう]さんがいないから、\nどうしたらいいのか\nイマイチわからなくて……。",
-   "en": "",
+   "en": "I don't have a dad at home, so I don't really know what to do...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[君/きみ]はお[父/とう]さんとどんな[関係/かんけい]なの？\n[自分/じぶん]のこととして[考/かんが]えてみてよ。",
-   "en": "",
+   "en": "What are you and your dad like together? Try putting yourself in her place.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "お[父/とう]さんも[困/こま]ってるはず",
-   "en": "",
+   "en": "Their dad must be stuck too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "みことが[話題/わだい]を[作/つく]ってやれば？",
-   "en": "",
+   "en": "Give them a topic, Mikoto",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "うん。いずれにしても、どっちかがきっかけを\n[作/つく]らないとダメってことだよね。",
-   "en": "",
+   "en": "Yeah. Either way, one of them has to make the first move.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "まずは、その[子/こ]の[方/ほう]から[無理/むり]やりでも\n[話/はな]しかけてみるようにアドバイスしてみるよ。",
-   "en": "",
+   "en": "I'll start by telling her to try talking to him, even if she has to force it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ありがとね。",
-   "en": "",
+   "en": "Thanks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

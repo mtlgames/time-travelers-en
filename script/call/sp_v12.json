@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "ふっふーん。\nなんと[今日/きょう]から[完全週休二日/かんぜんしゅうきゅうふつか]なんだよ？",
-   "en": "",
+   "en": "Heh heeeh. Guess what? Starting today, we get every Saturday and Sunday off!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[羨/うらや]ましくは……ないよね。\nそっちじゃ[普通/ふつう]なんだろうし。",
-   "en": "",
+   "en": "You're... not jealous, are you? It's probably normal over there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[日本/にほん]の[子供/こども]たちは[詰/つ]め[込/こ]み[教育/きょういく]や[塾通/じゅくがよ]いで\n[忙/いそが]しすぎだから、ゆとりある[教育/きょういく]で\n[人間性/にんげんせい]と[個性/こせい]を[伸/の]ばすんだって。",
-   "en": "",
+   "en": "They say easing up on school and cram school gives us room to grow and be ourselves.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "ゆとり[教育/きょういく]ってやつ？",
-   "en": "",
+   "en": "That 'relaxed education'?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[休/やす]みが[増/ふ]えて[嬉/うれ]しい？",
-   "en": "",
+   "en": "Happy to get more days off?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そう。ゆとり[教育/きょういく]の[一環/いっかん]。\nでも『ゆとり[教育/きょういく]』って\n[何年/なんねん]も[前/まえ]から[始/はじ]まってるらしいけどね。",
-   "en": "",
+   "en": "Yeah, it's part of 'relaxed education.' Though I hear that actually started years ago.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "まぁ、[休/やす]みが[増/ふ]えるのは\nちょっと[嬉/うれ]しいけど……",
-   "en": "",
+   "en": "Well, I am a little happy about the extra days off...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "でもね、[去年/きょねん]の[ＯＥＣＤ/オーイーシーディー]のデータだと、\n[参加国中/さんかこくちゅう]、[日本/にほん]の[子供/こども]が\n[自習/じしゅう]する[時間/じかん]が[一番短/いちばんみじか]かったんだって。",
-   "en": "",
+   "en": "But in last year's OECD data, Japan's kids spent the least time studying on their own.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ゆとりなんて[言/い]ってて[日本/にほん]は[大丈夫/だいじょうぶ]なのかな？",
-   "en": "",
+   "en": "Is Japan going to be okay, going on about being 'relaxed'?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[未来/みらい]では[日本/にほん]の[学力水準下/がくりょくすいじゅんさ]がってたりして。",
-   "en": "",
+   "en": "Maybe Japan's academic level has dropped in the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "それが……",
-   "en": "",
+   "en": "About that...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "[実/じつ]は……",
-   "en": "",
+   "en": "Actually...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "……でも、キミを[見/み]ていると、\nそんなに[心配/しんぱい]することも\nないのかなって[思/おも]えてきたり。",
-   "en": "",
+   "en": "...But looking at you, I'm starting to think maybe I don't need to worry so much.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "なーんてね。じゃあ、またね。",
-   "en": "",
+   "en": "Just kidding. Okay, talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

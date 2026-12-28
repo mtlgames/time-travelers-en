@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[今日/きょう]ね、[ＬＩＮＥＡＲ/リニア][彗星/すいせい]が[見/み]えるんだって。",
-   "en": "",
+   "en": "So, they say you can see Comet LINEAR today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "リンカーン[地球近傍小惑星探査/ちきゅうきんぼうしょうわくせいたんさ]で[見/み]つかった\nたくさんの[彗星/すいせい]の[総称/そうしょう]なんだけど。",
-   "en": "",
+   "en": "Many comets share it: finds by Lincoln Near-Earth Asteroid Research, LINEAR.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "うーん……。",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[今度/こんど]のは７[等級台/とうきゅうだい]の[光度/こうど]だから、\n[明/あか]るい[都会/とかい]では[見/み]えないんだろうな。",
-   "en": "",
+   "en": "This one's only around magnitude 7, so I bet you can't see it in a bright city.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "そろそろ[切/き]るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ばいばい。",
-   "en": "",
+   "en": "Bye-bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

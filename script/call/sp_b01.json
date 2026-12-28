@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[驚/おどろ]いた？",
-   "en": "",
+   "en": "Surprised?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "インチキセールスマンなんかに\nわざわざ[電話/でんわ]をかけ[直/なお]すなんて\n[自分/じぶん]でもアレだと[思/おも]うけど……。",
-   "en": "",
+   "en": "I know it's kinda crazy of me to bother calling back some phony salesman, but...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[科学系/かがくけい]のウソを[黙/だま]って[見過/みす]ごすなんて、\n[私/わたし]にはできないわけ！\nいい？ [言/い]いたいことはひとつ！",
-   "en": "",
+   "en": "I can't let a lie about science slide! Got it? I have just one thing to say!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[Ｈ－２Ａ/エイチツーエー]は、２００２[年/ねん]には[試験飛行/しけんひこう]が\n[終/お]わったばかりです！\nそんな[昔/むかし]に[打/う]ち[上/あ]げてるわけないですから。",
-   "en": "",
+   "en": "The H-2A only just finished its test flights in 2002! No way it launched long ago.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[未来/みらい]には[存在/そんざい]している",
-   "en": "",
+   "en": "It exists in the future",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そっちは[本当/ほんとう]に２００２[年/ねん]なのか？",
-   "en": "",
+   "en": "Is it really 2002 there?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "また、その[話/はなし]？ そっちが[%s年/みらい]だなんて\n[信/しん]じるわけないでしょ。",
-   "en": "",
+   "en": "That story again? As if I'd believe it's the year %s over there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "そうよ。２００２[年/ねん]よ。\nで、そっちは[%s年/みらい]って言いたいわけ？\nふざけないでよ。",
-   "en": "",
+   "en": "That's right. It's 2002. And you're telling me it's %s there? Give me a break.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "はん！ [何/なに]も[言/い]い[返/かえ]せないみたいね！",
-   "en": "",
+   "en": "Hah! Looks like you've got no comeback!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "それとも、[何/なに]？\nあなたのいる[未来/みらい]から[見/み]たら[試験飛行/しけんひこう]も、\nとっくの[昔/むかし]の[話/はなし]っていうの？",
-   "en": "",
+   "en": "Or what? You're saying in your future, those test flights are ancient history?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ああ。やっぱり[時間/じかん]のムダか。\n[電話/でんわ]なんてかけ[直/なお]すんじゃなかった。",
-   "en": "",
+   "en": "Ahh. I knew this was a waste of time. I shouldn't have called back.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

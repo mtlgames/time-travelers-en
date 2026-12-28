@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[素粒子/そりゅうし]とその[反/はん][粒子/りゅうし]が[結合/けつごう]して[消滅/しょうめつ]、エネルギーや[他/た]の[素粒子/そりゅうし]に[変換/へんかん]される[現象/げんしょう]。[現在考/げんざいかんが]えられている[現象/げんしょう]の[中/なか]で、[途方/とほう]もない[密度/みつど]の[高/たか]いエネルギーを[発生/はっせい]させるとされている。もし[爆弾/ばくだん]として[応用/おうよう]できれば、[核兵器/かくへいき]を[凌駕/りょうが]する[威力/いりょく]を[持/も]つことになる。",
-   "en": "",
+   "en": "The phenomenon in which an elementary particle and its antiparticle combine and vanish, turning into energy or other elementary particles. Among the phenomena currently conceived of, it is said to produce energy of extraordinary density. If it could be applied as a bomb, its power would surpass that of nuclear weapons.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

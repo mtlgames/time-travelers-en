@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[文章/ぶんしょう]の[中/なか]に、[青/あお]い[文字/もじ]が[出/で]てくることが\\nある。これを『[ＴＩＰＳ/ティップス]』と[言/い]う。[ＴＩＰＳ/ティップス]\\nとは“[情報/じょうほう]”という[意味/いみ]だ。<I>",
-   "en": "",
+   "en": "Now and then you'll see blue words in the text. They're called 'TIPS'. As in, information.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "ＴＩＰＳを[開/ひら]くには、まず<ICON\"font_30\"><BLANK18>ボタンを[押/お]し\\nてくれ。ＴＩＰＳの[下/した]に[赤/あか]い[線/せん]が[出/で]たら、\\n<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]だ。<I>",
-   "en": "",
+   "en": "To open TIPS, press the <ICON\"font_30\"><BLANK18> button first. Once there's a red line under the TIPS, confirm with the <ICON\"font_18\"><BLANK18> button.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[複数/ふくすう]のＴＩＰＳがある[場合/ばあい]は、[方向/ほうこう]キーの\\n[上下/じょうげ]で[選/えら]んで、<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]だ。これで\\nＴＩＰＳ[画面/がめん]が[開/ひら]くはずだ。<I>",
-   "en": "",
+   "en": "If there's more than one, pick with up and down on the D-Pad and confirm with the <ICON\"font_18\"><BLANK18> button. That should open the TIPS screen.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

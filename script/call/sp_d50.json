@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "……[家族/かぞく]や[友/とも]だちとの[楽/たの]しい[時間/じかん]。\nそれが、ずっと[私/わたし]にとってクリスマスだったの。",
-   "en": "",
+   "en": "...Fun times with family and friends. That's what Christmas always was to me.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "でも[今年/ことし]は[違/ちが]った。\n[今/いま]までにないクリスマスだった。\n[君/きみ]のおかげでね。",
-   "en": "",
+   "en": "But this year was different. It was a Christmas like never before. Thanks to you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "すっごい、[楽/たの]しかったよ。",
-   "en": "",
+   "en": "I had soooo much fun.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]はありがとう。",
-   "en": "",
+   "en": "Thank you for today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "　　と、まこと画面に顔を寄せ唇のアップ。",
-   "en": "",
+   "en": "She leans toward the screen until her lips fill it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "それじゃあ、おやすみ。",
-   "en": "",
+   "en": "Well then, good night.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

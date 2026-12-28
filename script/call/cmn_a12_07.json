@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "もしもしぃ？",
-   "en": "",
+   "en": "Hellooo?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "ねぇねぇ[聞/き]いて！",
-   "en": "",
+   "en": "Hey, hey, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[今日/きょう]、[保育園/ほいくえん]の[子/こ]たちの[集団/しゅうだん]に[会/あ]っちゃった。\nみんな、すれ[違/ちが]う[時/とき]に[手/て][振/ふ]ってくれてさ。\n[超/ちょう]かわいかった！",
-   "en": "",
+   "en": "I ran into a bunch of nursery school kids today. They all waved at me. Sooo cute!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "キミは[子供/こども][好/す]き？\nわりと[子供/こども]に[好/す]かれそうな[顔/かお]してるよね。",
-   "en": "",
+   "en": "Do you like kids? You've got the kind of face kids take to.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[好/す]きだよ",
-   "en": "",
+   "en": "I like them",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "あまり[好/す]きじゃない",
-   "en": "",
+   "en": "Not that much",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "マジ？",
-   "en": "",
+   "en": "Seriously?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ふーん……そうなんだ。",
-   "en": "",
+   "en": "Huh... I see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あっ！\n[充電切/じゅうでんき]れそうだから[切/き]るね。\nじゃねー。",
-   "en": "",
+   "en": "Oh! My battery's about to die, so I'll hang up. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

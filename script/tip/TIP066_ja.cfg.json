@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "２０１４[年/ねん]に[成立/せいりつ]された『[新/しん]エネルギー[国家管理法/こっかかんりほう]』に[基/もと]づき[設立/せつりつ]された[半官半民/はんかんはんみん]の[国策会社/こくさくがいしゃ]。[火力/かりょく]や[水力/すいりょく]などの[既存/きそん]の[方法以外/ほうほういがい]の[新/あら]たに[開発/かいはつ]された[発電事業/はつでんじぎょう]を[独占/どくせん]し、[安価/あんか]な[電力/でんりょく]を[提供/ていきょう]することで[日本/にほん]の[経済成長/けいざいせいちょう]の[推進力/すいしんりょく]となっている。",
-   "en": "",
+   "en": "A company, half public and half private, set up to carry out national policy under the 'National New Energy Management Act' passed in 2014. It has a monopoly on newly developed methods of power generation, as opposed to existing ones such as thermal and hydroelectric power. By providing cheap electricity, it has become a driving force behind Japan's economic growth.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

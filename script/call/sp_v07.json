@@ -9,10 +9,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "もしもーし。\n[今日/きょう]も[寒/さむ]いねぇ。そっちはどう？",
-   "en": "",
+   "en": "Hellooo. It's cold again today, huh? How is it over there?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[寒/さむ]い",
-   "en": "",
+   "en": "It's cold",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[別/べつ]に",
-   "en": "",
+   "en": "Not really",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[温暖化/おんだんか]で[冬/ふゆ]がなくなったりしてない？\nってそんなわけないか。",
-   "en": "",
+   "en": "Global warming hasn't gotten rid of winter, has it? ...Nah, of course not.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[今日/きょう]から[札幌/さっぽろ]で[雪祭/ゆきまつ]りが[始/はじ]まるんだって。\n[今年/ことし]は[Ｈ－２Ａ/エイチツーエー]ロケットの[彫刻/ちょうこく]も[出/で]てる\nらしいから[行/い]ってみたいんだよね。",
-   "en": "",
+   "en": "Sapporo's Snow Festival starts today. There's an H-2A sculpture, so I'd love to go.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "いけない。[友/とも]だちと[約束/やくそく]してるんだった。\nごめん。またね。",
-   "en": "",
+   "en": "Oh no. I've got plans with my friends. Sorry. See you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

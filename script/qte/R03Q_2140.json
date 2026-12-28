@@ -74,10 +74,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かける",
-   "en": "",
+   "en": "Kakeru",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かげる",
-   "en": "",
+   "en": "Kageru",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "がける",
-   "en": "",
+   "en": "Gakeru",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "かけゐ",
-   "en": "",
+   "en": "Kakewi",
    "max": null,
    "box": "qte",
-   "status": "todo",
+   "status": "done",
    "notes": "self.m_qte_four:Start"
   }
  ]

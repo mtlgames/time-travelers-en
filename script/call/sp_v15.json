@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもし？ ねぇ[聞/き]いて！\n[今年/ことし]の[新入部員/しんにゅうぶいん]の[数/かず]！\nなんと２０[人/にん]だよ！ ２０[人/にん]！",
-   "en": "",
+   "en": "Hello? Hey, listen! Guess how many new members we got! Twenty! Twenty people!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[去年/きょねん]は[私/わたし][入/い]れて６[人/にん]。\n[今/いま]も[残/のこ]ってるのは、たった４[人/にん]だよ。",
-   "en": "",
+   "en": "Last year it was six, counting me. And only four of us are still around.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[部活/ぶかつ]、[何/なに]やってんの？",
-   "en": "",
+   "en": "What club are you in?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[強引/ごういん]な[勧誘/かんゆう]したんじゃ……",
-   "en": "",
+   "en": "You strong-armed people...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あれ？ [言/い]ってなかったっけ？\n[弓道部/きゅうどうぶ]だよ。",
-   "en": "",
+   "en": "Huh? Didn't I tell you? The archery club.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[正確/せいかく]には[弓道部/きゅうどうぶ]と[科学部/かがくぶ]の[掛/か]け[持/も]ちだけど。",
-   "en": "",
+   "en": "Well, to be exact, I'm in both the archery club and the Science Club.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[失礼/しつれい]だなぁ……してないよ！",
-   "en": "",
+   "en": "How rude... I did not!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "って[言/い]うか……\nそう[言/い]えば、ほとんど[勧誘/かんゆう]してないのに、\nなんでこんなに[集/あつ]まったんだろ？",
-   "en": "",
+   "en": "I mean... Come to think of it, we hardly recruited at all. Why did so many people join?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[知/し]らないうちに[弓道/きゅうどう]ブームがきたのかな？",
-   "en": "",
+   "en": "Did archery get super popular without me noticing?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "きっとみんな、[私/わたし]の[弓道着姿/きゅうどうぎすがた]に\nキュンときちゃったんじゃないかな？",
-   "en": "",
+   "en": "I bet seeing me in my archery uniform made all their hearts skip a beat, don't you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "とにかくすごい[大躍進/だいやくしん]だよね？",
-   "en": "",
+   "en": "Anyway, it's an amazing leap forward, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "すぐにインターハイ[予選/よせん]も[始/はじ]まるし\n[後輩/こうはい]にいいとこ[見/み]せるためにも\nがんばらなくちゃ！",
-   "en": "",
+   "en": "The Inter-High qualifiers start soon, so I've gotta work hard and impress the new kids!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "そうと[決/き]まれば[練習練習/れんしゅうれんしゅう]！\nじゃ、[私/わたし]、[練習行/れんしゅうい]くから。",
-   "en": "",
+   "en": "Now that that's settled, it's practice, practice! Okay, I'm off to practice.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

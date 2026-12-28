@@ -9,10 +9,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[ＧＬＡＹ/グレイ]の[ＴＥＲＵ/テル]さんと\n[ＰＵＦＦＹ/パフィー]の[亜美/あみ]ちゃんが[結婚/けっこん]したよ。",
-   "en": "",
+   "en": "TERU-san from GLAY and Ami-chan from PUFFY got married.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[知/し]ってるよ",
-   "en": "",
+   "en": "I know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[実/じつ]はこの[２人/ふたり]はね……",
-   "en": "",
+   "en": "Actually, those two...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "ま、そうだよね……。\nキミと[話/はな]してると、[時々自分/ときどきじぶん]が\nすごい[遅/おく]れてる[人間/にんげん]みたいに[思/おも]えるよ。",
-   "en": "",
+   "en": "Well, of course you do... Talking to you, I sometimes feel so behind the times.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[待/ま]って！[未来/みらい]のことを[言/い]うのは[ＮＧ/エヌジー]だって。",
-   "en": "",
+   "en": "Wait! No talking about the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "あれ、[反応/はんのう]ない？ キミもこのニュースを\n２００２[年/ねん]にテレビとかで[観/み]てたよね。",
-   "en": "",
+   "en": "Huh, no reaction? You must've seen this on TV or something in 2002, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "なんかさ、[２人/ふたり]とも[超忙/ちょういそが]しそうなのに……。\n[結婚生活/けっこんせいかつ]も[大変/たいへん]だよね。",
-   "en": "",
+   "en": "They both seem super busy, though... Married life must be hard, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

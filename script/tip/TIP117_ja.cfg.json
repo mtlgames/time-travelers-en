@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[出版/しゅっぱん]はすべて[電子化/でんしか]され、[町/まち]の[書店/しょてん]は[商店街/しょうてんがい]から[姿/すがた]を[消/け]している。[紙媒体/かみばいたい]はマニア[向/む]けの[嗜好品/しこうひん]として[存在/そんざい]し、[値段/ねだん]は[電子/でんし][版/ばん]に[比/くら]べて[割高/わりだか]になっている。",
-   "en": "",
+   "en": "All publishing has gone digital, and bookstores have vanished from local shopping streets. Print survives as a luxury for enthusiasts, at higher prices than the digital editions.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

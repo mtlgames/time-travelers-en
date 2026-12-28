@@ -9,10 +9,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 1024,
    "form": "nul",
    "jp": "[新/あたら]しい[手/て]がかりは[見/み]つかった？",
-   "en": "",
+   "en": "Find any new clues?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "[新/あたら]しい[手/て]がかりは[見/み]つかった？",
-   "en": "",
+   "en": "Find any new clues?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "キップ・ソーンっていう[学者/がくしゃ]を[知/し]ってる？\nその[人/ひと]、ワームホールを[使/つか]ったタイムマシンを\n[考/かんが]えているの。",
-   "en": "",
+   "en": "Do you know Kip Thorne, the physicist? He's got an idea for a wormhole time machine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1104,
    "form": "nul",
    "jp": "ワームホールって？",
-   "en": "",
+   "en": "What's a wormhole?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "[虫/むし]の[穴/あな]？　[気持/きも]ち[悪/わる]いな",
-   "en": "",
+   "en": "A hole with worms? Gross",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "ワームホールってのは、二つの[時空/じくう]を[結/むす]ぶ\n[虫/むし][食/く]い[穴/あな]のような[空間領域/くうかんりょういき]のことね。",
-   "en": "",
+   "en": "A wormhole's like a hole a worm chewed through space, joining two spacetimes.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[簡単/かんたん]にいうと、うーん……",
-   "en": "",
+   "en": "To put it simply, hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "あの[漫画/まんが]に[出/で]てくる『どこでもドア』とか\n『[通/とお]りぬけフープ』とかに[近/ちか]いかな？",
-   "en": "",
+   "en": "Maybe it's like the 'Anywhere Door' or the 'Pass Loop' in that one manga?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 1152,
    "form": "nul",
    "jp": "ワープするってこと？",
-   "en": "",
+   "en": "You mean, like warping?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 1168,
    "form": "nul",
    "jp": "[瞬間移動/しゅんかんいどう]するってこと？",
-   "en": "",
+   "en": "You mean, like teleporting?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "うーん……。[厳密/げんみつ]に[言/い]い[出/だ]すと[違/ちが]うけど……。\nまぁ、そう[考/かんが]えて[問題/もんだい][無/な]いかな。",
-   "en": "",
+   "en": "Hmmm... Strictly speaking, no... But I guess it's okay to think of it like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "あれ？ [分/わ]からなかった？",
-   "en": "",
+   "en": "Huh? Didn't you get that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 1200,
    "form": "nul",
    "jp": "ワープするってこと？",
-   "en": "",
+   "en": "You mean, like warping?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 1216,
    "form": "nul",
    "jp": "[瞬間移動/しゅんかんいどう]するってこと？",
-   "en": "",
+   "en": "You mean, like teleporting?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "その[入/い]り[口/ぐち]を[現在/げんざい]に[置/お]いて、[出口/でぐち]を[光速/こうそく]に\n[近/ちか]い[速度/そくど]で[移動/いどう]させて[時間/じかん]をずらし、その\n[中/なか]を[通/とお]ってタイムトラベルできるって[話/はなし]。",
-   "en": "",
+   "en": "Entrance here, move the exit at near light speed, go through, and it's time travel.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "けど、ワームホールを[支/ささ]えるために\n『エキゾチック[物質/ぶっしつ]』が[必要/ひつよう]なんだって。\n[当然/とうぜん]、そんな[物質/ぶっしつ]は[見/み]つかっていないけど。",
-   "en": "",
+   "en": "But propping one open takes 'exotic matter.' Which nobody's found, of course.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "タイムマシンのアイデアはいろいろあるけど、\nあくまで[思考実験/しこうじっけん]なのよね。",
-   "en": "",
+   "en": "There are lots of ideas for time machines, but they're only thought experiments.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[現実/げんじつ]にはブラックホールも\n[光速/こうそく]に[近/ちか]いロケットも[作/つく]れない。\nつまり、タイムマシンは[夢/ゆめ]のまた[夢/ゆめ]なわけ。",
-   "en": "",
+   "en": "We can't make black holes or near-lightspeed rockets. A time machine's just a dream.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1248,
    "form": "nul",
    "jp": "[結局/けっきょく]、[妄想/もうそう]か",
-   "en": "",
+   "en": "So it's just a fantasy",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 1264,
    "form": "nul",
    "jp": "いつか[実現/じつげん]するかな？",
-   "en": "",
+   "en": "Will it happen someday?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "そんなことないよ！",
-   "en": "",
+   "en": "That's not true!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "[物理学/ぶつりがく]にしても、[医学/いがく]にしても、[始/はじ]まりは\n[想像/そうぞう]や[空想/くうそう]からっていうのも[珍/めずら]しくないし。",
-   "en": "",
+   "en": "In physics and in medicine, it's not unusual for things to start with imagination.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "そうやって[実現/じつげん]してきた[事/こと]も\nいっぱいあるんだからね！",
-   "en": "",
+   "en": "And plenty of those things ended up becoming real, you know!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "それにさぁ……",
-   "en": "",
+   "en": "And besides...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "いつかっていうか……[結果/けっか]としての[現象/げんしょう]は\n[先/さき]に[体験/たいけん]しちゃってるでしょ？",
-   "en": "",
+   "en": "Someday? I mean... we've already experienced the end result, haven't we?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,10 +477,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "ほら。",
-   "en": "",
+   "en": "See?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,10 +490,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "[考/かんが]えてるの？",
-   "en": "",
+   "en": "Are you thinking about it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,10 +503,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "[時空/じくう]とかって[考/かんが]え[始/はじ]めると\n[深/ふか]みにはまっちゃうよね？",
-   "en": "",
+   "en": "Once you start thinking about spacetime, you get in over your head, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,10 +516,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "だからこそ[世界中/せかいじゅう]の[物理学者/ぶつりがくしゃ]たちが\n[思考実験/しこうじっけん]に[夢中/むちゅう]になるんだけどね。",
-   "en": "",
+   "en": "That's exactly why physicists all over the world are hooked on thought experiments.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,10 +529,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "それにしても……",
-   "en": "",
+   "en": "Even so...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,10 +542,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "[確/たし]かに[私/わたし]とキミの[携帯/けいたい]は[時空/じくう]を[超/こ]えて\nつながっているし……",
-   "en": "",
+   "en": "Our phones really are connected across time and space...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,10 +555,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "いったい、[何/なに]がどうなってるのかなあ。",
-   "en": "",
+   "en": "What on earth is going on here?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,10 +568,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

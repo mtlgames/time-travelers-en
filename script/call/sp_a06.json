@@ -9,10 +9,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あ……キミか……",
-   "en": "",
+   "en": "Oh... it's you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "ロケットはどうなった？",
-   "en": "",
+   "en": "How's the rocket going?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "[気球/ききゅう]はどうなった？",
-   "en": "",
+   "en": "How's the balloon going?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "……えーっと。",
-   "en": "",
+   "en": "...Ummm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "……わかってるって。そんな[目/め]で[見/み]なくても\n[聞/き]きたいことはわかってるよ。",
-   "en": "",
+   "en": "...I know, I know. You don't have to look at me like that. I know what you want to ask.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ロケットも[気球/ききゅう]も[計算上/けいさんじょう]は[問題/もんだい]なかった。\nでも『[航空法/こうくうほう]』って\n[法律/ほうりつ]があるのを[忘/わす]れてたの。",
-   "en": "",
+   "en": "The rocket and balloon both worked on paper. But I forgot about the Aviation Act.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "ロケットでも[花火/はなび]でもロックーンでも\n１５０メートル[以上/いじょう]の[高度/こうど]に[打/う]ち[上/あ]げるには、\n[許可/きょか]が[必要/ひつよう]なんだよね。",
-   "en": "",
+   "en": "Rocket, firework or rockoon, you need a permit to launch one 150 meters or up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "お[金/かね]も[権力/けんりょく]もない[女子高生/じょしこうせい]には\nハードルが[高/たか]かったってわけ。",
-   "en": "",
+   "en": "The bar's a bit high for a schoolgirl with no money and no power.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "それでサークルの[例/れい]のアメリカ[人/じん]に[確認/かくにん]したら\n[書/か]き[込/こ]みは『[日本人/にほんじん]は[無理/むり]』じゃなくて\n『[日本/にほん]じゃ[無理/むり]』って[書/か]いたつもりだったって。",
-   "en": "",
+   "en": "And that American? He meant 'You can't IN Japan,' not 'Japanese people can't.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[考/かんが]えてみればそうだよね。アメリカと[日本/にほん]じゃ\n[規制/きせい]が[違/ちが]うんだから。……[私/わたし]、バカみたい。",
-   "en": "",
+   "en": "Makes sense. America and Japan have different rules. ...I feel like an idiot.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "でも、いつかは[飛/と]ばせるよ",
-   "en": "",
+   "en": "You'll launch it someday",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "もぉ！ キミは[何/なに]も[分/わ]かってない！",
-   "en": "",
+   "en": "Geez! You don't understand anything!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "……ごめん。[今日/きょう]はもう[話/はな]したくない。",
-   "en": "",
+   "en": "...Sorry. I don't want to talk anymore today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "……ごめん。[今日/きょう]はもう[話/はな]したくない。",
-   "en": "",
+   "en": "...Sorry. I don't want to talk anymore today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

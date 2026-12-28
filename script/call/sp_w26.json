@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "そうだなぁ……。",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[今日/きょう]、[東/ひがし]ティモールが\n[独立/どくりつ]して[新/あたら]しい[国/くに]になったんだ。",
-   "en": "",
+   "en": "Today, East Timor became independent. It's a brand-new country.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[日本/にほん]からも[自衛隊/じえいたい]が[派遣/はけん]されててね\n……って、[知/し]ってるよね。",
-   "en": "",
+   "en": "Japan sent the Self-Defense Forces there, too, and... well, you know that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

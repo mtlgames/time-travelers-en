@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "１８７２[年/ねん]、[東京帝都学校/とうきょうていとがっこう]と[東京帝都医学校/とうきょうていといがっこう]が[合併/がっぺい]して[創設/そうせつ]。[日本/にほん]でもっとも[優秀/ゆうしゅう]な[大学/だいがく]の１つとされている。\\n１８[年前/ねんまえ]のロストホールで[甚大/じんだい]な[被害/ひがい]を[受/う]けたキャンパスの[一部/いちぶ]は、[暫定的/ざんていてき]に[多摩/たま]に[移転/いてん]された。",
-   "en": "",
+   "en": "Founded in 1872 through the merger of the Tokyo Teito School and the Tokyo Teito School of Medicine. It is considered one of the finest universities in Japan.\\nPart of the campus, which suffered enormous damage in the Lost Hole 18 years ago, has been temporarily relocated to Tama.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

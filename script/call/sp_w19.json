@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[東京都/とうきょうと]でだけ、[銀行/ぎんこう]から[税金/ぜいきん]を\nたくさん[取/と]るための[条例/じょうれい]を[作/つく]ったんだけどね。",
-   "en": "",
+   "en": "So, Tokyo, and only Tokyo, made an ordinance to get a lot of tax out of the banks.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[裁判所/さいばんしょ]から[無効/むこう]だって[判決/はんけつ]を[出/だ]されたみたい。",
-   "en": "",
+   "en": "But it looks like the court ruled it invalid.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "[東京/とうきょう]は[人口多/じんこうおお]いんだから\nそんな[欲張/よくば]らなくてもいいのにね。",
-   "en": "",
+   "en": "Tokyo's got so many people already. It doesn't need to be that greedy.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "このキャプチャーモードでは、プレイ[中/ちゅう]の\\n[画面/がめん][写真/しゃしん]を[撮/と]ることができます。<I>",
-   "en": "",
+   "en": "This is Capture Mode. It lets you take screenshots while you play.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[物語/ものがたり]の[途中/とちゅう]で、<ICON\"font_22\"><BLANK18>ボタンを[押/お]すとモードが\\n[起動/きどう]し、<ICON\"font_22\"><BLANK18>ボタンを[押/お]したまま、<ICON\"font_18\"><BLANK18>ボタン\\nで[画面写真/がめんしゃしん]を[撮影/さつえい]します。<I>",
-   "en": "",
+   "en": "Press the <ICON\"font_22\"><BLANK18> button during the story to enter Capture Mode. Hold the <ICON\"font_22\"><BLANK18> button and press the <ICON\"font_18\"><BLANK18> button to take a screenshot.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[撮影/さつえい]された[画像/がぞう]はメモリースティックに[保存/ほぞん]\\nされます。<ICON\"font_22\"><BLANK18>ボタンから[手/て]を[離/はな]すと、キャプ\\nチャーモードを[終了/しゅうりょう]します。<I>",
-   "en": "",
+   "en": "Screenshots are saved to the Memory Stick. Release the <ICON\"font_22\"><BLANK18> button to exit Capture Mode.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

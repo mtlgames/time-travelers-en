@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "[女優/じょゆう]で[歌手/かしゅ]の[中山美穂/なかやまみほ]さんが[結婚/けっこん]したんだよ。\n[相手/あいて]は[作家/さっか]さんなんだって。",
-   "en": "",
+   "en": "Actress and singer Miho Nakayama-san got married! I hear it was to a writer.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

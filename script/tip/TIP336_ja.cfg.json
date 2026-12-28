@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[確/たし]かに[親/おや]は[有利/ゆうり]なのですが、[実際/じっさい]にゲームをしてみると、[親/おや]と[子/こ]の[勝率/しょうりつ]はそんなに[変/か]わらなかったりします。[親/おや]の[方/ほう]が[有利/ゆうり]なだけに[負/ま]けるのは[恥/はじ]だとプレッシャーが[大/おお]きいのが[理由/りゆう]かもしれません。【イシイ】",
-   "en": "",
+   "en": "The dealer does have the advantage, but when you actually play the game, the dealer and the player win at much the same rate. Maybe it's because losing with the advantage is a disgrace, and that puts a lot of pressure on the dealer. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

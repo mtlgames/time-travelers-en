@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "このカードゲームはイシイさんが[考案/こうあん]したものです。[普通/ふつう]のトランプでも[遊/あそ]べるので、ぜひみなさんも[試/ため]してみてください。【[北島/きたじま]】　[突貫/とっかん]で[考/かんが]えたオリジナルのカードゲームです。[必勝法/ひっしょうほう]がありそうでない。[定石/じょうせき]に[拘/こだわ]ると[足元/あしもと]をすくわれる。[実/じつ]はそんなバランスのゲームです。【イシイ】",
-   "en": "",
+   "en": "This card game was devised by Ishii-san. You can play it with an ordinary deck of cards, too, so please give it a try, everyone. -- Kitajima\\nIt's an original card game I threw together in a rush. It looks as if there should be a surefire way to win, but there isn't. Cling to the standard moves and you'll be tripped up. That's the sort of balance it has. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[親/おや]は[全/すべ]ての[勝負/しょうぶ]で[子/こ]と[同/おな]じカードを[出/だ]していけば、[後半/こうはん]\\n[戦/せん]が[有利/ゆうり]に、[逆/ぎゃく]に[子/こ]は[親/おや]よりも１つ[大/おお]きいカードを[出/だ]していけば、[後半戦/こうはんせん]を[有利/ゆうり]に[展開/てんかい]できます。【イシイ】",
-   "en": "",
+   "en": "If the dealer plays the same card as the player in every round, the second half turns in the dealer's favor. The player, in turn, can gain the edge in the second half by always playing a card one higher than the dealer's. -- Ishii",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

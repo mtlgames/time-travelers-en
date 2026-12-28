@@ -9,10 +9,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "あ、それからさ……この[前/まえ][会/あ]った[自称未来人/じしょうみらいじん]\nいるじゃない。[私/わたし]、もう[一度/いちど]……。",
-   "en": "",
+   "en": "Oh, and... that self-proclaimed man from the future? I thought maybe I'd... again...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ごめん。やっぱり、なんでもない。[忘/わす]れて。",
-   "en": "",
+   "en": "Sorry. Never mind, it's nothing. Forget it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "[気/き]になる",
-   "en": "",
+   "en": "Now I'm curious",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "わかった。[忘/わす]れる",
-   "en": "",
+   "en": "Okay. I'll forget it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "あの……[上村/かみむら]って[人/ひと]に\n[私/わたし]、[話/はな]しちゃったんだよね。\nキミとの[時間間通信/じかんかんつうしん]のこと。",
-   "en": "",
+   "en": "Um... I told that Kamimura guy. About our cross-time communication.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "それであの[人/ひと]……お[金儲/かねもう]けに[利用/りよう]できるって\n[気/き]づいちゃったみたいで……。",
-   "en": "",
+   "en": "And I think he's realized... he could use it to make money...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[詳/くわ]しく[教/おし]えて[欲/ほ]しいって\nどうやって[番号/ばんごう][調/しら]べたのか[知/し]らないけど\n[何回/なんかい]も[私/わたし]に[電話/でんわ]してくるんだよ。",
-   "en": "",
+   "en": "He got my number somehow, and he keeps calling and calling to ask for details.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "だから、もう[一度/いちど][会/あ]って[話/はな]そうかと[思/おも]って……。",
-   "en": "",
+   "en": "So I was thinking I'd meet him once more and talk...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "あっ！ [大丈夫/だいじょうぶ]だよ。\nキミには[迷惑/めいわく]かけないから。",
-   "en": "",
+   "en": "Oh! It's okay. I won't cause you any trouble.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "キミとの[時間間通信/じかんかんつうしん]の[話/はなし]は、\nからかい[半分/はんぶん]についたウソでした。\nごめんなさい！って[謝/あやま]ってくるつもり。",
-   "en": "",
+   "en": "I'll tell him, 'I made up the cross-time calls to tease you. I'm sorry!'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "あの[人/ひと]が[私/わたし]の[携帯/けいたい]を[自分/じぶん]の[利益/りえき]に\n[利用/りよう]したら[未来/みらい]が[変/か]わっちゃうし、\nこういう[場合/ばあい]はウソも[方便/ほうべん]ってことで。",
-   "en": "",
+   "en": "If he used my phone for profit, it'd change the future. So a white lie is okay here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "そういうわけだから[心配/しんぱい]しないで。ねっ？",
-   "en": "",
+   "en": "So that's that. Don't worry. Okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "[危/あぶ]ないから[行/い]かない[方/ほう]がいい",
-   "en": "",
+   "en": "It's risky. Don't go",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "そうか、[気/き]を[付/つ]けるんだよ",
-   "en": "",
+   "en": "I see. Be careful, okay?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[大丈夫/だいじょうぶ]。\nあんな[貧弱/ひんじゃく]そうなやつ、[変/へん]なことしてきたら\n[捕/つか]まえて[警察/けいさつ]に[突/つ]き[出/だ]しちゃうって。",
-   "en": "",
+   "en": "I'll be fine. If that weakling tries anything funny, I'll haul him off to the cops.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "なに？ キミのその[顔/かお]。そんなに[心配/しんぱい]？",
-   "en": "",
+   "en": "What? What's that look for? Are you that worried?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "……うーん。ま、[仕方/しかた]ない。",
-   "en": "",
+   "en": "...Hmmm. Oh, all right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "キミがそこまでいうなら[会/あ]うのはやめとくよ。\nあの[人/ひと]もそのうち[諦/あきら]めるだろうしね。",
-   "en": "",
+   "en": "If you feel that strongly, I won't go meet him. I'm sure he'll give up eventually.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "なんか[急/きゅう]に[変/へん]なこと[言/い]ってゴメン。\nでも[心配/しんぱい]しないで。[私/わたし]は[大丈夫/だいじょうぶ]だから。",
-   "en": "",
+   "en": "Sorry for bringing up something weird like that. But don't worry. I'll be fine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "じゃあそろそろ[切/き]るね。またね～。",
-   "en": "",
+   "en": "Okay, I should go now. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "じゃあそろそろ[切/き]るね。またね～。",
-   "en": "",
+   "en": "Okay, I should go now. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

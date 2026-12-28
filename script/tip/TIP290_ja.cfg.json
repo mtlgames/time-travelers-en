@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "じゃんけんが[弱/よわ]い[雛/ひな]は、１[対/たい]１の[勝負/しょうぶ]でもあみだくじを[使/つか]いたがる。[当然/とうぜん]、むやみに[横線/よこせん]を[引/ひ]く。",
-   "en": "",
+   "en": "Hina is bad at rock-paper-scissors, so she wants to use a ladder lottery even for one-on-one contests. Naturally, she draws in far too many rungs.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

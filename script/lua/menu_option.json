@@ -9,10 +9,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[設定/せってい]を[反映/はんえい]せずにメインメニューに[戻/もど]ります。\\\\nよろしいですか？",
-   "en": "",
+   "en": "Return to the Main Menu without applying your changes?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -22,10 +22,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -35,10 +35,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -48,10 +48,10 @@
    "ptr": null,
    "form": "char",
    "jp": "オートセーブ[機能/きのう]をＯＦＦにしました。\\\\n[以降/いこう]、データをセーブするときは、\\\\nメインメニューの「タイトルへ[戻/もど]る」を[選択/せんたく]して[下/くだ]さい。",
-   "en": "",
+   "en": "Auto Save is now OFF. To save your data from now on, select 'Back to Title' in the Main Menu.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   }
  ]

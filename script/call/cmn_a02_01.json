@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "もしもし……ごめん。[今授業中/いまじゅぎょうちゅう]なんだ。",
-   "en": "",
+   "en": "Hello...? Sorry. I'm in class right now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "バレたら[怒/おこ]られるから[切/き]るね。また[電話/でんわ]して。",
-   "en": "",
+   "en": "I'll be in trouble if they catch me, so I'm hanging up. Call me again.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

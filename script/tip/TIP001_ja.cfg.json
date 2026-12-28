@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[ＪＲ渋谷駅/ジェイアールしぶやえき]ハチ[公口/こうぐち]の[交差点/こうさてん]のことである。なお、この\\n[ＴＩＰＳ画面/ティップスがめん]では２０３１[年/ねん]の[社会状況/しゃかいじょうきょう]や、[難解/なんかい][用語/ようご]の[解説/かいせつ]など[本編未公開/ほんぺんみこうかい]の[様々/さまざま]な[情報/じょうほう]を[閲覧/えつらん]できる。[一度/いちど][追加/ついか]された[ＴＩＰＳ/ティップス]はメニューから『[ＴＩＰＳ/ティップス]リスト』を\\n[開/ひら]けば、いつでもまとめ[読/よ]みが[可能/かのう]だ。",
-   "en": "",
+   "en": "The crossing at the Hachiko exit of JR Shibuya Station. On this TIPS screen, you can also browse all kinds of information not revealed in the main story, such as social conditions in 2031 and explanations of difficult terms. Once a TIPS entry has been added, you can catch up on it at any time by opening the 'TIPS List' from the menu.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

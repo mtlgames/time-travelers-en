@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "コペンハーゲンのボーア[研究所/けんきゅうしょ]から[始/はじ]まった[量子/りょうし][力学/りきがく]の[解釈/かいしゃく]のひとつ。[世界/せかい]はいくつかの[異/こと]なる[状態/じょうたい]の[重/かさ]ねあわせであるが、[観測者/かんそくしゃ]が[観測/かんそく]することで[収束/しゅうそく]されるという[解釈/かいしゃく]。あくまで[解釈/かいしゃく]であり、[学問的/がくもんてき]に[結論/けつろん]が[出/で]ているわけではない。",
-   "en": "",
+   "en": "One of the interpretations of quantum mechanics, which began at the Bohr Institute in Copenhagen. It holds that the world is a superposition of a number of different states, which collapse into one when observed. It is only an interpretation, and science has not reached a conclusion.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

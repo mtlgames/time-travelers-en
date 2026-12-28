@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "もしもし？ ちょうどよかった。\n[今/いま]かけようとしてたんだ。",
-   "en": "",
+   "en": "Hello? Perfect timing. I was just about to call you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[実/じつ]は[今日/きょう]はちょっとだけ\n[重大/じゅうだい]な[発表/はっぴょう]があります！",
-   "en": "",
+   "en": "Actually, I have a slightly momentous announcement to make today!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "……[今/いま]、[私/わたし]は[%s年/みらい]のキミと\n[会話/かいわ]をしてるわけなんだけど……。\n[私/わたし]、この[現象/げんしょう]の[解明/かいめい]を[諦/あきら]めます！",
-   "en": "",
+   "en": "...You're calling me from the year %s, right? Well... I give up trying to figure out how!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[諦/あきら]めちゃうの？",
-   "en": "",
+   "en": "You're giving up?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "てことはお[別/わか]れ？",
-   "en": "",
+   "en": "So this is goodbye?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "んー……ごめん。\n[正確/せいかく]に[言/い]うとちょっと[違/ちが]うかな？",
-   "en": "",
+   "en": "Mmm... Sorry. Strictly speaking, that's not quite it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "キミは[大事/だいじ]な[観察対象/かんさつたいしょう]なんだから\n[逃/に]がすわけないじゃん。",
-   "en": "",
+   "en": "You're a precious test subject. As if I'd let you get away.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "あれ？ なんで[黙/だま]るかな？",
-   "en": "",
+   "en": "Huh? Why so quiet?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[諦/あきら]めるっていうのは、\nこの[現象/げんしょう]を[簡単/かんたん]に[解明/かいめい]すること。",
-   "en": "",
+   "en": "I'm giving up on the idea that I'll figure this out easily.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "だから、[私/わたし]、このキミとの[通信/つうしん]を\nライフワークにして[研究/けんきゅう]しようと[思/おも]うんだ。",
-   "en": "",
+   "en": "So I'm going to make studying this link with you my life's work.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "ってことだから、これからも[協力/きょうりょく]してよね！\nじゃあね～、バーイ。",
-   "en": "",
+   "en": "So I'm counting on you to keep helping me! See yaaa. Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

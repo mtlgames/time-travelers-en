@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ねぇ！ やった！ やったよ！",
-   "en": "",
+   "en": "Hey! I did it! I did it!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "この[前/まえ]やった[相対性理論的時間/そうたいせいりろんてきじかん]の\n[実験/じっけん]なんだけど、[科学部/かがくぶ]の[先生/せんせい]に[薦/すす]められて、\n[高校生科学/こうこうせいかがく]コンクールに[応募/おうぼ]したの。",
-   "en": "",
+   "en": "I entered my relativity test in a science contest. My Science Club teacher said to!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "その[結果/けっか]！ なんと！\n[最優秀賞を受賞/さいゆうしゅうしょうじゅしょう]しちゃった！",
-   "en": "",
+   "en": "And the result! Get this! I won the grand prize!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "おめでとう",
-   "en": "",
+   "en": "Congratulations",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[権威主義/けんいしゅぎ][嫌/きら]いじゃなかったか？",
-   "en": "",
+   "en": "Now you like big shots?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "ありがとう！ でもね……",
-   "en": "",
+   "en": "Thank you! But, you see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "まぁね。でも、[嬉/うれ]しいのはそこじゃないから。",
-   "en": "",
+   "en": "Well, yeah. But that's not the part I'm happy about.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "それじゃ、[話/はなし]の[続/つづ]きをするね。",
-   "en": "",
+   "en": "Okay, let me go on.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[賞自体/しょうじたい]どうでもよくて、[肝心/かんじん]なのは[副賞/ふくしょう]。",
-   "en": "",
+   "en": "I don't care about the award itself. What matters is the extra prize.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "この[副賞/ふくしょう]ってのがものすごくて、\nキューブサット・プロジェクトに\n[参加/さんか]できるってわけ。",
-   "en": "",
+   "en": "And that extra prize is amazing. I get to join the CubeSat project!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "キューブサットってのは\n[小型/こがた]の[人工衛星/じんこうえいせい]のことね。",
-   "en": "",
+   "en": "A CubeSat is a miniature satellite, by the way.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[他/ほか]のミッションの[相乗/あいの]りで\n[打/う]ち[上/あ]げられるから、\n[安/やす]く[宇宙/うちゅう]に[出/で]ることができるんだよ。",
-   "en": "",
+   "en": "It hitches a ride on another mission's launch, so it's a cheap way into space.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[私/わたし]は[Ｈ－２Ａ/エイチツーエー]ロケットの[打/う]ち[上/あ]げに\n[相乗/あいの]りさせてもらって、[衛星軌道上/えいせいきどうじょう]で\n[例/れい]の[実験/じっけん]ができることになったの。",
-   "en": "",
+   "en": "Mine gets to ride on an H-2A rocket, so I can do my experiment in orbit!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[以上/いじょう]、[結果報告/けっかほうこく]です。\nじゃ、これから[帰宅/きたく]しまーす。",
-   "en": "",
+   "en": "That concludes my report. Okay, I'm heading hooome.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "この[携帯/けいたい]は[一体/いったい]なんなんだろう？",
-   "en": "",
+   "en": "What is this phone, anyway?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 1040,
    "form": "nul",
    "jp": "この[携帯/けいたい]は[一体/いったい]なんなんだろう？",
-   "en": "",
+   "en": "What is this phone, anyway?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "もし[未来/みらい]でタイムマシンが\n[発明/はつめい]されるとしての[話/はなし]ね。",
-   "en": "",
+   "en": "This is all assuming that a time machine gets invented in the future.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 1072,
    "form": "nul",
    "jp": "[有/あ]り[得/え]ない！",
-   "en": "",
+   "en": "That's impossible!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 1088,
    "form": "nul",
    "jp": "タイムマシンなら[持/も]ってるけど",
-   "en": "",
+   "en": "I do have a time machine",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "だから[仮定/かてい]の[話/はなし]だって！\n[大体/だいたい]、キミからの[電話/でんわ]も[十分/じゅうぶん][有/あ]り[得/え]ない\n[現象/げんしょう]じゃない！",
-   "en": "",
+   "en": "I said it's hypothetical! Besides, your calls are pretty impossible too!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "だからね。",
-   "en": "",
+   "en": "So, you see.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "マジ？",
-   "en": "",
+   "en": "Seriously?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "……な[訳/わけ]ないじゃん！\nちょっと[反応/はんのう]しちゃった[自分/じぶん]が[恥/は]ずかしいよ。",
-   "en": "",
+   "en": "...Yeah, right! I'm embarrassed that I fell for it for a second.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 688,
    "form": "nul",
    "jp": "もぉ！",
-   "en": "",
+   "en": "Geez!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "ちゃんと[聞/き]いてよ！",
-   "en": "",
+   "en": "Listen to me, will you!?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 768,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "ある[時/とき]、[誰/だれ]かが[突然/とつぜん]タイムマシンを[作/つく]りました\n……ってことは、あり[得/え]ないと[思/おも]うんだ。",
-   "en": "",
+   "en": "I don't think it's possible that one day someone just up and builds a time machine.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "ニュートンの[言葉/ことば]に\n『[我々/われわれ]は[巨人/きょじん]の[肩/かた]にのった[小人/こびと]のような\nものだ』っていうのがあるの。",
-   "en": "",
+   "en": "Newton said something like, 'We are dwarfs standing on the shoulders of giants.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 816,
    "form": "nul",
    "jp": "どんなに[偉大/いだい]な[科学的/かがくてき]な[高/たか]みに\n[立/た]ったとしても、そこには[先人/せんじん]たちが\n[築/きず]いた[土台/どだい]があるって[意味/いみ]ね。",
-   "en": "",
+   "en": "It means however high science takes you, you stand on what others built.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "つまり、[私/わたし]の[持/も]ってるこの[携帯/けいたい]を[土台/どだい]にして\nいずれ、[本物/ほんもの]のタイムマシンの[発明/はつめい]に\n[繋/つな]がっていくかもしれないってこと。",
-   "en": "",
+   "en": "So this phone of mine could be the foundation for a real time machine someday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 1120,
    "form": "nul",
    "jp": "たしかにそうかもね",
-   "en": "",
+   "en": "You could be right",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 1136,
    "form": "nul",
    "jp": "さすがにそれは[無理/むり]じゃ……",
-   "en": "",
+   "en": "Come on, that's impossible...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "そうそう。\nキミとの[電話/でんわ]は[未来/みらい]の[大発明/だいはつめい]への[第一歩/だいいっぽ]。",
-   "en": "",
+   "en": "Exactly. My calls with you are the first step to the next great invention.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "そう[考/かんが]えると、この[何気/なにげ]ないおしゃべりも\nすごいことに[思/おも]えてくるよね。",
-   "en": "",
+   "en": "When you think of it that way, even our idle chatter starts to seem amazing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "[無理/むり]かどうかはやってみなきゃ\nわからないって。",
-   "en": "",
+   "en": "You never know if it's impossible until you try.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 896,
    "form": "nul",
    "jp": "どうしてキミと[通話/つうわ]できてるのか。\nまずはそれさえ[解明/かいめい]できれば、\n[大発見/だいはっけん]なんだから。",
-   "en": "",
+   "en": "How is it that I can talk to you? If I can just work that out, it's a huge discovery.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "なーんか[上/うわ]の[空/そら]って[感/かん]じ。",
-   "en": "",
+   "en": "You seem kinda out of it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "ちぇ……。",
-   "en": "",
+   "en": "Aw, man...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 944,
    "form": "nul",
    "jp": "とにかく、この[現象/げんしょう]の[正体/しょうたい]を\n[突/つ]き[止/と]めていかないとね。",
-   "en": "",
+   "en": "Anyway, we've got to find out what this phenomenon really is.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

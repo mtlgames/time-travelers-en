@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[私/わたし]の[物語/ものがたり]はひとまずここで[中断/ちゅうだん]です。\\n[後/のち]ほど、またお[会/あ]いしましょう。<I>\\n",
-   "en": "",
+   "en": "My story stops here for now. I'll see you again later.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "このゲームは、[同/おな]じ[時間/じかん]の[同/おな]じ[街/まち]の[出来事/できごと]\\nを、[複数/ふくすう]の[主人公/しゅじんこう]の[視点/してん]から[描/えが]く[形/かたち]で[進/すす]み\\nます。<I>\\n",
-   "en": "",
+   "en": "This game shows the same city at the same time from the points of view of several main characters.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "そのため、[１人/ひとり]の[主人公/しゅじんこう]の[物語/ものがたり]が１５[分/ふん]の\\n[区切/くぎ]りまで[進/すす]むと、[今度/こんど]は[別/べつ]の[主人公/しゅじんこう]の\\n[物語/ものがたり]に[切/き]り[替/か]わります。<I>",
-   "en": "",
+   "en": "So when one main character's story reaches a 15-minute mark, it switches to the story of another.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "この[後/あと]は、[神谷/かみや]が[主人公/しゅじんこう]の『[刑事/けいじ][編/へん]』の\\n[続/つづ]きが[始/はじ]まります。<I>",
-   "en": "",
+   "en": "Next is the rest of the Detective route, where Kamiya is the main character.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

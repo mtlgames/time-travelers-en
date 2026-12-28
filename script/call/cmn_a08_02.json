@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "……。\nまさか[狙/ねら]って[電話/でんわ]した？",
-   "en": "",
+   "en": "... Don't tell me you timed this call on purpose?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

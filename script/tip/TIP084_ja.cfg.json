@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip1010.xa:pos=32,40:[料理/りょうり]を[完食/かんしょく]した[人/ひと]だけ[歌/うた]え\\nるという[特番/とくばん]。[急遽/きゅうきょ]、[参戦/さんせん]さ\\nせられた[司会/しかい]の[雛/ひな]は、むせて[鼻/はな]からうどんを[出/だ]した。そして、[泣/な]きながら[歌/うた]った『うどんはおかず』で[番組/ばんぐみ]を[締/し]めくくった。",
-   "en": "",
+   "en": "A TV special in which only those who clean their plates get to sing. Hina, the host, was suddenly made to compete as well, choked, and shot udon out of her nose. She then closed the show by singing 'Udon Is a Side Dish' through her tears.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

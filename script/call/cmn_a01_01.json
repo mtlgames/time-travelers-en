@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "ふぁ～。",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "もしもし？　おはよ。\nどうしたの？　こんな[時間/じかん]に。",
-   "en": "",
+   "en": "Hello? Mornin'. What's up? It's kinda early.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "これから[出/で]かけるの？\n[今日/きょう]も[一日/いちにち]、[元気/げんき][出/だ]してがんばろ！",
-   "en": "",
+   "en": "Are you heading out now? Let's give it our all again today!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "じゃあ、[私/わたし]も[用意/ようい]しないと。\nまたね。",
-   "en": "",
+   "en": "Well, I'd better get ready too. Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

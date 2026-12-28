@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもし、おはよう。",
-   "en": "",
+   "en": "Hello? Good morning.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "うー、[寒/さむ]い。[今日/きょう]は[冷/ひ]えるねぇ……。",
-   "en": "",
+   "en": "Brrr, it's cold. Really chilly today, huh...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "キミも[風邪/かぜ]ひかないように\nあったかくしてね。\nあっ、もう[行/い]く[準備/じゅんび]しなきゃ……。",
-   "en": "",
+   "en": "Bundle up so you don't catch a cold, okay? Oh, I've gotta get ready to go...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "じゃあ、またね！",
-   "en": "",
+   "en": "Okay, talk to you later!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

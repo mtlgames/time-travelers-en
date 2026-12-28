@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "char",
    "jp": "このデータをロードしますか？",
-   "en": "",
+   "en": "Load this data?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "char",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "char",
    "jp": "データをロードしています。",
-   "en": "",
+   "en": "Loading data.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_outline01 = env:Text_CreateSet"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "char",
    "jp": "[電源/でんげん]をＯＦＦにしないでください。",
-   "en": "",
+   "en": "Do not turn off the power.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "text_outline02 = env:Text_CreateSet"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "char",
    "jp": "ロードが[完了/かんりょう]しました。",
-   "en": "",
+   "en": "Load complete.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -191,10 +191,10 @@
    "ptr": null,
    "form": "char",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -204,10 +204,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   }
  ]

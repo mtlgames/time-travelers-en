@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[弓道部/きゅうどうぶ]のことで[相談/そうだん]があるんだけど。",
-   "en": "",
+   "en": "I need some advice about the archery club.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[私/わたし]、２[年/ねん]になって\n[新入生/しんにゅうせい]を[指導/しどう]する[立場/たちば]になったのね。",
-   "en": "",
+   "en": "Now that I'm a second-year, I'm in charge of coaching the new students.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "それで、[優/やさ]しく[指導/しどう]した[方/ほう]がいいのか、\nそれともビシバシ[厳/きび]しく[指導/しどう]した[方/ほう]が\nいいのか、ちょっと[迷/まよ]ってるんだよね。",
-   "en": "",
+   "en": "So I'm a bit torn. Should I coach them gently, or be really tough and strict?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ねえ、キミどう[思/おも]う？",
-   "en": "",
+   "en": "Hey, what do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[優/やさ]しくして",
-   "en": "",
+   "en": "Be gentle",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[厳/きび]しく[行/い]け",
-   "en": "",
+   "en": "Be strict",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "そっか……たしかに[初心者/しょしんしゃ]のうちは、\n[優/やさ]しく[丁寧/ていねい]に\n[指導/しどう]してもらいたいもんだよね。",
-   "en": "",
+   "en": "I see... True, beginners want someone to teach them gently and carefully.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "その[方/ほう]が[楽/たの]しく[部活/ぶかつ]できるし。\n[部活/ぶかつ]はまず[楽/たの]しくなきゃ、[続/つづ]かないもんね。",
-   "en": "",
+   "en": "Club's more fun that way, too. And if it isn't fun, you won't stick with it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "うん、そうだよね。",
-   "en": "",
+   "en": "Yeah, you're right.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[弓道/きゅうどう]は[武道/ぶどう]だもんね。まずは、[自分/じぶん]を\n[厳/きび]しく[律/りっ]することを[学/まな]んでもらわないと。",
-   "en": "",
+   "en": "Archery is a martial art. First they need to learn some self-discipline.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "よし！　[厳/きび]しく[行/い]こう！",
-   "en": "",
+   "en": "Okay! Strict it is!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そんな[興味/きょうみ]なさそうな[顔/かお]しないでよ。",
-   "en": "",
+   "en": "Don't look so bored.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[優/やさ]しくして",
-   "en": "",
+   "en": "Be gentle",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[厳/きび]しく[行/い]け",
-   "en": "",
+   "en": "Be strict",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "キミに[相談/そうだん]してみてよかった。\nアドバイス、ありがと。",
-   "en": "",
+   "en": "I'm glad I asked you. Thanks for the advice.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

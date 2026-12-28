@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1510.xc:pos=65,50:[世界/せかい][最大/さいだい]の[通販/つうはん]サイト。[弁当/べんとう]なども[扱/あつか]っているので『パソコンとアマドンがあれば、[家/いえ]から[出/で]る[必要/ひつよう]なし』とまで[言/い]い[切/き]る[者/もの]もいる。『[引/ひ]きこもり[養成/ようせい]サイト』として[社会/しゃかい][問題/もんだい]にもなりつつある。",
-   "en": "",
+   "en": "The world's largest online store. It even carries boxed lunches, and some go so far as to declare, 'With a computer and Amadon, there's no need to leave the house.' It is becoming a social issue as a 'training site for shut-ins.'",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

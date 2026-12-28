@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "[今何/いまなん]かした？\nなんかちょっと[暖/あたた]かかった……みたいな。",
-   "en": "",
+   "en": "Did you do something just now? It felt kinda warm... or something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

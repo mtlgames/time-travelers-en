@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "２０１８[年/ねん]、[政府/せいふ]はまだ５０％[未満/みまん]の[完成度/かんせいど]にも[関/かか]わらず、[宇宙/うちゅう]エレベーターの[発電実験/はつでんじっけん]を[開始/かいし]した。[時期/じき][尚早/しょうそう]との[意見/いけん]が[多/おお]かったが、[実験/じっけん]は[無事/ぶじ][成功/せいこう]。[試験運用中/しけんうんようちゅう]にも[関/かか]わらず、２０２０[年/ねん]には２３[区内/くない]を、２０２２[年/ねん]には[都内全域/とないぜんいき]の[全電力/ぜんでんりょく]を[供給/きょうきゅう]するに[至/いた]っている。",
-   "en": "",
+   "en": "In 2018, with the space elevator still less than 50% complete, the government began power generation experiments with it. Many felt it was too soon, but the experiments ended in success. Although still in trial operation, it was supplying all the electricity for Tokyo's 23 wards by 2020, and for the whole of Tokyo by 2022.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

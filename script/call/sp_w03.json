@@ -9,10 +9,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "[昨日/きのう]、[珍/めずら]しく[雪/ゆき]が[積/つ]もったよ。\nなんか１[月/がつ]としては[記録的/きろくてき]な[大雪/おおゆき]なんだって。",
-   "en": "",
+   "en": "Snow piled up yesterday, for once. They say it's a record snowfall for January.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
-   "en": "",
+   "en": "Okay, there's something I want to look into, so I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

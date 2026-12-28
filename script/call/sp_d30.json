@@ -9,10 +9,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あーあ……もう[着/つ]いちゃった。",
-   "en": "",
+   "en": "Awww... We're here already.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[今日/きょう]は[本当/ほんとう]にありがと。\nなんかいろいろと[話/はな]しちゃったな。",
-   "en": "",
+   "en": "Thank you so much for today. I ended up telling you all sorts of things.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[私/わたし]、こんなに[自分/じぶん]のこと[話/はな]したのって\nはじめてかも。",
-   "en": "",
+   "en": "I think it's the first time I've ever talked this much about myself.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "どうしてかな。キミと[話/はな]してると、[私/わたし]……。",
-   "en": "",
+   "en": "I wonder why. When I'm talking with you, I...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "じゃあ……またね……",
-   "en": "",
+   "en": "Okay... See you...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "アルベルト・アインシュタイン。１８７９[年/ねん]ドイツ・ウルム[生/う]まれ。[世界/せかい]で[最/もっと]も[知/し]られた[物理/ぶつり][学者/がくしゃ]であり、[相対性/そうたいせい][理論/りろん]やそこから[導/みちび]き[出/だ]されるアインシュタイン[方程式/ほうていしき]など、[彼/かれ]の[提唱/ていしょう]した[理論/りろん]によって、[人類/じんるい]の[宇宙観/うちゅうかん]や[時間/じかん][論/ろん]が[一変/いっぺん]したと[言/い]っても[過言/かごん]ではない。",
-   "en": "",
+   "en": "Albert Einstein. Born in 1879 in Ulm, Germany. The best-known physicist in the world. It is no exaggeration to say that the theories he put forward, such as the theory of relativity and the Einstein field equations derived from it, completely changed humanity's view of the universe and of time.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

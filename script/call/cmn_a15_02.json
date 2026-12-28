@@ -9,10 +9,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "おはよ……。",
-   "en": "",
+   "en": "Mornin'...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[今日/きょう]の[星占/ほしうらな]いの[運勢/うんせい]、\n[乙女座/おとめざ]が[最下位/さいかい]だったの。",
-   "en": "",
+   "en": "Virgo came in dead last in today's horoscope.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[占/うらな]いは[悪/わる]いときは[信/しん]じない。\n[信/しん]じないんだけど、[最下位/さいかい]ってなると、\nなんかイヤだなあ。",
-   "en": "",
+   "en": "If it's bad, I don't believe it. I don't, but dead last? I kinda don't like that.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そうだね……がんばろう",
-   "en": "",
+   "en": "Yeah... hang in there",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[見/み]てないことにすればいい",
-   "en": "",
+   "en": "Pretend you didn't see it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "うんっ。ありがと……。",
-   "en": "",
+   "en": "Yeah. Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "そっか……。",
-   "en": "",
+   "en": "I see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あれ？ [聞/き]こえなかった？",
-   "en": "",
+   "en": "Huh? Didn't you hear me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "ごめん。もう[行/い]かなきゃ！",
-   "en": "",
+   "en": "Sorry. I've gotta go!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "まったね。",
-   "en": "",
+   "en": "See ya later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

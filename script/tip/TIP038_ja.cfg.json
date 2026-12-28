@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[都営/とえい]バスの[路線/ろせん]。『[都/と]０１』で[表示/ひょうじ]され、[渋谷/しぶや]～[新橋間/しんばしかん]を[一日/いちにち]２００[本以上運行/ほんいじょううんこう]している。ロストホール[直後/ちょくご]の[数年間/すうねんかん]は、[壊滅/かいめつ]した[現場周辺/げんばしゅうへん]を[迂回/うかい]するルートにて[運行/うんこう]していたが、２０１６[年/ねん]に[東京都/とうきょうと]が[復興宣言/ふっこうせんげん]を[出/だ]すと[共/とも]に、[通常/つうじょう]ルートでの[運行/うんこう]を[再開/さいかい]した。",
-   "en": "",
+   "en": "A Toei Bus route. Displayed as 'To 01,' it runs more than 200 times a day between Shibuya and Shimbashi. For several years after the Lost Hole, it took a detour around the devastated area, but normal service resumed in 2016, when the Tokyo Metropolitan Government declared the city's recovery.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

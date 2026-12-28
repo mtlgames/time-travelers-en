@@ -11,10 +11,10 @@
    "ptr": 172,
    "form": "nul",
    "jp": "[少女/しょうじょ]「あなたテロリストじゃないの？」",
-   "en": "",
+   "en": "You're not a terrorist?",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,10 +24,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "[神谷/かみや]「[君/きみ]こそテロリストの[仲間/なかま]じゃなかったのか？」",
-   "en": "",
+   "en": "I thought you were the one with the terrorists.",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,10 +37,10 @@
    "ptr": 212,
    "form": "nul",
    "jp": "[神谷/かみや]「……なんの[真似/まね]だ？<W15>」",
-   "en": "",
+   "en": "...What are you playing at?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,10 +50,10 @@
    "ptr": 1208,
    "form": "nul",
    "jp": "[神谷/かみや]「……なんの[真似/まね]だ？<W15>」",
-   "en": "",
+   "en": "...What are you playing at?<W15>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -63,10 +63,10 @@
    "ptr": 1228,
    "form": "nul",
    "jp": "[少女/しょうじょ]「<WV54>あなたは[私/わたし]と[一緒/いっしょ]にきてもらう<W60>」",
-   "en": "",
+   "en": "<WV54>You're coming with me.<W60>",
    "max": null,
    "box": "event",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

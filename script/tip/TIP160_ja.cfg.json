@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ホストの[給料体系/きゅうりょうたいけい]には[通常/つうじょう]の[日給/にっきゅう]の[他/ほか]に、[接客中/せっきゃくちゅう]に[売/う]り[上/あ]げた[金額/きんがく]の[一部/いちぶ]を[直接/ちょくせつ]、[日給/にっきゅう]と[共/とも]に[受/う]け[取/と]れる[制度/せいど]がある。この「[売上/うりあげ]バック」の[率/りつ]が[高/たか]い[店/みせ]ほど、[店/みせ]のナンバーワンホストを[目指/めざ]す[争/あらそ]いもシビアになる。",
-   "en": "",
+   "en": "Besides the usual daily wage, a host may also be paid a share of the money he brought in while entertaining. The higher the \"sales cut\" a club offers, the more cutthroat the battle to become its number one host.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

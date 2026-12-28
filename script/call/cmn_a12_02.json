@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "おっはよー！",
-   "en": "",
+   "en": "Good mooorning!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "ねぇねぇ[聞/き]いて！",
-   "en": "",
+   "en": "Hey, hey, listen!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[今日/きょう]の[星占/ほしうらな]いの[運勢/うんせい]、\n[乙女座/おとめざ]が１[位/い]だったの。",
-   "en": "",
+   "en": "Virgo came in first in today's horoscope.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あれ、[何/なに]その[顔/かお]。\n[私/わたし]が[占/うらな]いを[信/しん]じてるの[意外/いがい]？",
-   "en": "",
+   "en": "Huh, what's that look for? Surprised that I believe in fortune-telling?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[占/うらな]いはいいときは[信/しん]じる。\n[悪/わる]いときは[信/しん]じない。\nこれが[正/ただ]しい[占/うらな]いとの[向/む]き[合/あ]い[方/かた]だね。",
-   "en": "",
+   "en": "If it's good, I believe it. If it's bad, I don't. That's the right way to do it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "その[通/とお]り！",
-   "en": "",
+   "en": "Exactly!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "インチキ",
-   "en": "",
+   "en": "That's cheating",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そうだよね？",
-   "en": "",
+   "en": "I know, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "[別/べつ]にいいじゃん！",
-   "en": "",
+   "en": "What's wrong with that!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "なんか[言/い]いたい[事/こと]でもある[訳/わけ]？",
-   "en": "",
+   "en": "What, have you got something to say?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あれ？ [誰/だれ]か[来/き]たみたい。",
-   "en": "",
+   "en": "Huh? I think someone's here.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "ごめんね。[切/き]るね。",
-   "en": "",
+   "en": "Sorry. I'm hanging up.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

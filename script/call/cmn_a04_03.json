@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもーし。\nこれから[友/とも]だちとお[昼/ひる][食/た]べにいくんだ。\nよく[行/い]く[喫茶店/きっさてん]があってね。",
-   "en": "",
+   "en": "Hellooo. I'm off to lunch with my friends. There's this coffee shop we go to a lot.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "そこのオムライスが[絶品/ぜっぴん]なんだよ。\nあの[店/みせ]、キミの[時代/じだい]にもあるかな？\nキミにも[一度/いちど][食/た]べてみてほしいよ。",
-   "en": "",
+   "en": "Their omelet rice is divine. Is it still there in your time? I wish you could try it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[場所/ばしょ]は？",
-   "en": "",
+   "en": "Where is it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[値段/ねだん]は？",
-   "en": "",
+   "en": "How much is it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あっ！　[先輩/せんぱい]が[待/ま]ってるから[行/い]くね。\nじゃ、まったねぇ～。",
-   "en": "",
+   "en": "Oh! My senpai's waiting, so I'd better go. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[今度/こんど][副担任/ふくたんにん]の[先生/せんせい]が[結婚/けっこん]するんだけど、\nお[祝/いわ]いって[渡/わた]した[方/ほう]がいいのかな？\n[渡/わた]さないほうがいいのかな？",
-   "en": "",
+   "en": "Our assistant homeroom teacher's getting married. Should we give a gift or not?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[渡/わた]したほうがいい",
-   "en": "",
+   "en": "You should give one",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[渡/わた]されても[困/こま]ると[思/おも]う",
-   "en": "",
+   "en": "It might just be awkward",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "そうだよね。おめでたいことだもんね。",
-   "en": "",
+   "en": "Yeah. It's a happy occasion, after all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "そっか。[先生/せんせい]も[生徒/せいと]から[何/なに]かもらったら、\n[逆/ぎゃく]に[困/こま]るかもしれないもんね。",
-   "en": "",
+   "en": "I see. Getting something from students might just put a teacher on the spot.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "ねえ、[黙/だま]ってないで[一緒/いっしょ]に[考/かんが]えて。",
-   "en": "",
+   "en": "Hey, don't just sit there, help me think.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "[渡/わた]したほうがいい",
-   "en": "",
+   "en": "You should give one",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "[渡/わた]されても[困/こま]ると[思/おも]う",
-   "en": "",
+   "en": "It might just be awkward",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "うん。ここはキミの[言/い]う[通/とお]りにしようかな。",
-   "en": "",
+   "en": "Yeah. Maybe I'll do what you said on this one.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

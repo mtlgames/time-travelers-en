@@ -9,10 +9,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "もしもし？ あっ、[丁度/ちょうど][良/よ]かった。\n[今日/きょう]、[買物/かいもの]してきたんだけどさ。",
-   "en": "",
+   "en": "Hello? Oh, perfect timing. So, I went shopping today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "かわいいのがいっぱいあって、\n[買/か]いすぎちゃったんだ。",
-   "en": "",
+   "en": "There were so many cute things that I bought too much.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[一番/いちばん][似合/にあ]いそうなのを[選/えら]んでくれないかな？",
-   "en": "",
+   "en": "Could you pick the one that'd look best on me?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 704,
    "form": "nul",
    "jp": "ホワイト！",
-   "en": "",
+   "en": "White!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "イエロー！",
-   "en": "",
+   "en": "Yellow!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 736,
    "form": "nul",
    "jp": "ピンク！",
-   "en": "",
+   "en": "Pink!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 752,
    "form": "nul",
    "jp": "ブルー！",
-   "en": "",
+   "en": "Blue!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "なるほどなるほど……これがいいんだね？\n[適当/てきとう]に[言/い]ったりしてないよね？",
-   "en": "",
+   "en": "I see, I see... This is the one, huh? You're not just saying it?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 784,
    "form": "nul",
    "jp": "バッチリ！",
-   "en": "",
+   "en": "It's perfect!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 800,
    "form": "nul",
    "jp": "やっぱり……",
-   "en": "",
+   "en": "On second thought...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "うん。いいかも！？\nじゃ、これをメインにしよっと……。",
-   "en": "",
+   "en": "Yeah. This could be nice!? Okay, I'll build around this one...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "ありがと。\nいろいろ[合/あ]わせてみたいから[切/き]るね。\nそれじゃ、またね～。",
-   "en": "",
+   "en": "Thanks. I want to try mixing and matching, so I'm hanging up. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "ええ～っ！  [替/か]えるの？\n[仕方/しかた]ないなぁ……。\n[今度/こんど]はちゃんと[選/えら]んでよね。",
-   "en": "",
+   "en": "Whaaat!? You're changing it? Oh, all right... Choose carefully this time, okay?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 832,
    "form": "nul",
    "jp": "ホワイト！",
-   "en": "",
+   "en": "White!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 848,
    "form": "nul",
    "jp": "イエロー！",
-   "en": "",
+   "en": "Yellow!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 864,
    "form": "nul",
    "jp": "ピンク！",
-   "en": "",
+   "en": "Pink!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 880,
    "form": "nul",
    "jp": "ブルー！",
-   "en": "",
+   "en": "Blue!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 608,
    "form": "nul",
    "jp": "ちょっとぉ……そのどうでもいいみたいな[態度/たいど]\nやめてくれない？",
-   "en": "",
+   "en": "Heyyy... Could you stop acting like you don't care?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 912,
    "form": "nul",
    "jp": "ごめんごめん",
-   "en": "",
+   "en": "Sorry, sorry",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 928,
    "form": "nul",
    "jp": "どうでもいい",
-   "en": "",
+   "en": "I don't care",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "[私/わたし]もキミを[見込/みこ]んで[相談/そうだん]してるんだから……\n[意見/いけん]だけでもしてよ。ねっ。",
-   "en": "",
+   "en": "I'm asking because I trust your judgment... At least give me your opinion. Please?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 960,
    "form": "nul",
    "jp": "ホワイト！",
-   "en": "",
+   "en": "White!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 976,
    "form": "nul",
    "jp": "イエロー！",
-   "en": "",
+   "en": "Yellow!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 992,
    "form": "nul",
    "jp": "ピンク！",
-   "en": "",
+   "en": "Pink!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 1008,
    "form": "nul",
    "jp": "ブルー！",
-   "en": "",
+   "en": "Blue!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "あっ、そう。\nもういい。[自分/じぶん]で[決/き]めるよ。じゃあね。",
-   "en": "",
+   "en": "Oh, is that so. Forget it. I'll decide for myself. Bye.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

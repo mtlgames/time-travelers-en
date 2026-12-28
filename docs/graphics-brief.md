@@ -1,31 +1,51 @@
-# Graphics brief - <Game title> (<platform>)
+# Graphics brief - Time Travelers (PSP)
 
-You redraw Japanese text drawn as graphics (banners, plates, menu sheets, credits) in English for a fan patch.
+You redraw Japanese text drawn as graphics (menus, banners, captions, story art) in English for a fan patch.
 Work only on the groups named in your dispatch, one at a time in the order given, each one finished before the next.
-Do all the drawing yourself; do not dispatch subagents.
+Do all the work yourself; do not dispatch subagents.
 
 ## Read first
-1. `work/gfx/<group>.txt` - your rows: source path, size, palette or font class, and the pilot group to copy.
-2. The pilot's `gfx/<pilot>.tsv`, and the generator `tools/gfx.py` with its `--help` - how this game's images are
-   made. Copy the pilot's approach; don't invent another one.
-3. `glossary.md` and `docs/fonts.md` - names exactly as in the glossary; only fonts under `fonts/`.
-4. `$SKILL/references/graphics.md` §Edit and re-import, §Lettering, and §When the text is a texture.
+1. `work/gfx/<group>.txt` - your files and what they show.
+2. `python -X utf8 tools/gfx.py --help` - the generator and the row format of `gfx/<group>.tsv`. You write only that TSV;
+   the generator draws, checks and re-imports. `gfx/banners.tsv` and `gfx/boot.tsv` are the finished pilot: copy their
+   approach (named `@styles` first, one row per label).
+3. `glossary.md` - names and terms exactly as there, route names included. `docs/style-reference.md` for jokes in a
+   character's voice.
 
 ## You may write only
-- `gfx/<group>.tsv` (the translations), `gfx/out/<group>/` (images), and `tools/gfx_<group>.py` if the shared generator
-  can't do something. Don't edit `tools/gfx.py`, the build, `glossary.md` or another group's files; don't run the build
-  or an emulator, and don't commit. If you need a change to shared code, describe it in your report.
+`gfx/<group>.tsv`, and scratch pictures under `work/gfx/<group>/`. Don't edit `tools/`, the build, `glossary.md` or
+another group's files; don't run the build or an emulator, and don't commit. Need a change in the generator? Describe it
+in your report.
 
-## Style
-- Per label class, the pilot's font, size and fill. Full words: condense (`xscale`) or use the narrow font before
-  abbreviating; if it still won't fit, report the shortest wording you'd accept.
-- Match the original's colour, outline or glow and position; inpaint over artwork, don't clear it to a flat colour.
+## Steps, per file
+1. `python -X utf8 tools/gfx.py cells FILE` lists every sprite: `u=` its cell in the texture, `s=` its place on the
+   480x272 screen (0,0 = middle), and writes `work/gfx/cells/<name>.png` (3x, cells outlined in magenta). Read the
+   picture. A cell is all the game shows: English must stay inside the cell of its label, never in a neighbour's.
+   Several `u=` cells overlapping one area is normal (normal, dimmed and selected copies are separate cells).
+2. `python -X utf8 tools/gfx.py ink FILE IMAGE [x,y,w,h]` prints the exact rows and runs of drawn pixels with their
+   commonest colours: take rects and `fill=` colours from it, don't guess.
+3. Write the rows. Each rect must cover the whole Japanese label **and its furigana** (the tiny kana above it). A rect
+   with the text `-` only clears.
+4. `python -X utf8 tools/gfx.py draw <group>` writes `gfx/out/<group>/*_cmp.png` (before, magenta line, after). Read
+   every one. "look: ink crosses the edge" means part of the old text may be left: check that spot.
+5. `python -X utf8 tools/gfx.py check <group>` until it reports 0 problems.
 
-## Check every image, offline
-- `python -X utf8 $SKILL/scripts/sheet.py EN.png --compare JP.png --zoom 3 --out <scratch>.png` and read it: every
-  letter readable, nothing left of the Japanese.
-- `python -X utf8 $SKILL/scripts/rectcover.py JP.png x,y,w,h.. --new EN.png` exits 0 (rects cover the Japanese, no
-  pixel changed outside them).
+## Rules
+- Natural, short English a native game would use for that button or caption. Full words. Don't abbreviate: the generator
+  tries the condensed cuts by itself; after that lower `min`; after that move or widen the sprite with a `quad` row if
+  the texture has free space beside it (its place on screen must stay sensible: keep the same left edge, right edge or
+  centre as the original, and don't run into a neighbour). If it still won't fit, report the shortest wording.
+- One font, size and fill per label class. Default classes: menu labels `sans-s` or `sans-b` at about the height of the
+  Japanese characters minus 2 px, titles `sans-b`, slanted originals `sans-bi`, serif (mincho) originals `serif-b`,
+  handwriting `hand`, very heavy headline lettering `impact`. Below 10 px English gets hard to read: prefer a condensed
+  font at 11 px to a wide one at 9.
+- Same colour, outline, glow, alignment and position as the original. Vertical Japanese becomes horizontal English when
+  the cell is wide enough, else `rot=90`.
+- Keep what is not Japanese: button icons, Latin decoration, numbers, frames. Text over artwork: `clear=inpaint` or
+  `clear=rows`/`cols` on plates; look at the result for scars.
+- Digits and symbols that the game places one by one (`0123456789:`) stay as they are.
+- `...`, `!?`, straight quotes. `☆` works; `♪` does not (leave it out).
 
 ## Report (your final message)
-Per group: rows done, rows not done and why, new terms (`JP<TAB>EN`), shared-code changes you need.
+Per group: rows done, rows not done and why, new terms (`JP<TAB>EN`), any line you were unsure of, generator changes you
+need.

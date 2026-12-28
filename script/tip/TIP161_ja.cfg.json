@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ホストクラブで、[客/きゃく]が[目当/めあ]てのホストを[指名/しめい]するには[指名料/しめいりょう]を[支払/しはら]わなくてはならない。この[指名料分/しめいりょうぶん]の[金額/きんがく]を、[稼/かせ]いだホストに[給料/きゅうりょう]として[還元/かんげん]する[制度/せいど]が「[指名/しめい]バック」である。ホストたちは[指名/しめい]を[増/ふ]やすため、[常連客/じょうれんきゃく]に[甘/あま]い[営業電話/えいぎょうでんわ]やメール[攻撃/こうげき]を[欠/か]かさない。",
-   "en": "",
+   "en": "At a host club, a customer must pay a request fee to ask for the host she has her eye on. The \"request cut\" is the system that passes this fee on to the host as part of his pay. To get more requests, hosts never let up in bombarding their regulars with sweet-talking calls and emails.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

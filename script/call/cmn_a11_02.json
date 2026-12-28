@@ -9,10 +9,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "もしもし？",
-   "en": "",
+   "en": "Hello?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "なんかさぁ……",
-   "en": "",
+   "en": "You know...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[未来/みらい]ってさ、\n[未知/みち]が[来/く]るって[書/か]くじゃない？",
-   "en": "",
+   "en": "You know how the kanji for 'future' kinda read like 'the unknown comes'?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "でもさ、キミとの[会話/かいわ]みたいなのが\n[一般的/いっぱんてき]になったら、『[未来/みらい]』って[呼/よ]び[方/かた]は\n[変/か]えないとおかしくない？",
-   "en": "",
+   "en": "But if chats like ours become normal, won't we have to call it something else?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "だって、もう[未知/みち]じゃないし。\nそうでしょ、そう[思/おも]わない？",
-   "en": "",
+   "en": "I mean, it's not unknown anymore. Right? Don't you think so?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "……ん？\nんん？",
-   "en": "",
+   "en": "...Hm? Hmm?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "いや、ちょっと[待/ま]って。\n[未知/みち]が[来/き]た……だから『[未来/みらい]』。",
-   "en": "",
+   "en": "No, wait a sec. 'The unknown came'... You could read 'future' that way too!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "それでも[意味/いみ]、[通/つう]じるじゃん。\nだったら、どっちでもいいのか。\n『[未来/みらい]』は『[未来/みらい]』のままで。",
-   "en": "",
+   "en": "It still makes sense. So I guess either's fine. The future can stay 'the future.'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "そうだね",
-   "en": "",
+   "en": "That's true",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "そうかな？",
-   "en": "",
+   "en": "You think so?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そうだよね。",
-   "en": "",
+   "en": "Yeah, exactly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "ちぇ……。",
-   "en": "",
+   "en": "Aw, man...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "ん？ [難/むずか]しいかな？",
-   "en": "",
+   "en": "Hm? Is it too hard?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "そろそろ切るね。",
-   "en": "",
+   "en": "I should go now.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "じゃあね。",
-   "en": "",
+   "en": "See ya.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

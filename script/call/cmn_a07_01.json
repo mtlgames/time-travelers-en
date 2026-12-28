@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "もしもし？\n[今/いま]、[友/とも]だちの[買物/かいもの]に[付/つ]き[合/あ]ってるんだけど\n[雑貨屋/ざっかや]さんとか[入/はい]るとピンチだね。",
-   "en": "",
+   "en": "Hello? I'm out shopping with a friend. These cute little gift shops are dangerous.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "かわいいものだらけで\n[次/つぎ]から[次/つぎ]に[欲/ほ]しいものが[見/み]つかっちゃって。",
-   "en": "",
+   "en": "It's all so adorable, I keep finding one thing after another that I want.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "あ！　あれ[可愛/かわい]い！",
-   "en": "",
+   "en": "Oh! That one's so cute!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "ごめん。ってことだから、またね。",
-   "en": "",
+   "en": "Sorry. So, yeah, talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

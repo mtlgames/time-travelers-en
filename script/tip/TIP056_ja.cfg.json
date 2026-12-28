@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ＳＦ[作家/さっか]アーサー・Ｃ・クラークは『[十分高度/じゅうぶんこうど]に[発達/はったつ]した[科学/かがく]は[魔法/まほう]と[区別/くべつ]が[付/つ]かない』と[言/い]った。ルサンチ☆マンは、[科学/かがく]と[魔法/まほう]の[区別/くべつ]がつかなくても[大/たい]して[困/こま]らないと[思/おも]っている。ただし、[支払/しはらい]が[出来/でき]る[携帯/けいたい]が[魔法/まほう]でないことくらいは、ちゃんと[理解/りかい]している。",
-   "en": "",
+   "en": "Science fiction writer Arthur C. Clarke said, 'Any sufficiently advanced technology is indistinguishable from magic.' Ressenti☆Man does not feel that being unable to tell science from magic is much of a problem. He does, however, fully understand that a phone you can pay with is not magic.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":texture=#/tip/tip1990.xa:pos=32,40:[安/やす]さとユニークなフレーバー\\nが[売/う]りのスナック[菓子/がし]。[子供/こども]\\nや[若者/わかもの]に[愛/あい]され[続/つづ]けるロングセラー[商品/しょうひん]である。レギュラーで[販売/はんばい]されているのは『スパム[味/あじ]』『タコワサ[味/あじ]』など９[種/しゅ]だが、[今/いま]までに５０[種類/しゅるい][以上/いじょう]のフレーバーが[作/つく]られている。",
-   "en": "",
+   "en": "A snack whose selling points are its low price and unique flavors. A long-time bestseller loved by children and young people alike. Only nine flavors are on regular sale, among them 'Spam' and 'Wasabi Octopus,' but more than 50 have been made to date.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

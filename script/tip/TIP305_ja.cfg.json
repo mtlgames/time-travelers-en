@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":movie=#/mov/tip2930.moflex:pos=32,40:[粒子/りゅうし]とその[反/はん][粒子/りゅうし]が[衝突/しょうとつ]し[対消滅/ついしょうめつ]した[際/さい]に[発生/はっせい]するエ\\nネルギー。[対消滅/ついしょうめつ]は[質量/しつりょう]が１００％に[近/ちか]い[数字/すうじ]でエネルギーに[変換/へんかん]させるため、[現在/げんざい]の[発電/はつでん]をはるかに[凌駕/りょうが]することになるが、[現在/げんざい]の[技術/ぎじゅつ]では[実現/じつげん]させるのは[難/むずか]しい。",
-   "en": "",
+   "en": "The energy released when a particle and its antiparticle collide and undergo annihilation. Since annihilation converts close to 100% of the mass into energy, it would far surpass today's power generation, but achieving it is difficult with current technology.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

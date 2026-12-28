@@ -9,10 +9,10 @@
    "ptr": 128,
    "form": "nul",
    "jp": "と、[突然変/とつぜんへん]なこと[言/い]い[出/だ]さないで。\n[冗談/じょうだん]ならやめてよね！",
-   "en": "",
+   "en": "D-Don't say weird things out of the blue. If that's a joke, cut it out!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

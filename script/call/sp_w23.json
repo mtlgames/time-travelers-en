@@ -9,10 +9,10 @@
    "ptr": 144,
    "form": "nul",
    "jp": "[ＮＡＳＡ/ナサ]が[開発/かいはつ]したエアロゲルが\n[最軽量固体/さいけいりょうこたい]、[世界一/せかいいち][軽/かる]い[固体/こたい]として、\nギネスブックに[載/の]ったんだって。",
-   "en": "",
+   "en": "NASA's aerogel made the Guinness Book as the lightest solid in the world.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[重/おも]さは１[立方/りっぽう]センチあたり[約/やく]３ミリグラム。\n[空気/くうき]の２．５[倍/ばい]くらいの[重/おも]さしかないんだって。",
-   "en": "",
+   "en": "It's about 3 milligrams per cubic centimeter, just 2.5 times the weight of air or so.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "これって[凄/すご]くない？",
-   "en": "",
+   "en": "Isn't that amazing?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
-   "en": "",
+   "en": "If anything else fun comes up, I'll tell you. Okay, see yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

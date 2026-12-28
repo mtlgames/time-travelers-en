@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『タイムトラベラーズ』の[世界/せかい]へようこそ。\\nこのゲームは[複数/ふくすう]の[主人公/しゅじんこう]たちが[織/お]り[成/な]す[物語/ものがたり]を[楽/たの]しむゲームです。<I>",
-   "en": "",
+   "en": "Welcome to the world of 'Time Travelers'. In this game, you follow a story woven by several main characters.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[性格/せいかく]も[目的/もくてき]も[違/ちが]う[主人公/しゅじんこう]たちが、[何者/なにもの]かが[数時間/すうじかん][後/ご]に[起/お]こす、ある[事件/じけん]から[東京/とうきょう]を[救/すく]うため[様々/さまざま]な[行動/こうどう]をします。<I>\\n",
-   "en": "",
+   "en": "Their personalities and goals differ, but they all act to save Tokyo from an incident someone is plotting just hours from now.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "２０３１[年/ねん]の[東京/とうきょう]の[運命/うんめい]は、すべてあなたの[選択/せんたく]にかかっています。エンディング[目指/めざ]し、[物語/ものがたり]を[進/すす]めましょう。<I>",
-   "en": "",
+   "en": "The fate of Tokyo in 2031 depends entirely on your choices. Keep the story moving and aim for the ending.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "[物語/ものがたり]は[俺/おれ]、[神谷/かみや][壮馬/そうま]が[主人公/しゅじんこう]の『[刑事/けいじ][編/へん]』\\nから[始/はじ]まる。ここからは[俺/おれ]がゲームの[進/すす]め\\n[方/かた]を[案内/あんない]していこう。<I>",
-   "en": "",
+   "en": "The story begins with the Detective route, starring me, Soma Kamiya. From here on, I'll show you how to play.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

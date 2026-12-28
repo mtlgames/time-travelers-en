@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[多摩川/たまがわ]にアザラシが[迷/まよ]い[込/こ]んで\n[住/す]み[着/つ]いちゃってるんだって。",
-   "en": "",
+   "en": "A seal wandered into the Tama River, and now it's living there.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "『タマちゃん』とかって[名前/なまえ]で\n[親/した]しまれてるみたい。\n[確/たし]かに[可愛/かわい]いんだけど……[名前/なまえ]がねぇ。",
-   "en": "",
+   "en": "People love it. They call it 'Tama-chan.' It sure is cute... but that name, though.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "[何/なに]か[気/き]に[入/い]らないの？",
-   "en": "",
+   "en": "Is something wrong with it?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[覚/おぼ]えやすくていいじゃん",
-   "en": "",
+   "en": "It's easy to remember, right?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "なんか、ネス[湖/こ]のネッシーから\nネーミングセンスが[進化/しんか]してないって\n[思/おも]わない？",
-   "en": "",
+   "en": "Doesn't it feel like we've learned nothing about names since Loch Ness's Nessie?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 224,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

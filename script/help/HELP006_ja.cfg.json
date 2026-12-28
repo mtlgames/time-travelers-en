@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[間違/まちが]った[選択/せんたく]をしたり、ＰＣＥで[失敗/しっぱい]したせいで、\\n[物語/ものがたり]が[途中/とちゅう]で[終/お]わってしまうことがあります。\\nこれを『タイムストップ』と[言/い]います。\\nタイムストップは、[他/ほか]の[主人公/しゅじんこう]の[行動/こうどう]の[影響/えいきょう]でも\\n[発生/はっせい]することがあります。",
-   "en": "",
+   "en": "A wrong choice or a failed PCE can end the story partway through. This is called a 'Time Stop'. The actions of other main characters can also cause a Time Stop.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "タイムストップになっても、ゲームオーバーになる\\nわけではありません。\\n『タイムトラベルチャート』で[時間/じかん]を[巻/ま]き[戻/もど]し、\\n[原因/げんいん]となった[選択/せんたく]やＰＣＥをやり[直/なお]すことにより、\\nタイムストップを[解消/かいしょう]できるのです。",
-   "en": "",
+   "en": "A Time Stop does not mean the game is over. Turn back time with the 'Time Travel Chart' and redo the choice or PCE that caused the Time Stop to undo it.",
    "max": null,
    "box": "help",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

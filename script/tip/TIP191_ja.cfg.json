@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[新素材/しんそざい]の[発明/はつめい]により、[急速/きゅうそく]に[進/すす]むかに[見/み]えた[宇宙/うちゅう]エレ\\nベーター[建設/けんせつ]だったが、[試験/しけん][運用/うんよう]を[開始/かいし]した２０２０\\n[年頃/ねんごろ]から[建設/けんせつ][作業員/さぎょういん]の[安全/あんぜん][確保/かくほ]の[見地/けんち]から、[建設/けんせつ]は\\n[非常/ひじょう]にゆっくりとしたものになった。[現在/げんざい]はすでに[全高/ぜんこう]\\nの[約/やく]９０％に[達/たっ]し、[完成/かんせい]は２０３８[年/ねん]を[予定/よてい]している。",
-   "en": "",
+   "en": "With the invention of a new material, construction of the space elevator looked set to race ahead. But from around 2020, when trial operation began, the work slowed to a crawl out of concern for the safety of the construction workers. It has now reached about 90% of its full height and is scheduled for completion in 2038.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

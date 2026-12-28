@@ -87,10 +87,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "おめでとうございます！\\nあなたは「タイムトラベラーズ」の\\n[全/すべ]ての[要素/ようそ]を[制覇/せいは]しました。",
-   "en": "",
+   "en": "Congratulations! You have completed everything in Time Travelers.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -100,10 +100,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "ＴＴフォンに「[着/き]せ[替/か]え[機能/きのう]」が[追加/ついか]されました！\\n[着/き]せ[替/か]え[機能/きのう]は、\\nヒストリーモードで[使用/しよう]できます。",
-   "en": "",
+   "en": "The 'Dress Up' feature has been added to the TT Phone! You can use it in History Mode.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "spt:Dialog_Start"
   },
   {
@@ -113,10 +113,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "本ゲームはデータインストールに対応しています。\\nゲームデータを記録メディアにインストールしておくことで、ロード時間を短縮することができます。\\nより快適なプレイをお求めの方は、\\nデータインストールの使用をお勧め致します。",
-   "en": "",
+   "en": "This game supports Data Install. Installing the game data to your storage media shortens loading times. We recommend Data Install for smoother play.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {
@@ -126,10 +126,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "インストールデータが既に存在します。\\nインストールしなおしますか？",
-   "en": "",
+   "en": "Install data already exists. Install it again?",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {
@@ -139,10 +139,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "決定",
-   "en": "",
+   "en": "OK",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {
@@ -152,10 +152,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {
@@ -165,10 +165,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "インストールが中止されました。",
-   "en": "",
+   "en": "The installation was canceled.",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {
@@ -178,10 +178,10 @@
    "ptr": null,
    "form": "literal",
    "jp": "決定",
-   "en": "",
+   "en": "OK",
    "max": null,
    "box": "menu",
-   "status": "todo",
+   "status": "done",
    "notes": "env:Utility_StartMsgDialog"
   },
   {

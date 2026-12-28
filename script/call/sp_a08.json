@@ -9,10 +9,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "もしもし？\nわっ、キミかぁ。\nホント、いいタイミングでかけてくるね！",
-   "en": "",
+   "en": "Hello? Oh, it's you! You really do have perfect timing!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[携帯/けいたい]に[何/なに]やってるか[表示/ひょうじ]されてる",
-   "en": "",
+   "en": "My phone shows your status",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "タイミング[見計/みはか]らってるから[当/あ]たり[前/まえ]",
-   "en": "",
+   "en": "Of course. I time my calls",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "はい？ [何/なに]、それ？",
-   "en": "",
+   "en": "Excuse me? What's that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ん？ どうやってタイミングを[計/はか]るの？",
-   "en": "",
+   "en": "Hm? How do you time them?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "……もしかして。\nキミ、[未来人/みらいじん]だっていうのはやっぱり[嘘/うそ]で、\n[私/わたし]のこと、どっか[近/ちか]くで[見/み]てるんじゃないの？",
-   "en": "",
+   "en": "...Wait. Is the whole future thing a lie? Are you watching me from somewhere nearby?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "どういうことか[教/おし]えなさい。\n[何/なに]もかも[包/つつ]み[隠/かく]さず。",
-   "en": "",
+   "en": "Tell me what's going on. Everything. Don't hide a thing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "……ふーん。\n[私/わたし]が[今/いま][何/なに]をしているか\n[分/わ]かる[機能/きのう]がついてると。",
-   "en": "",
+   "en": "...Hmmm. So your phone has a feature that tells you what I'm doing.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "それで、キミはずっと[黙/だま]って\n[私/わたし]の[生活/せいかつ]をのぞいてたってわけ？",
-   "en": "",
+   "en": "And you've been spying on my life this whole time without a word?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ひっどい！ サイテー！ [変態/へんたい]！",
-   "en": "",
+   "en": "That's awful! You're the worst! Pervert!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

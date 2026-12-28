@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[新道/しんどう]が[独自/どくじ]に[開発/かいはつ]したプログラム。[何/なん]らかの[微弱/びじゃく]な[電波/でんぱ]の[観測/かんそく]を[行/おこな]う[場合/ばあい]に、[不必要/ふひつよう]な[干渉電波/かんしょうでんぱ]を[予測/よそく]し、これを[除去/じょきょ]して[本来観測/ほんらいかんそく]すべき[電波/でんぱ]を[割/わ]り[出/だ]す[仕組/しく]みである。もちろん[本来/ほんらい]はジャミング[対処用/たいしょよう]ではないが、[応用/おうよう]は[可能/かのう]らしい。",
-   "en": "",
+   "en": "A program Shindo developed on his own. When observing some kind of faint radio wave, it predicts unwanted interference and removes it to isolate the signal that is meant to be observed. It was not made to deal with jamming, of course, but it can apparently be adapted.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

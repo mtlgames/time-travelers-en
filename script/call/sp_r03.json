@@ -9,10 +9,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "うんうん。",
-   "en": "",
+   "en": "Mm-hm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "[重/おも]い[燃料積/ねんりょうつ]まずに[飛/と]ばせないの？",
-   "en": "",
+   "en": "Can it fly without heavy fuel?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "やっぱりなんでもない",
-   "en": "",
+   "en": "Never mind, it's nothing",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "なになに？ [悪/わる]い[話/はなし]？",
-   "en": "",
+   "en": "What, what? Is it bad news?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[重/おも]い[燃料積/ねんりょうつ]まずに[飛/と]ばせないの？",
-   "en": "",
+   "en": "Can it fly without heavy fuel?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[地球/ちきゅう]から[宇宙/うちゅう]に[出/で]れば[太陽/たいよう]の[光圧/こうあつ]で\n[推進/すいしん]するソーラーセイルって[手/て]もあるけど。",
-   "en": "",
+   "en": "Once you're out in space, there are solar sails, pushed along by light pressure.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "あとは、[宇宙空間/うちゅうくうかん]の[水素/すいそ]を[利用/りよう]した\nバサード・ラムジェットも[面白/おもしろ]いかもね。",
-   "en": "",
+   "en": "Or a Bussard ramjet, which uses the hydrogen in space. That could be fun, too.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 656,
    "form": "nul",
    "jp": "[面白/おもしろ]そう！",
-   "en": "",
+   "en": "Sounds fun!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 672,
    "form": "nul",
    "jp": "それにすれば？",
-   "en": "",
+   "en": "Why not use that?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "でしょー？",
-   "en": "",
+   "en": "Riiight?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "って……その[顔/かお]、[分/わ]かってないでしょ。",
-   "en": "",
+   "en": "Hey... That face. You don't get it, do you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "もう。",
-   "en": "",
+   "en": "Geez.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "だーかーらー！",
-   "en": "",
+   "en": "I'm TELLING you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "それは[地球/ちきゅう]の[重力圏/じゅうりょくけん]を[飛/と]び[出/だ]した[後/あと]の[話/はなし]なの。",
-   "en": "",
+   "en": "That's all for after you've escaped Earth's gravity.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "あれ？ [分/わ]からなかった？",
-   "en": "",
+   "en": "Huh? Didn't you get that?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "でも、やっぱり……。\n[地表/ちひょう]から[衛星軌道/えいせいきどう]まで\n[燃料/ねんりょう]なしで[行/い]くのは[難/むずか]しいよ。",
-   "en": "",
+   "en": "But still... Getting from the ground to orbit without fuel is hard.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

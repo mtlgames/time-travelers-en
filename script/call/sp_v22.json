@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "もしもし？\nこれから[友/とも]だちと[七夕祭/たなばたまつ]りに[行/い]くんだ。",
-   "en": "",
+   "en": "Hello? I'm about to go to the Tanabata Festival with my friends.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[近/ちか]くの[河川敷/かせんじき]でやってるんだけど、\nずらーっと[笹/ささ]が[並/なら]んで、きれいなんだ。\n……それはそうと、これかわいくない？",
-   "en": "",
+   "en": "It's by the riverbank, with rows of pretty bamboo. ...Anyway, isn't this cute?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "どうかな？",
-   "en": "",
+   "en": "What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[似合/にあ]ってるよ",
-   "en": "",
+   "en": "It looks great on you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[馬子/まご]にも[衣装/いしょう]だね",
-   "en": "",
+   "en": "Even you clean up nice!",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "ありがと……。",
-   "en": "",
+   "en": "Thanks...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "いつか……キミと[一緒/いっしょ]に[行/い]けたらいいな。",
-   "en": "",
+   "en": "I hope... we can go together someday.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[失礼/しつれい]だなぁ……。\nもう！ [見/み]せるんじゃなかったよ！",
-   "en": "",
+   "en": "How rude... Geez! I shouldn't have shown you!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ちょっと……\nなんとか[言/い]ってくれてもいいじゃない。",
-   "en": "",
+   "en": "Hey... You could at least say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "あっ、そろそろ[待/ま]ち[合/あ]わせの[時間/じかん]だ。\nじゃあ[行/い]くね。",
-   "en": "",
+   "en": "Oh, it's almost time to meet up. Okay, I'm off.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 96,
    "form": "nul",
    "jp": "もしもし？　あっ、やっぱりキミか。",
-   "en": "",
+   "en": "Hello? Oh, I knew it was you.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 112,
    "form": "nul",
    "jp": "[私/わたし]はもう[寝/ね]るところ。[今日/きょう]はいいことあった？\n[明日/あした]も[頑張/がんば]ろうね！　じゃ、おやすみなさーい。",
-   "en": "",
+   "en": "I'm just off to bed. Anything good happen today? Let's do our best tomorrow! Night!",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[毎年恒例/まいとしこうれい]みたいになってるけど\nまた[成人式/せいじんしき]で、[新成人/しんせいじん]が[暴/あば]れたんだって。",
-   "en": "",
+   "en": "Like every year, the new adults ran wild at the Coming of Age ceremony again.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "こっちの[時代/じだい]も[変/か]わらないな",
-   "en": "",
+   "en": "It's no different in my time",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "[暴/あば]れたい[年頃/としごろ]か……",
-   "en": "",
+   "en": "That age when you go wild...",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 176,
    "form": "nul",
    "jp": "あの[人/ひと]たちって[思/おも]い[出/で]の[作/つく]り[方/かた]とか\n[知/し]らないのかな？",
-   "en": "",
+   "en": "Don't those people know how to make memories?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 192,
    "form": "nul",
    "jp": "はぁ……。",
-   "en": "",
+   "en": "*Sigh*...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 208,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

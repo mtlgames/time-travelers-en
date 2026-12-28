@@ -9,10 +9,10 @@
    "ptr": 256,
    "form": "nul",
    "jp": "もしもし？ あっ、[私/わたし]。\nちょっと[冷静/れいせい]になって[考/かんが]えたんだけどさ……。",
-   "en": "",
+   "en": "Hello? Oh, it's me. I calmed down and gave it some thought...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "まさか、まさかよ。[%s年/みらい]では[過去/かこ]との\n[通話/つうわ]を[簡単/かんたん]にできたりしてるわけ？",
-   "en": "",
+   "en": "Wait, don't tell me... Can people in %s just casually call the past?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "タキオン[通信機/つうしんき]とかが、\n[普通/ふつう]に[売/う]ってたりしてないよね？",
-   "en": "",
+   "en": "They don't sell tachyon transmitters in regular stores, do they?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "そんなわけない",
-   "en": "",
+   "en": "Of course not",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "タキオンって[何/なに]？",
-   "en": "",
+   "en": "What's a tachyon?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "そうだよね。\nいくらなんでも、たった１０[年/ねん]やそこらで\nそこまで[技術革新/ぎじゅつかくしん]が[起/お]こるわけないもんね。",
-   "en": "",
+   "en": "Yeah, I thought so. No way technology could leap that far in just ten years or so.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "そっか、[普通/ふつう][知/し]らないよね。\nタキオンって[言/い]うのは[超光速粒子/ちょうこうそくりゅうし]。\n[光速/こうそく]を[超/こ]えて[動/うご]く[粒子/りゅうし]のこと。",
-   "en": "",
+   "en": "Oh, right, most people wouldn't know. Tachyons are faster-than-light particles.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "まだ、[発見/はっけん]されていないから、\nあくまで[仮説/かせつ]の[粒子/りゅうし]ね。",
-   "en": "",
+   "en": "Nobody's found one yet, so they're strictly hypothetical.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "そのタキオンを[使/つか]えば[過去/かこ]への[通信/つうしん]も\n[可能/かのう]かもって[言/い]われてるんだ。",
-   "en": "",
+   "en": "They say that with tachyons, you might even be able to send messages to the past.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "……タキオンでないとなると、[私/わたし]とキミは\nどうやって[通信/つうしん]してるんだろう？ うーん。",
-   "en": "",
+   "en": "...If it's not tachyons, then how are you and I communicating? Hmmm.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "そうだなぁ……",
-   "en": "",
+   "en": "Let's see...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "ちょっと[調/しら]べたいことがあるから[私/わたし][行/い]くね。\nじゃあ、また。",
-   "en": "",
+   "en": "There's something I want to look into, so I'm off. Okay, talk later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "あ、[私/わたし]。\nよかった。[出/で]てくれて……。",
-   "en": "",
+   "en": "Oh, it's me. I'm so glad you picked up...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 272,
    "form": "nul",
    "jp": "あのさ……キミってアクティブな[感/かん]じの[子/こ]と\nおしとやかな[感/かん]じの[子/こ]なら、どっちが[好/す]き？",
-   "en": "",
+   "en": "So... do you like active girls or ladylike girls better?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "アクティブ",
-   "en": "",
+   "en": "Active",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "おしとやか",
-   "en": "",
+   "en": "Ladylike",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "[君/きみ]が[好/す]き",
-   "en": "",
+   "en": "I like you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "えっ？ そうなんだ……。",
-   "en": "",
+   "en": "Huh? Oh, really...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "やっぱり？",
-   "en": "",
+   "en": "I knew it.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "え？ あはは……。",
-   "en": "",
+   "en": "Huh? Ahaha...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "うん。ありがと……。\nじゃあ、がんばってみるね。",
-   "en": "",
+   "en": "Yeah. Thanks... Okay, I'll do my best.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "ちょっと……\nなんとか[言/い]ってよ。",
-   "en": "",
+   "en": "Hey... Say something.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "アクティブ",
-   "en": "",
+   "en": "Active",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "おしとやか",
-   "en": "",
+   "en": "Ladylike",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[君/きみ]が[好/す]き",
-   "en": "",
+   "en": "I like you",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {

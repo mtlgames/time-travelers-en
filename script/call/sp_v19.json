@@ -9,10 +9,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "もしもし？\n[今日/きょう]さ。サッカーのカメルーン[代表/だいひょう]が\n[大分県/おおいたけん]の[中津江村/なかつえむら]にやっと[着/つ]いたんだって。",
-   "en": "",
+   "en": "Hello? So, Cameroon's soccer team finally got to Nakatsue Village in Oita today.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "５[日間/かかん]も[遅刻/ちこく]ってすごい[感覚/かんかく]だよね。",
-   "en": "",
+   "en": "Five days late! What an amazing sense of time, huh?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "でもさ、そんな[代表/だいひょう]でも、\n[地元/じもと]の[人/ひと]は[一生懸命歓迎/いっしょうけんめいかんげい]して……。",
-   "en": "",
+   "en": "But you know, even so, the locals went all out to welcome the team...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "[言葉/ことば]もわからないのにコミュニケーション[取/と]って\n[精一杯/せいいっぱい]もてなして……。",
-   "en": "",
+   "en": "They can't speak the language, but they reach out and give it their all...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ああいう[姿/すがた]を[見/み]ると[日本/にほん]も[捨/す]てたもんじゃ\nないなって[少/すこ]し[優/やさ]しい[気持/きも]ちになれるな。",
-   "en": "",
+   "en": "Seeing that makes me feel a little kinder, like Japan's not so bad after all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "キミはどう[思/おも]う？",
-   "en": "",
+   "en": "What do you think?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 624,
    "form": "nul",
    "jp": "[自分/じぶん]もそう[思/おも]う",
-   "en": "",
+   "en": "I think so too",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "あまりそうは[思/おも]わない",
-   "en": "",
+   "en": "I don't really think so",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "そうだよね。",
-   "en": "",
+   "en": "Yeah, exactly.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[冷/さ]めた[目/め]で[見/み]てた[自分/じぶん]が\nちょっと[恥/は]ずかしくなったよ。",
-   "en": "",
+   "en": "I got a little ashamed of how cynical I'd been about it all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "え……そうなの？",
-   "en": "",
+   "en": "Oh... You don't?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 512,
    "form": "nul",
    "jp": "……まあ、[考/かんが]え[方/かた]は[人/ひと]によるしね。",
-   "en": "",
+   "en": "...Well, everyone sees things their own way.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[聞/き]いてるの？",
-   "en": "",
+   "en": "Are you listening?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "まぁ、いいか……。",
-   "en": "",
+   "en": "Oh, well...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "それでね？",
-   "en": "",
+   "en": "So, get this.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 576,
    "form": "nul",
    "jp": "ちょっと[興味/きょうみ]も[湧/わ]いてきたし、\nせめて[日本代表/にほんだいひょう]だけでも[応援/おうえん]してみようかな？",
-   "en": "",
+   "en": "I'm getting kind of interested, so maybe I'll at least cheer for Japan's team?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 592,
    "form": "nul",
    "jp": "じゃ、それだけ。またね。",
-   "en": "",
+   "en": "Okay, that's all. Talk to you later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

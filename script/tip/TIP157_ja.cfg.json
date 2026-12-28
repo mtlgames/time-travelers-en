@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "ホストクラブにおいて、[女性客/じょせいきゃく]を[接待/せったい]する[男性従業員/だんせいじゅうぎょういん]。\\n[給与/きゅうよ]や[待遇/たいぐう]は[成果主義/せいかしゅぎ]に[基/もと]づいているため、きわめて[厳/きび]しい[仕事/しごと]だと[言/い]える。[客/きゃく]が[最初/さいしょ]にホストを[選/えら]ぶ[際/さい]は[顔/かお][写真/じゃしん]とプロフィールで[判断/はんだん]するため、やはりルックスは[重要/じゅうよう]である。",
-   "en": "",
+   "en": "A male employee who entertains female customers at a host club.\\nPay and treatment are based on results, so it is an extremely tough line of work. When customers choose a host for the first time, they go by his photo and profile, so looks do matter after all.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

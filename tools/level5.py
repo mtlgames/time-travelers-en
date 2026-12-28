@@ -85,6 +85,220 @@ def xpck(data):
     return files
 
 
+def compress(data):
+    """The shorter of raw and LZ10, with the u32 header. Greedy matches, window 4096, length 3 to 18."""
+    out, pos, size = bytearray(), 0, len(data)
+    while pos < size:
+        at = len(out)
+        out.append(0)
+        for bit in range(8):
+            if pos >= size:
+                break
+            best = 0
+            if data[pos:pos + 18] == data[pos - 1:pos] * 18:  # a run: the search below would be slow
+                best, where = 18, pos - 1
+            elif data.rfind(data[pos:pos + 3], max(0, pos - 4096), pos + 2) >= 0 and pos + 3 <= size:
+                low, high = 3, min(18, size - pos)
+                while low <= high:
+                    mid = (low + high) // 2
+                    found = data.rfind(data[pos:pos + mid], max(0, pos - 4096), pos + mid - 1)
+                    if found >= 0:
+                        best, where, low = mid, found, mid + 1
+                    else:
+                        high = mid - 1
+            if best:
+                out[at] |= 0x80 >> bit
+                disp = pos - where - 1
+                out += bytes(((best - 3) << 4 | disp >> 8, disp & 255))
+                pos += best
+            else:
+                out.append(data[pos])
+                pos += 1
+    method, body = (1, bytes(out)) if len(out) < size else (0, bytes(data))
+    block = struct.pack("<I", size << 3 | method) + body
+    if decompress(block) != data:
+        raise ValueError("LZ10 round trip failed")
+    return block
+
+
+def repack(data, new):
+    """The XPCK archive with the members in {name: bytes} replaced. Every file is followed by 1 to 4 zero bytes."""
+    count, info_off, _, data_off = struct.unpack_from("<4H", data, 4)
+    count &= 0xFFF
+    members = xpck(data)
+    missing = new.keys() - {name for name, _ in members}
+    if missing:
+        raise KeyError(sorted(missing))
+    rows = [struct.unpack_from("<IHHHBB", data, info_off * 4 + 12 * i) for i in range(count)]
+    out, body = bytearray(data[:data_off * 4]), bytearray()
+    for i in sorted(range(count), key=lambda i: rows[i][2] | rows[i][4] << 16):
+        name, old = members[i]
+        sub = new.get(name, old)
+        off, size = len(body) // 4, len(sub)
+        struct.pack_into("<IHHHBB", out, info_off * 4 + 12 * i, rows[i][0], rows[i][1],
+                         off & 0xFFFF, size & 0xFFFF, off >> 16, size >> 16)
+        body += sub + bytes(4 - size % 4)
+    struct.pack_into("<I", out, 0x10, len(body) // 4)
+    return bytes(out + body)
+
+
+def _index(pbi):
+    """Vertex numbers of an XPVI index buffer: two triangles, so six numbers, per quad."""
+    at, count = struct.unpack_from("<HI", pbi, 6)
+    return struct.unpack(f"<{count}H", decompress(pbi[at:])[:2 * count])
+
+
+def sprites(data):
+    """[(name, [(u0, v0, u1, v1, x0, y0, x1, y1), ...])]: the texture cell and screen place of every quad, in pixels.
+
+    One row per index buffer, numbered as in the archive. Screen origin is the middle of the 480x272 screen."""
+    files = dict(xpck(data))
+    if "000.pvb" not in files:
+        return []
+    sub = files["000.pvb"]
+    _, body, stride, count = struct.unpack_from("<4H", sub, 6)
+    raw = decompress(sub[body:])
+    points = [struct.unpack_from("<4f", raw, i * stride) for i in range(count)]
+    rows = []
+    for name in sorted(n for n in files if n.endswith(".pbi")):
+        index = _index(files[name])
+        quads = []
+        for i in range(0, len(index) - 5, 6):
+            corner = [points[k] for k in index[i:i + 6]]
+            u, v, x, y = zip(*corner)
+            quads.append((min(u), min(v), max(u), max(v), min(x), min(y), max(x), max(y)))
+        rows.append((name, quads))
+    return rows
+
+
+def move(data, changes):
+    """The archive with quads changed: {(pbi name, quad number): (u0, v0, u1, v1, x0, y0, x1, y1)}, None keeps a value."""
+    files = dict(xpck(data))
+    sub = files["000.pvb"]
+    _, body, stride, count = struct.unpack_from("<4H", sub, 6)
+    raw = bytearray(decompress(sub[body:]))
+    old = {name: quads for name, quads in sprites(data)}
+    for (name, quad), new in changes.items():
+        was = old[name][quad]
+        for k in set(_index(files[name])[6 * quad:6 * quad + 6]):
+            point = list(struct.unpack_from("<4f", raw, k * stride))
+            for axis in range(4):
+                low, high = was[axis % 2 + axis // 2 * 4], was[axis % 2 + axis // 2 * 4 + 2]
+                side = axis % 2 + axis // 2 * 4 + (2 if abs(point[axis] - high) < abs(point[axis] - low) else 0)
+                if new[side] is not None:
+                    point[axis] = new[side]
+            struct.pack_into("<4f", raw, k * stride, *point)
+    return repack(data, {"000.pvb": sub[:body] + compress(bytes(raw))})
+
+
+def quantize(image, original):
+    """(256 palette entries, one index per pixel). Pixels equal to the original's keep their exact colour."""
+    import numpy as np
+
+    new = np.asarray(image.convert("RGBA")).reshape(-1, 4)
+    old = np.asarray(original.convert("RGBA")).reshape(-1, 4)
+    codes = new.astype(np.uint32) @ np.array([1, 1 << 8, 1 << 16, 1 << 24], np.uint32)
+    was = old.astype(np.uint32) @ np.array([1, 1 << 8, 1 << 16, 1 << 24], np.uint32)
+    kept = np.unique(codes[codes == was])
+    fresh, counts = np.unique(codes[codes != was], return_counts=True)
+    counts = counts[~np.isin(fresh, kept)]
+    fresh = fresh[~np.isin(fresh, kept)]
+
+    def split(values):
+        return np.stack([values >> s & 255 for s in (0, 8, 16, 24)], 1).astype(np.float64)
+
+    room = 256 - len(kept)
+    if room < 0:
+        raise ValueError(f"{len(kept)} unchanged colours")
+    if len(fresh) <= room:
+        palette = np.concatenate([kept, fresh]).astype(np.uint32)
+    elif room == 0:
+        palette = kept
+    else:  # k-means on premultiplied colour, seeded with the most used colours
+        def space(values):
+            c = split(values)
+            return np.concatenate([c[:, :3] * c[:, 3:] / 255, c[:, 3:]], 1)
+        points, weight = space(fresh), counts.astype(float)
+        fixed = space(kept) if len(kept) else np.zeros((0, 4))
+        centre = points[np.argsort(-weight, kind="stable")[:1]]
+        while len(centre) < room:  # farthest point, weighted: covers thin antialiased ramps too
+            every = np.concatenate([fixed, centre])
+            gap = ((points[:, None] - every[None]) ** 2).sum(2).min(1) if len(points) * len(every) < 4e6 else None
+            if gap is None:
+                gap = np.min([((points - e) ** 2).sum(1) for e in every], 0)
+            worst = np.argsort(-gap * np.sqrt(weight), kind="stable")[:max(1, (room - len(centre)) // 4)]
+            centre = np.concatenate([centre, points[worst]])
+        for _ in range(6):
+            every = np.concatenate([fixed, centre])
+            near = np.argmin([((points - e) ** 2).sum(1) for e in every], 0) - len(fixed)
+            for k in range(room):
+                mine = near == k
+                if mine.any():
+                    centre[k] = np.average(points[mine], 0, weight[mine])
+        alpha = centre[:, 3:].round().clip(0, 255)
+        rgb = (centre[:, :3] * 255 / np.maximum(centre[:, 3:], 1)).round().clip(0, 255)
+        whole = np.concatenate([rgb, alpha], 1).astype(np.uint32)
+        palette = np.concatenate([kept, whole @ np.array([1, 1 << 8, 1 << 16, 1 << 24], np.uint32)]).astype(np.uint32)
+    colours, back = np.unique(codes, return_inverse=True)
+    exact = {int(c): i for i, c in reversed(list(enumerate(palette)))}
+    table = split(palette)
+    table = np.concatenate([table[:, :3] * table[:, 3:] / 255, table[:, 3:]], 1)
+    lookup = np.zeros(len(colours), np.uint8)
+    for i, c in enumerate(colours):
+        if int(c) in exact:
+            lookup[i] = exact[int(c)]
+        else:
+            p = split(np.array([c], np.uint32))[0]
+            p[:3] *= p[3] / 255
+            lookup[i] = ((table - p) ** 2).sum(1).argmin()
+    palette = np.concatenate([palette, np.zeros(256 - len(palette), np.uint32)]).astype("<u4")
+    return palette.tobytes(), lookup[back.reshape(-1)].tobytes()
+
+
+def encode(data, image):
+    """The IMGP texture with a new picture of the same size (8-bit indexed, 32-bit palette)."""
+    width, height, pal_info, pal_count, img_info, _ = struct.unpack_from("<6H", data, 0x10)
+    (data_off,) = struct.unpack_from("<I", data, 0x1C)
+    if image.size != (width, height):
+        raise ValueError(f"size {image.size}, not {(width, height)}")
+    if data[0x0D] != 8 or not pal_count or struct.unpack_from("<H", data, pal_info + 8)[0] != 256:
+        raise ValueError("only 8-bit textures with 256 colours")
+    palette, pixels = quantize(image, imgp(data))
+    (_, pal_size) = struct.unpack_from("<II", data, pal_info)
+    (pal_at,) = struct.unpack_from("<I", data, pal_info)
+    old = decompress(data[data_off + pal_at:data_off + pal_at + pal_size])
+    if len(old) == 512:  # 16-bit 5551 palette
+        words = [(palette[i] >> 3) | (palette[i + 1] >> 3) << 5 | (palette[i + 2] >> 3) << 10 | (palette[i + 3] >> 7) << 15
+                 for i in range(0, 1024, 4)]
+        palette = struct.pack("<256H", *words)
+    stride = -(-width // 16) * 16
+    rows = -(-height // 8) * 8
+    linear = bytearray(stride * rows)
+    for y in range(height):
+        linear[y * stride:y * stride + width] = pixels[y * width:(y + 1) * width]
+    swizzled = bytearray()
+    for by in range(0, rows, 8):
+        for bx in range(0, stride, 16):
+            for y in range(by, by + 8):
+                swizzled += linear[y * stride + bx:y * stride + bx + 16]
+    seen, table, tiles = {}, [], bytearray()
+    for i in range(0, len(swizzled), 64):
+        tile = bytes(swizzled[i:i + 64])
+        if tile not in seen:
+            seen[tile] = len(seen)
+            tiles += tile
+        table.append(seen[tile])
+    out = bytearray(data[:data_off])
+    blocks = [compress(palette), compress(struct.pack(f"<{len(table)}h", *table)), compress(bytes(tiles))]
+    at = []
+    for block in blocks:
+        at.append(len(out) - data_off)
+        out += block + bytes(-len(block) % 4)
+    struct.pack_into("<II", out, pal_info, at[0], len(blocks[0]))
+    struct.pack_into("<4I", out, img_info, at[1], len(blocks[1]), at[2], len(blocks[2]))
+    return bytes(out)
+
+
 def _colour(palette, i, fmt_bytes):
     if fmt_bytes == 2:
         (v,) = struct.unpack_from("<H", palette, 2 * i)

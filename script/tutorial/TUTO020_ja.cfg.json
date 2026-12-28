@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[何/なん]て[無茶/むちゃ]をさせるんだ！　[相手/あいて]の[構/かま]えている[銃/じゅう]をムリヤリ[奪/うば]おうとすれば、[撃/う]たれるのは[当/あ]たり[前/まえ]だろう！<I>",
-   "en": "",
+   "en": "What kind of crazy stunt was that!? Try to wrestle away a gun that's pointed at you, and of course you get shot!<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "[乗客/じょうきゃく]もあの[女/おんな]の[子/こ]もいる[状況/じょうきょう]で、[力/ちから][押/お]しは\\nリスクが[高/たか]すぎる。[次/つぎ]はなるべく[安全/あんぜん]な[手/て]\\nを[考/かんが]えてくれ。<I>",
-   "en": "",
+   "en": "With the passengers and that girl here, brute force is too risky. Next time, go for the safest move you can think of.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "インターネットで[情報伝達/じょうほうでんたつ]を[行/おこな]う[際/さい]に、[通信/つうしん][機器/きき]に[割/わ]り[当/あ]てられた[識別番号/しきべつばんごう]のこと。ネットワーク[通信/つうしん]では、[名前/なまえ]の[通/とお]り[住所/じゅうしょ]のようなもの。[日本/にほん]では、アドレスの[割/わ]り[当/あ]ては[日本/にほん]ネットワークインフォメーションセンターが[行/おこな]っている。",
-   "en": "",
+   "en": "An identification number assigned to a communication device for exchanging information over the internet. In network communication, it is just what the name says: something like a street address. In Japan, addresses are allocated by the Japan Network Information Center.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

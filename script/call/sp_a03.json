@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "はい……。",
-   "en": "",
+   "en": "Yes...?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 464,
    "form": "nul",
    "jp": "[何/なに]かあったのか？",
-   "en": "",
+   "en": "Did something happen?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[元気/げんき]ないね？",
-   "en": "",
+   "en": "You sound down",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あ、うん……ううん。",
-   "en": "",
+   "en": "Oh, yeah... I mean, no.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "……そう？",
-   "en": "",
+   "en": "...Do I?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "ちょっと[寝不足/ねぶそく]なんだ。なーんか[最近/さいきん]\nやたらデジャヴがあるんだよね。",
-   "en": "",
+   "en": "I'm a bit short on sleep. I keep getting the weirdest deja vu lately.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "あれ、この[光景/こうけい]、[前/まえ]に[見/み]たことがある。\nどこだっけ……みたいな。",
-   "en": "",
+   "en": "Like, 'Huh, I've seen this before. Where was it...?'",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "キミと[接触/せっしょく]してるから[時間/じかん]の[感覚/かんかく]が\nおかしくなってるのかな……。",
-   "en": "",
+   "en": "Maybe being in contact with you is messing with my sense of time...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 432,
    "form": "nul",
    "jp": "ああーっ！ ダメだ。ダメダメ。",
-   "en": "",
+   "en": "Aaagh! It's no good. No good at all.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "ごめん、[今日/きょう]は[集中/しゅうちゅう]できないや。\n[悪/わる]いけど[切/き]るね。また。",
-   "en": "",
+   "en": "Sorry, I just can't focus today. I hate to do this, but I'm hanging up. Later.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

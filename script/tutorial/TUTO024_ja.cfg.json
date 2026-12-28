@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "『ＴＩＰＳリスト』ではこれまでに[通過/つうか]した\\n[物語/ものがたり]に[付/つ]いていたＴＩＰＳをまとめて[読/よ]む\\nことができます。<I>",
-   "en": "",
+   "en": "The 'TIPS List' lets you read all the TIPS from the parts of the story you have already played.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "ＴＩＰＳは、『カテゴリ』で[分類/ぶんるい]されている\\nため、[読/よ]みたい[記事/きじ]を[効率/こうりつ]よく[探/さが]すこと\\nができるでしょう。<I>",
-   "en": "",
+   "en": "TIPS are sorted by 'category', so you can find the entry you want to read quickly.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "『カテゴリ』は[以下/いか]の５[種類/しゅるい]です。\\nキャラ……キャラクターにまつわる[裏設定/うらせってい]\\n[豆知識/まめちしき]……[言葉/ことば]のうんちく<I>",
-   "en": "",
+   "en": "There are five categories.\\nCharacter: Hidden details\\nTrivia: Fun facts about words<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "[社会/しゃかい]……[政治経済/せいじけいざい]など[社会情勢関連/しゃかいじょうせいかんれん]の[情報/じょうほう]\\n[科学/かがく]……[科学/かがく]やテクノロジーに[関/かん]する[情報/じょうほう]\\n[流行/りゅうこう]……[世間/せけん]の[流行/りゅうこう]の[情報/じょうほう]<I>",
-   "en": "",
+   "en": "Society: Politics, economy, more\\nScience: Science, technology\\nTrends: What is popular now<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

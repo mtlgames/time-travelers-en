@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "[物語/ものがたり]の[途中/とちゅう]で<ICON\"font_20\"><BLANK18>ボタンを[押/お]すか、[主人公/しゅじんこう]が\\nタイムストップに[陥/おちい]ったとき、このような\\n[画面/がめん]が[表示/ひょうじ]されます。<I>",
-   "en": "",
+   "en": "This screen appears when you press the <ICON\"font_20\"><BLANK18> button during the story, or when a main character falls into a Time Stop.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "この[画面/がめん]を『タイムトラベルチャート』と\\n[言/い]います。<I>",
-   "en": "",
+   "en": "This screen is called the 'Time Travel Chart'.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "『タイムトラベルチャート』では[次/つぎ]にプレイ\\nする[主人公/しゅじんこう]と[時間/じかん]を[選択/せんたく]することができ\\nます。<I>",
-   "en": "",
+   "en": "In the 'Time Travel Chart', you can select the main character and time to play next.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "もしタイムストップに[陥/おちい]った[時/とき]も、この[画面/がめん]\\nを[使/つか]えば、[原因/げんいん]となった[選択肢/せんたくし]やＰＣＥ\\nまで[時間/じかん]を[巻/ま]き[戻/もど]せます。<I>",
-   "en": "",
+   "en": "If you run into a Time Stop, you can also use this screen to turn back time to the choice or PCE that caused it.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "[方向/ほうこう]キーの[上下/じょうげ]で[時間/じかん]を、[左右/さゆう]で[主人公/しゅじんこう]を\\n[切/き]り[替/か]え、[行/い]きたい[場所/ばしょ]にカーソルを[合/あ]わ\\nせたら<ICON\"font_18\"><BLANK18>ボタンで[決定/けってい]です。<I>",
-   "en": "",
+   "en": "Up and down on the D-Pad change the time, left and right the main character. Move the cursor where you want to go and press <ICON\"font_18\"><BLANK18>.<I>",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

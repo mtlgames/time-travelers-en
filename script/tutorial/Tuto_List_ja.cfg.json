@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "タイムトラベラーズとは？",
-   "en": "",
+   "en": "About Time Travelers",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 100,
    "form": "nul",
    "jp": "ＴＩＰＳとは？",
-   "en": "",
+   "en": "About TIPS",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 120,
    "form": "nul",
    "jp": "[選択肢/せんたくし]とは？",
-   "en": "",
+   "en": "About Choices",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,10 +48,10 @@
    "ptr": 140,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（１）",
-   "en": "",
+   "en": "Time Stop Guide (1)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 160,
    "form": "nul",
    "jp": "Ｇｏｏｄ　Ｃｈｏｉｃｅとは？",
-   "en": "",
+   "en": "About Good Choices",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 180,
    "form": "nul",
    "jp": "キャラクターチェンジとは？",
-   "en": "",
+   "en": "About Character Changes",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 200,
    "form": "nul",
    "jp": "ＰＣＥとは？",
-   "en": "",
+   "en": "About PCEs",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 220,
    "form": "nul",
    "jp": "[他/ほか]の[主人公/しゅじんこう]が[原因/げんいん]のタイムストップ",
-   "en": "",
+   "en": "Time Stops Caused by Others",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,10 +113,10 @@
    "ptr": 240,
    "form": "nul",
    "jp": "[時間/じかん]が[巻/ま]き[戻/もど]った",
-   "en": "",
+   "en": "Time Has Turned Back",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 260,
    "form": "nul",
    "jp": "[神谷/かみや]の[運命/うんめい]を[変/か]える[瞬間/しゅんかん]",
-   "en": "",
+   "en": "The Moment to Change Kamiya's Fate",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 280,
    "form": "nul",
    "jp": "[神谷/かみや]の[運命/うんめい]を[変/か]えるのに[失敗/しっぱい]",
-   "en": "",
+   "en": "Failed to Change Kamiya's Fate",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 300,
    "form": "nul",
    "jp": "[神谷/かみや]の[運命/うんめい]を[変/か]えるのに[成功/せいこう]",
-   "en": "",
+   "en": "Changed Kamiya's Fate",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（２）",
-   "en": "",
+   "en": "Time Stop Guide (2)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 340,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（３）",
-   "en": "",
+   "en": "Time Stop Guide (3)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 360,
    "form": "nul",
    "jp": "[再/ふたた]び[突然/とつぜん]のタイムストップ",
-   "en": "",
+   "en": "Another Sudden Time Stop",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 380,
    "form": "nul",
    "jp": "[同/おな]じ[過/あやま]ちを[繰/く]り[返/かえ]した[神谷/かみや]",
-   "en": "",
+   "en": "Kamiya Repeats His Mistake",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,10 +217,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "[雛/ひな]の[運命/うんめい]を[変/か]えるのに[成功/せいこう]",
-   "en": "",
+   "en": "Changed Hina's Fate",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,10 +230,10 @@
    "ptr": 420,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（４）",
-   "en": "",
+   "en": "Time Stop Guide (4)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,10 +243,10 @@
    "ptr": 440,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（５）",
-   "en": "",
+   "en": "Time Stop Guide (5)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,10 +256,10 @@
    "ptr": 460,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（６）",
-   "en": "",
+   "en": "Time Stop Guide (6)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,10 +269,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "タイムストップ[説明/せつめい]（７）",
-   "en": "",
+   "en": "Time Stop Guide (7)",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,10 +282,10 @@
    "ptr": 500,
    "form": "nul",
    "jp": "[第/だい]１[話/わ][終了/しゅうりょう]",
-   "en": "",
+   "en": "End of Episode 1",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,10 +295,10 @@
    "ptr": 520,
    "form": "nul",
    "jp": "タイムトラベルチャートとは？",
-   "en": "",
+   "en": "The Time Travel Chart",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,10 +308,10 @@
    "ptr": 540,
    "form": "nul",
    "jp": "ＴＩＰリストとは？",
-   "en": "",
+   "en": "The TIPS List",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,10 +321,10 @@
    "ptr": 560,
    "form": "nul",
    "jp": "オプションとは？",
-   "en": "",
+   "en": "About Options",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,10 +334,10 @@
    "ptr": 580,
    "form": "nul",
    "jp": "オートプレイとは？",
-   "en": "",
+   "en": "About Auto Play",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,10 +347,10 @@
    "ptr": 600,
    "form": "nul",
    "jp": "フリーカメラとは？",
-   "en": "",
+   "en": "The Free Camera",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,10 +360,10 @@
    "ptr": 620,
    "form": "nul",
    "jp": "テキストログとは？",
-   "en": "",
+   "en": "The Text Log",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,10 +373,10 @@
    "ptr": 640,
    "form": "nul",
    "jp": "タイムトラベルチャート[開放/かいほう]",
-   "en": "",
+   "en": "Time Travel Chart Unlocked",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,10 +386,10 @@
    "ptr": 660,
    "form": "nul",
    "jp": "タイムロックとは？",
-   "en": "",
+   "en": "About Time Locks",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,10 +399,10 @@
    "ptr": 680,
    "form": "nul",
    "jp": "ヘルプとは？",
-   "en": "",
+   "en": "About Help",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,10 +412,10 @@
    "ptr": 700,
    "form": "nul",
    "jp": "あらすじとは？",
-   "en": "",
+   "en": "About Story So Far",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -425,10 +425,10 @@
    "ptr": 720,
    "form": "nul",
    "jp": "タイムストップリストとは？",
-   "en": "",
+   "en": "The Time Stop List",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,10 +438,10 @@
    "ptr": 740,
    "form": "nul",
    "jp": "アバンタイトル・[予告編/よこくへん]リストとは？",
-   "en": "",
+   "en": "The Avant-Title & Preview List",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,10 +451,10 @@
    "ptr": 760,
    "form": "nul",
    "jp": "スキッププレイとは？",
-   "en": "",
+   "en": "About Skip Play",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,10 +464,10 @@
    "ptr": 780,
    "form": "nul",
    "jp": "[裏話/うらばなし]ＴＩＰＳとは？",
-   "en": "",
+   "en": "About Secrets TIPS",
    "max": null,
    "box": "tutorial",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

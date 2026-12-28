@@ -1,0 +1,182 @@
+# movie, first, last, box, style, text (tools/movie.py explains the columns; frames at 29.97 a second)
+@sub	-	-	-	font=sans-m size=17 min=15 stroke=2:000000 wrap=1 valign=b align=c spacing=-1 erase=ink area=0,196,480,76	-
+@voice	-	-	-	font=sans-m size=17 min=15 stroke=2:000000 wrap=1 valign=b align=c spacing=-1 erase=none	-
+@card	-	-	-	font=sans-m size=17 min=16 fill=d2d2d2 align=l erase=none	-
+@black	-	-	-	erase=fill:000000	-
+# ---- the prologue that opens a new game
+avant_title	22	310	180,40,120,192	@black	-
+avant_title	60	296	132,70,300,24	@card in=8 out=22	When people learn
+avant_title	88	296	132,94,300,24	@card in=8 out=22	the true nature of this world,
+avant_title	120	296	132,118,300,24	@card in=8 out=22	will that be happiness for them?
+avant_title	190	296	132,142,300,24	@card in=8 out=22	Or will it be misery?
+avant_title	734	830	20,220,440,44	@voice out=6	=A01A_0000a:0
+avant_title	1005	1115	20,220,440,44	@voice	=A01A_0020:0
+avant_title	1118	1229	20,220,440,44	@voice	=A01A_0020:1
+avant_title	1232	1400	20,220,440,44	@voice	=A01A_0020:2
+avant_title	1403	1476	20,220,440,44	@voice	=A01A_0020:3
+avant_title	1479	1617	20,220,440,44	@voice	=A01A_0020:4
+avant_title	1632	1713	20,220,440,44	@voice	=A01A_0020a:0
+avant_title	1716	1861	20,220,440,44	@voice	=A01A_0020a:1
+avant_title	1893	1913	20,220,440,44	@voice	=A01A_0020a:2
+avant_title	1916	2024	20,220,440,44	@voice	=A01A_0020a:3
+avant_title	2027	2062	20,220,440,44	@voice	=A01A_0020a:4
+avant_title	2068	2228	20,184,440,44	@voice	=A01A_0020a:5
+avant_title	2231	2322	20,220,440,44	@voice	=A01A_0020a:6
+avant_title	2325	2388	20,220,440,44	@voice	=A01A_0020a:7
+avant_title	2391	2417	20,220,440,44	@voice	=A01A_0020a:8
+avant_title	2420	2512	20,220,440,44	@voice	=A01A_0020a:9
+avant_title	2564	2658	20,184,440,44	@voice	=A01A_0020a:10
+avant_title	2661	2708	20,220,440,44	@voice	=A01A_0020b:0
+avant_title	2712	2842	20,220,440,44	@voice	=A01A_0020b:1
+avant_title	2845	2880	20,220,440,44	@voice	=A01A_0020b:2
+avant_title	2882	2900	20,220,440,44	@voice	=A01A_0020b:3
+avant_title	2902	2945	20,220,440,44	@voice	=A01A_0020b:4
+avant_title	2948	3008	20,184,440,44	@voice	=A01A_0020b:5
+avant_title	3011	3115	20,184,440,44	@voice	=A01A_0020b:6
+avant_title	3118	3252	20,152,440,44	@voice	=A01A_0020b:7 A01A_0020b:8
+avant_title	3255	3278	20,152,440,44	@voice	=A01A_0020b:9
+avant_title	3281	3328	20,184,440,44	@voice	=A01A_0020b:10
+avant_title	3331	3372	20,220,440,44	@voice	=A01A_0020b:11
+avant_title	3496	3540	20,220,440,44	@voice	=A01A_0020c:0
+avant_title	4261	4283	20,220,440,44	@sub	=A01A_0030:0
+avant_title	4285	4361	20,220,440,44	@sub	=A01A_0030:1
+avant_title	4373	4390	20,220,440,44	@sub	=A01A_0030:2
+avant_title	4392	4516	20,220,440,44	@sub	=A01A_0030:3
+avant_title	4521	4601	20,220,440,44	@sub	=A01A_0030:4
+avant_title	4608	4636	20,220,440,44	@sub	=A01A_0030:5
+avant_title	4637	4761	20,220,440,44	@sub	=A01A_0030:6
+avant_title	4768	4862	20,220,440,44	@sub	=A01A_0030:7
+avant_title	4863	4870	20,220,440,44	@sub	=A01A_0030:8
+avant_title	4871	4963	20,220,440,44	@sub	=A01A_0030:9
+avant_title	4964	4991	20,220,440,44	@sub	=A01A_0030:10
+avant_title	4993	5029	20,220,440,44	@sub	=A01A_0030a:0
+avant_title	5055	5096	20,220,440,44	@sub	=A01A_0030a:1
+avant_title	5097	5150	20,220,440,44	@sub	=A01A_0030a:2
+avant_title	5151	5190	20,220,440,44	@sub	=A01A_0030a:3
+avant_title	5193	5227	20,220,440,44	@sub	=A01A_0030a:4
+avant_title	5228	5334	20,220,440,44	@sub	=A01A_0030a:5
+avant_title	5448	5492	20,220,440,44	@sub	=A01A_0030a:6
+avant_title	5493	5547	20,220,440,44	@sub	=A01A_0030a:7
+avant_title	5551	5590	20,220,440,44	@sub	=A01A_0030a:8
+avant_title	5604	5647	20,220,440,44	@sub	=A01A_0030b:0
+avant_title	5683	5753	20,220,440,44	@sub	=A01A_0030b:1
+avant_title	5756	5804	20,220,440,44	@sub	=A01A_0030b:2
+avant_title	5805	5820	20,220,440,44	@sub	=A01A_0030b:3
+avant_title	5821	5890	20,220,440,44	@sub	=A01A_0030b:4
+avant_title	5894	5965	20,220,440,44	@sub	=A01A_0030b:5
+avant_title	5970	6042	20,220,440,44	@sub	=A01A_0030b:6
+avant_title	6043	6197	20,220,440,44	@sub	=A01A_0030b:7
+avant_title	6212	6243	20,220,440,44	@sub	=A01A_0030b:8
+avant_title	6388	6424	20,220,440,44	@sub	=A01A_0030c:0
+avant_title	6430	6495	20,220,440,44	@sub	3, 2, 1.
+avant_title	6582	6597	20,220,440,44	@sub	=A01A_0030c:3
+avant_title	6598	6641	20,220,440,44	@sub	=A01A_0030c:4
+avant_title	6650	6707	20,220,440,44	@sub	=A01A_0030d:0
+avant_title	6718	6782	20,220,440,44	@sub	=A01A_0030d:1
+avant_title	6783	6840	20,220,440,44	@sub	=A01A_0030d:2
+avant_title	6846	6910	20,220,440,44	@sub	=A01A_0030d:3
+avant_title	7043	7107	20,220,440,44	@sub	=A01A_0030d:4
+avant_title	7114	7140	20,220,440,44	@sub	=A01A_0030d:5
+avant_title	7168	7198	20,220,440,44	@sub	=A01A_0030e:0
+avant_title	7199	7254	20,220,440,44	@sub	=A01A_0030e:1
+avant_title	7255	7289	20,220,440,44	@sub	=A01A_0030e:2
+avant_title	7290	7364	20,220,440,44	@sub	=A01A_0030e:3
+avant_title	7365	7391	20,220,440,44	@sub	=A01A_0030e:4
+avant_title	7392	7442	20,220,440,44	@sub	=A01A_0030e:5
+avant_title	7445	7512	20,220,440,44	@sub	=A01A_0030e:6
+avant_title	7517	7558	20,220,440,44	@sub	=A01A_0030e:7
+avant_title	7559	7670	20,220,440,44	@sub	=A01A_0030e:8
+avant_title	7695	7760	20,220,440,44	@sub	=A01A_0030e:9
+avant_title	7853	7992	20,220,440,44	@sub	=A01A_0030f:0
+avant_title	8058	8138	20,220,440,44	@sub	=A01A_0030f:1
+avant_title	8187	8211	20,220,440,44	@sub	=A01A_0030f:2
+avant_title	8346	8387	20,220,440,44	@sub	=A01A_0030g:0
+avant_title	8388	8445	20,220,440,44	@sub	=A01A_0030g:1
+avant_title	8487	8546	20,220,440,44	@sub	=A01A_0030g:2
+avant_title	8547	8595	20,220,440,44	@sub	=A01A_0030g:3
+avant_title	8596	8617	20,220,440,44	@sub	=A01A_0030g:4
+avant_title	8626	8672	20,220,440,44	@sub	=A01A_0030g:5
+avant_title	8673	8742	20,220,440,44	@sub	=A01A_0030g:6
+avant_title	8900	8947	20,220,440,44	@sub	=A01A_0030h:0
+avant_title	8948	8980	20,220,440,44	@sub	=A01A_0030h:1
+avant_title	8981	9025	20,220,440,44	@sub	=A01A_0030h:2
+avant_title	9026	9066	20,220,440,44	@sub	=A01A_0030h:3
+avant_title	9068	9148	20,220,440,44	@sub	=A01A_0030h:4
+avant_title	9150	9239	20,220,440,44	@sub	=A01A_0030h:5
+avant_title	9287	9372	20,220,440,44	@sub	=A01A_0030h:6
+avant_title	9399	9438	20,220,440,44	@sub	=A01A_0030h:7
+avant_title	9465	9503	20,220,440,44	@sub	=A01A_0030h:8
+avant_title	9556	9615	20,220,440,44	@sub	=A01A_0030h:9
+avant_title	9619	9672	20,220,440,44	@sub	=A01A_0030i:0
+avant_title	9682	9727	20,220,440,44	@sub	=A01A_0030i:1
+avant_title	9744	9774	20,220,440,44	@sub	=A01A_0030i:2
+avant_title	9925	9991	20,220,440,44	@sub	=A01A_0030i:3
+avant_title	10052	10091	20,220,440,44	@sub	=A01A_0030i:4
+avant_title	10177	10212	20,220,440,44	@sub	=A01A_0030j:0
+avant_title	10214	10251	20,220,440,44	@sub	=A01A_0030j:1
+avant_title	10478	10604	20,220,440,44	@sub	=A01A_0030j:2
+avant_title	10605	10636	20,220,440,44	@sub	=A01A_0030j:3
+avant_title	10637	10658	20,220,440,44	@sub	=A01A_0030j:4
+avant_title	10853	10887	20,220,440,44	@sub	=A01A_0030k:0
+avant_title	11238	11270	20,220,440,44	@sub	=A01A_0030k:2
+avant_title	11410	11439	20,220,440,44	@sub	=A01A_0030l:0
+avant_title	11548	11607	20,220,440,44	@sub	=A01A_0030l:1
+avant_title	11612	11678	20,220,440,44	@sub	=A01A_0030l:2
+avant_title	11694	11819	20,220,440,44	@sub	=A01A_0030l:3
+avant_title	11983	12018	20,220,440,44	@sub	=A01A_0030l:4
+avant_title	12438	12496	20,220,440,44	@sub	=A01A_0030m:0
+avant_title	12497	12557	20,220,440,44	@sub	=A01A_0030m:1
+avant_title	12564	12615	20,220,440,44	@sub	=A01A_0030m:2
+avant_title	12643	12680	20,220,440,44	@sub	=A01A_0030m:3
+avant_title	12853	12872	20,220,440,44	@sub	=A01A_0030m:4
+avant_title	12914	13008	20,220,440,44	@sub	=A01A_0030m:5
+# ---- its end cards
+@end	-	-	-	font=sans-m size=17 min=16 fill=d2d2d2 align=c erase=fill:000000 area=180,40,120,180	-
+@later	-	-	-	font=sans-b size=24 min=22 fill=f4f4f4 shadow=1,1:40404090 align=c valign=m	-
+avant_title	13512	13608	60,124,360,24	@end in=2 out=17	The day a hole opened in the sky.
+avant_title	13616	13743	60,110,360,52	@end in=2 out=17	This phenomenon would later\nbe named the Lost Hole.
+avant_title	13752	13918	60,98,360,78	@end in=2 out=17	Rumors spoke of a natural disaster,\nan explosion, even terrorism,\nbut its cause remains a mystery.
+avant_title	14084	14180	120,226,240,36	@later erase=swap:14083,14128	18 Years Later
+# ---- the first card and the end again, as the event movies the game plays when a scene is replayed
+A01A_0000_0010	22	284	180,40,120,192	@black	-
+A01A_0000_0010	37	280	132,70,300,24	@card in=8 out=26	When people learn
+A01A_0000_0010	70	280	132,94,300,24	@card in=8 out=26	the true nature of this world,
+A01A_0000_0010	108	280	132,118,300,24	@card in=8 out=26	will that be happiness for them?
+A01A_0000_0010	176	280	132,142,300,24	@card in=8 out=26	Or will it be misery?
+A01A_0040	464	560	60,124,360,24	@end in=2 out=17	The day a hole opened in the sky.
+A01A_0040	568	695	60,110,360,52	@end in=2 out=17	This phenomenon would later\nbe named the Lost Hole.
+A01A_0040	704	870	60,98,360,78	@end in=2 out=17	Rumors spoke of a natural disaster,\nan explosion, even terrorism,\nbut its cause remains a mystery.
+A01A_0040	1036	1132	120,226,240,36	@later erase=swap:1035,1080	18 Years Later
+# ---- the opening movie
+@open	-	-	-	font=sans-m size=17 min=15 stroke=1:101018 align=c valign=m spacing=2 in=14 out=15 erase=still:38 area=70,180,340,68	-
+TTP_Opening	1	147	40,200,400,46	@open	It all started with a post on a social network.
+TTP_Opening	211	387	40,200,400,46	@open	"There's a light in the sky."\nA friend who lives nearby had written it.
+TTP_Opening	693	772	40,200,400,46	@open	Hm?
+TTP_Opening	778	893	40,200,400,46	@open	...Is it close?
+TTP_Opening	961	1078	40,200,400,46	@open	A memory card? Did this... fall from the sky?
+TTP_Opening	1080	1198	40,200,400,46	@open	No way. The thing was blazing\nwith light and breaking to pieces.
+TTP_Opening	1200	1318	40,200,400,46	@open	Could this alone have reached\nthe ground without a scratch?
+TTP_Opening	1470	1587	40,200,400,46	@open	Is it part of a satellite\nthat fell back to Earth?
+TTP_Opening	1590	1707	40,200,400,46	@open	...Taking a peek at what's on the card...\ncan't hurt, right?
+# ---- the last preview: white words, then the picture behind them
+@words	-	-	-	font=serif-b size=19 min=16 fill=ffffff stroke=1:00000080 align=c valign=m spacing=2 in=5 out=5 blur=1 grow=3 erase=hat:60 area=30,104,420,64	-
+yokoku_chapter07	13	90	60,108,360,56	@words	I have to protect this girl.
+yokoku_chapter07	128	206	60,108,360,56	@words	I feel like you and I\nhave known each other for ages.
+yokoku_chapter07	243	321	60,108,360,56	@words	No more stone face for me.\nI owe it to Mikoto.
+yokoku_chapter07	358	436	60,108,360,56	@words	She loved a man like me\nas her father.
+yokoku_chapter07	473	551	60,108,360,56	@words	When I look at that girl,\nsomething tears at my heart.
+yokoku_chapter07	593	671	60,108,360,56	@words	I want to go on seeing your face.\nThat's how I feel.
+# ---- labels of the TIPS movies
+@label	-	-	-	font=sans-s size=15 min=13 align=l valign=m erase=still:22	-
+tip0410	0	88	14,3,62,21	@label fill=7fd4f0	Detector
+tip0410	0	88	216,29,150,21	@label fill=7fd4f0 area=216,30,86,20	Accelerating Cavity
+tip0410	0	88	264,92,114,21	@label fill=7fd4f0 area=264,93,86,20	Positron Source
+tip0640	0	149	272,4,50,20	@label fill=f0c0f0	Future
+tip0640	0	26	268,61,58,20	@label fill=ffffff align=c	Present
+tip0640	27	62	262,57,70,28	@label fill=ffffff glow=2:ffffffa0 align=c grow=3 area=268,60,58,22	Present
+tip0640	63	149	268,61,58,20	@label fill=ffffff align=c	Present
+tip0640	0	149	272,185,50,20	@label fill=f4e87c	Past
+tip2930	0	89	6,52,90,24	@label fill=ffffff area=6,52,50,24	Particle
+tip2930	0	89	270,52,108,24	@label fill=ffffff align=r area=300,52,79,24	Antiparticle
+tip2930	0	0	172,86,40,26	@label fill=ffffff stroke=1:808080 align=c erase=box area=179,87,25,26	Light
+tip2930	32	89	172,86,40,26	@label fill=ffffff stroke=1:808080 align=c in=8 erase=box area=179,87,25,26	Light

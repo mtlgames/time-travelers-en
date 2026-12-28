@@ -9,10 +9,10 @@
    "ptr": 288,
    "form": "nul",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmmm...",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,10 +22,10 @@
    "ptr": 480,
    "form": "nul",
    "jp": "[何/なに]を[考/かんが]え[込/こ]んでるの？",
-   "en": "",
+   "en": "What's got you thinking?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -35,10 +35,10 @@
    "ptr": 496,
    "form": "nul",
    "jp": "[何/なに]か[怒/おこ]ってるの？",
-   "en": "",
+   "en": "Are you mad or something?",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,10 +61,10 @@
    "ptr": 304,
    "form": "nul",
    "jp": "あっ、[違/ちが]う[違/ちが]う。",
-   "en": "",
+   "en": "Oh, no, no.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,10 +74,10 @@
    "ptr": 320,
    "form": "nul",
    "jp": "[親殺/おやごろ]しのパラドックスって[知/し]ってる？",
-   "en": "",
+   "en": "Do you know the grandfather paradox?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,10 +87,10 @@
    "ptr": 528,
    "form": "nul",
    "jp": "[知/し]ってる",
-   "en": "",
+   "en": "I know it",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,10 +100,10 @@
    "ptr": 544,
    "form": "nul",
    "jp": "[知/し]らない",
-   "en": "",
+   "en": "I don't know",
    "max": null,
    "box": "phone_response",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,10 +126,10 @@
    "ptr": 336,
    "form": "nul",
    "jp": "[ＳＦ/エスエフ]でタイムトラベルって[言/い]ったら[定番/ていばん]よね。",
-   "en": "",
+   "en": "It's a staple of time travel in science fiction, right?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,10 +139,10 @@
    "ptr": 352,
    "form": "nul",
    "jp": "それでね。",
-   "en": "",
+   "en": "So, anyway.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,10 +152,10 @@
    "ptr": 368,
    "form": "nul",
    "jp": "[過去/かこ]に[戻/もど]って[自分/じぶん]の[親/おや]を[殺/ころ]したら、\n[自分/じぶん]の[存在/そんざい]はどうなるかってやつ。",
-   "en": "",
+   "en": "If you go back to the past and kill your own parent, what happens to you?",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,10 +165,10 @@
    "ptr": 384,
    "form": "nul",
    "jp": "[携帯/けいたい]での[情報/じょうほう]のやり[取/と]りだって、\nこのパラドックスは[成/な]り[立/た]つの。",
-   "en": "",
+   "en": "The paradox works even if we're only trading information by phone.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,10 +178,10 @@
    "ptr": 400,
    "form": "nul",
    "jp": "キミが[話/はな]した[未来/みらい]の[情報/じょうほう]で\n[私/わたし]の[行動/こうどう]が[変/か]わったら、[過去/かこ]と[未来/みらい]で\n[矛盾/むじゅん]が[生/しょう]じてしまうかも。",
-   "en": "",
+   "en": "If what you say about the future changes what I do, past and future might contradict.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,10 +191,10 @@
    "ptr": 416,
    "form": "nul",
    "jp": "だから、キミと[私/わたし]の[関係/かんけい]は\n[最初/さいしょ]からパラドックスだと[思/おも]ってるんだ。",
-   "en": "",
+   "en": "So I think you and I have been a paradox from the very start.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,10 +204,10 @@
    "ptr": 448,
    "form": "nul",
    "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
-   "en": "",
+   "en": "I guess that's it for today? Let's talk again. See yaaa.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

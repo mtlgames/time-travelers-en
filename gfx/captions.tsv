@@ -1,0 +1,127 @@
+# Name captions of the leads: serif white with a dark rim over a colour bar.
+# The bar is rebuilt from its one row that has no lettering (from: then cols); letters are drawn after.
+@job	-	-	font=serif-b size=18 min=14 fill=ffffff stroke=1.5:101010 valign=b clear=none	-
+@name	-	-	font=serif-b size=28 min=22 fill=ffffff stroke=1.5:101010 valign=b clear=none	-
+sep/H02/psp/telop/mc01a_telop.xa	000	0,87,242,63	clear=alpha	-
+sep/H02/psp/telop/mc01a_telop.xa	000	0,149,242,1	clear=from:0,159	-
+sep/H02/psp/telop/mc01a_telop.xa	000	0,150,242,9	clear=cols	-
+sep/H02/psp/telop/mc01a_telop.xa	000	0,149,242,1	clear=alpha	-
+sep/H02/psp/telop/mc01a_telop.xa	000	1,100,240,24	@job	Midorigaoka High, 3rd Year
+sep/H02/psp/telop/mc01a_telop.xa	000	0,127,232,34	@name	Yuri Fukase
+sep/C01/psp/telop/mc05a_telop.xa	000	0,183,215,63	clear=alpha	-
+sep/C01/psp/telop/mc05a_telop.xa	000	0,245,215,1	clear=from:0,254	-
+sep/C01/psp/telop/mc05a_telop.xa	000	0,246,215,8	clear=cols	-
+sep/C01/psp/telop/mc05a_telop.xa	000	0,245,215,1	clear=alpha	-
+sep/C01/psp/telop/mc05a_telop.xa	000	0,196,170,24	@job	Announcer
+sep/C01/psp/telop/mc05a_telop.xa	000	0,223,170,34	@name	Hina Fushimi
+sep/P01/psp/telop/mc04a_telop.xa	000	2,143,255,61	clear=alpha	-
+sep/P01/psp/telop/mc04a_telop.xa	000	2,203,255,1	clear=from:2,213	-
+sep/P01/psp/telop/mc04a_telop.xa	000	2,204,255,9	clear=cols	-
+sep/P01/psp/telop/mc04a_telop.xa	000	2,203,255,1	clear=alpha	-
+sep/P01/psp/telop/mc04a_telop.xa	000	6,154,240,24	@job	Detective
+sep/P01/psp/telop/mc04a_telop.xa	000	6,181,240,34	@name	Soma Kamiya
+sep/R02/psp/telop/mc03a_telop.xa	000	31,207,399,48	clear=alpha	-
+sep/R02/psp/telop/mc03a_telop.xa	000	31,254,399,1	clear=from:31,265	-
+sep/R02/psp/telop/mc03a_telop.xa	000	31,255,399,10	clear=cols	-
+sep/R02/psp/telop/mc03a_telop.xa	000	31,254,399,1	clear=alpha	-
+sep/R02/psp/telop/mc03a_telop.xa	000	108,208,260,23	@job	Real Life Hero
+sep/R02/psp/telop/mc03a_telop.xa	000	103,233,270,34	@name tracking=1	Ressenti☆Man
+sep/S02/psp/telop/mc02a_telop*.xa	000	0,115,224,61	clear=alpha	-
+sep/S02/psp/telop/mc02a_telop*.xa	000	0,175,224,1	clear=from:0,186	-
+sep/S02/psp/telop/mc02a_telop*.xa	000	0,176,224,10	clear=cols	-
+sep/S02/psp/telop/mc02a_telop*.xa	000	0,175,224,1	clear=alpha	-
+sep/S02/psp/telop/mc02a_telop.xa	000	0,125,184,24	@job	Physicist
+sep/S02/psp/telop/mc02a_telop.xa	000	0,154,184,34	@name	Kyugo Shindo
+sep/S02/psp/telop/mc02a_telop2.xa	000	0,125,184,24	@job	Genius Physicist
+sep/S02/psp/telop/mc02a_telop2.xa	000	0,154,184,34	@name	Professor Shindo
+# Side characters: job above the rule, name below it, flush with the rule's left or right end
+@sjob	-	-	font=sans-b size=15 min=12 fill=ffffff stroke=1.5:101010 valign=b	-
+@sname	-	-	font=sans-b size=20 min=17 fill=ffffff stroke=1.5:101010 valign=m	-
+@l	-	-	align=l	-
+@r	-	-	align=r	-
+sep/C01/psp/telop/sb22a_telop.xa	000	22,62,190,17	@sjob @l	Veteran News Cameraman
+sep/C01/psp/telop/sb22a_telop.xa	000	22,83,170,30	@sname @l	Gen Kuramoto
+sep/C01/psp/telop/sb23a_telop.xa	000	294,53,170,19	@sjob @r	Announcer
+sep/C01/psp/telop/sb23a_telop.xa	000	294,77,170,38	@sname @r	Yurika Hojo
+sep/C01/psp/telop/sb24a_telop.xa	000	27,69,170,20	@sjob @l	Producer
+sep/C01/psp/telop/sb24a_telop.xa	000	27,93,170,37	@sname @l	Morito Takaido
+sep/C02/psp/telop/sb01a_telop.xa	000	268,69,190,20	@sjob @r	Teacher, Midorigaoka High
+sep/C02/psp/telop/sb01a_telop.xa	000	288,92,170,36	@sname @r	Junko Itoyama
+sep/C02/psp/telop/sb27a_telop.xa	000	6,75,180,22	@sjob @l	Netleaks Representative
+sep/C02/psp/telop/sb27a_telop.xa	000	6,97,170,35	@sname @l	Hideo Tadano
+sep/H02/psp/telop/sb00a_telop.xa	000	24,100,180,19	@sjob @l	Science Club Member
+sep/H02/psp/telop/sb00a_telop.xa	000	24,122,190,37	@sname @l	Shuichiro Kogure
+sep/H02/psp/telop/sb04a_telop.xa	000	4,72,180,18	@sjob @l	Science Club Member
+sep/H02/psp/telop/sb04a_telop.xa	000	4,93,170,36	@sname @l	Masato Nakayama
+sep/P01/psp/telop/sb19a_telop.xa	000	212,64,210,20	@sjob @r	Tokyo Police ESS Squad Leader
+sep/P01/psp/telop/sb19a_telop.xa	000	252,86,170,36	@sname @r	Joji Nonaka
+sep/P02/psp/telop/sb18a_telop.xa	000	9,70,220,21	@sjob @l	Tokyo Police ESS Superintendent
+sep/P02/psp/telop/sb18a_telop.xa	000	9,94,170,37	@sname @l	Shin Sawaki
+sep/R02/psp/telop/sb08a_telop.xa	000	11,50,170,18	@sjob @l	Temp Office Worker
+sep/R02/psp/telop/sb08a_telop.xa	000	11,71,170,37	@sname @l	Chiriko Yamabuki
+sep/R02/psp/telop/sb09a_telop.xa	000	12,21,200,22	@sjob @l tracking=1	Ressenti☆Man's Old Friend
+sep/R02/psp/telop/sb09a_telop.xa	000	12,43,170,35	@sname @l	Haruto Honma
+sep/R02/psp/telop/sb12a_telop.xa	000	303,60,170,19	@sjob @r	Homeless Man
+sep/R02/psp/telop/sb12a_telop.xa	000	303,82,170,37	@sname @r	Yoshio Tanaka
+sep/R02/psp/telop/sb13a_telop.xa	000	276,9,207,18	@sjob @r	Convenience Store Clerk
+sep/R02/psp/telop/sb13a_telop.xa	000	276,31,207,25	@sname @r	Napa Popaoin
+sep/R03/psp/telop/sb10a_telop.xa	000	40,26,180,18	@sjob @l	Dating Game Fanatic
+sep/R03/psp/telop/sb10a_telop.xa	000	40,47,170,37	@sname @l	Suguru Koimura
+sep/R03/psp/telop/sb11a_telop.xa	000	279,35,170,18	@sjob @r	Idol Enthusiast
+sep/R03/psp/telop/sb11a_telop.xa	000	279,56,170,37	@sname @r	Mamoru Hayami
+sep/S02/psp/telop/sb05a_telop.xa	000	34,15,200,20	@sjob @l	Head of Triple E Promotions
+sep/S02/psp/telop/sb05a_telop.xa	000	34,37,170,36	@sname @l	Yoshiki Enjo
+sep/S02/psp/telop/sb06a_telop.xa	000	31,58,200,20	@sjob @l	Triple E Managing Director
+sep/S02/psp/telop/sb06a_telop.xa	000	31,81,170,36	@sname @l	Kaname Mezaki
+sep/S03/psp/telop/sb07a_telop.xa	000	287,92,170,19	@sjob @r	Shindo's Assistant
+sep/S03/psp/telop/sb07a_telop.xa	000	287,115,170,36	@sname @r	Momoka Shinohara
+# Dates and place on the closing shots
+@date	-	-	font=serif-b size=28 min=22 fill=ffffff	-
+sep/M07/psp/telop/m07a_5000_c1.xa	000	100,226,280,38	@date clear=fill:1c1c1c	April 28, 2013
+sep/M07/psp/telop/m07a_5010_c1.xa	000	100,226,280,38	@date clear=fill:000000	April 28, 2031
+sep/M07/psp/telop/m07a_6000_c1.xa	000	100,226,280,38	@date clear=fill:1c1c1c	April 28, 2049
+@vert	-	-	font=serif-b size=14 min=13 fill=ffffff rot=90	-
+sep/M07/psp/telop/m07a_6000_c2.xa	000	448,8,25,200	clear=alpha	-
+sep/M07/psp/telop/m07a_6000_c2.xa	000	448,12,25,112	@vert	April 28, 2049
+sep/M07/psp/telop/m07a_6000_c2.xa	000	423,8,25,272	@vert	Teito University, Okinawa Campus Lab
+# Broadcast disclaimer and laugh track
+sep/C01/psp/telop/c01a_0010_c7.xa	000	0,467,505,22	font=sans-m size=17 min=15 fill=ffffff stroke=1:101010	This skydive was carried out safely under expert supervision.
+sep/H02/psp/telop/h02b_3180.xa	000	24,0,205,32	font=sans-x size=19 min=15 fill=ffffff stroke=2:101010	☆ Waiting for laughs ☆
+# Broadcast credits over the picture
+@credit	-	-	font=serif-b size=28 min=22 fill=ffffff stroke=1.5:303030 clear=none	-
+sep/C03/psp/telop/c03a_3240_c11.xa	000	0,0,480,64	clear=cols	-
+sep/C03/psp/telop/c03a_3240_c11.xa	000	0,178,480,76	clear=cols	-
+sep/C03/psp/telop/c03a_3240_c11.xa	000	0,4,480,46	@credit	Newscaster  Akira Fushimi (TV Five)
+sep/C03/psp/telop/c03a_3240_c11.xa	000	0,190,480,48	@credit	Camera  Gen Kuramoto (TV Five)
+# Glowing words floating over a blurred picture
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,0,512,350	clear=inpaint:150	-
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,0,512,350	clear=inpaint:110	-
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,0,512,350	clear=inpaint:90	-
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,0,512,350	clear=inpaint:150	-
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,0,512,350	clear=inpaint:110	-
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,0,512,350	clear=inpaint:90	-
+@glow	-	-	font=sans-m size=50 min=40 fill=ffffff glow=7:bfe0ffc0 clear=none	-
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,48,480,80	@glow	THE GREAT UPRISING
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,180,480,80	@glow	IS HERE
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,48,480,80	@glow	THE GREAT UPRISING
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,180,480,80	@glow	IS HERE
+# Opaque full-screen pictures: the generator's "nothing changed" test only looks at alpha, so one unseen
+# pixel of the padding (outside every cell) is made transparent
+sep/M07/psp/telop/m07a_*_c1.xa	000	511,511,1,1	clear=alpha	-
+sep/C03/psp/telop/c03a_3240_c11.xa	000	511,511,1,1	clear=alpha	-
+sep/R03/psp/telop/r03a_0210_c3.xa	000	511,511,1,1	clear=alpha	-
+sep/R03/psp/telop/r03a_0210_c3.xa	001	511,511,1,1	clear=alpha	-
+# The four idioms, one word each with a red initial, in the wider of the two cells; the other cell is empty
+@idiom	-	-	font=serif-b size=60 min=60 align=l valign=t clear=none	-
+sep/S04/psp/telop/s04b_0100_c9.xa	000	0,0,512,288	clear=alpha	-
+sep/S04/psp/telop/s04b_0100_c9.xa	000	229,186,40,44	@idiom fill=ff0000	G
+sep/S04/psp/telop/s04b_0100_c9.xa	000	270,184,134,46	@idiom fill=ffffff	ifted
+sep/S04/psp/telop/s04b_0100_c11.xa	000	0,0,512,288	clear=alpha	-
+sep/S04/psp/telop/s04b_0100_c11.xa	000	43,53,40,44	@idiom fill=ff0000	G
+sep/S04/psp/telop/s04b_0100_c11.xa	000	84,51,198,46	@idiom fill=ffffff	raceful
+sep/S04/psp/telop/s04b_0100_c13.xa	000	0,0,512,288	clear=alpha	-
+sep/S04/psp/telop/s04b_0100_c13.xa	000	109,182,40,44	@idiom fill=ff0000	G
+sep/S04/psp/telop/s04b_0100_c13.xa	000	150,193,227,45	@idiom fill=ffffff	orgeous
+sep/S04/psp/telop/s04b_0100_c15.xa	000	0,0,512,288	clear=alpha	-
+sep/S04/psp/telop/s04b_0100_c15.xa	000	33,49,40,44	@idiom fill=ff0000	G
+sep/S04/psp/telop/s04b_0100_c15.xa	000	74,47,215,46	@idiom fill=ffffff	uileless

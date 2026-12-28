@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": "もしもし？　これから[帰/かえ]るとこだよ。\nまた[後/あと]で[電話/でんわ]くれる？　じゃね～。",
-   "en": "",
+   "en": "Hello? I'm just heading home. Could you call me later? Byeee.",
    "max": null,
    "box": "phone_call",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]

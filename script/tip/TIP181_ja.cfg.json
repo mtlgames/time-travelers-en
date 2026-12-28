@@ -9,10 +9,10 @@
    "ptr": 80,
    "form": "nul",
    "jp": ":model=#/tip/tip1140.xc:pos=50,80:　　　　　　　　　　　　　　チョコレートケーキのこと。ファイブ\\nレベルンの『ビターな[大人/おとな]のショコラケーキ』は、カカオ[比率/ひりつ]８５パーセントのビターチョコを[使/つか]い、ちょっと[苦味/にがみ]のある[味/あじ]に[仕上/しあ]げている。",
-   "en": "",
+   "en": "In other words, chocolate cake. Five Leven's 'Bitter Grown-Up Chocolat Cake' uses bitter chocolate with a cacao content of 85 percent for a slightly bitter finish.",
    "max": null,
    "box": "tip",
-   "status": "todo",
+   "status": "done",
    "notes": ""
   }
  ]
