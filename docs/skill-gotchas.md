@@ -8,3 +8,7 @@
   `run.ws.s.settimeout(180)` and advance in short `run_to` hops.
 - `references/emulator-qa.md`: PSP has no `scene_states.py`; a warp tool can drive `psp.Run` directly (time-travelers-en
   `tools/debug/warp.py`: scene list, RAM proof, shot and state per scene).
+- `references/platform-psp.md`: `psp.Run.run_to` resumes past breakpoints silently; to see hits, loop on
+  `cpu.status`/`cpu.runUntilTime` yourself and read `pc` at each stop.
+- `references/platform-psp.md`: rea has no MIPS provider on Windows; dump user RAM (relocations applied) and read it
+  with capstone (time-travelers-en `tools/debug/mipsre.py`).

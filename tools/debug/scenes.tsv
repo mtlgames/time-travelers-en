@@ -19,6 +19,14 @@ outline	P02A_0000	3*{6 circle;300 -};6 left;300 -	-
 choice_timed	P02A_0000	9*{6 circle;600 -}	-
 choice_sel_event	P01A_0010_SEL_P01A_00	3*{6 circle;300 -}	event
 qte_event	C01Q_2100	3*{6 circle;300 -}	event
+qte_rhythm	H02Q_3100	3*{6 circle;300 -}	event
+qte_slide	H03Q_1130	3*{6 circle;300 -}	event
+qte_rotate	P01Q_1000	3*{6 circle;300 -}	event
+qte_button	P02Q_0210	3*{6 circle;300 -}	event
+qte_countdown	P03Q_3020	3*{6 circle;300 -}	event
+qte_select	R03Q_2120	3*{6 circle;300 -}	event
+qte_trigger	R05Q_1100	3*{6 circle;300 -}	event
+qte_twin	S04Q_1000	3*{6 circle;300 -}	event
 ending_staffroll	M07B_4100	3*{6 circle;300 -};40*{6 circle;150 -}	-
 ch_A01	A01A_0000	3*{6 circle;300 -}	event
 ch_C01	C01A_0000	3*{6 circle;300 -}	event
