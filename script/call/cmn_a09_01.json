@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a09_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a09_01.bin:000060",
+   "offset": 144,
+   "size": 34,
+   "ptr": 96,
+   "form": "nul",
+   "jp": "もしもし？　あっ、やっぱりキミか。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_01.bin:000070",
+   "offset": 179,
+   "size": 128,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "[私/わたし]はもう[寝/ね]るところ。[今日/きょう]はいいことあった？\n[明日/あした]も[頑張/がんば]ろうね！　じゃ、おやすみなさーい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

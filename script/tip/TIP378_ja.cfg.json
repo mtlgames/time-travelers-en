@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP378_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP378_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 149,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[新道/しんどう]の[声/こえ]、かっこいいですよね。これは[篠原/しのはら]くんでなくても[結婚/けっこん][資金/しきん]を[貯/た]めますわ。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

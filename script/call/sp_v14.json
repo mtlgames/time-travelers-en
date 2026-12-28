@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v14.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v14.bin:0000a0",
+   "offset": 272,
+   "size": 10,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "もしもし？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v14.bin:0000b0",
+   "offset": 283,
+   "size": 146,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[今日/きょう]は[入学式/にゅうがくしき]だったんだ。\nたった[一/ひと]つしか[変/か]わらないのに\n[新入生/しんにゅうせい]たちの[初々/ういうい]しいこと！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v14.bin:0000c0",
+   "offset": 430,
+   "size": 81,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[私/わたし]にも[後輩/こうはい]ができたと[思/おも]うと\n[嬉/うれ]しくなっちゃうね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v14.bin:0000d0",
+   "offset": 512,
+   "size": 6,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "ふふ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v14.bin:0000f0",
+   "offset": 519,
+   "size": 24,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "じゃ、それだけ。またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

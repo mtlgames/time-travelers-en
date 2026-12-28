@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_b03_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_b03_02.bin:000040",
+   "offset": 80,
+   "size": 16,
+   "ptr": 64,
+   "form": "nul",
+   "jp": "やっ……やめて。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

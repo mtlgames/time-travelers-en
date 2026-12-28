@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w39.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w39.bin:0000a0",
+   "offset": 272,
+   "size": 132,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[南米/なんべい]のアルゼンチンが[破綻/はたん]したって。\n[日本/にほん]も[他人事/ひとごと]じゃないって\nお[母/かあ]さんが[言/い]ってた。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w39.bin:0000b0",
+   "offset": 405,
+   "size": 127,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "でもさ、[日本人/にほんじん]って、もしそうなっても\n[銀行/ぎんこう]の[前/まえ]できちんと[列/れつ][作/つく]って[並/なら]んでそう。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w39.bin:0000c0",
+   "offset": 533,
+   "size": 61,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[暴動/ぼうどう]とかしてるイメージが\n[浮/う]かばないんだよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w39.bin:0000d0",
+   "offset": 595,
+   "size": 101,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[私/わたし]はそんな[規律/きりつ][正/ただ]しい[日本人/にほんじん]が\n[逆/ぎゃく]に[誇/ほこ]らしいけど。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w39.bin:0000f0",
+   "offset": 697,
+   "size": 67,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

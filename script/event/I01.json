@@ -1,0 +1,73 @@
+{
+ "source": "mem/psp/txt/event/pck/I01.pck",
+ "copies": [
+  "sep/I01/psp/txt/event/pck/I01.pck"
+ ],
+ "entries": [
+  {
+   "id": "I01A_0000:0",
+   "offset": 345,
+   "size": 49,
+   "ptr": 172,
+   "form": "nul",
+   "jp": "[少女/しょうじょ]「あなたテロリストじゃないの？」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "I01A_0000:1",
+   "offset": 395,
+   "size": 73,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[神谷/かみや]「[君/きみ]こそテロリストの[仲間/なかま]じゃなかったのか？」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "I01A_0000:2",
+   "offset": 469,
+   "size": 47,
+   "ptr": 212,
+   "form": "nul",
+   "jp": "[神谷/かみや]「……なんの[真似/まね]だ？<W15>」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "I01A_0050:0",
+   "offset": 1349,
+   "size": 47,
+   "ptr": 1208,
+   "form": "nul",
+   "jp": "[神谷/かみや]「……なんの[真似/まね]だ？<W15>」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "I01A_0050:1",
+   "offset": 1397,
+   "size": 80,
+   "ptr": 1228,
+   "form": "nul",
+   "jp": "[少女/しょうじょ]「<WV54>あなたは[私/わたし]と[一緒/いっしょ]にきてもらう<W60>」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

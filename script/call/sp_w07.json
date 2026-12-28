@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w07.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w07.bin:0000b0",
+   "offset": 304,
+   "size": 12,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "うーん……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w07.bin:0000c0",
+   "offset": 317,
+   "size": 15,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "あっ！ そうだ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w07.bin:0000d0",
+   "offset": 333,
+   "size": 88,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[外務大臣/がいむだいじん]の[田中真紀子/たなかまきこ]さんが\n[辞/や]めさせられちゃったよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w07.bin:0000e0",
+   "offset": 422,
+   "size": 103,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[小泉/こいずみ]さんとコンビで[活躍/かつやく]するのを\n[期待/きたい]してた[人/ひと]もいっぱいいたのにね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w07.bin:000100",
+   "offset": 526,
+   "size": 21,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "そろそろ[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w07.bin:000110",
+   "offset": 548,
+   "size": 10,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "ばいばい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

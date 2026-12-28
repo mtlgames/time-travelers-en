@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP327_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP327_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 144,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "このみことは、タイムトラベル６[周目/しゅうめ]のみことです。この[後/あと]、ピートと[共/とも]にシリンダーラボに[潜入/せんにゅう]します。【イシイ】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

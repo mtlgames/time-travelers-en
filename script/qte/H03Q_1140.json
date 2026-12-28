@@ -1,0 +1,32 @@
+{
+ "source": "sep/H03/psp/script/lua/story03_16-17/H03Q_1140.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "H03Q_1140.qte:000183",
+   "offset": 387,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "H03Q_1140.qte:000195",
+   "offset": 405,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

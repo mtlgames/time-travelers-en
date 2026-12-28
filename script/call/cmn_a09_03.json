@@ -1,0 +1,110 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a09_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a09_03.bin:000090",
+   "offset": 288,
+   "size": 107,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "もしもーし。どうしたの？　こんな[遅/おそ]くに。\n[私/わたし]は[今/いま]、ネットサーフィン[中/ちゅう]なんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:0000f0",
+   "offset": 396,
+   "size": 20,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "ネットサーフィン！？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:000100",
+   "offset": 417,
+   "size": 21,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "それ[死語/しご]だよ！",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:000110",
+   "offset": 439,
+   "size": 4,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:0000a0",
+   "offset": 444,
+   "size": 66,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "……えっ？　\n[何/なに]、[私/わたし]なんかおかしいこと[言/い]った？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:0000b0",
+   "offset": 511,
+   "size": 107,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "ネットサーフィンの[何/なに]がおかしいの？\nまさか、[未来/みらい]ではネットサーフィンって\n[言/い]わないとか？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:0000c0",
+   "offset": 619,
+   "size": 107,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "そもそもネットってどうなってるの？\n……うーん。\nいろいろ[気/き]になるけど、[今日/きょう]はもう[寝/ね]るよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a09_03.bin:0000d0",
+   "offset": 727,
+   "size": 56,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[明日/あした]も[早/はや]いしね。じゃ、またね。おやすみ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_guide2.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_guide2.lua:00062d",
+   "offset": 1581,
+   "size": 59,
+   "ptr": null,
+   "form": "char",
+   "jp": "？？？？？？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local text_unread ="
+  },
+  {
+   "id": "menu_guide2.lua:002834",
+   "offset": 10292,
+   "size": 69,
+   "ptr": null,
+   "form": "char",
+   "jp": "．？？？？？？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text_koumoku[i] = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_guide2.lua:002a6c",
+   "offset": 10860,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "．%s",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text_koumoku[i] = env:Text_CreateSet"
+  }
+ ]
+}

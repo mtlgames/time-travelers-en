@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a08_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a08_02.bin:000050",
+   "offset": 112,
+   "size": 45,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "……。\nまさか[狙/ねら]って[電話/でんわ]した？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

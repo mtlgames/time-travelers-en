@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP383_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP383_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 85,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "こんなことをさりげなく[言/い]える[大人/おとな]になりたかったです。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

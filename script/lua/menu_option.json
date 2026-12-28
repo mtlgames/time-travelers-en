@@ -1,0 +1,58 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_option.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_option.lua:01cd05",
+   "offset": 118021,
+   "size": 449,
+   "ptr": null,
+   "form": "char",
+   "jp": "[設定/せってい]を[反映/はんえい]せずにメインメニューに[戻/もど]ります。\\\\nよろしいですか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_option.lua:01ced5",
+   "offset": 118485,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_option.lua:01cef7",
+   "offset": 118519,
+   "size": 29,
+   "ptr": null,
+   "form": "char",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_option.lua:01da80",
+   "offset": 121472,
+   "size": 844,
+   "ptr": null,
+   "form": "char",
+   "jp": "オートセーブ[機能/きのう]をＯＦＦにしました。\\\\n[以降/いこう]、データをセーブするときは、\\\\nメインメニューの「タイトルへ[戻/もど]る」を[選択/せんたく]して[下/くだ]さい。",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  }
+ ]
+}

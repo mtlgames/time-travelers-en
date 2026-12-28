@@ -1,0 +1,32 @@
+{
+ "source": "sep/C02/psp/script/lua/story02_15-16/C02Q_3000.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "C02Q_3000.qte:000271",
+   "offset": 625,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "C02Q_3000.qte:000283",
+   "offset": 643,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

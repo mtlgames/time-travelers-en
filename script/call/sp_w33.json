@@ -1,0 +1,97 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w33.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w33.bin:0000a0",
+   "offset": 304,
+   "size": 90,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[多摩川/たまがわ]にアザラシが[迷/まよ]い[込/こ]んで\n[住/す]み[着/つ]いちゃってるんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:0000b0",
+   "offset": 395,
+   "size": 127,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "『タマちゃん』とかって[名前/なまえ]で\n[親/した]しまれてるみたい。\n[確/たし]かに[可愛/かわい]いんだけど……[名前/なまえ]がねぇ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:000100",
+   "offset": 523,
+   "size": 37,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "[何/なに]か[気/き]に[入/い]らないの？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:000110",
+   "offset": 561,
+   "size": 29,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "[覚/おぼ]えやすくていいじゃん",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:000120",
+   "offset": 591,
+   "size": 4,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:0000c0",
+   "offset": 596,
+   "size": 95,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "なんか、ネス[湖/こ]のネッシーから\nネーミングセンスが[進化/しんか]してないって\n[思/おも]わない？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w33.bin:0000e0",
+   "offset": 692,
+   "size": 67,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

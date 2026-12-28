@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a04_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a04_02.bin:000060",
+   "offset": 144,
+   "size": 100,
+   "ptr": 96,
+   "form": "nul",
+   "jp": "もしもし？　あー。これからお[昼/ひる][食/た]べるとこ。\n[友/とも]だち[待/ま]たせてるから[行/い]くね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_02.bin:000070",
+   "offset": 245,
+   "size": 35,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "また[電話/でんわ]して。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

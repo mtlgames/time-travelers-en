@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w36.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w36.bin:0000a0",
+   "offset": 272,
+   "size": 154,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[東大/とうだい]の[小柴名誉教授/こしばめいよきょうじゅ]が\nニュートリノ[観測/かんそく]の[功績/こうせき]でノーベル[賞/しょう]を\n[受賞/じゅしょう]したんだよ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w36.bin:0000b0",
+   "offset": 427,
+   "size": 75,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "すっごいよねぇ。ノーベル[賞/しょう]かぁ。\n[私/わたし]もいつか……むふふふ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w36.bin:0000c0",
+   "offset": 503,
+   "size": 59,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "あっ！ ごめんごめん。\nいろいろと[妄想/もうそう]しちゃった。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w36.bin:0000d0",
+   "offset": 563,
+   "size": 177,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "でも、[私/わたし]とキミとの[通信/つうしん]の[理論/りろん]を[解明/かいめい]したら\nノーベル[賞/しょう]だって[夢/ゆめ]じゃないよ。\nだから、キミもしっかり[協力/きょうりょく]してね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w36.bin:0000f0",
+   "offset": 741,
+   "size": 67,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

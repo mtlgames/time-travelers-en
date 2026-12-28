@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP145_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP145_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 180,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[鯉/こい][村/むら]には[関係/かんけい]のない[話/はなし]。[彼/かれ]にとっての『[女性/じょせい]』とは、[決/けっ]して[裏切/うらぎ]ることのない[二次元/にじげん][限定/げんてい]だからだ。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP386_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP386_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 90,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[雛/ひな]の[彼/かれ]がスケルトンだと、どのへんで[気付/きづ]きました？\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

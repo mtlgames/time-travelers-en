@@ -1,0 +1,32 @@
+{
+ "source": "sep/P04/psp/script/lua/story04_17-18/P04Q_0020a.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "P04Q_0020a.qte:000187",
+   "offset": 391,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "P04Q_0020a.qte:000199",
+   "offset": 409,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

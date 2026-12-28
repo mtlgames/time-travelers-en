@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a01_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a01_03.bin:000040",
+   "offset": 80,
+   "size": 82,
+   "ptr": 64,
+   "form": "nul",
+   "jp": "もしもしごめんっ！\n[寝坊/ねぼう]しちゃって、[急/いそ]いでるんだ。\nじゃ、またねっ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

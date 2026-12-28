@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP303_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP303_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 84,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[彼女/かのじょ]の[耳/みみ]が[少/すこ]し[欠/か]けているのは、ネズミにかじられたから。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

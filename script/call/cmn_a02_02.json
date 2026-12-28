@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a02_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a02_02.bin:000070",
+   "offset": 144,
+   "size": 57,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "もしもし？　ごめん。[今授業中/いまじゅぎょうちゅう]……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a02_02.bin:000080",
+   "offset": 202,
+   "size": 16,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "じゃあ……ねっ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

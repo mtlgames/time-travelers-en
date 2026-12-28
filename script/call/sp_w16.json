@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w16.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w16.bin:000070",
+   "offset": 176,
+   "size": 169,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "[国会議員/こっかいぎいん]が[中継中/ちゅうけいちゅう]に[疑惑/ぎわく]の[総合商社/そうごうしょうしゃ]や！って\n[発言/はつげん]したらしくてクラスで[話題/わだい]になってたよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w16.bin:000090",
+   "offset": 346,
+   "size": 80,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

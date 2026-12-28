@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP380_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP380_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 71,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[短/みじか]く[言/い]えば、４２８。ですね、やっぱり。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

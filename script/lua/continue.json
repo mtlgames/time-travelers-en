@@ -1,0 +1,86 @@
+{
+ "source": "mem/psp/script/lua/continue.lua",
+ "copies": [
+  "sep/TTP/psp/script/lua/continue.lua"
+ ],
+ "entries": [
+  {
+   "id": "continue.lua:001a47",
+   "offset": 6727,
+   "size": 27,
+   "ptr": null,
+   "form": "literal",
+   "jp": "ゲームを[続/つづ]けますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game = global.Dialog"
+  },
+  {
+   "id": "continue.lua:001a70",
+   "offset": 6768,
+   "size": 4,
+   "ptr": null,
+   "form": "literal",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game = global.Dialog"
+  },
+  {
+   "id": "continue.lua:001a78",
+   "offset": 6776,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game = global.Dialog"
+  },
+  {
+   "id": "continue.lua:001ce7",
+   "offset": 7399,
+   "size": 49,
+   "ptr": null,
+   "form": "literal",
+   "jp": "セーブせずにゲームを[終了/しゅうりょう]しますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game_save = global.Dialog"
+  },
+  {
+   "id": "continue.lua:001d26",
+   "offset": 7462,
+   "size": 4,
+   "ptr": null,
+   "form": "literal",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game_save = global.Dialog"
+  },
+  {
+   "id": "continue.lua:001d2e",
+   "offset": 7470,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local ret_game_save = global.Dialog"
+  }
+ ]
+}

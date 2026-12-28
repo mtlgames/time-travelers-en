@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w28.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w28.bin:000070",
+   "offset": 176,
+   "size": 133,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "[女優/じょゆう]で[歌手/かしゅ]の[中山美穂/なかやまみほ]さんが[結婚/けっこん]したんだよ。\n[相手/あいて]は[作家/さっか]さんなんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w28.bin:000090",
+   "offset": 310,
+   "size": 74,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

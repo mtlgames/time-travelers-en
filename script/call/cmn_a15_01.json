@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a15_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a15_01.bin:000070",
+   "offset": 176,
+   "size": 20,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "ああ……キミか……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a15_01.bin:000080",
+   "offset": 197,
+   "size": 110,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "……はあ。[失/な]くしちゃったんだ。\nお[気/き]に[入/い]りのシャーペン。\nあれ、もうどこにも[売/う]ってないんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a15_01.bin:000090",
+   "offset": 308,
+   "size": 10,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "ハァ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a15_01.bin:0000a0",
+   "offset": 319,
+   "size": 12,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "また……ね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

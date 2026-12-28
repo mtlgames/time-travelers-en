@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a10_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a10_03.bin:000090",
+   "offset": 256,
+   "size": 121,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "もしもしぃ……。\nどうしたの？　もしかして[眠/ねむ]れないの？　\nだったら、[子守唄/こもりうた]でも[歌/うた]ってあげようか？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_03.bin:0000d0",
+   "offset": 378,
+   "size": 11,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[頼/たの]む",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_03.bin:0000e0",
+   "offset": 390,
+   "size": 8,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "いらない",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_03.bin:0000f0",
+   "offset": 399,
+   "size": 4,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_03.bin:0000a0",
+   "offset": 404,
+   "size": 107,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "なんちゃって。\nベッドに[入/はい]ってから[考/かんが]えごとしても\n[大抵/たいてい]はうまくまとまらないんだよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_03.bin:0000b0",
+   "offset": 512,
+   "size": 121,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[悩/なや]みごとや[心配/しんぱい]があっても\n[寝/ね]るときは[諦/あきら]めて[寝/ね]るの。わかった？\nじゃあ、おやすみなさい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

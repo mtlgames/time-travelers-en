@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP373_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP373_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 104,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "このシーンを[書/か]いたときからラストはここに[繋/つな]げようと[思/おも]っていました。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

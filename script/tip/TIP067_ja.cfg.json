@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP067_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP067_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 195,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[神谷/かみや]を[社会的/しゃかいてき]な[人間/にんげん]たらしめているもの、それが[理性/りせい]である。つまり、その『たが』が[外/はず]れてしまうと、『やさしいおまわりさん』ではなくなってしまうのだ。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

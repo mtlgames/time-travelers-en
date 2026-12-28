@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP023_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP023_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 107,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[自分/じぶん]の[無知/むち]を[誤魔化/ごまか]すときには、キレたふりをしてこの[台詞/せりふ]を[言/い]えばいい。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

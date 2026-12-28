@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w11.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w11.bin:000080",
+   "offset": 208,
+   "size": 148,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "[日本/にほん]が[誇/ほこ]る[長編/ちょうへん]アニメ[映画/えいが]が\nベルリン[国際映画祭/こくさいえいがさい]で[金熊賞/きんくましょう]を[取/と]ったって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w11.bin:000090",
+   "offset": 357,
+   "size": 141,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[突拍子/とっぴょうし]もないファンタジーって\n[私/わたし]、あんまり[好/す]きじゃないんだけど\nあの[映画/えいが]は[面白/おもしろ]かったなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w11.bin:0000b0",
+   "offset": 499,
+   "size": 67,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

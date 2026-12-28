@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v25.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v25.bin:000070",
+   "offset": 176,
+   "size": 149,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "もしもし？これから[友/とも]だちと[花火大会/はなびたいかい]に[行/い]くんだ。[結構大/けっこうおお]きな[花火/はなび]も[上/あ]げるし、[派手/はで]なんだよ",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v25.bin:000080",
+   "offset": 326,
+   "size": 30,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "それと、これ……かわいくない？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v25.bin:000090",
+   "offset": 357,
+   "size": 116,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "いつかキミと[一緒/いっしょ]に[行/い]きたいな。あっ、そろそろ[待/ま]ち[合/あ]わせの[時間/じかん]だ。じゃあ[行/い]くね",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

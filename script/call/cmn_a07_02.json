@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a07_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a07_02.bin:000080",
+   "offset": 208,
+   "size": 61,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "もしもし？　[今/いま]、[友/とも]だちとお[茶/ちゃ]してるんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a07_02.bin:000090",
+   "offset": 270,
+   "size": 117,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "えっ？　[違/ちが]う[違/ちが]う！　ただの[友達/ともだち]！\nもー。なんですぐそうやって\n[決/き]め[付/つ]けるかなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a07_02.bin:0000b0",
+   "offset": 388,
+   "size": 90,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "ごめん。[友達/ともだち]がうるさいから、もう[切/き]るね。\nまた[電話/でんわ]して。じゃね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

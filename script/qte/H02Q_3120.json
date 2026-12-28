@@ -1,0 +1,71 @@
+{
+ "source": "sep/H02/psp/script/lua/story02_15-16/H02Q_3120.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "H02Q_3120.qte:0001aa",
+   "offset": 426,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "H02Q_3120.qte:0001bc",
+   "offset": 444,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "H02Q_3120.qte:0001ce",
+   "offset": 462,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "H02Q_3120.qte:0001e0",
+   "offset": 480,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "H02Q_3120.qte:0001f2",
+   "offset": 498,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

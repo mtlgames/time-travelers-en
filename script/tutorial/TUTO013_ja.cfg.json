@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO013_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO013_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 169,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "……なっ、なんてひどい[選択/せんたく]を！　[野中/のなか]さんが[俺/おれ]の[恩人/おんじん]だとわかっていただろうに、[俺/おれ]の[手/て]で[撃/う]ち[殺/ころ]させるなんて！<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO013_ja.cfg.bin:000064",
+   "offset": 391,
+   "size": 127,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[早/はや]く！　[早/はや]く[時間/じかん]を[巻/ま]き[戻/もど]して、このあり[得/え]ない[選択/せんたく]をやり[直/なお]してくれ！<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a06_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a06_03.bin:000050",
+   "offset": 112,
+   "size": 118,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "もしもし？　あっ、[今/いま]、[勉強中/べんきょうちゅう]。\n[悪/わる]いんだけど、またかけ[直/なお]してくれる？\nごめんね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

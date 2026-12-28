@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO036_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO036_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 181,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "エンディングを[観/み]たセーブデータで、[物語/ものがたり]\\nを[進/すす]めると[文章/ぶんしょう]に[赤/あか]い[文字/もじ]が[出/で]てきます。\\nこれは『[裏話/うらばなし]ＴＩＰＳ』です。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO036_ja.cfg.bin:000064",
+   "offset": 403,
+   "size": 187,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[裏話/うらばなし]ＴＩＰＳでは、スタッフの[開発/かいはつ]にまつわ\\nる[裏話/うらばなし]や、[本編/ほんぺん]で[触/ふ]れられなかった[裏/うら][設定/せってい]\\nなどを[読/よ]むことができます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

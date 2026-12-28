@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w32.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w32.bin:0000d0",
+   "offset": 384,
+   "size": 28,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "いやあ、よかった。よかった。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000150",
+   "offset": 413,
+   "size": 32,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "[何/なに]を[喜/よろこ]んでるの？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000160",
+   "offset": 446,
+   "size": 20,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "いいことでもあった？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000170",
+   "offset": 467,
+   "size": 4,
+   "ptr": 368,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:0000e0",
+   "offset": 472,
+   "size": 10,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "それがね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:0000f0",
+   "offset": 483,
+   "size": 21,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "ねぇねぇ[聞/き]いて！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000100",
+   "offset": 505,
+   "size": 185,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "２０１９[年/ねん]に[小惑星/しょうわくせい]が[地球/ちきゅう]に[激突/げきとつ]するって\n[言/い]われてて、[ＮＡＳＡ/ナサ]が[観測/かんそく]と[分析/ぶんせき]を\n[続/つづ]けてたらしいんだけど。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000110",
+   "offset": 691,
+   "size": 113,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "その[結果/けっか]、[激突/げきとつ]する[可能性/かのうせい]は\nないってわかったんだって！\nいやあ、ほんとによかった。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w32.bin:000130",
+   "offset": 805,
+   "size": 67,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

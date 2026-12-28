@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP322_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP322_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 141,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "この[後/あと]のビッグの[台詞/せりふ]「[相変/あいか]わらずだな」は……このギャグに「[相変/あいか]わらず」と[言/い]ったのでしょうか？【イシイ】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

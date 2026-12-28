@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/script/lua/tts/telop.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "telop.lua:0014f7",
+   "offset": 5367,
+   "size": 16,
+   "ptr": null,
+   "form": "literal",
+   "jp": "あんたバカ閉じる",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "telop.lua:002e81",
+   "offset": 11905,
+   "size": 9,
+   "ptr": null,
+   "form": "literal",
+   "jp": "－－:－－",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "self.obj_ary[\"time\"] = self.env:Text_CreateSet"
+  }
+ ]
+}

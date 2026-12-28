@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP423_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP423_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 189,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[篠原/しのはら][助手/じょしゅ]がこの[作品/さくひん]のヒロインです。ただし、[個人的/こじんてき]\\n[見解/けんかい]につき、[他人/たにん]に[押/お]し[付/つ]けることはありません。【[白土/しらと]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

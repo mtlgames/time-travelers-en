@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a03_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a03_03.bin:000060",
+   "offset": 144,
+   "size": 10,
+   "ptr": 96,
+   "form": "nul",
+   "jp": "もしもし？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_03.bin:000070",
+   "offset": 155,
+   "size": 104,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "[次/つぎ]、[体育/たいいく]だから[着替/きが]えなきゃ。\nごめん、[時間/じかん]ないから[切/き]るね。またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

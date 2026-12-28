@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP384_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP384_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 175,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[全/すべ]てを[知/し]った[後/あと]で、ここでの[糸山/いとやま]の[台詞/せりふ]を[聞/き]くと、な\\nんとも[言/い]えない[気持/きも]ちになるのではないでしょうか。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

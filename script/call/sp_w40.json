@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w40.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w40.bin:000080",
+   "offset": 208,
+   "size": 113,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "[今日/きょう]、[初雪/はつゆき]が[降/ふ]ったんだよ。\n１[月/がつ]の[大雪/おおゆき]ほどは[降/ふ]らなかったけど……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w40.bin:000090",
+   "offset": 322,
+   "size": 114,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[空/そら]から[結晶/けっしょう]がゆっくり[降/お]りてくる[姿/すがた]は\nやっぱり[幻想的/げんそうてき]できれいだよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w40.bin:0000b0",
+   "offset": 437,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

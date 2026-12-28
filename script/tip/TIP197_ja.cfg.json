@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP197_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP197_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 92,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[正確/せいかく]には『シヌキデガンバレバ、プロニナレマスヨ（ダレデモ）』と[言/い]われただけ。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

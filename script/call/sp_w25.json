@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w25.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w25.bin:0000e0",
+   "offset": 416,
+   "size": 137,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "１９９１[年/ねん]に[日本人/にほんじん]が[発見/はっけん]した[小惑星/しょうわくせい]の[名前/なまえ]が\n『たこやき』に[決/き]まったんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000170",
+   "offset": 554,
+   "size": 36,
+   "ptr": 368,
+   "form": "nul",
+   "jp": "たこやきって、[食/た]べ[物/もの]の？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000180",
+   "offset": 591,
+   "size": 25,
+   "ptr": 384,
+   "form": "nul",
+   "jp": "[中/なか]にタコがいたの？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000190",
+   "offset": 617,
+   "size": 4,
+   "ptr": 400,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:0000f0",
+   "offset": 622,
+   "size": 64,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "そうだよ。なんか[一般公募/いっぱんこうぼ]で[決/き]まったみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000100",
+   "offset": 687,
+   "size": 111,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "いるわけないでしょ！\n[一般公募/いっぱんこうぼ]で[決/き]まったみたいだけど\n[見/み]た[目/め]が[似/に]てたのかな？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000120",
+   "offset": 799,
+   "size": 34,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "あれ？ [面白/おもしろ]くなかった？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000130",
+   "offset": 834,
+   "size": 94,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "なかなかいいネーミングセンスだと[思/おも]わない？\n[私/わたし]、たこやき[大好/だいす]きなんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w25.bin:000150",
+   "offset": 929,
+   "size": 74,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w06.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w06.bin:000080",
+   "offset": 208,
+   "size": 131,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "なんか、[輸入/ゆにゅう]した[牛肉/ぎゅうにく]を[国産牛/こくさんぎゅう]って\n[騙/だま]して[売/う]ってた[会社/かいしゃ]があるんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w06.bin:000090",
+   "offset": 340,
+   "size": 92,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "……あ、[牛肉/ぎゅうにく]の[話/はなし]してたら、\nハンバーガー[食/た]べたくなってきちゃった。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w06.bin:0000b0",
+   "offset": 433,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

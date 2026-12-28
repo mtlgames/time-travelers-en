@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a03_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a03_02.bin:000080",
+   "offset": 256,
+   "size": 55,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "やっほー！　[今/いま]、[休/やす]み[時間/じかん]なんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_02.bin:000090",
+   "offset": 312,
+   "size": 81,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "なんか[今日/きょう]、\nいつもより[頭/あたま]が[冴/さ]えてるんだよね。\nキミはどう？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_02.bin:0000d0",
+   "offset": 394,
+   "size": 15,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[冴/さ]えてる！",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_02.bin:0000e0",
+   "offset": 410,
+   "size": 15,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[疲/つか]れてる",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_02.bin:0000f0",
+   "offset": 426,
+   "size": 4,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a03_02.bin:0000b0",
+   "offset": 431,
+   "size": 101,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "そっちも[無理/むり]しないで[頑張/がんば]ってね。\nじゃあ、そろそろチャイムが[鳴/な]るから。\nまたね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

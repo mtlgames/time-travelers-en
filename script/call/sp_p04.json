@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_p04.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_p04.bin:000070",
+   "offset": 144,
+   "size": 6,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

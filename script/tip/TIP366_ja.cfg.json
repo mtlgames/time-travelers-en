@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP366_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP366_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 71,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "このみことはタイムトラベル４[周/しゅう][目/め]です。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a01_04.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a01_04.bin:000080",
+   "offset": 208,
+   "size": 20,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "もしもし、おはよう。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a01_04.bin:0000a0",
+   "offset": 229,
+   "size": 55,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "うー、[寒/さむ]い。[今日/きょう]は[冷/ひ]えるねぇ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a01_04.bin:0000b0",
+   "offset": 285,
+   "size": 99,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "キミも[風邪/かぜ]ひかないように\nあったかくしてね。\nあっ、もう[行/い]く[準備/じゅんび]しなきゃ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a01_04.bin:0000c0",
+   "offset": 385,
+   "size": 16,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "じゃあ、またね！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

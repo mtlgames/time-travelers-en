@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_sample.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_sample.lua:00048d",
+   "offset": 1165,
+   "size": 12,
+   "ptr": null,
+   "form": "literal",
+   "jp": "サンプル画面",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  }
+ ]
+}

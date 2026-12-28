@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Identity: `python -X utf8 -m pytest -q -s tests/test_identity.py` (fresh temporary build and byte comparison)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Unpack:   `python -X utf8 tools/unpack.py` (disc data into `work/extract/`; needs `requirements.txt`)
+- Extract:  `python -X utf8 tools/extract.py` after unpack (missing banks only). Verify: `python -X utf8 -m pytest -q -s tests/test_extract.py`
 - Smoke:    `python -X utf8 tools/smoke.py [ISO]` (cold boot to the title menu; boots the original while there is no build)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "2550 -;6 circle;240 -" --sheet` (never pipe it: the exit code is the result)
 - Debug:    `python -X utf8 tools/debug/warp.py go EVENT` | `string EVENT:INDEX` | `regen tools/debug/scenes.tsv` (no user saves needed)

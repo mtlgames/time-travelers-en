@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a06_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a06_01.bin:000090",
+   "offset": 240,
+   "size": 10,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "もしもし？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a06_01.bin:0000a0",
+   "offset": 251,
+   "size": 8,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "ふぁ～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a06_01.bin:0000b0",
+   "offset": 260,
+   "size": 61,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[学校/がっこう]が[休/やす]みだとダラダラ[過/す]ごしちゃって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a06_01.bin:0000c0",
+   "offset": 322,
+   "size": 83,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "でも、お[母/かあ]さん[帰/かえ]ってくるまでに\n[部屋/へや]の[掃除/そうじ]しないと……",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a06_01.bin:0000d0",
+   "offset": 406,
+   "size": 45,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "また[今度/こんど]かけてくれる？　またね……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

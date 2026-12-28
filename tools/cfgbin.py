@@ -14,18 +14,24 @@ def pck_split(data):
     return [(h, data[o:o + s]) for h, o, s in rows]
 
 
-def parse(data):
-    """-> (entries, strings_offset, strings_length). An entry is (hash, [(type, value)])."""
-    count, so, sl, _ = struct.unpack_from("<4I", data, 0)
-    pos, entries = 16, []
+def fields(data):
+    """Yield key, byte position of the first value, and typed values (four bytes each)."""
+    count, = struct.unpack_from("<I", data)
+    pos = 16
     for _ in range(count):
         (h,) = struct.unpack_from("<I", data, pos)
         n = data[pos + 4]
         types = data[pos + 5:pos + 5 + (n + 3) // 4]
         pos = (pos + 5 + len(types) + 3) & ~3
         values = struct.unpack_from(f"<{n}i", data, pos)
+        yield h, pos, [((types[j // 4] >> 2 * (j % 4)) & 3, v) for j, v in enumerate(values)]
         pos += 4 * n
-        entries.append((h, [((types[j // 4] >> 2 * (j % 4)) & 3, v) for j, v in enumerate(values)]))
+
+
+def parse(data):
+    """-> (entries, strings_offset, strings_length). An entry is (hash, [(type, value)])."""
+    so, sl = struct.unpack_from("<II", data, 4)
+    entries = [(h, values) for h, _, values in fields(data)]
     return entries, so, sl
 
 

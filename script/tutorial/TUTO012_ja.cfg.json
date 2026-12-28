@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO012_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO012_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 181,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[正解/せいかい]です。あなたのおかげで[蔵元/くらもと]さんは\\n[刑事/けいじ]さんを[轢/ひ]かずに[済/す]みました。これで[気/き]\\nを[取/と]り[直/なお]し[取材/しゅざい]に[行/い]けます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO012_ja.cfg.bin:000064",
+   "offset": 403,
+   "size": 190,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "このように[他/ほか]の[主人公/しゅじんこう]に[影響/えいきょう]を[及/およ]ぼす[場面/ばめん]\\nでは、[正/ただ]しい[選択/せんたく]をして、タイムストップの\\n[運命/うんめい]を[変/か]えましょう。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

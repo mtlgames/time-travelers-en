@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_d10.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_d10.bin:000090",
+   "offset": 240,
+   "size": 29,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "あーあ。もう[着/つ]いちゃった",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d10.bin:0000b0",
+   "offset": 270,
+   "size": 92,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[今日/きょう]は[本当/ほんとう]にありがと。\nキミとの[思/おも]い[出/で]がまた１つ[増/ふ]えたね",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d10.bin:0000d0",
+   "offset": 363,
+   "size": 27,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "じゃあ、また[誘/さそ]ってね",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

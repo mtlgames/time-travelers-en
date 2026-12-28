@@ -1,0 +1,123 @@
+{
+ "source": "sep/R03/psp/script/lua/story03_16-17/R03Q_2150.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R03Q_2150.qte:0001ab",
+   "offset": 427,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2150.qte:0001bd",
+   "offset": 445,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2150.qte:0001cf",
+   "offset": 463,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2150.qte:0001e1",
+   "offset": 481,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2150.qte:0001f3",
+   "offset": 499,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2150.qte:0005fe",
+   "offset": 1534,
+   "size": 13,
+   "ptr": null,
+   "form": "literal",
+   "jp": "２９[歳/さい]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2150.qte:00060f",
+   "offset": 1551,
+   "size": 13,
+   "ptr": null,
+   "form": "literal",
+   "jp": "３０[歳/さい]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2150.qte:000620",
+   "offset": 1568,
+   "size": 13,
+   "ptr": null,
+   "form": "literal",
+   "jp": "３１[歳/さい]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2150.qte:000631",
+   "offset": 1585,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "[秘密/ひみつ]①",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_charasel_14.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_charasel_14.lua:0009d6",
+   "offset": 2518,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "１９",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text01 = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_charasel_14.lua:000a32",
+   "offset": 2610,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "００",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text02 = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_charasel_14.lua:000a8e",
+   "offset": 2702,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "２０",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text03 = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_charasel_14.lua:000aea",
+   "offset": 2794,
+   "size": 24,
+   "ptr": null,
+   "form": "char",
+   "jp": "００ ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text04 = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_charasel_14.lua:004c16",
+   "offset": 19478,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "立ち",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "menu_charasel_14.lua:004c73",
+   "offset": 19571,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "立ち",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "menu_charasel_14.lua:004cd0",
+   "offset": 19664,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "立ち",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  }
+ ]
+}

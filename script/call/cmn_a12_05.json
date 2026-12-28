@@ -1,0 +1,110 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a12_05.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a12_05.bin:0000a0",
+   "offset": 288,
+   "size": 8,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "はーい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:0000b0",
+   "offset": 297,
+   "size": 15,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "あっ！ そうだ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:0000c0",
+   "offset": 313,
+   "size": 117,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[好/す]きなアーティストの[新/あたら]しいアルバムが\n[発売/はつばい]されたんだよね。\nこれから[買/か]いに[行/い]くんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:000100",
+   "offset": 431,
+   "size": 10,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "よかったね",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:000110",
+   "offset": 442,
+   "size": 4,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:0000d0",
+   "offset": 447,
+   "size": 8,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "うんっ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:0000e0",
+   "offset": 456,
+   "size": 18,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "じゃあ……またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_05.bin:0000f0",
+   "offset": 475,
+   "size": 10,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "ばいばい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

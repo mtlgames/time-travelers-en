@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP403_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP403_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 112,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[人間/にんげん]ではない[彼女/かのじょ]が[言/い]うから[重/おも]い[言葉/ことば]になるのです。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

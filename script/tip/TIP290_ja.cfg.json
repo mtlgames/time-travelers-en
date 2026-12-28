@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP290_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP290_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 154,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "じゃんけんが[弱/よわ]い[雛/ひな]は、１[対/たい]１の[勝負/しょうぶ]でもあみだくじを[使/つか]いたがる。[当然/とうぜん]、むやみに[横線/よこせん]を[引/ひ]く。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

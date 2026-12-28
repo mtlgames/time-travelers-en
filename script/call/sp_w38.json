@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w38.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w38.bin:0000a0",
+   "offset": 272,
+   "size": 100,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[副担任/ふくたんにん]の[先生/せんせい]が[産休/さんきゅう]に[入/はい]ったんだけどさ。\n[聞/き]いてよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w38.bin:0000b0",
+   "offset": 373,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[代/か]わりにきた[先生/せんせい]の[声/こえ]が[α波/アルファは]みたいでさ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w38.bin:0000c0",
+   "offset": 448,
+   "size": 155,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[抑揚/よくよう]のない[低/ひく]い[声/こえ]で、[聞/き]いているうちに、\nうとうと、うとうとって。\n[猛烈/もうれつ]な[睡魔/すいま]に[襲/おそ]われちゃうんだよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w38.bin:0000d0",
+   "offset": 604,
+   "size": 44,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "もう……[困/こま]っちゃうよ。あの[声/こえ]。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w38.bin:0000f0",
+   "offset": 649,
+   "size": 80,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

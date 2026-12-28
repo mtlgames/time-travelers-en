@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP401_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP401_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 80,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[新道/しんどう]はここからさらにかっこよくなっていきますね。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

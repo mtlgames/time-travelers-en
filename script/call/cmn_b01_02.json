@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_b01_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_b01_02.bin:000050",
+   "offset": 112,
+   "size": 30,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "えっ？\n[何/なに]？ [虫/むし]？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_b01_02.bin:000060",
+   "offset": 143,
+   "size": 16,
+   "ptr": 96,
+   "form": "nul",
+   "jp": "ヤダヤダヤダ……",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

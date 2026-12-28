@@ -1,0 +1,110 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_a15.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_a15.bin:0000c0",
+   "offset": 368,
+   "size": 92,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "もしもし？ どうしたの？\nこれから[電車/でんしゃ]に[乗/の]るんだけど、\nかけ[直/なお]していい？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:000140",
+   "offset": 461,
+   "size": 34,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "また[明日/あした]かけ[直/なお]すよ",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:000150",
+   "offset": 496,
+   "size": 54,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "[電車/でんしゃ][降/お]りたらすぐ[折/お]り[返/かえ]して",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:000160",
+   "offset": 551,
+   "size": 4,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:0000d0",
+   "offset": 556,
+   "size": 82,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "うん、[了解/りょうかい]。\nキミ、[明日/あした]はきっとびっくりすると[思/おも]うよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:0000e0",
+   "offset": 639,
+   "size": 46,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "それじゃ、[電車/でんしゃ]くるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:000100",
+   "offset": 686,
+   "size": 36,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "うん。わかった。じゃあ、またあとで。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_a15.bin:000120",
+   "offset": 723,
+   "size": 106,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "んー……なに[黙/だま]ってるの？\nこう[見/み]えて、[私忙/わたしいそが]しいんだけど。\nじゃ、もう[切/き]るね！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

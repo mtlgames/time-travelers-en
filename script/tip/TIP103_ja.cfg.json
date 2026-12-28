@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP103_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP103_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 134,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "「どこどこ？」と[言/い]いつつ、みことはこのとき、[新道/しんどう]に\\nかけた[電話/でんわ]を[繋/つな]がる[前/まえ]に[切/き]ったのだった。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

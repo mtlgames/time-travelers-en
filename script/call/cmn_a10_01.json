@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a10_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a10_01.bin:000080",
+   "offset": 208,
+   "size": 8,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "ふぁ～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_01.bin:000090",
+   "offset": 217,
+   "size": 28,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "もしもしぃ……。どうしたの？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a10_01.bin:0000b0",
+   "offset": 246,
+   "size": 102,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "ええーっ……。まだこんな[時間/じかん]じゃん……。\n[急用/きゅうよう]じゃないなら[切/き]るよ。おやすみ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

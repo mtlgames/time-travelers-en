@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_b02_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_b02_01.bin:000040",
+   "offset": 80,
+   "size": 87,
+   "ptr": 64,
+   "form": "nul",
+   "jp": "ちょっと！ やめてよ！\n[話/はなし][聞/き]く[気/き]ないでしょう？\nもういいよ！ じゃあね！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

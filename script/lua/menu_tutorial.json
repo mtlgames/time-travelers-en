@@ -1,0 +1,45 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_tutorial.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_tutorial.lua:002dfb",
+   "offset": 11771,
+   "size": 289,
+   "ptr": null,
+   "form": "char",
+   "jp": "[初心者/しょしんしゃ]ガイドの[表示/ひょうじ]をやめますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text_cancel:Msg_SetString"
+  },
+  {
+   "id": "menu_tutorial.lua:003049",
+   "offset": 12361,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text_yes = env:Text_CreateSet"
+  },
+  {
+   "id": "menu_tutorial.lua:0031bf",
+   "offset": 12735,
+   "size": 29,
+   "ptr": null,
+   "form": "char",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "text_no = env:Text_CreateSet"
+  }
+ ]
+}

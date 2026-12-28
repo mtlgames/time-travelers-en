@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP132_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP132_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 164,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[正/ただ]しくは『“[一寸/いっすん]の”[光陰軽/こういんかろ]んずべからず』である。わずかな[時間/じかん]でも[無駄/むだ]にしてはいけないという[意味/いみ]のこと\\nわざ。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

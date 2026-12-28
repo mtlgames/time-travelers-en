@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w13.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w13.bin:0000c0",
+   "offset": 336,
+   "size": 76,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[今日/きょう]ね、[ＬＩＮＥＡＲ/リニア][彗星/すいせい]が[見/み]えるんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w13.bin:0000d0",
+   "offset": 413,
+   "size": 141,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "リンカーン[地球近傍小惑星探査/ちきゅうきんぼうしょうわくせいたんさ]で[見/み]つかった\nたくさんの[彗星/すいせい]の[総称/そうしょう]なんだけど。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w13.bin:0000f0",
+   "offset": 555,
+   "size": 12,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "うーん……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w13.bin:000100",
+   "offset": 568,
+   "size": 121,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "[今度/こんど]のは７[等級台/とうきゅうだい]の[光度/こうど]だから、\n[明/あか]るい[都会/とかい]では[見/み]えないんだろうな。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w13.bin:000110",
+   "offset": 690,
+   "size": 21,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "そろそろ[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w13.bin:000130",
+   "offset": 712,
+   "size": 10,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "ばいばい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a12_06.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a12_06.bin:0000a0",
+   "offset": 272,
+   "size": 18,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "ああ、キミか……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_06.bin:0000b0",
+   "offset": 291,
+   "size": 15,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "あっ！ そうだ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_06.bin:0000c0",
+   "offset": 307,
+   "size": 85,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "さっき[取寄/とりよ]せしてた[本/ほん]が[届/とど]いたって\n[連絡/れんらく]があったんだ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_06.bin:0000d0",
+   "offset": 393,
+   "size": 10,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "それがね？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_06.bin:0000e0",
+   "offset": 404,
+   "size": 31,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "あっ、ご[飯/はん]できたみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a12_06.bin:0000f0",
+   "offset": 436,
+   "size": 8,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

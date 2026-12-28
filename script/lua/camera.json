@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/script/lua/menu/camera.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "camera.lua:000624",
+   "offset": 1572,
+   "size": 24,
+   "ptr": null,
+   "form": "literal",
+   "jp": "カメラ座標　: %f, %f, %f",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "camera.lua:000670",
+   "offset": 1648,
+   "size": 24,
+   "ptr": null,
+   "form": "literal",
+   "jp": "カメラ参照点: %f, %f, %f",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  }
+ ]
+}

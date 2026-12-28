@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP121_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP121_ja.cfg.bin:000050",
+   "offset": 175,
+   "size": 262,
+   "ptr": 80,
+   "form": "nul",
+   "jp": ":texture=#/tip/tip1310.xa:pos=32,40:おきゃん[女学院/じょがくいん]オフィシャルグッズのこと。デジタル[化/か]が[進/すす]んだ[昨今/さっこん]ではめずらしく、メンバー[別/べつ]の[紙/かみ]ポスターやファイリングケースなど、[多数/たすう]のグッズを[展開/てんかい]している。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

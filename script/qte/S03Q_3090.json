@@ -1,0 +1,19 @@
+{
+ "source": "sep/S03/psp/script/lua/story03_16-17/S03Q_3090.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "S03Q_3090.qte:000176",
+   "offset": 374,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "sep/R05/psp/script/lua/story05_18-19/R05Q_1100.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R05Q_1100.qte:000190",
+   "offset": 400,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R05Q_1100.qte:0001a2",
+   "offset": 418,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R05Q_1100.qte:0001b4",
+   "offset": 436,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

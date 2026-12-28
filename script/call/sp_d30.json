@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_d30.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_d30.bin:0000b0",
+   "offset": 304,
+   "size": 33,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "あーあ……もう[着/つ]いちゃった。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d30.bin:0000d0",
+   "offset": 338,
+   "size": 82,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[今日/きょう]は[本当/ほんとう]にありがと。\nなんかいろいろと[話/はな]しちゃったな。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d30.bin:0000e0",
+   "offset": 421,
+   "size": 74,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[私/わたし]、こんなに[自分/じぶん]のこと[話/はな]したのって\nはじめてかも。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d30.bin:0000f0",
+   "offset": 496,
+   "size": 56,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "どうしてかな。キミと[話/はな]してると、[私/わたし]……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_d30.bin:000110",
+   "offset": 553,
+   "size": 20,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "じゃあ……またね……",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w18.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w18.bin:000090",
+   "offset": 272,
+   "size": 89,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "クラスの[女子/じょし]の[間/あいだ]でビーニーっていう\nクタクタのぬいぐるみがブームみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:0000a0",
+   "offset": 362,
+   "size": 132,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "それぞれに[名前/なまえ]と[誕生日/たんじょうび]が[設定/せってい]されてて\nくぁわうぃ～とか[言/い]いながら\n[見/み]せ[合/あ]ってるんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:0000e0",
+   "offset": 495,
+   "size": 15,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[欲/ほ]しいの？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:0000f0",
+   "offset": 511,
+   "size": 20,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "そんなにかわいいの？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:000100",
+   "offset": 532,
+   "size": 4,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:0000b0",
+   "offset": 537,
+   "size": 89,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "うーん……[少/すく]なくとも[私/わたし]は\nそんな[欲/ほ]しいとは[思/おも]わないかなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w18.bin:0000c0",
+   "offset": 627,
+   "size": 67,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

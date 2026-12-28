@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP376_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP376_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 140,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[確/たし]かにカタカナで[台詞/せりふ]を[書/か]きましたが、ここまでひどい[片言/かたこと]にするとは[思/おも]いませんでした。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

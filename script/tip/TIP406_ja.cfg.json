@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP406_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP406_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 85,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "モデルがモデルですから。[当然/とうぜん]、[恐/こわ]いはずですね。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

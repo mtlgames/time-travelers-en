@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a02_01.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a02_01.bin:000070",
+   "offset": 144,
+   "size": 59,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "もしもし……ごめん。[今授業中/いまじゅぎょうちゅう]なんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a02_01.bin:000080",
+   "offset": 204,
+   "size": 63,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "バレたら[怒/おこ]られるから[切/き]るね。また[電話/でんわ]して。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

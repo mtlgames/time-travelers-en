@@ -1,0 +1,71 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO025_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO025_ja.cfg.bin:000050",
+   "offset": 333,
+   "size": 151,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "この『オプション』の[画面/がめん]では、ゲームに\\n[関/かん]する[様々/さまざま]な[機能/きのう]の[設定/せってい]を[変更/へんこう]することが\\nできます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO025_ja.cfg.bin:000064",
+   "offset": 485,
+   "size": 197,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "オートセーブ[機能/きのう]をＯＮにすると、ゲームの\\n[進行/しんこう]が[自動保存/じどうほぞん]されます。オートセーブ[中/ちゅう]は\\n[画面右上/がめんみぎうえ]に<ICON\"font_25\"><BLANK48>と[出/で]ます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO025_ja.cfg.bin:000078",
+   "offset": 683,
+   "size": 172,
+   "ptr": 120,
+   "form": "nul",
+   "jp": "[初期状態/しょきじょうたい]では、オートセーブはＯＮになって\\nいます。セーブ[中/ちゅう]は[本体/ほんたい]の[電源/でんげん]をＯＦＦに\\nしないようご[注意/ちゅうい]ください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO025_ja.cfg.bin:00008c",
+   "offset": 856,
+   "size": 154,
+   "ptr": 140,
+   "form": "nul",
+   "jp": "またこの[画面/がめん]では[他/ほか]にもセリフの[字幕表示/じまくひょうじ]\\nのＯＮ／ＯＦＦや、メッセージスキップ[機能/きのう]\\nも[設定/せってい]できます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO025_ja.cfg.bin:0000a0",
+   "offset": 1011,
+   "size": 180,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "メッセージスキップは「[既読/きどく]」にすれば[以前/いぜん]\\n[観/み]た[場面/ばめん]のみ。「[全/すべ]て」にすれば[初/はじ]めての\\n[場面/ばめん]でも[使用/しよう][可能/かのう]です。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

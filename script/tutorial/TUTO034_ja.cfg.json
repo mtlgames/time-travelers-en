@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO034_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO034_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 147,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "『アバンタイトル・[予告編/よこくへん]リスト』では、\\nアバンタイトルや[各時間/かくじかん]の[予告編/よこくへん]を[観直/みなお]す\\nことができます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

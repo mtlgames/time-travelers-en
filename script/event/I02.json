@@ -1,0 +1,21 @@
+{
+ "source": "mem/psp/txt/event/pck/I02.pck",
+ "copies": [
+  "sep/I02/psp/txt/event/pck/I02.pck"
+ ],
+ "entries": [
+  {
+   "id": "I02A_0050:0",
+   "offset": 997,
+   "size": 60,
+   "ptr": 904,
+   "form": "nul",
+   "jp": "[配達業者/はいたつぎょうしゃ]「[宅配便/たくはいびん]でーす」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP202_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP202_ja.cfg.bin:000050",
+   "offset": 175,
+   "size": 160,
+   "ptr": 80,
+   "form": "nul",
+   "jp": ":model=#/tip/tip1930.xc:pos=65,48:　　　　　　ヒーローとして[当然/とうぜん]の[心得/こころえ]。ヒーローはいつでもサインができるようにしておかないといけないんだ！",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

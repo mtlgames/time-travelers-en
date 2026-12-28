@@ -13,7 +13,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc layout, PGD, CPK, XPCK, compression, EBOOT, growing files | fixed-layout ISO and all 38 CPKs byte-identical, growth untested |
-| [text.md](text.md) | encoding, markup, cfg.bin/pck pointers, where every string lives, sizes | formats of cfg.bin verified; flo, scn, TTP layouts open |
+| [text.md](text.md) | encoding, markup, pointers, script banks, aliases | fresh-disc roundtrip and pool coverage verified, runtime limits open |
 | [font.md](font.md) | XF fonts | table layout verified; glyph records open |
 | [debug.md](debug.md) | warp to any event, string viewer, play-data flags, controls | warps verified; time chart not reachable yet |
 | [graphics.md](graphics.md) | graphics-text survey | textures and movies listed; marker tour pending |

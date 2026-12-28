@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a01_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a01_02.bin:000070",
+   "offset": 176,
+   "size": 83,
+   "ptr": 112,
+   "form": "nul",
+   "jp": "……おはよ。\n[昨日/きのう]、なかなか[眠/ねむ]れなくってさ。\nすっごい[眠/ねむ]い……",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a01_02.bin:000080",
+   "offset": 260,
+   "size": 8,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "ふぁ～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a01_02.bin:000090",
+   "offset": 269,
+   "size": 87,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "コーヒーでも[飲/の]んで[気合/きあ]い[入/い]れないと……。\nじゃ、また[電話/でんわ]して。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

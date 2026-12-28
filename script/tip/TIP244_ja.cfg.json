@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP244_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP244_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 150,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "みことの[口癖/くちぐせ]。ひとりで[問題/もんだい]を[抱/かか]えることを[許/ゆる]さない。おせっかいに[思/おも]えることもあれば、[嬉/うれ]しいときもある。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

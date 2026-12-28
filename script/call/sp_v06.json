@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v06.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v06.bin:0000d0",
+   "offset": 384,
+   "size": 56,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "もしもし。\n[Ｈ－２Ａ/エイチツーエー]ロケットってわかる？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000150",
+   "offset": 441,
+   "size": 11,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "[分/わ]かる",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000160",
+   "offset": 453,
+   "size": 15,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "[分/わ]からない",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000170",
+   "offset": 469,
+   "size": 4,
+   "ptr": 368,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:0000e0",
+   "offset": 474,
+   "size": 58,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "まぁ、[知/し]らないわけないよね。[失礼/しつれい]しました。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:0000f0",
+   "offset": 533,
+   "size": 114,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "[日本/にほん]が[誇/ほこ]る[衛星/えいせい][打/う]ち[上/あ]げ[用/よう]\n[液体燃料/えきたいねんりょう]ロケットのこと。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000100",
+   "offset": 648,
+   "size": 31,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "[愚問/ぐもん]だったね。ごめん。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000110",
+   "offset": 680,
+   "size": 157,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "[今日/きょう]、[試験/しけん]２[号機/ごうき]の[打/う]ち[上/あ]げがあるんだよ。\nはぁ……[見/み]に[行/い]きたいけど、\n[種子島/たねがしま]って[遠/とお]いしなあ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v06.bin:000130",
+   "offset": 838,
+   "size": 122,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "ニュースで[中継/ちゅうけい]されるかも[知/し]れないから\n[私/わたし]、ちょっとテレビ[見/み]てくるね。\nごめん。じゃあまたね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

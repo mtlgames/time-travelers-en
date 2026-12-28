@@ -1,0 +1,71 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v16.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v16.bin:0000f0",
+   "offset": 400,
+   "size": 61,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "もしもし？\n[明日/あした]はインターハイの[予選/よせん]なんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v16.bin:000120",
+   "offset": 462,
+   "size": 22,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "しっかりしないと……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v16.bin:000140",
+   "offset": 485,
+   "size": 30,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "……よし！ [頑張/がんば]るぞ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v16.bin:000160",
+   "offset": 516,
+   "size": 17,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "もう[切/き]るね？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v16.bin:000170",
+   "offset": 534,
+   "size": 8,
+   "ptr": 368,
+   "form": "nul",
+   "jp": "またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

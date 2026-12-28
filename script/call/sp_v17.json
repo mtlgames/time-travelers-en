@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v17.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v17.bin:000080",
+   "offset": 256,
+   "size": 10,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "もしもし？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v17.bin:0000a0",
+   "offset": 267,
+   "size": 16,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "ダメだった……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v17.bin:0000d0",
+   "offset": 284,
+   "size": 10,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "あのさ……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v17.bin:0000e0",
+   "offset": 295,
+   "size": 12,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "そんなに……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v17.bin:0000f0",
+   "offset": 308,
+   "size": 4,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v17.bin:0000b0",
+   "offset": 313,
+   "size": 118,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[私/わたし]なりに[頑張/がんば]ったんだけど、\n[予選通過/よせんつうか]できなかったよ……。\nちょっとごめん。[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

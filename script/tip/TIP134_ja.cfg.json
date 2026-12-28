@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP134_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP134_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 87,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ダメ[人間/にんげん]ほど、こういうことを[言/い]う。[上/うえ]を[向/む]いて[歩/ある]こう。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w22.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w22.bin:000080",
+   "offset": 208,
+   "size": 94,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "[今日/きょう]はすっごく[暑/あつ]かったよ。\n３０[度/ど][超/ご]えの[真夏日/まなつび]なんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w22.bin:000090",
+   "offset": 303,
+   "size": 84,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[最近/さいきん]の[異常気象/いじょうきしょう]は、\nちょっと[怖/こわ]いものがあるよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w22.bin:0000b0",
+   "offset": 388,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

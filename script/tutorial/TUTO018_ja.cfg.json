@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO018_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO018_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 143,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "あのー……サイドブレーキを[引/ひ]いて[止/と]めればいいと[思/おも]うんですが、なぜ３[回/かい][続/つづ]けて[間違/まちが]ってしまうのでしょう。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO018_ja.cfg.bin:000064",
+   "offset": 365,
+   "size": 112,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[私/わたし]と、もう[一回/いっかい]チャレンジしてみましょう！\\n[時間/じかん]を[巻/ま]き[戻/もど]してください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

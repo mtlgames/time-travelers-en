@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP382_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP382_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 170,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "こんなこと[言/い]われて[笑/わら]われたら、[好/す]きになっちゃうよね。やっぱり。[私/わたし]が[高校生/こうこうせい]だったら[即/そく][好/す]きになります。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

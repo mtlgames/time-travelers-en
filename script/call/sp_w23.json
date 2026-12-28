@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w23.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w23.bin:000090",
+   "offset": 240,
+   "size": 171,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[ＮＡＳＡ/ナサ]が[開発/かいはつ]したエアロゲルが\n[最軽量固体/さいけいりょうこたい]、[世界一/せかいいち][軽/かる]い[固体/こたい]として、\nギネスブックに[載/の]ったんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w23.bin:0000a0",
+   "offset": 412,
+   "size": 133,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[重/おも]さは１[立方/りっぽう]センチあたり[約/やく]３ミリグラム。\n[空気/くうき]の２．５[倍/ばい]くらいの[重/おも]さしかないんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w23.bin:0000b0",
+   "offset": 546,
+   "size": 25,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "これって[凄/すご]くない？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w23.bin:0000d0",
+   "offset": 572,
+   "size": 80,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO016_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO016_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 122,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ダメだ……。この[局面/きょくめん]はどうやら[俺１人/おれひとり]の\\n[力/ちから]では、[打開/だかい]は[難/むずか]しそうだ。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO016_ja.cfg.bin:000064",
+   "offset": 344,
+   "size": 165,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "こうなったら、あのテレビ[局/きょく]の[車/くるま]と[連絡/れんらく]を\\nとるしかないだろう。[今度/こんど]こそ[君/きみ]の[手/て]で\\n[運命/うんめい]を[変/か]えてくれ。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

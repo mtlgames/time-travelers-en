@@ -1,0 +1,71 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO026_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO026_ja.cfg.bin:000050",
+   "offset": 333,
+   "size": 214,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[物語/ものがたり]の[途中/とちゅう]に[方向/ほうこう]キーの[右/みぎ]で[画面左上/がめんひだりうえ]に\\n<ICON\"font_26\"><BLANK96>と[出/で]て、オートプレイ\\n（[自動/じどう][読/よ]み[進/すす]み）が[起動/きどう]します。 <I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO026_ja.cfg.bin:000064",
+   "offset": 548,
+   "size": 142,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "オートプレイの[状態/じょうたい]になると、[画面下/がめんした]に\\n[表示/ひょうじ]されるテキストを[自動/じどう]で[送/おく]るように\\nなります。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO026_ja.cfg.bin:000078",
+   "offset": 691,
+   "size": 189,
+   "ptr": 120,
+   "form": "nul",
+   "jp": "<ICON\"font_18\"><BLANK18>ボタンを[押/お]すと、[自動/じどう][読/よ]み[進/すす]みを[一時/いちじ]\\n[停止/ていし]します。もう[一度/いちど]、[同/おな]じ[操作/そうさ]で[再開/さいかい]\\nします。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO026_ja.cfg.bin:00008c",
+   "offset": 881,
+   "size": 200,
+   "ptr": 140,
+   "form": "nul",
+   "jp": "[読/よ]み[進/すす]みの[速/はや]さを[変/か]えるには、 [方向/ほうこう]キーの\\n[左右/さゆう]で、<ICON\"font_26\"><BLANK96>[右側/みぎがわ]の[速度/そくど]の[目盛/めもり]\\nを[調節/ちょうせつ]してください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO026_ja.cfg.bin:0000a0",
+   "offset": 1082,
+   "size": 185,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "オートプレイを[解除/かいじょ]したいときは[方向/ほうこう]キー\\nの[左/ひだり]で、この[速度/そくど]の[目盛/めもり]をゼロにするか、\\n<ICON\"font_19\"><BLANK18>ボタンを[押/お]してください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

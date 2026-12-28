@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP379_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP379_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 76,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ラストに[向/む]けての[小/ちい]さな[伏線/ふくせん]ですね。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

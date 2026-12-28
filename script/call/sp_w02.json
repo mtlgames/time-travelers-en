@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w02.bin:0000a0",
+   "offset": 272,
+   "size": 32,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[静/しず]かな[日/ひ]だなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w02.bin:0000e0",
+   "offset": 305,
+   "size": 18,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "なんかあったのか？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w02.bin:0000f0",
+   "offset": 324,
+   "size": 17,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "[暇/ひま]なのか？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w02.bin:000100",
+   "offset": 342,
+   "size": 4,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w02.bin:0000b0",
+   "offset": 347,
+   "size": 82,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "まあ、うちのお[正月/しょうがつ]って\n[毎年/まいとし]こんな[感/かん]じなんだけどね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w02.bin:0000c0",
+   "offset": 430,
+   "size": 67,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

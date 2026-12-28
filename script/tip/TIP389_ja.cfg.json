@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP389_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP389_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 93,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "そうです。[運命/うんめい]はそこのあなたが[決定/けってい]しているのです。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

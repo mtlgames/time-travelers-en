@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP262_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP262_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 98,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "この[雅人/まさと]の[言葉/ことば]に、[有理/ゆうり]はひそかに[深/ふか]く[深/ふか]く[傷/きず]ついた。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

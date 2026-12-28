@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP181_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP181_ja.cfg.bin:000050",
+   "offset": 175,
+   "size": 274,
+   "ptr": 80,
+   "form": "nul",
+   "jp": ":model=#/tip/tip1140.xc:pos=50,80:　　　　　　　　　　　　　　チョコレートケーキのこと。ファイブ\\nレベルンの『ビターな[大人/おとな]のショコラケーキ』は、カカオ[比率/ひりつ]８５パーセントのビターチョコを[使/つか]い、ちょっと[苦味/にがみ]のある[味/あじ]に[仕上/しあ]げている。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

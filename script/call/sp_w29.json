@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w29.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w29.bin:0000d0",
+   "offset": 368,
+   "size": 16,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "そうだなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w29.bin:0000e0",
+   "offset": 385,
+   "size": 81,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[国会議員/こっかいぎいん]の[鈴木宗男/すずきむねお]さんが[逮捕/たいほ]されたって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w29.bin:0000f0",
+   "offset": 467,
+   "size": 108,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "うーん。[私/わたし]にはなんとも[言/い]えないけど、\n[地元/じもと]の[人/ひと]たちはどう[思/おも]ってるんだろ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w29.bin:000110",
+   "offset": 576,
+   "size": 12,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "うーん……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w29.bin:000120",
+   "offset": 589,
+   "size": 18,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "まぁ、いいや……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w29.bin:000140",
+   "offset": 608,
+   "size": 67,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO028_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO028_ja.cfg.bin:000050",
+   "offset": 253,
+   "size": 167,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[物語/ものがたり]の[途中/とちゅう]で[方向/ほうこう]キーの[上/うえ]を[押/お]すと、これまでプレイした[物語/ものがたり]のテキストを[読/よ]み[戻/もど]すことができます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO028_ja.cfg.bin:000064",
+   "offset": 421,
+   "size": 155,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "これをテキストログと[言/い]います。テキスト\\nログの[中/なか]には、<ICON\"font_27\"><BLANK18>のアイコンが[表示/ひょうじ]されて\\nいる[行/ぎょう]があります。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO028_ja.cfg.bin:000078",
+   "offset": 577,
+   "size": 177,
+   "ptr": 120,
+   "form": "nul",
+   "jp": "アイコンが[出/で]ている[行/ぎょう]にカーソルを[合/あ]わせ\\n<ICON\"font_18\"><BLANK18>ボタンを[押/お]すと、そのシーンから[物語/ものがたり]を\\n[再開/さいかい]することができます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

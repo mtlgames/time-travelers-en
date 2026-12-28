@@ -1,0 +1,84 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a04_03.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a04_03.bin:000080",
+   "offset": 256,
+   "size": 113,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "もしもーし。\nこれから[友/とも]だちとお[昼/ひる][食/た]べにいくんだ。\nよく[行/い]く[喫茶店/きっさてん]があってね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_03.bin:000090",
+   "offset": 370,
+   "size": 139,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "そこのオムライスが[絶品/ぜっぴん]なんだよ。\nあの[店/みせ]、キミの[時代/じだい]にもあるかな？\nキミにも[一度/いちど][食/た]べてみてほしいよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_03.bin:0000d0",
+   "offset": 510,
+   "size": 17,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[場所/ばしょ]は？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_03.bin:0000e0",
+   "offset": 528,
+   "size": 17,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[値段/ねだん]は？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_03.bin:0000f0",
+   "offset": 546,
+   "size": 4,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a04_03.bin:0000b0",
+   "offset": 551,
+   "size": 76,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "あっ！　[先輩/せんぱい]が[待/ま]ってるから[行/い]くね。\nじゃ、まったねぇ～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

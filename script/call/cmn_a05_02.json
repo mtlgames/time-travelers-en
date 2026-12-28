@@ -1,0 +1,19 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a05_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a05_02.bin:000050",
+   "offset": 112,
+   "size": 90,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "もしもし？　これから[帰/かえ]るとこだよ。\nまた[後/あと]で[電話/でんわ]くれる？　じゃね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

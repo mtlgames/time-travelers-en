@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO020_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO020_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 164,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[何/なん]て[無茶/むちゃ]をさせるんだ！　[相手/あいて]の[構/かま]えている[銃/じゅう]をムリヤリ[奪/うば]おうとすれば、[撃/う]たれるのは[当/あ]たり[前/まえ]だろう！<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO020_ja.cfg.bin:000064",
+   "offset": 386,
+   "size": 194,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[乗客/じょうきゃく]もあの[女/おんな]の[子/こ]もいる[状況/じょうきょう]で、[力/ちから][押/お]しは\\nリスクが[高/たか]すぎる。[次/つぎ]はなるべく[安全/あんぜん]な[手/て]\\nを[考/かんが]えてくれ。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

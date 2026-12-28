@@ -1,0 +1,123 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_mainmenu.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_mainmenu.lua:012672",
+   "offset": 75378,
+   "size": 144,
+   "ptr": null,
+   "form": "char",
+   "jp": "タイトルに[戻/もど]りますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:012711",
+   "offset": 75537,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:012733",
+   "offset": 75571,
+   "size": 29,
+   "ptr": null,
+   "form": "char",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:01320a",
+   "offset": 78346,
+   "size": 79,
+   "ptr": null,
+   "form": "char",
+   "jp": "セーブしますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:013268",
+   "offset": 78440,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:01328a",
+   "offset": 78474,
+   "size": 29,
+   "ptr": null,
+   "form": "char",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:013479",
+   "offset": 78969,
+   "size": 204,
+   "ptr": null,
+   "form": "char",
+   "jp": "セーブせずにタイトルに[戻/もど]りますか？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:013554",
+   "offset": 79188,
+   "size": 19,
+   "ptr": null,
+   "form": "char",
+   "jp": "はい",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  },
+  {
+   "id": "menu_mainmenu.lua:013576",
+   "offset": 79222,
+   "size": 29,
+   "ptr": null,
+   "form": "char",
+   "jp": "いいえ",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "spt:Dialog_Start"
+  }
+ ]
+}

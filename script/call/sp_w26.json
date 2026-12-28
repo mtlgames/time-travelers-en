@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w26.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w26.bin:0000a0",
+   "offset": 272,
+   "size": 16,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "そうだなぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w26.bin:0000b0",
+   "offset": 289,
+   "size": 96,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[今日/きょう]、[東/ひがし]ティモールが\n[独立/どくりつ]して[新/あたら]しい[国/くに]になったんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w26.bin:0000c0",
+   "offset": 386,
+   "size": 93,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "[日本/にほん]からも[自衛隊/じえいたい]が[派遣/はけん]されててね\n……って、[知/し]ってるよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w26.bin:0000e0",
+   "offset": 480,
+   "size": 67,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

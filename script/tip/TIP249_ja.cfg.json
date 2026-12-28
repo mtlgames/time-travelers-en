@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP249_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP249_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 117,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "みことは[英語/えいご]で『５』[以外/いがい]をとったことがない。ちなみに[苦手/にがて]な[科目/かもく]は[音楽/おんがく]。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w04.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w04.bin:0000a0",
+   "offset": 304,
+   "size": 123,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[毎年恒例/まいとしこうれい]みたいになってるけど\nまた[成人式/せいじんしき]で、[新成人/しんせいじん]が[暴/あば]れたんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:000100",
+   "offset": 428,
+   "size": 40,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "こっちの[時代/じだい]も[変/か]わらないな",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:000110",
+   "offset": 469,
+   "size": 36,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "[暴/あば]れたい[年頃/としごろ]か……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:000120",
+   "offset": 506,
+   "size": 4,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:0000b0",
+   "offset": 511,
+   "size": 87,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "あの[人/ひと]たちって[思/おも]い[出/で]の[作/つく]り[方/かた]とか\n[知/し]らないのかな？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:0000c0",
+   "offset": 599,
+   "size": 10,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "はぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w04.bin:0000d0",
+   "offset": 610,
+   "size": 67,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

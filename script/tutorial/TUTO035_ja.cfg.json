@@ -1,0 +1,71 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO035_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO035_ja.cfg.bin:000050",
+   "offset": 333,
+   "size": 93,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "スキッププレイという[機能/きのう]について、まだ\\nご[紹介/しょうかい]していませんでしたね。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO035_ja.cfg.bin:000064",
+   "offset": 427,
+   "size": 134,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "スキッププレイとは、まだ[観/み]たことのない\\nシーンが[出/で]てくるまで、[高速/こうそく]で[早送/はやおく]りする\\n[機能/きのう]です。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO035_ja.cfg.bin:000078",
+   "offset": 562,
+   "size": 139,
+   "ptr": 120,
+   "form": "nul",
+   "jp": "スキッププレイを[起動/きどう]するにはまず、[以前/いぜん]\\n[観/み]たことのあるシーンで、オートプレイの\\n[状態/じょうたい]にしてください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO035_ja.cfg.bin:00008c",
+   "offset": 702,
+   "size": 149,
+   "ptr": 140,
+   "form": "nul",
+   "jp": "[方向/ほうこう]キーの[右/みぎ]を[押/お]しオートプレイの[目盛/めもり]を\\n４つめまで[点灯/てんとう]させると、スキッププレイ\\nが[起動/きどう]します。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO035_ja.cfg.bin:0000a0",
+   "offset": 852,
+   "size": 123,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "まだ[観/み]たことのないシーンまで[到達/とうたつ]すると、\\nスキッププレイは[自動的/じどうてき]に[解除/かいじょ]されます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

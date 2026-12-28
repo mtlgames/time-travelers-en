@@ -1,0 +1,123 @@
+{
+ "source": "sep/R03/psp/script/lua/story03_16-17/R03Q_2140.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R03Q_2140.qte:0001ab",
+   "offset": 427,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2140.qte:0001bd",
+   "offset": 445,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2140.qte:0001cf",
+   "offset": 463,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2140.qte:0001e1",
+   "offset": 481,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2140.qte:0001f3",
+   "offset": 499,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2140.qte:0005fe",
+   "offset": 1534,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "かける",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2140.qte:000608",
+   "offset": 1544,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "かげる",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2140.qte:000612",
+   "offset": 1554,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "がける",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2140.qte:00061c",
+   "offset": 1564,
+   "size": 6,
+   "ptr": null,
+   "form": "literal",
+   "jp": "かけゐ",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  }
+ ]
+}

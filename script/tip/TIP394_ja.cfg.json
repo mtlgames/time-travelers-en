@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP394_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP394_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 186,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ここもゲームになったところを[見/み]るまでは[本当/ほんとう]にひやひやものでした。でも、ふざけて[書/か]いたわけじゃありませんよ。[大真面目/おおまじめ]に[書/か]いてます。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

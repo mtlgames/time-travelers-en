@@ -1,0 +1,32 @@
+{
+ "source": "sep/R05/psp/script/lua/story05_18-19/R05Q_3030.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R05Q_3030.qte:000182",
+   "offset": 386,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R05Q_3030.qte:000194",
+   "offset": 404,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  }
+ ]
+}

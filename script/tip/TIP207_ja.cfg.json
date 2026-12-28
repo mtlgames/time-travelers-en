@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP207_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP207_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 151,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[浜村/はまむら][都知事/とちじ]。２０００[年代/ねんだい]、[渋谷/しぶや]がウイルステロの[脅威/きょうい]にさらされたときの[都知事/とちじ]の[息子/むすこ]。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

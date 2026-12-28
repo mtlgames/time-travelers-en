@@ -1,0 +1,110 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w08.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w08.bin:0000b0",
+   "offset": 336,
+   "size": 117,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[紫外線観測衛星/しがいせんかんそくえいせい]の『[ＥＵＶＥ/ユーヴ]』が\nとうとうペルシャ[湾/わん]に[落/お]ちたんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:000120",
+   "offset": 454,
+   "size": 19,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "[ＥＵＶＥ/ユーヴ]？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:000130",
+   "offset": 474,
+   "size": 33,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "[紫外線観測/しがいせんかんそく]？",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:000140",
+   "offset": 508,
+   "size": 4,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:0000c0",
+   "offset": 513,
+   "size": 156,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "うん、[極紫外線/きょくしがいせん]を[観測/かんそく]できる\n[初/はじ]めての[人工衛星/じんこうえいせい]で、\n[線源/せんげん]をいくつも[発見/はっけん]したんだよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:0000d0",
+   "offset": 670,
+   "size": 115,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "でも、[成果/せいか]とコストが[見合/みあ]わないからって\n２０００[年/ねん]に[運用停止/うんようていし]になっちゃって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:0000e0",
+   "offset": 786,
+   "size": 88,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "コストの[問題/もんだい]でお[役御免/やくごめん]って、\nなんかかわいそうな[気/き]もするね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w08.bin:000100",
+   "offset": 875,
+   "size": 67,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

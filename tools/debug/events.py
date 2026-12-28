@@ -18,10 +18,11 @@ EXTRACT = ROOT / "work/extract"
 TEXT_KEY = 0x58ECE6D7
 
 
-def candidate_names():
-    blob = b"".join(Path(p).read_bytes() for p in
-                    [EXTRACT / "mem_list.txt", EXTRACT / "EBOOT.ELF", EXTRACT / "mem/psp/script/tt1.flo",
-                     *glob.glob(str(EXTRACT / "mem/psp/script/*.scn"))])
+def candidate_names(root=EXTRACT):
+    blob = b"\n".join(p.name.encode() for p in (root / "mem").rglob("*"))
+    blob += b"\n" + b"\n".join(p.read_bytes() for p in
+                              [root / "EBOOT.ELF", root / "mem/psp/script/tt1.flo",
+                               *sorted(root.glob("mem/psp/script/*.scn"))])
     names = set()
     for m in re.finditer(rb"[A-Z]\d\d[A-Z]_\d{4}[A-Za-z_0-9]*", blob):
         name = m.group().decode()

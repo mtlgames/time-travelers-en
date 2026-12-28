@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP306_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP306_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 160,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[英語/えいご]で[房/ふさ]、[束/たば]、[一群/いちぐん]などの[意味/いみ]であるが、[物理学/ぶつりがく]では[粒子/りゅうし]が[集/あつ]まった[固/かた]まりを[指/さ]す。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

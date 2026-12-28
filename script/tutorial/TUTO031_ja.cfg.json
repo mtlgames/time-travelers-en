@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO031_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO031_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 99,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "『ヘルプ』ではゲームの[遊/あそ]び[方/かた]についての\\n[説明/せつめい]を[確認/かくにん]できます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

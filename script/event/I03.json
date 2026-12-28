@@ -1,0 +1,34 @@
+{
+ "source": "mem/psp/txt/event/pck/I03.pck",
+ "copies": [
+  "sep/I03/psp/txt/event/pck/I03.pck"
+ ],
+ "entries": [
+  {
+   "id": "I03A_0100:0",
+   "offset": 2953,
+   "size": 28,
+   "ptr": 2860,
+   "form": "nul",
+   "jp": "[有理/ゆうり]「……？<W15>」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "I03A_0110b:0",
+   "offset": 3317,
+   "size": 55,
+   "ptr": 3224,
+   "form": "nul",
+   "jp": "スケルトン「お[前/まえ]は[何/なに]を[失/うしな]った？」",
+   "en": "",
+   "max": null,
+   "box": "event",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_b13.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_b13.bin:0000c0",
+   "offset": 336,
+   "size": 70,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "これで[世界/せかい]は[今/いま]の[形/かたち]を[維持/いじ]できるはずだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:0000d0",
+   "offset": 407,
+   "size": 51,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "お[前/まえ]の[決断/けつだん]に[感謝/かんしゃ]する。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:0000e0",
+   "offset": 459,
+   "size": 59,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "ちなみにお[前/まえ]が[拾/ひろ]った\nメモリーカードだが……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:0000f0",
+   "offset": 519,
+   "size": 137,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "あれは、まことが[死/し]んだ[後/あと]に、\nまことの[両親/りょうしん]や[友人/ゆうじん]たちの[手/て]によって\n[打/う]ち[上/あ]げられたものだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:000100",
+   "offset": 657,
+   "size": 106,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "それをお[前/まえ]が[拾/ひろ]ったことの[意味/いみ]は……\n[正直/しょうじき]、[私/わたし]にはよくわからない。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:000110",
+   "offset": 764,
+   "size": 112,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "……[今/いま]、２００２[年/ねん]のデータの[一部/いちぶ]を、\nそちらの[携帯端末/けいたいたんまつ]に[送/おく]った。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:000120",
+   "offset": 877,
+   "size": 68,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "[私/わたし]からのささやかな[礼/れい]だ。[受/う]け[取/と]ってほしい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:000130",
+   "offset": 946,
+   "size": 54,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "……まことは２００２[年/ねん]に[死/し]んでいるが……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b13.bin:000140",
+   "offset": 1001,
+   "size": 70,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "お[前/まえ]の[記憶/きおく]の[中/なか]では[生/い]きているのかもな……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

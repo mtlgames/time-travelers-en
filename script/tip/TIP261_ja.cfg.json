@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP261_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP261_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 149,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[統計/とうけい]によれば、[無職/むしょく]の[中年男性/ちゅうねんだんせい]の８９％が[過去/かこ]に[戻/もど]りたがっているらしい。ソースはネットリークス。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w19.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w19.bin:000090",
+   "offset": 240,
+   "size": 133,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[東京都/とうきょうと]でだけ、[銀行/ぎんこう]から[税金/ぜいきん]を\nたくさん[取/と]るための[条例/じょうれい]を[作/つく]ったんだけどね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w19.bin:0000a0",
+   "offset": 374,
+   "size": 82,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[裁判所/さいばんしょ]から[無効/むこう]だって[判決/はんけつ]を[出/だ]されたみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w19.bin:0000b0",
+   "offset": 457,
+   "size": 92,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[東京/とうきょう]は[人口多/じんこうおお]いんだから\nそんな[欲張/よくば]らなくてもいいのにね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w19.bin:0000d0",
+   "offset": 550,
+   "size": 74,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

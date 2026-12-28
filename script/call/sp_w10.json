@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w10.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w10.bin:000080",
+   "offset": 208,
+   "size": 174,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "アメリカで[冬/ふゆ]のオリンピックが[始/はじ]まったよ。\n[普段/ふだん][見/み]かけないスポーツを[中継/ちゅうけい]するから\n[冬/ふゆ]のオリンピックは[結構/けっこう][好/す]きだよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w10.bin:000090",
+   "offset": 383,
+   "size": 97,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "でも、[問題/もんだい]は[放送時間/ほうそうじかん]。\n[時差/じさ]があるから[仕方/しかた]ないけどね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w10.bin:0000b0",
+   "offset": 481,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w21.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w21.bin:0000d0",
+   "offset": 384,
+   "size": 106,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[ＧＬＡＹ/グレイ]の[ＴＥＲＵ/テル]さんと\n[ＰＵＦＦＹ/パフィー]の[亜美/あみ]ちゃんが[結婚/けっこん]したよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000150",
+   "offset": 491,
+   "size": 15,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "[知/し]ってるよ",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000160",
+   "offset": 507,
+   "size": 36,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "[実/じつ]はこの[２人/ふたり]はね……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000170",
+   "offset": 544,
+   "size": 4,
+   "ptr": 368,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:0000e0",
+   "offset": 549,
+   "size": 135,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "ま、そうだよね……。\nキミと[話/はな]してると、[時々自分/ときどきじぶん]が\nすごい[遅/おく]れてる[人間/にんげん]みたいに[思/おも]えるよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:0000f0",
+   "offset": 685,
+   "size": 70,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "[待/ま]って！[未来/みらい]のことを[言/い]うのは[ＮＧ/エヌジー]だって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000100",
+   "offset": 756,
+   "size": 97,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "あれ、[反応/はんのう]ない？ キミもこのニュースを\n２００２[年/ねん]にテレビとかで[観/み]てたよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000120",
+   "offset": 854,
+   "size": 117,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "なんかさ、[２人/ふたり]とも[超忙/ちょういそが]しそうなのに……。\n[結婚生活/けっこんせいかつ]も[大変/たいへん]だよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w21.bin:000130",
+   "offset": 972,
+   "size": 67,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

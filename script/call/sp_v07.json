@@ -1,0 +1,97 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v07.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v07.bin:0000c0",
+   "offset": 352,
+   "size": 59,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "もしもーし。\n[今日/きょう]も[寒/さむ]いねぇ。そっちはどう？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:000130",
+   "offset": 412,
+   "size": 11,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "[寒/さむ]い",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:000140",
+   "offset": 424,
+   "size": 11,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "[別/べつ]に",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:000150",
+   "offset": 436,
+   "size": 4,
+   "ptr": 336,
+   "form": "nul",
+   "jp": "……",
+   "en": "",
+   "max": null,
+   "box": "phone_response",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:0000d0",
+   "offset": 441,
+   "size": 77,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "[温暖化/おんだんか]で[冬/ふゆ]がなくなったりしてない？\nってそんなわけないか。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:0000e0",
+   "offset": 519,
+   "size": 195,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "[今日/きょう]から[札幌/さっぽろ]で[雪祭/ゆきまつ]りが[始/はじ]まるんだって。\n[今年/ことし]は[Ｈ－２Ａ/エイチツーエー]ロケットの[彫刻/ちょうこく]も[出/で]てる\nらしいから[行/い]ってみたいんだよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v07.bin:000110",
+   "offset": 715,
+   "size": 73,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "いけない。[友/とも]だちと[約束/やくそく]してるんだった。\nごめん。またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

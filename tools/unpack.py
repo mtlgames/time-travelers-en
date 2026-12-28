@@ -89,19 +89,19 @@ def unpack_cpk(path, dest, skip=()):
     return len(entries)
 
 
-def main():
-    directory = Path(OUT) / "iso"
+def main(output=OUT):
+    directory = Path(output) / "iso"
     if not directory.is_dir():
         disc.extract(ISO, directory)
-    mem = os.path.join(OUT, "tt1mem.cpk")
+    mem = os.path.join(output, "tt1mem.cpk")
     pgd.decrypt(directory / "PSP_GAME/INSDIR/TT1MEM.DNS", mem)
     import pyeboot.decrypt
-    pyeboot.decrypt(str(directory / "PSP_GAME/SYSDIR/EBOOT.BIN"), os.path.join(OUT, "EBOOT.ELF"))
-    print(unpack_cpk(mem, os.path.join(OUT, "mem")), "files in tt1mem.cpk")
-    sep = os.path.join(OUT, "mem", "psp", "cpk", "separate")
+    pyeboot.decrypt(str(directory / "PSP_GAME/SYSDIR/EBOOT.BIN"), os.path.join(output, "EBOOT.ELF"))
+    print(unpack_cpk(mem, os.path.join(output, "mem")), "files in tt1mem.cpk")
+    sep = os.path.join(output, "mem", "psp", "cpk", "separate")
     for name in sorted(os.listdir(sep)):
-        print(name, unpack_cpk(os.path.join(sep, name), os.path.join(OUT, "sep", name[:-4])))
-    unpack_cpk(directory / "PSP_GAME/USRDIR/TT1_PSP.CPK", os.path.join(OUT, "umd"),
+        print(name, unpack_cpk(os.path.join(sep, name), os.path.join(output, "sep", name[:-4])))
+    unpack_cpk(directory / "PSP_GAME/USRDIR/TT1_PSP.CPK", os.path.join(output, "umd"),
                skip=(".pmf", ".awb"))
 
 

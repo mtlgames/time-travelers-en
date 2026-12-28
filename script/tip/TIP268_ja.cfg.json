@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP268_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP268_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 129,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[新道/しんどう]が[冷蔵庫/れいぞうこ]にキープしていたのは、ファイブレベルンの『[極限/きょくげん]のスイーツ・もやしチョコケーキ』。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

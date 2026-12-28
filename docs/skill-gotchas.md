@@ -1,5 +1,8 @@
 # Skill gotchas
 
+- `references/pipeline.md` Extract — a byte-exact Shift-JIS roundtrip hid seven UTF-8 PSP utility errors behind hex escapes. Inspect every escape and check other encodings.
+- `references/platform-psp.md` — scan Lua `string.char(0xNN,...)` lists and `.qte` scripts too. Both contain menu or choice text on this disc.
+
 - `references/platform-psp.md`: `cpk.rebuild` duplicates shared TOC extents and omits pre-ETOC padding on Time Travelers. Group by offset and align the ETOC (see `tools/build.py`).
 
 - `references/platform-psp.md`: `pyeboot.decrypt` takes two paths, not bytes: `import pyeboot.decrypt;

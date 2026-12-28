@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_b10.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_b10.bin:000090",
+   "offset": 208,
+   "size": 35,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "あれ？ ねぇ？ キミ？ そこにいるの？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_b10.bin:0000a0",
+   "offset": 244,
+   "size": 79,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "ちょっと？ [見/み]えないんだけど……。\nねぇってば！ [返事/へんじ]くらいしてよ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO033_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO033_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 120,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "『タイムストップリスト』では、これまでに\\n[起/お]こったタイムストップが、[一覧/いちらん]で[表示/ひょうじ]\\nされます。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

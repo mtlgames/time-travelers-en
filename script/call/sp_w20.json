@@ -1,0 +1,58 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w20.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w20.bin:000090",
+   "offset": 240,
+   "size": 130,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[銀行/ぎんこう]の[ＡＴＭ/エーティーエム]のトラブルであちこちでお[金/かね]が\n[引出/ひきだ]せなくなって[大変/たいへん]だったみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w20.bin:0000a0",
+   "offset": 371,
+   "size": 138,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[例/たと]えば[大規模/だいきぼ]な[停電/ていでん]とかで、\nこういうことが[全/すべ]ての[銀行/ぎんこう]で[起/お]こったら\nどうなっちゃうんだろ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w20.bin:0000b0",
+   "offset": 510,
+   "size": 37,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "うーん、ちょっと[怖/こわ]くなったよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w20.bin:0000d0",
+   "offset": 548,
+   "size": 74,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

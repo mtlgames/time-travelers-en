@@ -1,0 +1,32 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w41.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w41.bin:000090",
+   "offset": 208,
+   "size": 44,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "ん～。[別/べつ]に……[普段通/ふだんどお]り？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w41.bin:0000b0",
+   "offset": 253,
+   "size": 80,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "またなんか[面白/おもしろ]い[事/こと]あったら[教/おし]えるよ。\nじゃあ、またね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_v20.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_v20.bin:000090",
+   "offset": 208,
+   "size": 107,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "[感動/かんどう]した！ サッカー！ [超楽/ちょうたの]しいね。\nロシアに[勝/か]っちゃうと[思/おも]わなかったよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v20.bin:0000a0",
+   "offset": 316,
+   "size": 98,
+   "ptr": 160,
+   "form": "nul",
+   "jp": "[今日/きょう]、[日本代表/にほんだいひょう]の[祝勝会/しゅくしょうかい]を\nクラスのみんなでやるんだ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_v20.bin:0000b0",
+   "offset": 415,
+   "size": 47,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "ああっ！ [行/い]かなきゃ！\nじゃあ、まったねー。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

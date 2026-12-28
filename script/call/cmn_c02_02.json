@@ -1,0 +1,110 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_c02_02.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_c02_02.bin:0000e0",
+   "offset": 368,
+   "size": 10,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "もしもし？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:0000f0",
+   "offset": 379,
+   "size": 16,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "なんかさぁ……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000100",
+   "offset": 396,
+   "size": 27,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "うちのお[母/かあ]さんてさ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000110",
+   "offset": 424,
+   "size": 72,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "ニュース[番組/ばんぐみ]が[始/はじ]まると\n[目/め]がキラキラするんだよね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000120",
+   "offset": 497,
+   "size": 45,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "[昔/むかし]の[記憶/きおく]が[無/な]いんだよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000130",
+   "offset": 543,
+   "size": 56,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "なんか[寄付/きふ]とかすごく[沢山/たくさん]してるみたい。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000140",
+   "offset": 600,
+   "size": 130,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "お[母/かあ]さんの[過去/かこ]に[何/なに]かあったのかな？\nタイムトラベルできたら、\nお[母/かあ]さんの[過去/かこ]を[見/み]てみたいな。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_c02_02.bin:000160",
+   "offset": 731,
+   "size": 18,
+   "ptr": 352,
+   "form": "nul",
+   "jp": "じゃあ……またね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP377_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP377_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 191,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "はじめのプロットでは、かけるの[父親/ちちおや]は[医師/いし]で、テロの[急患/きゅうかん]であふれる[病院/びょういん]を[舞台/ぶたい]にした[ＥＲ編/イーアールへん]がありました。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w30.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w30.bin:000080",
+   "offset": 208,
+   "size": 108,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "[全国/ぜんこく]で[初/はじ]めて[歩/ある]きタバコ[禁止条例/きんしじょうれい]って\n[言/い]うのができたんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w30.bin:000090",
+   "offset": 317,
+   "size": 128,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "って[言/い]うか、[今/いま]までなかったのが\n[不思議/ふしぎ]じゃない？\n[歩/ある]きタバコは[危/あぶ]ないし[迷惑/めいわく]だし……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w30.bin:0000b0",
+   "offset": 446,
+   "size": 67,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "[今日/きょう]はこんなところかな？\nまた[話/はな]そうね。じゃあね～。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

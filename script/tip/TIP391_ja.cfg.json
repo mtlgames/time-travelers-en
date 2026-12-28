@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP391_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP391_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 151,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "「[元/もと]の[世界/せかい]の[未来/みらい]で、[私/わたし]はみことに[作/つく]られた……」と\\nいうようなことを[聞/き]かされたわけです。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_staffroll.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_staffroll.lua:001e52",
+   "offset": 7762,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "STAFF ROLL終了",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "menu_staffroll.lua:002d3a",
+   "offset": 11578,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "THE ENDムービー",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  },
+  {
+   "id": "menu_staffroll.lua:002df8",
+   "offset": 11768,
+   "size": 16,
+   "ptr": null,
+   "form": "literal",
+   "jp": "ムービー再生待ち",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "debug or motion identifier"
+  }
+ ]
+}

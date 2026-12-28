@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO015_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO015_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 166,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "この『タイムストップ』の[原因/げんいん]は、バスに\\n[乗/の]ってた[俺/おれ]の[行動/こうどう]のせいだ。さっきの[事故/じこ]\\n[同様/どうよう]、[君/きみ]のせいではない。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO015_ja.cfg.bin:000064",
+   "offset": 388,
+   "size": 150,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "タイムトラベルチャートで、[時間/じかん]を[巻/ま]き[戻/もど]\\nし、[俺/おれ]が[犯/おか]した[間違/まちが]いを[君/きみ]の[手/て]で[正/ただ]して\\nくれ。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

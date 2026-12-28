@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO010_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO010_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 149,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ここです！　ここで[私/わたし]が[判断/はんだん]を[間違/まちが]えた\\nばかりに、[蔵元/くらもと]さんが[刑事/けいじ]さんを[轢/ひ]いて\\nしまったんです。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO010_ja.cfg.bin:000064",
+   "offset": 371,
+   "size": 128,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[私/わたし]に[正/ただ]しい[行動/こうどう]をとらせて、[刑事/けいじ]さんと\\n[私/わたし]の[運命/うんめい]を[変/か]えてください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

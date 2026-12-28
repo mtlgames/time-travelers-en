@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP395_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP395_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 42,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[鳥肌/とりはだ]ですね。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

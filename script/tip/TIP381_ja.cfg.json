@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP381_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP381_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 193,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[糸/いと]ちゃんが[工作員/こうさくいん]というのもはじめから[決/き]まっていました。クォンタム・エネルギーを[外国/がいこく]が[狙/ねら]わないというのもおかしな[話/はなし]ですし。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

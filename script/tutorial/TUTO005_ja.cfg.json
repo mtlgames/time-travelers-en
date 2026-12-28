@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO005_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO005_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 201,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "[正解/せいかい]だ。[君/きみ]のおかげで、[俺/おれ]は[無事/ぶじ]に[物語/ものがたり]を\\n[進/すす]められたようだ。ところで[次/つぎ]の[選択肢/せんたくし]か\\nらは[制限/せいげん][時間/じかん]があるらしい。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO005_ja.cfg.bin:000064",
+   "offset": 423,
+   "size": 174,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "[時間内/じかんない]に[選/えら]べなかった[場合/ばあい]、どの[選択肢/せんたくし]\\nも[選/えら]ばなかったものとしてゲームが[進行/しんこう]\\nするので、[注意/ちゅうい]してくれ。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP396_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP396_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 183,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "もちろん[普通/ふつう]に[戦/たたか]えば、それでもビッグハンドが[勝/か]ったでしょう。でも、[孤独/こどく]な[男/おとこ]というのはときにわざと[負/ま]けたいものなのです。【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

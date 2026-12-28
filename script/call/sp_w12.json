@@ -1,0 +1,45 @@
+{
+ "source": "sep/TTP/psp/ttp/call/sp_w12.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "sp_w12.bin:000080",
+   "offset": 208,
+   "size": 177,
+   "ptr": 128,
+   "form": "nul",
+   "jp": "ブッシュ[大統領/だいとうりょう]が[来日/らいにち]してる[関係/かんけい]で\n[街中/まちじゅう]が[警察官/けいさつかん]だらけだったよ。\n[全国/ぜんこく]から[集/あつ]められてるんだって。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w12.bin:000090",
+   "offset": 386,
+   "size": 124,
+   "ptr": 144,
+   "form": "nul",
+   "jp": "けど、こんな[時/とき]に[手薄/てうす]になった[地方/ちほう]で\n[事件/じけん]あったらどうするんだろ？[大丈夫/だいじょうぶ]かな？",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "sp_w12.bin:0000b0",
+   "offset": 511,
+   "size": 74,
+   "ptr": 176,
+   "form": "nul",
+   "jp": "それじゃ、[私/わたし]、\nこれから[調/しら]べたいことがあるから[切/き]るね。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

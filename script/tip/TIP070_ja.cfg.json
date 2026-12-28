@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP070_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP070_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 136,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ナパのファイトマネーは１[試合/しあい][平均/へいきん]５[万円/まんえん]。しかも、[試合/しあい]は[月/つき]に１[試合/しあい]あればいいほう。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

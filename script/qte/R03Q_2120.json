@@ -1,0 +1,123 @@
+{
+ "source": "sep/R03/psp/script/lua/story03_16-17/R03Q_2120.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R03Q_2120.qte:0001ab",
+   "offset": 427,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2120.qte:0001bd",
+   "offset": 445,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2120.qte:0001cf",
+   "offset": 463,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2120.qte:0001e1",
+   "offset": 481,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2120.qte:0001f3",
+   "offset": 499,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2120.qte:0006d1",
+   "offset": 1745,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "[大山/おおやま]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2120.qte:0006e4",
+   "offset": 1764,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "[太山/ふとやま]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2120.qte:0006f7",
+   "offset": 1783,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "[犬山/いぬやま]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2120.qte:00070a",
+   "offset": 1802,
+   "size": 15,
+   "ptr": null,
+   "form": "literal",
+   "jp": "[天山/てんざん]",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/script/lua/menu/menu_timestoplist.lua",
+ "copies": [],
+ "entries": [
+  {
+   "id": "menu_timestoplist.lua:00106f",
+   "offset": 4207,
+   "size": 59,
+   "ptr": null,
+   "form": "char",
+   "jp": "？？？？？？",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "local text_unread ="
+  },
+  {
+   "id": "menu_timestoplist.lua:001855",
+   "offset": 6229,
+   "size": 9,
+   "ptr": null,
+   "form": "char",
+   "jp": "　",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "data",
+   "notes": "digit conversion or delimiter"
+  }
+ ]
+}

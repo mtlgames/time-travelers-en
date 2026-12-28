@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP156_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP156_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 172,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ルサンチ☆マンたちが[見/み]ているのは『なんでもいい。[仕事/しごと]があれば[勝/か]ち[組/ぐみ]だ』をキャッチフレーズとした、\\nゆるーい[感/かん]じの[求職/きゅうしょく]サイト。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

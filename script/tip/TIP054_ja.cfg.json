@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP054_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP054_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 195,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "『スーパー[戦隊/せんたい]シリーズ』でピンク[色/いろ]のスーツに[身/み]を[包/つつ]\\nんだ[女性/じょせい][隊員/たいいん]のこと。しっとりおしとやかな[性格/せいかく]のヒロインキャラのポジションである。",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

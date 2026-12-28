@@ -1,0 +1,123 @@
+{
+ "source": "sep/TTP/psp/ttp/call/cmn_a14_04.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "cmn_a14_04.bin:0000c0",
+   "offset": 336,
+   "size": 20,
+   "ptr": 192,
+   "form": "nul",
+   "jp": "ああ……キミか……。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:0000d0",
+   "offset": 357,
+   "size": 148,
+   "ptr": 208,
+   "form": "nul",
+   "jp": "……[怒/おこ]ってるように[見/み]えるでしょ。\nそうだよ。[怒/おこ]ってるの。[憤/いきどお]ってるの。\n[今日/きょう]、[駅前/えきまえ]でナンパされたわけ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:0000e0",
+   "offset": 506,
+   "size": 134,
+   "ptr": 224,
+   "form": "nul",
+   "jp": "まあね、[私/わたし]みたいなカワイイ[子/こ]をみたら\n[声/こえ]をかけたくなる[気持/きも]ちはすごいよくわかる。\nとってもよくわかるんだよ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:0000f0",
+   "offset": 641,
+   "size": 83,
+   "ptr": 240,
+   "form": "nul",
+   "jp": "でもね、こっちはね、\nそんなのにホイホイついていくほど、\n[暇/ひま]じゃないってーの！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:000100",
+   "offset": 725,
+   "size": 103,
+   "ptr": 256,
+   "form": "nul",
+   "jp": "[部活/ぶかつ]に[研究/けんきゅう]に[勉強/べんきょう]に\nやることたくさんあって[大変/たいへん]なんだから！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:000110",
+   "offset": 829,
+   "size": 111,
+   "ptr": 272,
+   "form": "nul",
+   "jp": "[自分/じぶん]が[暇/ひま]だから[他人/たにん]も[暇/ひま]だろうなんて\n[考/かんが]えが[浅/あさ]いにもほどがあるよ！",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:000120",
+   "offset": 941,
+   "size": 58,
+   "ptr": 288,
+   "form": "nul",
+   "jp": "……はあ、はあ。\n……[怒/おこ]ったらちょっとすっきりした。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:000130",
+   "offset": 1000,
+   "size": 12,
+   "ptr": 304,
+   "form": "nul",
+   "jp": "もういいや。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "cmn_a14_04.bin:000140",
+   "offset": 1013,
+   "size": 10,
+   "ptr": 320,
+   "form": "nul",
+   "jp": "おやすみ。",
+   "en": "",
+   "max": null,
+   "box": "phone_call",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

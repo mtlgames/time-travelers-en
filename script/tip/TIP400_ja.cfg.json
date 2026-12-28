@@ -1,0 +1,19 @@
+{
+ "source": "mem/psp/txt/tip/TIP400_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TIP400_ja.cfg.bin:000050",
+   "offset": 173,
+   "size": 181,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ずっとクールに[決/き]めていた[新道/しんどう]が、ここから[初/はじ]めて[自分/じぶん]の[感情/かんじょう]を[吐露/とろ]していきます。[大/だい][好/す]きなシーンです。\\n【[北島/きたじま]】",
+   "en": "",
+   "max": null,
+   "box": "tip",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

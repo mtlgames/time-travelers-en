@@ -1,0 +1,123 @@
+{
+ "source": "sep/R03/psp/script/lua/story03_16-17/R03Q_2160.qte",
+ "copies": [],
+ "entries": [
+  {
+   "id": "R03Q_2160.qte:0001ab",
+   "offset": 427,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2160.qte:0001bd",
+   "offset": 445,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2160.qte:0001cf",
+   "offset": 463,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ成功）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2160.qte:0001e1",
+   "offset": 481,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2160.qte:0001f3",
+   "offset": 499,
+   "size": 14,
+   "ptr": null,
+   "form": "literal",
+   "jp": "（ＱＴＥ失敗）",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "data",
+   "notes": "QTE result label"
+  },
+  {
+   "id": "R03Q_2160.qte:0005fe",
+   "offset": 1534,
+   "size": 20,
+   "ptr": null,
+   "form": "literal",
+   "jp": "リアルライスヒーロー",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2160.qte:000616",
+   "offset": 1558,
+   "size": 20,
+   "ptr": null,
+   "form": "literal",
+   "jp": "リアルワイフヒーロー",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2160.qte:00062e",
+   "offset": 1582,
+   "size": 20,
+   "ptr": null,
+   "form": "literal",
+   "jp": "リアルライフヒーロー",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  },
+  {
+   "id": "R03Q_2160.qte:000646",
+   "offset": 1606,
+   "size": 29,
+   "ptr": null,
+   "form": "literal",
+   "jp": "リア[充/じゅう]ライフヒーロー",
+   "en": "",
+   "max": null,
+   "box": "qte",
+   "status": "todo",
+   "notes": "self.m_qte_four:Start"
+  }
+ ]
+}

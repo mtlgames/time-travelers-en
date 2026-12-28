@@ -1,0 +1,32 @@
+{
+ "source": "mem/psp/txt/tutorial/TUTO011_ja.cfg.bin",
+ "copies": [],
+ "entries": [
+  {
+   "id": "TUTO011_ja.cfg.bin:000050",
+   "offset": 221,
+   "size": 97,
+   "ptr": 80,
+   "form": "nul",
+   "jp": "ああ……また[前回/ぜんかい]と[同/おな]じように、[刑事/けいじ]さん\\nを[轢/ひ]いてしまいました。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TUTO011_ja.cfg.bin:000064",
+   "offset": 319,
+   "size": 195,
+   "ptr": 100,
+   "form": "nul",
+   "jp": "もう[一度/いちど]、[時間/じかん]を[巻/ま]き[戻/もど]しましょう。[今度/こんど]\\nこそ[蔵元/くらもと]さんにちゃんと[注意/ちゅうい]するように\\n[私/わたし]の[行動/こうどう]を[選/えら]んでください。<I>",
+   "en": "",
+   "max": null,
+   "box": "tutorial",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

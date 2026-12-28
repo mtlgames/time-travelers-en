@@ -1,0 +1,21 @@
+{
+ "source": "mem/psp/script/lua/phone.lua",
+ "copies": [
+  "sep/TTP/psp/script/lua/phone.lua"
+ ],
+ "entries": [
+  {
+   "id": "phone.lua:000eea",
+   "offset": 3818,
+   "size": 17,
+   "ptr": null,
+   "form": "literal",
+   "jp": "セーブ[中/ちゅう]",
+   "en": "",
+   "max": null,
+   "box": "menu",
+   "status": "todo",
+   "notes": "vSaving:Msg_SetString"
+  }
+ ]
+}
