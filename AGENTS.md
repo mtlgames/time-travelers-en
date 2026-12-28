@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Unpack:   `python -X utf8 tools/unpack.py` (disc data into `work/extract/`; needs `requirements.txt`)
 - Smoke:    `python -X utf8 tools/smoke.py [ISO]` (cold boot to the title menu; boots the original while there is no build)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "2550 -;6 circle;240 -" --sheet` (never pipe it: the exit code is the result)
+- Debug:    `python -X utf8 tools/debug/warp.py go EVENT` | `string EVENT:INDEX` | `regen tools/debug/scenes.tsv` (no user saves needed)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 

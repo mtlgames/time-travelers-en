@@ -15,4 +15,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [disc.md](disc.md) | disc layout, PGD, CPK, XPCK, compression, EBOOT, growing files | unpacking verified; repacking not yet (phase 3) |
 | [text.md](text.md) | encoding, markup, cfg.bin/pck pointers, where every string lives, sizes | formats of cfg.bin verified; flo, scn, TTP layouts open |
 | [font.md](font.md) | XF fonts | table layout verified; glyph records open |
+| [debug.md](debug.md) | warp to any event, string viewer, play-data flags, controls | warps verified; time chart not reachable yet |
 | [graphics.md](graphics.md) | graphics-text survey | textures and movies listed; marker tour pending |
