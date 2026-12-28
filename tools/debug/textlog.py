@@ -4,12 +4,15 @@ A breakpoint there lists the strings of any run, and can put another string in t
     python -X utf8 tools/debug/textlog.py EVENT|STATE.ppst ROUTE [--iso PATH] [--shot OUT.png]
         print the strings a route shows, with the frame each was set
 
-From other tools: tap = Tap(game[, swap]); game.play(route); tap.seen = [(frame, bytes)]. swap(raw) returns the bytes to
+From other tools: tap = Tap(game[, swap]); game.play(route); tap.seen = [(frame, bytes)], tap.cut =
+the strings longer than their text object holds. swap(raw) returns the bytes to
 draw instead, or None to leave the text alone."""
 import argparse
 import base64
 from pathlib import Path
+import re
 import shutil
+import struct
 import sys
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -17,11 +20,13 @@ import warp  # noqa: E402
 
 SETTEXT = 0x089A53B8
 SCRATCH = 0x4000  # bytes below the stack pointer: free, the setter needs 0x460
+CAPACITY = 0x9A  # of the text object ($a0): it draws one character less than this and drops the rest
+MARKUP = re.compile(r"<[^>\n]*>|\[(?=[^\[\]/]*/[^\]]*\])|/[^\[\]/]*\]")
 
 
 class Tap:
     def __init__(self, game, swap=None):
-        self.game, self.swap, self.seen = game, swap, []
+        self.game, self.swap, self.seen, self.cut = game, swap, [], []
         game.run.ws.call("cpu.breakpoint.add", address=SETTEXT, enabled=True)
         game.run.run_to = self.run_to  # game.play() advances through this
 
@@ -53,6 +58,10 @@ class Tap:
             ws.call("cpu.setReg", name="a2", value=place)
             raw = new
         self.seen.append((self.game.frame, raw))
+        room, = struct.unpack("<H", ws.mem(regs["a0"] + CAPACITY, 2))
+        said = MARKUP.sub("", raw.decode("cp932", "replace"))
+        if len(said) >= room:
+            self.cut.append(f"{len(said)} characters, the text object holds {room - 1}: {said}")
 
 
 def main():

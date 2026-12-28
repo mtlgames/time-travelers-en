@@ -42,6 +42,8 @@ STAGES = {
                           "6 circle;600 -;6 up;90 -;6 circle;900 -"),
     "answers": ("intro", "20*{6 circle;600 -};6 circle;600 -;6*{6 circle;600 -}"),
     "home": ("answers", "48*{6 circle;600 -};6 cross;600 -"),
+    # the phone's own debug switches: every icon, mail, TIPS entry and diary page is there
+    "phone": ("home", "!lua _TTP_DEBUG=true;!lua _TTP_DEBUG_SELECT=true;!lua dbgMail=1;!lua dbgTips=1;!lua dbgDiary=1;10 -"),
 }
 LOCKS = {name: threading.Lock() for name in STAGES}
 

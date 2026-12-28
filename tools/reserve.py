@@ -35,6 +35,18 @@ FIELDS = {
 # A list title the game draws on one line: never broken. The widest original,
 # "2002年12月31日　　　カラオケボックスでの会話", is 324 px.
 ONE_LINE = {"zan_define.lua:000d36": 324}
+# Texts that run past in one row, whatever their length: the hints in the page headers (zan_base.lua, this.navi) and
+# Mikoto's status (zan_define.lua, this.string). A break would hang the rest below the bar. 127 characters at most (TICKER_ROOM).
+TICKERS = ((0x4C1, 0x77D), (0xA94, 0xA94), (0xDA4, 0x1D7B))
+TICKER_WIDTH, TICKER_ROOM = 9999, 128
+
+
+def one_line(key):
+    """The width of a text the game never breaks, or None."""
+    name, _, at = key.partition(":")
+    if name == "zan_define.lua" and any(first <= int(at, 16) <= last for first, last in TICKERS):
+        return TICKER_WIDTH
+    return ONE_LINE.get(key)
 
 
 @functools.cache
@@ -52,5 +64,5 @@ def widest(key, group):
 
 def options(key, group):
     """The keyword arguments layout.rows and layout.problems take for a row."""
-    return {"reserve": widest(key, group), "one_line": ONE_LINE.get(key),
+    return {"reserve": widest(key, group), "one_line": one_line(key),
             "beside": layout.inset(key) if group == "tip_media" else None}

@@ -236,7 +236,7 @@ def main():
                 for suffix, text, route, shown in steps:
                     back = view.background(kind, route)
                     shot = view.show(kind, text, route)
-                    shot.save(shots / f"{e['id'].replace(':', '_')}{suffix}.png")
+                    shot.save(shots / f"{re.sub('[:?]', '_', e['id'])}{suffix}.png")
                     problems.append(check(shot, back, shown, e))
                 result = [key, "; ".join(p for p in problems if p)]
             except Exception as error:  # a dead emulator: start a new one, try the line once more

@@ -5,6 +5,7 @@ import re
 import struct
 
 import layout
+import reserve
 
 PHONE = "sep/TTP/psp/script/lua/phone/"
 MENU = "mem/psp/script/lua/menu/"
@@ -31,6 +32,13 @@ def phone_dates(data):
     data = sub(data, rb"s2=zanEnToEm\(y\)\.\.[^;]*;", rb's2=mo.."/"..d.."/"..y..".";', 2, name)
     data = sub(data, rb"t2=zanEnToEm\(y\);", rb"t2=y;", 2, name)
     return sub(data, rb"s2=zanEnToEm\(y\);", rb"s2=y;", 2, name)
+
+
+def tickers(data, names, count, name):
+    """The text objects of the one-row tickers hold 63 characters and drop the rest: "Mikoto is competing in the
+    Inter-High qualifiers in the Science Club room." has 74."""
+    return sub(data, rb"(this\.(?:" + names + rb")=this\.env:Text_Create\([^,]+,)64,",
+               rb"\g<1>%d," % reserve.TICKER_ROOM, count, name)
 
 
 def birthday(data):
@@ -133,7 +141,8 @@ def code(changes, read, english, log=None):
              if key.startswith("menu_outline.lua:") and int(key.split(":")[1], 16) < 0x1500]
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
     for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", phone_dates),
-                        (PHONE + "zan_flowb.lua", birthday),
+                        (PHONE + "zan_flowb.lua", lambda d: tickers(birthday(d), rb"txt\[i0\]", 1, "zan_flowb.lua")),
+                        (PHONE + "zan_base.lua", lambda d: tickers(d, rb"helpObj|help2Obj", 2, "zan_base.lua")),
                         (MENU + "menu_outline.lua", lambda d: recap(d, names)),
                         (MENU + "menu_tip.lua", lambda d: tips(d, "menu_tip.lua")),
                         (MENU + "menu_tipslist4.lua", lambda d: tips(d, "menu_tipslist4.lua")),
