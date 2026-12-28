@@ -161,7 +161,8 @@ def direct(data, rows, log=None):
 
 
 def rewrite(path, data, rows, log=None):
-    """Rewalk every pointer table and verify every edited reference, including aliases."""
+    """Rewalk every pointer table and verify every edited reference, including aliases.
+    log: for the files written in place (the program, the chart), see direct."""
     file = Path(path)
     if file.suffix == ".pck":
         out = bundle(data, {e["ptr"]: r for e, r in rows})
@@ -177,10 +178,10 @@ def rewrite(path, data, rows, log=None):
         out = config(data, {e["ptr"]: r for e, r in rows})
         spans = pools.config(out, "cfg")
     elif file.suffix == ".flo":
-        out = direct(data, rows)
+        out = direct(data, rows, log)
         spans = pools.chart(out)
     else:
-        return direct(data, rows, log if file.name == "EBOOT.ELF" else None)
+        return direct(data, rows, log)
     expected = [(e["ptr"], r) for e, r in rows]
     actual = [(s.ptr, out[s.offset:s.offset + s.size]) for s in spans]
     if file.suffix == ".pck":

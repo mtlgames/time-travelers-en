@@ -243,7 +243,22 @@ def merge(new, overwrite):
     SHARED_MERGE(full, overwrite)
 
 
+def composed(entries):
+    """Every row the build inserts against its box, rows without English of their own (？？？, symbol runs) too."""
+    return [f"{i}: {p}" for i, e in entries.items()
+            if marker.group(e["_row"]) and not marker.unused(e["_row"]) and not needs_english(e)
+            for p in gametext.composed_problems(e["_row"])]
+
+
+def check_all(entries, terms, strict):
+    status = SHARED_CHECK_ALL(entries, terms, strict)
+    bad = composed(entries)
+    print(f"composed rows: {len(bad)} problems", *bad[:200], sep="\n")
+    return 1 if status or bad else 0
+
+
 SHARED_PROBLEMS, SHARED_CHAPTERS, SHARED_MERGE = core.problems, core.chapters, core.merge
+SHARED_CHECK_ALL, core.check_all = core.check_all, check_all
 core.TOKEN = re.compile(r"<[^>\n]*>")
 core.FREE = {"\\n"}
 core.VARIABLE = r"%[sd]"

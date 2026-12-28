@@ -85,3 +85,37 @@ def compose(entry, en):
     if file == "EBOOT.ELF" or file.endswith((".bin", ".scn")) and not file.endswith(".cfg.bin"):
         return text  # C strings hold real line breaks
     return text.replace("\n", "\\\\n" if entry["form"] == "char" else "\\n")
+
+
+def shown(entry):
+    """The rows of the composed string that count against the box: what the player sees, without the speaker cue, the
+    narration mark, the stop list's number and the picture's indent."""
+    group = marker.group(entry)
+    text = RESOURCE.sub("", compose(entry, entry["en"])).replace("\\\\n", "\n").replace("\\n", "\n")
+    if group == "event" and "「" in text:
+        text = text.split("「", 1)[1].removesuffix("」")
+    elif group == "narration":
+        text = text.lstrip("＊")
+    elif group == "stop_list":
+        text = text.partition("　")[2]
+    elif group == "phone_tips_title":
+        text = text.replace("$\n", "$").replace("$", "\n")  # two titles, drawn apart
+    rows = text.split("\n")
+    if group == "tip_media":
+        rows = [r.removeprefix(layout.INSET) for r in rows]
+    return rows
+
+
+def composed_problems(entry):
+    """What does not fit in the string as inserted, automatic text included, with every variable at its widest."""
+    group = marker.group(entry)
+    options = reserve.options(entry["id"], group)
+    rows = shown(entry)
+    most = 1 if options["one_line"] else layout.ROWS.get(group)
+    bad = [f"composed: {len(rows)} rows, the box holds {most}"] if most and len(rows) > most else []
+    marked = layout.mark("\n".join(rows), options["reserve"])[0].split("\n")
+    for i, row in enumerate(marked):
+        limit = options["one_line"] or layout.room(group, i)
+        if (n := layout.pixels(row, group, options["reserve"])) > limit:
+            bad.append(f"composed: row {i + 1} is {n} px, the limit is {limit}: {rows[i]!r}")
+    return bad

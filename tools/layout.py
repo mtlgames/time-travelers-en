@@ -26,6 +26,8 @@ ROWS = {"event": 3, "narration": 2, "choice": 1, "chart": 1, "stop_list": 1, "en
 # tip_category: gfx/listmenus.tsv moves the opening bracket, menu_tip.lua's centre moves with it. staffroll: 480 px screen, centred.
 WIDER = {"outline_chapter": 200, "tip_category": 65, "staffroll": 460}
 VARIABLE = re.compile(r"%[sd]")
+GLYPH = re.compile(r"<[^>\n]*>|.")  # a control code stays whole when a symbol run is split
+WORD = re.compile("[A-Za-z0-9]")
 SLOT = 0xE000  # a variable while its row is being broken: one private-use character per field
 # The build (menu_staffroll.lua) scales a staff-roll row wider than 460 px down to 460, at most to STAFF_MIN of its size.
 STAFF_MIN = 0.8
@@ -87,7 +89,22 @@ def fill(words, group, limit, reserve=()):
             rows.append(word)
         else:
             rows[-1] = joined
+        # A run of symbols has no words to keep whole (Mezaki's gibberish): it breaks between any two glyphs.
+        while pixels(rows[-1], group, reserve) > limit(len(rows) - 1) and symbols(rows[-1]):
+            glyphs = GLYPH.findall(rows[-1])
+            fits = 1
+            while fits < len(glyphs) and pixels("".join(glyphs[:fits + 1]), group, reserve) <= limit(len(rows) - 1):
+                fits += 1
+            if fits == len(glyphs):
+                break
+            rows[-1:] = ["".join(glyphs[:fits]), "".join(glyphs[fits:])]
     return rows
+
+
+def symbols(row):
+    """One unit without a letter or digit; control codes aside."""
+    said = CODE.sub("", row)
+    return " " not in said and not WORD.search(said)
 
 
 def units(paragraph):
@@ -151,15 +168,21 @@ def capacity(group):
     return int(sum(room(group, i) for i in range(count)) / 8.4 * (0.93 if count > 1 else 1))
 
 
-def advances():
-    import latin
-    fonts = latin.fonts(Path(__file__).resolve().parents[1] / "work/extract")
+def measure(fonts):
+    """{face: {character: pixels}} of the fonts {path: bytes} the English disc carries."""
     out = {}
     for name, path in (("normal", "umd/psp/fnt/nrm_main.xf"), ("phone", "mem/psp/fnt/ttp_main.xf"),
                        ("staff", "mem/psp/fnt/staffroll.xf")):
         font = widths.advances(fonts[path])
         out[name] = {c: font[c] for c in [*map(chr, range(32, 127)), *EXTRA] if c in font}
-        print(name, len(out[name]), "missing", [c for c in EXTRA if c not in font])
+    return out
+
+
+def advances():
+    import latin
+    out = measure(latin.fonts(Path(__file__).resolve().parents[1] / "work/extract"))
+    for name, font in out.items():
+        print(name, len(font), "missing", [c for c in EXTRA if c not in font])
     ADVANCES.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 

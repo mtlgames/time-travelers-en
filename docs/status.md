@@ -9,15 +9,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Seen on the English disc:** it boots; all 67 debug scenes are reached
   (`warp.py regen tools/debug/scenes.tsv --iso build/time_travelers_en.iso --out work/qa/build/scenes --jobs 3`).
   Contact sheets were looked at for some of them only; this was not visual QA.
-- **Phase 7 review** (`.harness/reviews/time-travelers-en-phase7.md`): the five Important findings are fixed. The gate
-  now also reads the program back from the disc (`tools/eboot_ranges.txt`: add a range with each new EBOOT patch),
-  checks the ISO around the replaced files, pins the changed Lua code lines (`tools/code_edits.txt`;
-  `python -X utf8 tools/disc_check.py pin` after a patch or a change to the text the patches carry) and fails on
-  unlisted Japanese (`tools/jp_known.tsv`). `%s`/`%d` widths are in `tools/reserve.py`.
-- **Two Minor findings of that review, open:** TIPS beside a picture are not balanced, so `TIP011` 000050 ends on "sky."
-  alone and `TIP113` 000050 on "out." (`batches_core.stub` is switched off in `tools/batches.py`); `C05A_0060:8` row 1
-  and `H04A_3120:32` row 2 are exactly 320 px before a stored break, where the game might add a break of its own (not
-  seen in game).
+- **Phase 7 reviews** (`.harness/reviews/time-travelers-en-phase7*.md`): the Important findings of both rounds are fixed.
+  The gate reads the program back from the disc (`tools/eboot_ranges.txt`: add a range with each new EBOOT patch),
+  checks the ISO around the replaced files, compares the flow chart's title slots with its write log, pins the changed
+  Lua code lines (`tools/code_edits.txt`; `python -X utf8 tools/disc_check.py pin` after a patch or a change to the text
+  the patches carry) and fails on unlisted Japanese (`tools/jp_known.tsv`, one row per use: after a change that moves a
+  record, pointer or Lua line, move its row and check the reason still holds). `%s`/`%d` widths are in
+  `tools/reserve.py`. `batches.py lint` also measures every composed row, automatic ones included; a run of symbols
+  wider than its box breaks between glyphs.
+- **Two Minor findings, open (both reviews):** TIPS beside a picture are not balanced, so `TIP011` 000050 ends on "sky."
+  alone and `TIP113` 000050 on "out." (`batches_core.stub` is switched off in `tools/batches.py`); rows exactly at the
+  limit before a stored break (`C05A_0060:8` row 1, `H04A_3120:32` row 2, `S04A_1000:16` row 1; the first rows of
+  `zan_define.lua:001ec5` and `001f59` at 330 px), where the game might add a break of its own (not seen in game).
 - **Text changes** make reviews stale (`tools/phase6.py` then fails on review coverage): the steps are in the docstring of
   `tools/review.py`.
 - **Earlier phases:** debug tool `tools/debug/warp.py` + `scenes.tsv`; boxes `tools/marker.py`, `docs/boxes.tsv`,

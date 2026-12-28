@@ -43,14 +43,23 @@ def members(data):
     return out
 
 
-def compare_archive(label, old, new, changes, code, nested=None):
+def compare_archive(label, old, new, changes, code, charts, nested=None):
     """Every member equals the original unless it is in changes; then it equals the change. code: the changed code
-    lines of every Lua member are added to it."""
+    lines of every Lua member are added to it. charts: {path: writes} of the flow charts, which are also compared
+    with the original record by record; a checked one is taken out."""
     a, b = members(old), members(new)
     bad = [f"{label}: members differ in name: {sorted(a.keys() ^ b.keys())[:5]}"] if a.keys() != b.keys() else []
     for name in a.keys() & b.keys():
         if nested and name in nested:
-            bad += compare_archive(f"{label}/{name}", a[name], b[name], nested[name], code)
+            bad += compare_archive(f"{label}/{name}", a[name], b[name], nested[name], code, charts)
+        elif name.endswith(".flo") and b[name] != a[name]:
+            writes = charts.pop(f"{label}/{name}", None)
+            if writes is None:
+                bad.append(f"{label}/{name}: a changed chart without a write log")
+            else:
+                bad += disc_check.chart_problems(f"{label}/{name}", a[name], b[name], writes)
+            if b[name] != changes.get(name):
+                bad.append(f"{label}/{name}: not the built file")
         elif b[name] != changes.get(name, a[name]):
             bad.append(f"{label}/{name}: {'not the built file' if name in changes else 'changed, not meant to'}")
         elif b[name] != a[name] and name.endswith((".lua", ".qte")):
@@ -113,8 +122,9 @@ def program_outside(built, changes, log):
     return bad
 
 
-def outside(built, changes):
+def outside(built, changes, charts):
     """Problems with what the build changed, the program aside."""
+    unchecked = dict(charts)
     by_group = {}
     for path, data in changes.items():
         if path != "EBOOT.ELF":
@@ -123,14 +133,23 @@ def outside(built, changes):
     bad = disc_check.image_problems(ORIGINAL, built, {edited_disc.UMD, edited_disc.DNS, edited_disc.BOOT})
     code = []
     bad += compare_archive("umd", disc_file(ORIGINAL, edited_disc.UMD), disc_file(built, edited_disc.UMD),
-                           by_group.pop("umd", {}), code)
+                           by_group.pop("umd", {}), code, unchecked)
     mem = by_group.pop("mem", {})
     nested = {"psp/cpk/separate/" + Path(g).name + ".cpk": files for g, files in by_group.items()}
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         a = install(disc_file(ORIGINAL, edited_disc.DNS), tmp)
         b = install(disc_file(built, edited_disc.DNS), tmp)
-    return bad + compare_archive("mem", a, b, mem, code, nested) + pinned_problems(code)
+    bad += compare_archive("mem", a, b, mem, code, unchecked, nested) + pinned_problems(code)
+    return bad + [f"{name}: the chart was not found changed on the disc" for name in unchecked]
+
+
+def advance_problems(built):
+    """The widths every row was measured with are those of the fonts the disc carries."""
+    fonts = {name: data for name, data in built.items() if name.endswith(".xf")}
+    measured = layout.measure(fonts)
+    return [f"advances: tools/advances.json {face} is not the built font's (tools/layout.py advances)"
+            for face, font in measured.items() if layout.tables()[face] != font]
 
 
 def dialog_problems(built):
@@ -175,10 +194,11 @@ def report(name, bad):
 def main():
     failed = run("tests, script check and lint", "tools/check.py")
     failed |= report("polish", unticked())
-    log = []
-    changes = translate.build(log=log)
+    log, charts = [], {}
+    changes = translate.build(log=log, charts=charts)
     failed |= report("program", program_outside(translate.ISO, changes, log))
-    failed |= report("disc", outside(translate.ISO, changes))
+    failed |= report("disc", outside(translate.ISO, changes, charts))
+    failed |= report("advances", advance_problems(changes))
     failed |= report("dialogs", dialog_problems(changes))
     failed |= report("japanese", jp_scan.problems(jp_scan.found(changes), jp_scan.known()))
     failed |= run("smoke", "tools/smoke.py", str(translate.ISO))

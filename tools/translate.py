@@ -60,8 +60,9 @@ def english(entry):
     return text
 
 
-def texts(log=None):
-    """({path: bytes} of every file with text, {id: English as inserted}). log: see insert.direct."""
+def texts(log=None, charts=None):
+    """({path: bytes} of every file with text, {id: English as inserted}). log: the EBOOT writes, charts: {path: writes}
+    of each flow chart (see insert.direct)."""
     changes, said = {}, {}
     for path in sorted(Path("script").rglob("*.json")):
         bank = json.loads(path.read_bytes())
@@ -84,13 +85,18 @@ def texts(log=None):
                           if marker.group(e) in layout.PAGE else [raw]) for e, raw in rows]
                 changes[name] = insert.pages(data, table[1], split)
             else:
-                changes[name] = insert.rewrite(name, data, rows, log)
+                writes = None
+                if name == "EBOOT.ELF":
+                    writes = log
+                elif name.endswith(".flo") and charts is not None:
+                    writes = charts.setdefault(name, [])
+                changes[name] = insert.rewrite(name, data, rows, writes)
     return changes, said
 
 
-def files(movies=True, log=None):
-    """{path: bytes} of everything the English disc changes. log: the EBOOT writes (see insert.direct)."""
-    changes, said = texts(log)
+def files(movies=True, log=None, charts=None):
+    """{path: bytes} of everything the English disc changes. log, charts: see texts."""
+    changes, said = texts(log, charts)
     patches.code(changes, lambda name: (DATA / name).read_bytes(), said, log)
     for name, data in latin.fonts(DATA).items():
         changes[name] = data
@@ -105,9 +111,9 @@ def files(movies=True, log=None):
     return changes
 
 
-def build(output=ISO, movies=True, log=None):
+def build(output=ISO, movies=True, log=None, charts=None):
     check_rom.check()
-    changes = files(movies, log)
+    changes = files(movies, log, charts)
     WORK.mkdir(parents=True, exist_ok=True)
     print(len(changes), "files changed", flush=True)
     edited_disc.build(DATA, WORK, changes, output)

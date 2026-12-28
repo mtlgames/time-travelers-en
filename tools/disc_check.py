@@ -13,11 +13,13 @@ import sys
 import disc
 import romdiff
 import text_literals
+import text_pools
 
 ROOT = Path(__file__).resolve().parents[1]
 RANGES = ROOT / "tools/eboot_ranges.txt"
 PINNED = ROOT / "tools/code_edits.txt"
 CHUNK = 1 << 20
+CHART_TITLE = 92  # bytes of a chart record's title slot
 
 
 def ranges():
@@ -37,6 +39,17 @@ def program_problems(original, built, allowed, writes):
     bad += [f"program, against the write log: {e}" for e in romdiff.check(original, built, [], writes)[0]]
     bad += [f"program: the write of {by} at {at:#x} leaves the allowed ranges" for at, old, _, by in writes
             if not any(r.start <= at and at + len(old) <= r.stop for r in allowed)]
+    return bad
+
+
+def chart_problems(name, original, built, writes):
+    """A flow chart is written in place: only the title slots of the original's records may differ (the event id starts
+    right after), and only by the logged writes."""
+    if len(original) != len(built):
+        return [f"{name}: {len(built)} bytes, the original has {len(original)}"]
+    slots = [range(s.offset, s.offset + CHART_TITLE) for s in text_pools.chart(original)]
+    bad = [f"{name}, outside the title slots: {e}" for e in romdiff.check(original, built, slots, [])[0]]
+    bad += [f"{name}, against the write log: {e}" for e in romdiff.check(original, built, [], writes)[0]]
     return bad
 
 

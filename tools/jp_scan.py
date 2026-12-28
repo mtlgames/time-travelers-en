@@ -5,9 +5,9 @@ banks (cfg.bin, event .pck, chart, scenario, TT Phone calls and tables), and eve
 sections, kanji-only ones too. Not scanned: textures and movies (gfx.py, movie.py), lip-sync .pck, .stb animation
 scripts and ttp/table/event.bin (schedule numbers).
 
-tools/jp_known.tsv lists every confirmed exception, one row per file and string: file, the string as JSON, why it stays.
-The program's rows name the offset too (EBOOT.ELF@hex). A run that is not listed fails, and so does a row that no longer
-matches anything."""
+tools/jp_known.tsv lists every confirmed exception, one row per occurrence: file (its path in the archives), where in it
+(the field, pointer, record or line that uses the string), the string as JSON, why it stays. A second use of the same
+text is another occurrence. An occurrence that is not listed fails, and so does a row that no longer matches."""
 import json
 from pathlib import Path
 import re
@@ -34,24 +34,46 @@ def pool(data):
     return split(data[start:start + size])
 
 
+def config(data):
+    """[(where, string)] of a cfg.bin: every field that uses a string, then the strings of the pool no field uses."""
+    start, = struct.unpack_from("<I", data, 4)
+    out, used = [], set()
+    for _, pos, values in cfgbin.fields(data):
+        for i, (kind, value) in enumerate(values):
+            if kind == 0 and value != -1:
+                used.add(cfgbin.string(data, start, value))
+                out.append((f"field {pos + 4 * i:#x}", cfgbin.string(data, start, value)))
+    return out + [(f"unused {i}", raw) for i, raw in enumerate(pool(data)) if raw not in used]
+
+
 def strings(name, data):
-    """The raw strings of one file."""
+    """[(where, raw string)] of one file."""
     if name.endswith((".lua", ".qte")):
-        out = []
+        out, on_line = [], {}
         for s in text_literals.lua(data, Path(name)):
             raw = data[s.offset:s.offset + s.size]
-            out.append(text_literals.char_bytes(raw) if s.form == "char" else raw)
+            line = data.count(b"\n", 0, s.offset) + 1
+            on_line[line] = on_line.get(line, 0) + 1
+            out.append((f"line {line} string {on_line[line]}",
+                        text_literals.char_bytes(raw) if s.form == "char" else raw))
         return out
     if name.endswith(".cfg.bin"):
-        return pool(data)
+        return config(data)
     if name.endswith(".pck"):
-        return [x for _, m in cfgbin.pck_split(data) for x in pool(m[4 + 4 * struct.unpack_from("<H", m, 2)[0]:])]
+        return [(f"{key:08x} {where}", raw) for key, m in cfgbin.pck_split(data)
+                for where, raw in config(m[4 + 4 * struct.unpack_from("<H", m, 2)[0]:])]
     if name.endswith(".flo"):
-        return [data[s.offset:s.offset + s.size] for s in pools.chart(data)]
+        first = pools.u32(data, 16)
+        return [(f"record {(s.offset - first) // 512}", data[s.offset:s.offset + s.size]) for s in pools.chart(data)]
     if name.endswith(".scn"):
-        return split(data[pools.u32(data, 48):])
-    spans = pools.call(data) if "/ttp/call/" in name else pools.phone_table(data, Path(name).stem)
-    return [data[s.offset:s.offset + s.size] for s in spans]
+        spans = pools.scenario(data)
+    else:
+        spans = pools.call(data) if "/ttp/call/" in name else pools.phone_table(data, Path(name).stem)
+    out, uses = [], {}
+    for s in spans:
+        uses[s.ptr] = uses.get(s.ptr, 0) + 1  # one pointer leads to a whole group of choices
+        out.append((f"pointer {s.ptr:#x} string {uses[s.ptr]}", data[s.offset:s.offset + s.size]))
+    return out
 
 
 def wanted(name):
@@ -85,17 +107,24 @@ def program(elf):
 
 
 def found(changes):
-    """{(file, text)} of every Japanese string in the build. changes: {path: bytes} of what the build changed."""
-    out = {(f"EBOOT.ELF@{at:06x}", text) for at, text in program(changes["EBOOT.ELF"])}
+    """{(file, where, text)} of every use of a Japanese string in the build. changes: {path: bytes} of what the build
+    changed."""
+    out = {("EBOOT.ELF", f"{at:#x}", text) for at, text in program(changes["EBOOT.ELF"])}
     for top in ("mem", "sep", "umd"):
         for path in (DATA / top).rglob("*"):
             name = path.relative_to(DATA).as_posix()
-            if not path.is_file() or not wanted(name):
-                continue
-            for raw in strings(name, changes.get(name) or path.read_bytes()):
-                text = raw.decode("cp932", "replace")
-                if JAPANESE.search(text):
-                    out.add((path.name, text))
+            if path.is_file() and wanted(name):
+                out |= occurrences(name, changes.get(name) or path.read_bytes())
+    return out
+
+
+def occurrences(name, data):
+    """{(file, where, text)} of the Japanese one file uses."""
+    out = set()
+    for where, raw in strings(name, data):
+        text = raw.decode("cp932", "replace")
+        if JAPANESE.search(text):
+            out.add((name, where, text))
     return out
 
 
@@ -103,13 +132,14 @@ def known():
     out = {}
     for line in KNOWN.read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#"):
-            file, text, reason = line.split("\t")
+            file, where, text, reason = line.split("\t")
             if not reason.strip():
-                raise ValueError(f"jp_known.tsv: {file}: no reason")
-            out[file, json.loads(text)] = reason
+                raise ValueError(f"jp_known.tsv: {file} {where}: no reason")
+            out[file, where, json.loads(text)] = reason
     return out
 
 
 def problems(hits, listed):
-    return ([f"Japanese left: {file} {text!r}" for file, text in sorted(hits - listed.keys())]
-            + [f"jp_known.tsv: {file} {text!r} is not in the build any more" for file, text in sorted(listed.keys() - hits)])
+    return ([f"Japanese left: {file} {where} {text!r}" for file, where, text in sorted(hits - listed.keys())]
+            + [f"jp_known.tsv: {file} {where} {text!r} is not in the build any more"
+               for file, where, text in sorted(listed.keys() - hits)])

@@ -104,9 +104,11 @@ def test_the_date_is_reserved_before_the_rows_are_broken():
 
 
 def test_japanese_left_is_listed_or_fails():
-    listed = {("a.lua", "開く"): "log line"}
-    assert jp_scan.problems({("a.lua", "開く")}, listed) == []
-    assert len(jp_scan.problems({("a.lua", "閉じる")}, listed)) == 2
+    listed = {("a.lua", "line 1 string 1", "開く"): "log line"}
+    assert jp_scan.problems({("a.lua", "line 1 string 1", "開く")}, listed) == []
+    assert len(jp_scan.problems({("a.lua", "line 1 string 1", "閉じる")}, listed)) == 2
+    again = {("a.lua", "line 1 string 1", "開く"), ("a.lua", "line 2 string 1", "開く")}
+    assert len(jp_scan.problems(again, listed)) == 1
     elf = bytearray(160)  # one allocated data section holding a kanji-only string
     struct.pack_into("<I", elf, 32, 52)
     struct.pack_into("<HH", elf, 46, 40, 1)
@@ -114,3 +116,52 @@ def test_japanese_left_is_listed_or_fails():
     elf[100:105] = "朝食".encode("cp932") + b"\0"
     assert jp_scan.program(bytes(elf)) == [(100, "朝食")]
     assert all(reason for reason in jp_scan.known().values())
+
+
+def diary(title, page):
+    """A TT Phone diary table of one day: its title at pointer 0x14, its one page at 0x30."""
+    strings = [s.encode("cp932") + b"\0" for s in (title, page)]
+    start = 16 + 32 + 4
+    head = b"TTP_DIAR" + struct.pack("<II", 1, 16) + struct.pack("<8I", 0, start, 48, 1, 0, 0, 0, 0)
+    return head + struct.pack("<I", start + len(strings[0])) + b"".join(strings)
+
+
+def test_an_unused_title_does_not_excuse_the_same_text_on_a_page():
+    name = "mem/psp/txt/ttp/table/diary.bin"
+    title = "1月1日の日記"
+    listed = {(name, "pointer 0x14 string 1", title): "stored title, never drawn"}
+    assert jp_scan.problems(jp_scan.occurrences(name, diary(title, "Page")), listed) == []
+    found = jp_scan.problems(jp_scan.occurrences(name, diary(title, title)), listed)
+    assert found == [f"Japanese left: {name} pointer 0x30 string 1 {title!r}"]
+
+
+def chart(title):
+    """A flow chart of one 512-byte record: title slot, then the event id."""
+    record = title.ljust(92, b"\0") + b"P01A_0000".ljust(420, b"\0")
+    return bytes(12) + struct.pack("<III", 1, 24, 24 + 512) + record
+
+
+def test_a_chart_changes_only_its_title_slots_by_logged_writes():
+    original, built = chart(b"old title"), bytearray(chart(b"new"))
+    writes = [(24, original[24:34], bytes(built[24:34]), "title")]
+    assert disc_check.chart_problems("tt1.flo", original, bytes(built), writes) == []
+    built[24 + 92 + 2] = ord("2")  # the event id the title belongs to
+    found = disc_check.chart_problems("tt1.flo", original, bytes(built), writes)
+    assert any("outside the title slots" in f for f in found) and any("write log" in f for f in found)
+    built = bytearray(chart(b"new"))
+    built[24 + 50] = 1  # inside the slot, but nobody wrote it
+    assert any("write log" in f for f in disc_check.chart_problems("tt1.flo", original, bytes(built), writes))
+
+
+@pytest.mark.parametrize("key", ["S04B_0150:11", "S04B_1100a:1", "S04B_1100a:8", "S04B_1100:7"])
+def test_symbol_runs_break_into_rows_that_fit(key):
+    entry = ENTRIES[key]
+    rows = gametext.shown(entry)
+    assert len(rows) == 2 and gametext.composed_problems(entry) == []
+    assert all(layout.pixels(r, "event") <= 320 for r in rows)
+    assert "".join(rows) == gametext.automatic(gametext.view(entry)["jp"])
+
+
+def test_composed_rows_without_english_are_checked(monkeypatch):
+    monkeypatch.setattr(layout, "symbols", lambda row: False)  # the breaker as it was
+    assert any("limit is 320" in p for p in gametext.composed_problems(ENTRIES["S04B_1100a:1"]))
