@@ -59,3 +59,11 @@
 - `references/emulator-qa.md` A full disk leaves zero-byte shots that a "done" list still counts: look for tiny PNGs after a tour, and check free space before a build.
 - `scripts/vqa.py` with codex starts every MCP server of the codex settings per call: 12 jobs took all 20 threads and stopped the emulators. Put a `codex` wrapper with `-c mcp_servers.NAME.enabled=false` first on PATH.
 - `references/graphics.md` §Survey: zoomed pictures of a glossary (TIPS) need their own look; a snack wrapper with the brand in Japanese was missed until the review of phase 8.
+- `scripts/vqa.py` waits for ever when a child of one codex call keeps the pipe open after the answer is written, and writes no verdict file at all. The answers are in `vqa_raw/`; a time limit per call and a verdict file per finished chunk would help. Both codex traps are solved here by `tools/codex/` (first on PATH: no MCP servers, output to a file, a time limit).
+- `references/emulator-qa.md` §Visual QA: a one-shot-a-second tour misses pictures shown for a quarter second. Search each redrawn picture in the shots of its scene (template match) and film the misses frame by frame.
+- `references/emulator-qa.md` A stage saved a fixed number of frames after a random wait (a phone that rings) is right by luck. Wait for the event itself (the text being set), then step back.
+- `references/graphics.md` §Survey: start from a list of every folder that holds textures, with counts, and tick each one off. Two folders (324 story stills, 412 chart pictures) were never in the survey, and no gate can notice that. A survey's "stays as scenery" list needs a second look too: the banner over a joke ending sat in it.
+- `references/graphics.md` §Survey: a reviewer misses small writing at 50 textures a sheet; 12 to 36 a sheet found it.
+- `references/graphics.md` §Edit: PIL's `rotate` defaults to NEAREST: pass BICUBIC for slanted lettering, or it comes out ragged.
+- `references/graphics.md` §Edit: identical copies of a texture can sit in archives with different sprite cells; English that fits one file is cut in the other. Compare the cells of every copy (`tools/debug/cutcells.py`).
+- `references/pipeline.md` Run the build's own gate before the tours, not after: a late fix in the gate changes the image and every film is old.

@@ -22,7 +22,8 @@ tried before a smaller size), fill=RRGGBB[AA] or top:bottom gradient, stroke=WID
 shadow=DX,DY:RRGGBB[AA], align=l|c|r, valign=t|m|b, spacing, tracking, pad, skew (0.2 = slanted), xscale, rot=DEGREES
 (clockwise, any angle), opacity (0-1), wrap=1 (break lines to the width),
 clear=alpha (default) | none | fill:RRGGBB[AA] | rows | cols (each row or column takes the pixel just outside the rect) |
-inpaint[:LEVEL] (light letters over art; LEVEL = least brightness of a letter, default 170) | from:X,Y (copy that area).
+inpaint[:LEVEL] (light letters over art; LEVEL = least brightness of a letter, default 170) | from:X,Y (copy that area) |
+strokes:BY[,SPREAD[,WINDOW[,warm]]] (dark letters over art, see strokes()) | scan:N (a screen with scan lines, see scan()).
 """
 from concurrent.futures import ProcessPoolExecutor
 import fnmatch
@@ -211,9 +212,63 @@ def wipe(image, rect, how):
     elif kind == "inpaint":
         import typeset
         return typeset.inpaint(image, (x, y, x + w, y + h), white_min=int(value or 170))
+    elif kind == "strokes":
+        return strokes(image, rect, *value.split(","))
+    elif kind == "scan":
+        return scan(image, rect, int(value))
     elif kind != "none":
         raise ValueError(f"clear={how}")
     return image
+
+
+def strokes(image, rect, by, spread=1, window=21, warm=None):
+    """Repaint dark strokes drawn on paper: pixels `by` darker than the median of the `window` px around them (more than
+    twice as wide as a stroke), plus `spread` px, take the colours from around them. A negative `by`: light strokes, that
+    much brighter. warm: only brownish ones, on a bluish picture."""
+    import numpy as np
+    whole, side = image, int(window) + 8
+    corner = max(0, rect[0] - side), max(0, rect[1] - side)
+    image = whole.crop((*corner, min(whole.width, rect[0] + rect[2] + side), min(whole.height, rect[1] + rect[3] + side)))
+    x, y, w, h = rect[0] - corner[0], rect[1] - corner[1], *rect[2:]
+    colours = np.array(image).astype(float)
+    grey = image.convert("RGB").convert("L")
+    small = max(1, int(window) // 21)
+    around = grey.reduce(small).filter(ImageFilter.MedianFilter(21)).resize(grey.size, Image.BILINEAR)
+    darker = np.array(around).astype(int) - np.array(grey)
+    mask = darker > int(by) if int(by) > 0 else darker < int(by)
+    if warm:
+        mask &= colours[..., 0] >= colours[..., 2]
+    area = np.zeros(mask.shape, bool)
+    area[y:y + h, x:x + w] = True
+    mask &= area
+    sides = ((1, 0), (-1, 0), (1, 1), (-1, 1))
+    for _ in range(int(spread)):
+        mask = area & np.logical_or.reduce([mask] + [np.roll(mask, s, a) for s, a in sides])
+    known = ~mask
+    for _ in range(40):
+        near = [(np.roll(known, s, a), np.roll(colours, s, a)) for s, a in sides]
+        total = sum(k.astype(int) for k, _ in near)
+        new = mask & ~known & (total > 0)
+        colours[new] = (sum(v * k[..., None] for k, v in near)[new].T / total[new]).T
+        known = known | new
+    for _ in range(8):  # smooth the seams of the four fronts
+        colours[mask] = (sum(np.roll(colours, s, a) for s, a in sides) / 4)[mask]
+    whole = whole.copy()
+    whole.paste(Image.fromarray(colours.clip(0, 255).round().astype("uint8"), "RGBA"), corner)
+    return whole
+
+
+def scan(image, rect, period):
+    """Fill the rect from the rows just above and below it, line by line in a pattern of `period` rows (a screen)."""
+    import numpy as np
+    x, y, w, h = rect
+    out = np.array(image).astype(float)
+    part = out[:, x:x + w]
+    for row in range(y, y + h):
+        t = (row - y + 1) / (h + 1)
+        above, below = y - period + (row - y) % period, y + h + (row - y - h) % period
+        part[row] = part[above] * (1 - t) + part[below] * t
+    return Image.fromarray(out.clip(0, 255).round().astype("uint8"), "RGBA")
 
 
 def paint(image, rect, style, text):
@@ -241,7 +296,7 @@ def paint(image, rect, style, text):
     else:
         raise ValueError(f"needs {tw}x{th}, has {inner[0]}x{inner[1]} at {px} px")
     if turn:
-        made = made.rotate(-turn, expand=True)
+        made = made.rotate(-turn, Image.BICUBIC if turn % 90 else Image.NEAREST, expand=True)
     if "opacity" in style:
         made.putalpha(made.getchannel("A").point(lambda v: round(v * float(style["opacity"]))))
     across, down = style.get("align", "c"), style.get("valign", "m")

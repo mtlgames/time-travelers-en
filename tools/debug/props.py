@@ -1,9 +1,10 @@
 """Contact sheets of every different texture of the 3D models and maps: where Japanese that a player can read may hide.
 
-    python -X utf8 tools/debug/props.py [--out work/qa/props] [--data work/extract]
+    python -X utf8 tools/debug/props.py [--people] [--out work/qa/props] [--data work/extract]
 
 OUT/index.tsv: number, width, height, the files and picture names that hold the texture. OUT/sheets/props_NNN.png: labelled
-tiles, biggest textures first in their own sheets. Faces, clothes and other textures of people are left out (mc, mb, sb)."""
+tiles, biggest textures first in their own sheets. --people: the models of people instead (mc, mb, sb); their clothes and
+badges hold text too, and the camera closes in on one of them."""
 import argparse
 import collections
 import hashlib
@@ -19,10 +20,10 @@ import level5  # noqa: E402
 WIDE, HIGH = 1440, 1500
 
 
-def collect(data):
+def collect(data, kinds):
     """{hash: (image, [place])}; places are "file image"."""
     found, broken = {}, []
-    files = [p for kind in ("model/it", "map") for top in ("sep/*", "mem") for p in data.glob(f"{top}/psp/{kind}/**/*")]
+    files = [p for kind in kinds for top in ("sep/*", "mem") for p in data.glob(f"{top}/psp/{kind}/**/*")]
     for path in sorted(p for p in files if p.is_file()):
         try:
             pictures = [(name, level5.imgp(data)) for name, data in level5.textures(path.name, path.read_bytes())]
@@ -72,13 +73,15 @@ def sheets(numbered, out):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=ROOT / "work/qa/props")
+    ap.add_argument("--people", action="store_true")
+    ap.add_argument("--out", type=Path, help="default: work/qa/props, with --people work/qa/people")
     ap.add_argument("--data", type=Path, default=ROOT / "work/extract")
     a = ap.parse_args()
+    a.out = a.out or ROOT / "work/qa" / ("people" if a.people else "props")
     (a.out / "sheets").mkdir(parents=True, exist_ok=True)
     for old in (a.out / "sheets").glob("props_*.png"):
         old.unlink()
-    found, broken = collect(a.data)
+    found, broken = collect(a.data, ("model/mc", "model/mb", "model/sb") if a.people else ("model/it", "map"))
     pictures = sorted(found.values(), key=lambda f: (-f[0].height, f[1][0]))
     with (a.out / "index.tsv").open("w", encoding="utf-8", newline="\n") as f:
         for number, (picture, places) in enumerate(pictures):

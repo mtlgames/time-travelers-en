@@ -32,9 +32,17 @@ run it again. The build takes `gfx.edits()` and `movie.edits()`: both return {pa
 | tipart | `mem/psp/tip/tip0310, 0410, 0640, 0650, 1010, 1190, 1240, 1310, 1760, 1990, 2060, 2930, 3000` | diagram labels, magazine pages, goods lettering, a snack wrapper |
 | phoneui | `sep/TTP/psp/ttp/menu/*.xa` | labels, buttons, descriptions |
 | phonescreens | `ttp/call/sp_d0x/mail01-09a.xa` (11), `sp_m0x/op_window*.xc`, `telephone.xa`, `telop01/02.xa` | farewell mail, dialogs, web page, letter text |
+| flashbacks (phase 8) | `sep/*/psp/flashback`: `h05a_2030_c2`, `S02A_0000_c4`, `R03A_2310_c4`, `r06a_1030_c1/c2`, `R02A_1210_c1` (two pictures each, shown in turns); `telop/c04a_0000_c2` | the riddle, a child's sketchbook, a school book, writing on a photo, boxes of pens; the ticker of the terror alert (its rows run through as one: three in C04A_0000a, four in C04A_0230a from the copy `c04a_0230_c26` with other cells) |
+| chartpics (phase 8) | `mem/psp/menu/timechart/thumb_l`: `P01A_2130`, `R02A_1210`, `C02B_BadEnd_015`, `C05A_0040` | the stills of the Time Travel Chart whose text can be read |
+
+The first survey missed two whole folders, `flashback` (324 textures) and `menu/timechart` (412). Phase 8 therefore listed
+every texture folder of the disc and had each one read by a second reader, 12 to 36 pictures a sheet; at 50 a sheet small
+writing was missed. The rest of those folders holds only the emblem る, gravestones, papers and signs nobody can read.
 
 Two rows may not draw copies of one texture differently: the later one silently overwrote the English date card until
-`gfx.py check` learned to fail on it. The black banners with an orange edge (QTE commands) and the vertical viewer
+`gfx.py check` learned to fail on it. A copy in another archive may also cut other cells out of the same picture:
+`tools/debug/cutcells.py` lists those whose edges run through letters (what it lists today is cut like that in the
+original too, or is a portrait of the main menu). The black banners with an orange edge (QTE commands) and the vertical viewer
 comments look as in the original.
 
 No Japanese in `icon.xa`, `c05a_3000_c5`, `c05a_3010_c1` and `h03a_1120_c5_2`, which the first survey listed.
@@ -67,19 +75,27 @@ The other movies hold no Japanese: phase 8 went through all 87 in full-length sh
   the official logo (D5).
 - Scenery on 3D models and maps (`ttp/bg/*` signs and posters, `tip/*.xc` model skins): world art. Phase 8 surveyed the
   model and map textures under `sep/*/psp/{model,map}` (`tools/debug/props.py` lists them per event, 82 sheets): what a
-  close-up makes readable is redrawn in `gfx/props.tsv` (boards, slips, a banner, a letter, a watch, a caller's name).
-  The rest stays: street, shop and parking signs, blurred or unreadable small print, name badges, the crayon box, the
-  front of the résumé (only its blank back is filmed), the "る" emblem on Ressenti☆Man's helmet and belt, the "非" on
-  Koimura's shirt.
+  close-up makes readable is redrawn in `gfx/props.tsv` (boards, slips, two banners, a letter, a watch, a caller's name, the
+  newsroom sign; the last is a 32-bit texture without a palette, `level5.encode` writes both kinds).
+  The rest stays: street, shop and parking signs, the school's wall sign, blurred or unreadable small print, the crayon
+  box, the front of the résumé (only its blank back is filmed), the "る" emblem on Ressenti☆Man's helmet and belt.
+- Clothes of people (`props.py --people`, 315 textures): Koimura's shirt (非実在美少女LOVE, read out by the narration
+  while the camera closes in on it), Hayami's and Napa's badges and the plate on the loader are redrawn in
+  `gfx/props.tsv`. The 肉 drawn on a forehead stays: it is a joke about that character, and TIP 205 explains it. The
+  small copies for far away (`*_l_mdl`) keep the original letters, which are blurs there.
 - The red warning monitors inside `avant_title`: the picture already says SITUATION: OUT OF CONTROL.
 - Illegible fine print: newspaper and magazine columns, back covers (tip0310, tip1310, tip2060), blurred riddle backgrounds.
 - English-only art (opening credits, LOCK/UNLOCK, COUNT DOWN, THE END, fault screens).
 
-## To look at in the built game
+## Seen in the built game (phase 8)
 
-- Soft patches where Japanese was painted out: robot contest banner, Inuyama's card, tip0310 headline, tip1310 goods.
-- Hard to read by nature: idol magazine (tip1190/1240) and women's weekly (tip2060) cover lines; web page h03a_1120.
-- `r03a_0210_c3` blotches, `c03a_3240_c11` streaks, job captions longer than their rule, 10 px condensed labels, date glyphs
-  "12/25", countdown "In", idioms (s04b_0100) cell G.
-- Character select and chart: Japanese name cleared, Latin name left where it was, so the upper half is empty.
-- "View the ..." lines (Detective and Mikoto main menus), load prompt, save slots, help page Next/Close, TIPS sort.
+`tools/debug/arttour.py` films every event that loads a redrawn picture, one shot a second; `tools/debug/unseen.py` lists
+the pictures no shot caught, and those were looked for by hand. The status text over the visitors in M07A_5000 is mirrored
+in the original too (seen through the glass). Everything the phase-7 list
+wanted looked at is fine on screen: painted-out patches, magazine covers, the web page, captions longer than their rule,
+idiom cards (s04b_0100, a quarter second each: filmed frame by frame), main menu lines, help pages, TIPS folders.
+
+- `ef_A01A_0030_*` are overlays of a real-time version of the prologue; the game plays `avant_title.pmf` instead, and a
+  warp there stops on a black title card. They are redrawn but were never seen on screen.
+- Character select and chart: the Japanese name is cleared and the Latin name stays where it was, so the upper half of the
+  plate is empty.

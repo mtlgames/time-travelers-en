@@ -1,0 +1,83 @@
+# Story stills that fill the screen (sep/*/psp/flashback): two pictures each, shown in turns.
+# The skull's riddle on a screen
+sep/H05/psp/flashback/h05a_2030_c2.xa	000	0,105,480,66	clear=scan:3	-
+sep/H05/psp/flashback/h05a_2030_c2.xa	000	66,120,344,34	font=sans-x size=25 min=20 tracking=3 fill=98606a glow=2:a8707a clear=none	WHAT DID YOU LOSE?
+sep/H05/psp/flashback/h05a_2030_c2.xa	001	0,105,480,66	clear=scan:3	-
+sep/H05/psp/flashback/h05a_2030_c2.xa	001	66,120,344,34	font=sans-x size=25 min=20 tracking=3 fill=b05a64 glow=2:b87078 clear=none	WHAT DID YOU LOSE?
+# A child's sketchbook held sideways, its top on the left
+@crayon	-	-	font=hand size=44 min=34 clear=none rot=270	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	000	115,77,157,54	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	000	153,134,134,50	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	000	284,146,18,14	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	000	149,76,44,96	@crayon fill=c4706a stroke=0.6:c4706a	My
+sep/S02/psp/flashback/S02A_0000_c4.xa	000	202,72,52,112	@crayon fill=5f7f78 stroke=0.6:5f7f78	Family
+sep/S02/psp/flashback/S02A_0000_c4.xa	001	115,77,157,54	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	001	153,134,134,50	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	001	284,146,18,14	clear=strokes:6,2	-
+sep/S02/psp/flashback/S02A_0000_c4.xa	001	149,76,44,96	@crayon fill=c4706a stroke=0.6:c4706a	My
+sep/S02/psp/flashback/S02A_0000_c4.xa	001	202,72,52,112	@crayon fill=5f7f78 stroke=0.6:5f7f78	Family
+# A school book (現代文) under the drawings
+@book	-	-	font=serif-b size=16 min=14 spacing=-3 fill=6a5e55 clear=none rot=72	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	000	68,60,28,32	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	000	78,94,36,34	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	000	88,126,38,32	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	000	128,130,14,28	clear=strokes:8,1	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	000	42,90,110,50	@book	Modern\nJapanese
+sep/R03/psp/flashback/R03A_2310_c4.xa	001	68,60,28,32	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	001	78,94,36,34	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	001	88,126,38,32	clear=strokes:8,2	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	001	128,130,14,28	clear=strokes:8,1	-
+sep/R03/psp/flashback/R03A_2310_c4.xa	001	42,90,110,50	@book	Modern\nJapanese
+# Writing on a photo (ルサンチ☆マン ♡ ちーちゃん, the heart stays), and the same writing close up. The marker is dark on a
+# dark costume: a pale glow keeps the smaller Latin letters readable
+@marker	-	-	font=hand size=32 min=20 fill=2a1e22 stroke=0.7:2a1e22 glow=4:c8beb8a0 clear=none rot=3	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	92,150,57,38	clear=strokes:8,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	136,166,92,54	clear=strokes:8,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	270,164,28,44	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	304,162,52,38	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	348,150,30,52	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	91,164,136,44	@marker	Ressenti☆Man
+sep/R06/psp/flashback/r06a_1030_c1.xa	000	270,162,108,44	@marker	Chi-chan
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	92,150,57,38	clear=strokes:8,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	136,166,92,54	clear=strokes:8,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	270,164,28,44	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	304,162,52,38	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	348,150,30,52	clear=strokes:14,1,21,warm	-
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	91,164,136,44	@marker	Ressenti☆Man
+sep/R06/psp/flashback/r06a_1030_c1.xa	001	270,162,108,44	@marker	Chi-chan
+@close	-	-	font=hand size=76 min=50 fill=33282e stroke=1.5:33282e opacity=0.9 clear=none rot=3	-
+sep/R06/psp/flashback/r06a_1030_c2.xa	000	1,1,414,248	clear=strokes:12,2,63,warm	-
+sep/R06/psp/flashback/r06a_1030_c2.xa	000	16,86,404,100	@close	Ressenti☆Man
+sep/R06/psp/flashback/r06a_1030_c2.xa	001	1,1,414,248	clear=strokes:12,2,63,warm	-
+sep/R06/psp/flashback/r06a_1030_c2.xa	001	16,86,404,100	@close	Ressenti☆Man
+# Two boxes beside the drawing father and son; the first box is cleared letter by letter to keep its outline
+@pens	-	-	font=hand size=16 min=11 fill=3a2e2a clear=none rot=-47	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	81,104,17,16	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	85,95,16,13	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	97,89,11,11	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	100,73,15,18	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	110,71,17,16	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	120,63,13,12	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	73,83,68,20	@pens	Sketch Pens
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	277,420,51,23	clear=strokes:7,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	000	276,421,54,22	font=hand size=19 min=13 fill=2a2020 clear=none	Crayons
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	81,104,17,16	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	85,95,16,13	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	97,89,11,11	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	100,73,15,18	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	110,71,17,18	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	120,63,14,12	clear=strokes:12,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	73,83,68,20	@pens	Sketch Pens
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	277,420,51,23	clear=strokes:7,1	-
+sep/R02/psp/flashback/R02A_1210_c1.xa	001	276,421,54,22	font=hand size=19 min=13 fill=2a2020 clear=none	Crayons
+# News ticker of the terror alert, pieces that run through as one row: the first three rows in C04A_0000a, the other
+# four in C04A_0230a (c04a_0230_c26, a copy whose cells start at x 8 and are 440, 285, 270 and 330 wide)
+@ticker	-	-	font=cond-m size=14 min=11 fill=ffffff clear=none valign=m	-
+sep/C04/psp/telop/c04a_0000_c2.xa	000	0,0,512,180	clear=alpha	-
+sep/C04/psp/telop/c04a_0000_c2.xa	000	4,0,442,24	@ticker align=l	Mass shootings in Shinjuku Kabukicho, Shibuya Dogenzaka, Ginza and Roppongi.
+sep/C04/psp/telop/c04a_0000_c2.xa	000	4,24,304,24	@ticker align=r	The number of casualties is still unknown, but the
+sep/C04/psp/telop/c04a_0000_c2.xa	000	4,48,240,24	@ticker align=l	damage is believed to be severe.
+sep/C04/psp/telop/c04a_0000_c2.xa	000	9,72,436,24	@ticker align=l	Shootings are now being reported all over Tokyo's 23 wards.
+sep/C04/psp/telop/c04a_0000_c2.xa	000	9,96,280,24	@ticker align=l	Residents nearby are asked to stay indoors.
+sep/C04/psp/telop/c04a_0000_c2.xa	000	9,120,268,24	@ticker align=r	If you are outside, follow the instructions
+sep/C04/psp/telop/c04a_0000_c2.xa	000	9,144,326,24	@ticker align=l	of the terror alert and evacuate to a safe area at once.

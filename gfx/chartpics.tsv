@@ -1,0 +1,27 @@
+# Pictures of the Time Travel Chart (mem/psp/menu/timechart/thumb_l): stills of scenes, taken from the Japanese game.
+# Only the four whose text can be read; the words are those of the scene itself
+# The TV crew's board (gfx/props.tsv, it049a)
+@board	-	-	font=hand size=62 min=40 fill=181818 stroke=1:181818 clear=none rot=-6	-
+mem/psp/menu/timechart/thumb_l/P01A_2130.xi	-	74,36,319,92	clear=strokes:10,3,63	-
+mem/psp/menu/timechart/thumb_l/P01A_2130.xi	-	80,40,300,84	@board	This is TV Five
+# The box of pens (gfx/flashbacks.tsv, R02A_1210_c1)
+mem/psp/menu/timechart/thumb_l/R02A_1210.xi	-	79,100,21,20	clear=strokes:12,1	-
+mem/psp/menu/timechart/thumb_l/R02A_1210.xi	-	84,90,24,16	clear=strokes:12,1	-
+mem/psp/menu/timechart/thumb_l/R02A_1210.xi	-	101,72,21,20	clear=strokes:12,1	-
+mem/psp/menu/timechart/thumb_l/R02A_1210.xi	-	112,64,22,17	clear=strokes:12,1	-
+mem/psp/menu/timechart/thumb_l/R02A_1210.xi	-	72,82,68,20	font=hand size=16 min=11 fill=3a2e2a clear=none rot=-47	Sketch Pens
+# The pottery class (gfx/props.tsv, bg430a_0)
+mem/psp/menu/timechart/thumb_l/C02B_BadEnd_015.xi	-	100,18,284,28	clear=strokes:12,2,63	-
+mem/psp/menu/timechart/thumb_l/C02B_BadEnd_015.xi	-	96,14,290,36	font=serif-b size=19 min=13 fill=383430 clear=none	Anyone Can Do It! Easy Pottery Class
+# The viewers' comments over the newscast (gfx/comments.tsv, c05a_0040_c1)
+@comment	-	-	font=sans-m size=16 min=10 fill=a1a1a1 opacity=0.9 rot=90 clear=none align=l	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	76,34,24,208	clear=strokes:-12,1	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	120,104,26,168	clear=strokes:-12,1	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	218,96,24,176	clear=strokes:-6,1	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	282,0,24,272	clear=strokes:-10,1	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	392,0,24,162	clear=strokes:-12,1	-
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	76,34,24,208	@comment	La la la, can't hear youuu
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	120,104,26,166	@comment	This is no time to be eating!
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	218,96,24,174	@comment	Eeeeeeeeeeeeek
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	282,2,24,268	@comment	NOOOOOOOOOOOOOOOO
+mem/psp/menu/timechart/thumb_l/C05A_0040.xi	-	392,2,24,158	@comment	Wh-Whaaaaat?!

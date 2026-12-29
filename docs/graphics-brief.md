@@ -42,7 +42,8 @@ in your report.
 - Same colour, outline, glow, alignment and position as the original. Vertical Japanese becomes horizontal English when
   the cell is wide enough, else `rot=90`.
 - Keep what is not Japanese: button icons, Latin decoration, numbers, frames. Text over artwork: `clear=inpaint` or
-  `clear=rows`/`cols` on plates; look at the result for scars.
+  `clear=rows`/`cols` on plates; dark (or, with a negative number, light) strokes over a painting: `clear=strokes`; a
+  screen with scan lines: `clear=scan`. Look at the result for scars.
 - Digits and symbols that the game places one by one (`0123456789:`) stay as they are.
 - `...`, `!?`, straight quotes. `☆` works; `♪` does not (leave it out).
 

@@ -61,3 +61,23 @@ sep/H02/psp/map/bg240a_0.xc	000	128,2,26,58	@scratch size=12 min=8 rot=270	COME 
 # The sign over TV Five's newsroom, behind the crew in C05A_0040
 sep/C05/psp/map/bg360a_3.xc	000	128,113,131,30	clear=cols	-
 sep/C05/psp/map/bg360a_3.xc	000	137,115,115,24	font=sans-b size=19 min=14 spacing=2 fill=303030 clear=none	NEWSROOM
+# The banner of the pottery class, over Hina at the wheel in the bad ending C02B_BadEnd_015
+sep/C02/psp/map/bg430a_0.xc	000	84,308,416,46	clear=strokes:12,2,63	-
+sep/C02/psp/map/bg430a_0.xc	000	84,306,416,48	font=serif-b size=26 min=18 fill=383430 clear=none	Anyone Can Do It! Easy Pottery Class
+# Koimura's T-shirt: the camera closes in on it lying down (P04A_2100b, R04B_2100) and the narration reads it out; LOVE stays
+@shirt	-	-	font=xcond-s size=12 min=8 fill=e0e0e0 clear=none rot=270	-
+sep/P04/psp/model/sb/sb10a_m_mdl.xc	000	8,71,20,40	clear=rows	-
+sep/P04/psp/model/sb/sb10a_m_mdl.xc	000	6,66,13,46	@shirt	Nonexistent
+sep/P04/psp/model/sb/sb10a_m_mdl.xc	000	17,66,13,46	@shirt fill=f01010	Beauties
+# Name badges: Hayami (he wears his own name), Napa behind her till; the plate on the loader in chapter 6
+sep/P04/psp/model/sb/sb11a_m_mdl.xc	000	66,22,60,11	clear=rows	-
+sep/P04/psp/model/sb/sb11a_m_mdl.xc	000	64,21,62,13	font=cond-s size=10 min=8 fill=e8f0d8 clear=none	Mamoru Hayami
+@napa	-	-	font=cond-b size=10 min=8 fill=303030 clear=none	-
+sep/M07/psp/model/sb/sb13a_m_mdl.xc	000	101,97,23,9	clear=rows	-
+sep/M07/psp/model/sb/sb13a_m_mdl.xc	000	100,95,25,13	@napa	Napa
+sep/R04/psp/model/sb/sb13b_m_mdl.xc	000	101,97,23,9	clear=rows	-
+sep/R04/psp/model/sb/sb13b_m_mdl.xc	000	100,95,25,13	@napa	Napa
+sep/R04/psp/model/sb/sb13b_m_mdl.xc	000	229,97,23,9	clear=rows	-
+sep/R04/psp/model/sb/sb13b_m_mdl.xc	000	228,95,25,13	@napa	Napa
+sep/R06/psp/model/mc/mc03j_m_mdl.xc	003	187,197,64,15	clear=cols	-
+sep/R06/psp/model/mc/mc03j_m_mdl.xc	003	184,196,71,17	font=cond-b size=13 min=9 fill=ffffff clear=none	SAFETY FIRST

@@ -46,7 +46,9 @@ Never an issue in this game:
 - short last rows; a one-word last row;
 - text still typing or fading in `scene` sheets; a scene mid-cut; motion blur; dithering in the 3D picture;
 - the logo TIME TRAVELERS with katakana under it, and shop signs, posters and papers inside the 3D scenery (D9);
-- the kana emblem on the hero's helmet and belt, the character on Koimura's shirt, name badges, unreadable small print;
+- the kana emblem on the hero's helmet and belt, 肉 drawn on a forehead, unreadable small print, clothes seen from so far
+  that their lettering is a blur (a close-up of Koimura's shirt reads "Nonexistent Beauties LOVE" sideways, badges "Mamoru
+  Hayami" and "Napa");
 - viewer comments that run down the screen letter by letter; black command banners with an orange edge;
 - the French word SOLDES on the sale leaflet;
 - the PSP's own system dialogs (save, load, keyboard) following the console's language;

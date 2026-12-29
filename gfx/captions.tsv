@@ -102,9 +102,9 @@ sep/R03/psp/telop/r03a_0210_c3.xa	001	0,0,512,350	clear=inpaint:110	-
 sep/R03/psp/telop/r03a_0210_c3.xa	001	0,0,512,350	clear=inpaint:90	-
 @glow	-	-	font=sans-m size=50 min=40 fill=ffffff glow=7:bfe0ffc0 clear=none	-
 sep/R03/psp/telop/r03a_0210_c3.xa	000	0,48,480,80	@glow	THE GREAT UPRISING
-sep/R03/psp/telop/r03a_0210_c3.xa	000	0,180,480,80	@glow	IS HERE
+sep/R03/psp/telop/r03a_0210_c3.xa	000	0,118,480,80	@glow	IS HERE
 sep/R03/psp/telop/r03a_0210_c3.xa	001	0,48,480,80	@glow	THE GREAT UPRISING
-sep/R03/psp/telop/r03a_0210_c3.xa	001	0,180,480,80	@glow	IS HERE
+sep/R03/psp/telop/r03a_0210_c3.xa	001	0,118,480,80	@glow	IS HERE
 # The four idioms, one word each with a red initial, in the wider of the two cells; the other cell is empty
 @idiom	-	-	font=serif-b size=60 min=60 align=l valign=t clear=none	-
 sep/S04/psp/telop/s04b_0100_c9.xa	000	0,0,512,288	clear=alpha	-
