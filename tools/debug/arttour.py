@@ -23,6 +23,7 @@ sys.path.append(str(warp.ROOT / "tools"))
 
 STEP = ("6 circle;54 -", "60 -", "60 -")
 LONG = {"S02A_0010": 200}  # events whose picture comes later than --shots
+MORE = ("R04A_2130", "R04B_2130")  # scripts that no event table names; the second shows the redrawn shirt
 # the command banners qte_telop01-18, in this order; they show in the first seconds
 BANNERS = {event: 14 for event in (
     "P01Q_1000a", "C01Q_2100", "P01Q_3110a", "P02Q_0210", "R02Q_3200", "H02Q_3120", "H02Q_3330", "C02Q_3000", "H03Q_1130",
@@ -93,7 +94,7 @@ def main():
                 note = f"{type(error).__name__}: {error}"
         return note
 
-    todo = a.events or sorted({*pictures(), *BANNERS})
+    todo = a.events or sorted({*pictures(), *BANNERS, *MORE})
     with ThreadPoolExecutor(a.jobs) as pool:
         for event, result in zip(todo, pool.map(one, todo)):
             print(event, result, flush=True)

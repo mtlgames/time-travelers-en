@@ -1,16 +1,17 @@
 # Lettering on 3D props and maps that carries story; street and shop signs stay (D9). Survey: tools/debug/props.py
 # The big screens: the flash of telop pictures (flashes.tsv), seen from the street and from the meeting room
+# The question is no wider than the Japanese was (x 19-106): the camera shows just that much of the billboard (H03A_0110)
 @board	-	-	font=sans-x size=13 min=9 fill=ff1010 glow=3:ff0000 clear=none	-
 sep/H03/psp/model/it/it308e.xc	000	0,8,128,25	clear=cols	-
-sep/H03/psp/model/it/it308e.xc	000	2,4,124,32	@board	WHAT DID YOU LOSE?
+sep/H03/psp/model/it/it308e.xc	000	18,4,90,32	@board	WHAT DID YOU LOSE?
 sep/H03/psp/model/it/it308e.xc	000	0,48,128,25	clear=cols	-
-sep/H03/psp/model/it/it308e.xc	000	2,44,124,32	@board	WHAT DID YOU LOSE?
+sep/H03/psp/model/it/it308e.xc	000	18,44,90,32	@board	WHAT DID YOU LOSE?
 sep/H03/psp/model/it/it308e.xc	000	0,88,128,25	clear=cols	-
-sep/H03/psp/model/it/it308e.xc	000	2,84,124,32	@board	WHAT DID YOU LOSE?
+sep/H03/psp/model/it/it308e.xc	000	18,84,90,32	@board	WHAT DID YOU LOSE?
 sep/C03/psp/model/it/it314d.xc	000	3,26,122,25	clear=cols	-
-sep/C03/psp/model/it/it314d.xc	000	4,23,120,32	@board	WHAT DID YOU LOSE?
+sep/C03/psp/model/it/it314d.xc	000	18,23,90,32	@board	WHAT DID YOU LOSE?
 sep/I03/psp/model/it/it319a.xc	000	0,87,128,26	clear=cols	-
-sep/I03/psp/model/it/it319a.xc	000	2,84,124,32	@board	WHAT DID YOU LOSE?
+sep/I03/psp/model/it/it319a.xc	000	18,84,90,32	@board	WHAT DID YOU LOSE?
 sep/R03/psp/model/it/it311a.xc	000	2,28,122,24	clear=cols	-
 sep/R03/psp/model/it/it311a.xc	000	3,23,120,32	@board size=12 min=8	YOU ARE BIRDS IN A CAGE
 @small	-	-	font=cond-b size=10 min=8 spacing=-1 fill=ff1010 glow=1.5:e00000 clear=none	-

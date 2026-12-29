@@ -66,4 +66,7 @@
 - `references/graphics.md` §Survey: a reviewer misses small writing at 50 textures a sheet; 12 to 36 a sheet found it.
 - `references/graphics.md` §Edit: PIL's `rotate` defaults to NEAREST: pass BICUBIC for slanted lettering, or it comes out ragged.
 - `references/graphics.md` §Edit: identical copies of a texture can sit in archives with different sprite cells; English that fits one file is cut in the other. Compare the cells of every copy (`tools/debug/cutcells.py`).
+- `references/graphics.md` §Edit: lettering on a 3D sign must keep the original's ink width, not fill the texture: the camera may frame just the Japanese (a billboard with the key question was cut at both edges).
+- `references/emulator-qa.md` §Visual QA: before ruling an "issue" with "as in the original", film the original at that spot (`arttour.py EVENT --iso "rom/Time Travelers.iso" --out work/qa/orig`). One such ruling here would have been wrong.
+- `references/emulator-qa.md` Two tours in a row write the same log names: delete the old logs before waiting on them, or the wait reads the last run.
 - `references/pipeline.md` Run the build's own gate before the tours, not after: a late fix in the gate changes the image and every film is old.

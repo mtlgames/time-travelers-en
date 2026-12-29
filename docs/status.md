@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: last tours and reviews on the disc with the newest redraws. Phases 0-7 done.
+- **Phase:** 9. Release, not started. Phases 0-8 done.
 - **Build:** `python -X utf8 tools/build.py` -> `build/time_travelers_en.iso` (script, font, code patches in
   `tools/patches.py`, graphics, movies). The same sources give the same bytes. Gate: `python -X utf8 tools/phase7.py`.
   Close the emulators before a build: a locked image keeps its old content and only the log says so. Keep 5 GB of disk free.
@@ -50,7 +50,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Machine:** other agents share it: emulators fill the slots and memory runs out. `EMU_SLOTS=18`, `--jobs 4`, and no movie
   render beside other big jobs. A new image is slow for its first minutes while the virus scanner reads it. Never edit
-  `tools/debug/*.py` while a tour runs: each part starts them fresh.
+  `tools/debug/*.py` while a tour runs: each part starts them fresh. All parts side by side take 1.5 to 3 hours on the shared
+  machine, nearly all of it the 200 art scenes: split them over two `arttour.py` processes, and collect every fix first.
+  Below about 1 GB of free memory emulators fail to start ("debugger port never opened"): fewer jobs, then only the scenes
+  whose build (last column of `work/qa/art.manifest.tsv`) is not the disc's SHA-1.
 - **codex reviews:** run `export PATH="$PWD/tools/codex:$PATH"` first: that wrapper starts no MCP server of the user's codex
   settings and ends a call that hangs (`CODEX_LIMIT`, 600 s). Several chunk files side by side, `--jobs 3` each.
 - **Waiting on the user:** nothing blocking. Rulings D10-D29 in `docs/decisions.md` are the agent's defaults: change any. Worth a
