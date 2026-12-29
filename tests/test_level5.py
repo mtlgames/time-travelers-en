@@ -15,8 +15,13 @@ needs_disc = pytest.mark.skipif(not MENU.is_dir(), reason="run tools/unpack.py f
 
 
 def test_compress():
-    for data in (b"", b"abc", b"abc" * 5000, bytes(range(256)) * 40, bytes(20000)):
+    skewed = bytes([0, 1, 2, 3, 4, 5, 6, 7] * 400 + list(range(256)))
+    for data in (b"", b"abc", b"abc" * 5000, bytes(range(256)) * 40, bytes(20000), skewed):
         assert level5.decompress(level5.compress(data)) == data
+    # Data LZ10 can't shrink falls back to Huffman-8 (method 3) when smaller than raw.
+    noisy = bytes((i * 37 + (i // 3)) & 15 for i in range(4096))
+    packed = level5.compress(noisy)
+    assert level5.decompress(packed) == noisy and len(packed) < len(noisy)
 
 
 @needs_disc

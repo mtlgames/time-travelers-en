@@ -4,7 +4,7 @@ import struct
 
 from PIL import Image, ImageDraw, ImageFont
 
-from level5 import decompress, xpck
+from level5 import _huff8, compress, decompress, xpck
 
 ASCII = range(32, 127)
 FIRA, BASELINE = Path(__file__).resolve().parents[1] / "fonts/FiraSans-Medium.ttf", 16
@@ -31,8 +31,14 @@ def composed(glyphs):
     glyphs[ord(";")] = 0, top, 5, rows
 
 
-def raw(data):
-    return struct.pack("<I", len(data) << 3) + data + bytes(-len(data) % 4)
+def packed(data):
+    """Smallest of raw, LZ10 and Huffman-8, padded to 4 bytes."""
+    lz = compress(data)
+    h = _huff8(data)
+    block = h if h and len(h) < len(lz) else lz
+    if decompress(block) != data:
+        raise ValueError("font compression round trip failed")
+    return block + bytes(-len(block) % 4)
 
 
 def tables(d):
@@ -82,11 +88,15 @@ def extend_page(d, rows):
         for x in range(0, 512, 32):
             block = bytes(row[i] | row[i + 1] << 4 for row in rows[y:y + 8] for i in range(x, x + 32, 2))
             for k in range(0, 128, 32):
-                lut.extend(struct.pack("<h", len(tiles) // 32))
-                tiles.extend(block[k:k + 32])
+                tile = block[k:k + 32]
+                if not any(tile):
+                    lut.extend(struct.pack("<h", -1))
+                else:
+                    lut.extend(struct.pack("<h", len(tiles) // 32))
+                    tiles.extend(tile)
     header = bytearray(d[:124])
     struct.pack_into("<H", header, 18, len(lut) // 16)
-    a, b = raw(lut), raw(tiles)
+    a, b = packed(bytes(lut)), packed(bytes(tiles))
     struct.pack_into("<4I", header, 64, 36, len(a), 36 + len(a), len(b))
     return bytes(header + a + b)
 
@@ -140,7 +150,7 @@ def complete(data, glyphs, resize=False):
     records = b"".join(struct.pack("<4H", c, *main[c]) for c in sorted(main))
     for i, (n, blob) in enumerate([(len(sizes), b"".join(sizes)), (len(main), records), (len(ruby)//8, ruby)]):
         struct.pack_into("<HH", out, 28 + 4*i, len(out)//4, n)
-        out.extend(raw(blob))
+        out.extend(packed(blob))
     files[name] = extend_page(files[name], rows)
     check = unpack_page(files[name])
     for c in ASCII:

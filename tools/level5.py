@@ -4,9 +4,11 @@
     python -X utf8 tools/level5.py png OUTDIR FILE_OR_DIR...   every unique texture as OUTDIR/<sha1>.png + index.tsv
 """
 import hashlib
+import heapq
 import os
 import struct
 import sys
+from collections import Counter
 
 
 def decompress(data):
@@ -85,8 +87,70 @@ def xpck(data):
     return files
 
 
+def _huff8(data):
+    """Level-5 Huffman-8 block (method 3), or None if the tree doesn't fit or isn't smaller than raw."""
+    freq = Counter(data)
+    if len(freq) < 2:
+        return None
+    heap = [(c, i, sym) for i, (sym, c) in enumerate(freq.items())]
+    heapq.heapify(heap)
+    nid = len(heap)
+    while len(heap) > 1:
+        c1, _, n1 = heapq.heappop(heap)
+        c2, _, n2 = heapq.heappop(heap)
+        heapq.heappush(heap, (c1 + c2, nid, (n1, n2)))
+        nid += 1
+    root = heap[0][2]
+
+    def internals(n):
+        return 0 if isinstance(n, int) else 1 + internals(n[0]) + internals(n[1])
+
+    tree, q = bytearray([0, 0]), [(1, root)]
+    while q:
+        nxt = len(tree)
+        q.sort(key=lambda x: x[0])
+        idx = 0 if (nxt - (q[0][0] & ~1) - 2) // 2 >= 62 else min(range(len(q)), key=lambda i: internals(q[i][1]))
+        pos, (left, right) = q.pop(idx)
+        off = (nxt - (pos & ~1) - 2) // 2
+        if off > 63:
+            return None
+        tree[pos] = (0x80 if isinstance(left, int) else 0) | (0x40 if isinstance(right, int) else 0) | off
+        tree.extend([left if isinstance(left, int) else 0, right if isinstance(right, int) else 0])
+        if not isinstance(left, int):
+            q.append((nxt, left))
+        if not isinstance(right, int):
+            q.append((nxt + 1, right))
+    tree.extend(bytes(-len(tree) % 4))
+    if len(tree) > 512:
+        return None
+    tree[0] = len(tree) // 2 - 1
+    codes = {}
+
+    def walk(node, bits, nbits):
+        if isinstance(node, int):
+            codes[node] = (bits, nbits)
+        else:
+            walk(node[0], bits << 1, nbits + 1)
+            walk(node[1], (bits << 1) | 1, nbits + 1)
+
+    walk(root, 0, 0)
+    words, acc, bits = [], 0, 0
+    for b in data:
+        c, n = codes[b]
+        acc = (acc << n) | c
+        bits += n
+        while bits >= 32:
+            bits -= 32
+            words.append((acc >> bits) & 0xFFFFFFFF)
+            acc &= (1 << bits) - 1
+    if bits:
+        words.append((acc << (32 - bits)) & 0xFFFFFFFF)
+    block = struct.pack("<I", len(data) << 3 | 3) + bytes(tree) + struct.pack(f"<{len(words)}I", *words)
+    return block if len(block) < len(data) + 4 else None
+
+
 def compress(data):
-    """The shorter of raw and LZ10, with the u32 header. Greedy matches, window 4096, length 3 to 18."""
+    """The shortest of raw, LZ10 and (when LZ10 doesn't shrink) Huffman-8, with the u32 header."""
     out, pos, size = bytearray(), 0, len(data)
     while pos < size:
         at = len(out)
@@ -114,10 +178,12 @@ def compress(data):
             else:
                 out.append(data[pos])
                 pos += 1
-    method, body = (1, bytes(out)) if len(out) < size else (0, bytes(data))
-    block = struct.pack("<I", size << 3 | method) + body
+    if len(out) < size:
+        block = struct.pack("<I", size << 3 | 1) + bytes(out)
+    else:
+        block = _huff8(data) or struct.pack("<I", size << 3) + bytes(data)
     if decompress(block) != data:
-        raise ValueError("LZ10 round trip failed")
+        raise ValueError("compression round trip failed")
     return block
 
 

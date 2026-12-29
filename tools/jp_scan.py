@@ -143,3 +143,17 @@ def problems(hits, listed):
     return ([f"Japanese left: {file} {where} {text!r}" for file, where, text in sorted(hits - listed.keys())]
             + [f"jp_known.tsv: {file} {where} {text!r} is not in the build any more"
                for file, where, text in sorted(listed.keys() - hits)])
+
+
+if __name__ == "__main__":
+    import sys
+    import patches
+    import translate
+    sys.stdout.reconfigure(encoding="utf-8")
+    changes, said = translate.texts()
+    patches.code(changes, lambda name: (translate.DATA / name).read_bytes(), said)
+    bad = problems(found(changes), known())
+    if bad:
+        print("\n".join(bad[:50]))
+        sys.exit(f"jp_scan: {len(bad)} problems")
+    print(f"jp_scan ok ({len(known())} known exceptions)")

@@ -134,15 +134,15 @@ A01A_0040	704	870	60,98,360,78	@end in=2 out=17	Rumors spoke of a natural disast
 A01A_0040	1036	1132	120,226,240,36	@later erase=swap:1035,1080	18 Years Later
 # ---- the opening movie
 @open	-	-	-	font=sans-m size=17 min=15 stroke=1:101018 align=c valign=m spacing=2 in=14 out=15 erase=still:38 area=70,180,340,68	-
-TTP_Opening	1	147	40,200,400,46	@open	It all started with a post on a social network.
-TTP_Opening	211	387	40,200,400,46	@open	"There's a light in the sky."\nA friend who lives nearby had written it.
-TTP_Opening	693	772	40,200,400,46	@open	Hm?
-TTP_Opening	778	893	40,200,400,46	@open	...Is it close?
-TTP_Opening	961	1078	40,200,400,46	@open	A memory card? Did this... fall from the sky?
-TTP_Opening	1080	1198	40,200,400,46	@open	No way. The thing was blazing\nwith light and breaking to pieces.
-TTP_Opening	1200	1318	40,200,400,46	@open	Could this alone have reached\nthe ground without a scratch?
-TTP_Opening	1470	1587	40,200,400,46	@open	Is it part of a satellite\nthat fell back to Earth?
-TTP_Opening	1590	1707	40,200,400,46	@open	...Taking a peek at what's on the card...\ncan't hurt, right?
+TTP_Opening	1	154	40,200,400,46	@open	It all started with a post on a social network.
+TTP_Opening	207	392	40,200,400,46	@open	"There's a light in the sky."\nA friend who lives nearby had written it.
+TTP_Opening	686	776	40,200,400,46	@open	Hm?
+TTP_Opening	777	899	40,200,400,46	@open	...Is it close?
+TTP_Opening	957	1079	40,200,400,46	@open	A memory card? Did this... fall from the sky?
+TTP_Opening	1080	1199	40,200,400,46	@open	No way. The thing was blazing\nwith light and breaking to pieces.
+TTP_Opening	1200	1324	40,200,400,46	@open	Could this alone have reached\nthe ground without a scratch?
+TTP_Opening	1466	1589	40,200,400,46	@open	Is it part of a satellite\nthat fell back to Earth?
+TTP_Opening	1590	1713	40,200,400,46	@open	...Taking a peek at what's on the card...\ncan't hurt, right?
 # ---- the last preview: white words, then the picture behind them
 @words	-	-	-	font=serif-b size=19 min=16 fill=ffffff stroke=1:00000080 align=c valign=m spacing=2 in=5 out=5 blur=1 grow=3 erase=hat:60 area=30,104,420,64	-
 yokoku_chapter07	13	90	60,108,360,56	@words	I have to protect this girl.
