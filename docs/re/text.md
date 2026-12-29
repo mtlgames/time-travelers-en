@@ -79,7 +79,11 @@ and +12. The readers reconcile the pointer sets with every NUL-delimited string.
   60 tip titles and 152 pages. Keep the dollar separator in phone tip titles.
 - The last scene (class `CzanAR` in `zan_flows.lua`: voices `sp_m03_*`, one after another by frame number) has no text.
   `patches.farewell` adds text objects and `script/farewell.tsv` has the lines. The game's own dark edge
-  (`Msg_GradationSet`) hangs this scene at the third line, so black copies stand behind the letters. Voice groups with no text file: `sp_m02` reads the mails of `sp_d0x.stb` (redrawn pictures);
+  (`Msg_GradationSet`) hangs this scene at the third line, so black copies stand behind the letters.
+- The date calls (`sp_d*`, type SpD in `zan_flowb.lua`) hold staff notes in between the lines ("Makoto strikes a pose"):
+  every text there without a voice clip is one. The program types any text, so `patches.directions` draws them as spaces
+  of the same length (same timing, nothing to read). Shown by the code and the data, not on screen: the phone's debug menu
+  does not connect a date call. The other call types have no such notes. Voice groups with no text file: `sp_m02` reads the mails of `sp_d0x.stb` (redrawn pictures);
   `sp_a20`, `sp_a21`, `sp_x02` are played by nothing on the disc.
 
 ## Lua, QTE and executable

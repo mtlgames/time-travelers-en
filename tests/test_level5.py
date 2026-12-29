@@ -29,8 +29,10 @@ def test_repack_is_identical():
 
 
 @needs_disc
-def test_encode():
-    data = dict(level5.xpck((MENU / "qte_telop01.xa").read_bytes()))["000.xi"]
+@pytest.mark.parametrize("path, name", [("mem/psp/menu/qte_telop01.xa", "000.xi"),
+                                        ("sep/C05/psp/map/bg360a_3.xc", "000.xi")])  # 8-bit, 32-bit
+def test_encode(path, name):
+    data = dict(level5.xpck((ROOT / "work/extract" / path).read_bytes()))[name]
     before = level5.imgp(data)
     assert ImageChops.difference(level5.imgp(level5.encode(data, before)), before).getbbox() is None
     after = before.copy()

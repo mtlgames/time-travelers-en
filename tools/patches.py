@@ -55,6 +55,13 @@ def subtitles(data):
     return sub(data, rb"this\.msg:Msg_SpaceSet\(0,0,0\);", rb"this.msg:Msg_SpaceSet(1,0,0);", 1, "zan_flowb.lua")
 
 
+def directions(data):
+    """The date calls hold 61 notes for the staff ("Fade out (time passes), then fade in"), and the game shows them like
+    speech. They are the only texts there without a voice clip: draw spaces, as long as the note, so the timing stays."""
+    return sub(data, rb"str=pw\.ward;", b"str=pw.ward;\r\nif(this.type==cCallTypeSpD and pw.voice==nil)then\r\n"
+               b'str=string.rep(" ",string.len(str));\r\nend', 1, "zan_flowb.lua")
+
+
 def phone_subtitles(data):
     """A new TT Phone has its subtitles off; the calls are in Japanese, so they start on (Custom still turns them off)."""
     return sub(data, rb"this\.textShow=false;", rb"this.textShow=true;", 2, "zan_base.lua")
@@ -164,7 +171,7 @@ def filters(data, names):
     for i, (text, (x, y)) in enumerate(zip(names, old)):
         new = (354 if i % 2 else 130) - layout.pixels(text, "tip_filter") / 2
         data = sub(data, rb"(text_koumoku0%d:Pos_(?:Move|Set)Val\()%s\.0, %d\.0" % (i + 1, x, y),
-                   rb"\g<1>%.1f, %d.0" % (new / 1.2, 89 if y == 87 else y), 2, name)
+                   rb"\g<1>%.1f, %d.0" % (new / 1.2, (89 if y == 87 else y) - 4), 2, name)  # 4: no furigana above
     return data
 
 
@@ -241,7 +248,7 @@ def code(changes, read, english, log=None):
     folders = [en for key, en in english.items() if key.startswith("menu_tipslist2.lua:") and en]
     roll = [en for key, en in english.items() if key.startswith("staffroll_ja")]
     for path, patch in ((PHONE + "zan_define.lua", phone_status), (PHONE + "zan_flows.lua", lambda d: farewell(phone_dates(d))),
-                        (PHONE + "zan_flowb.lua", lambda d: tickers(subtitles(birthday(d)), rb"txt\[i0\]", 1, "zan_flowb.lua")),
+                        (PHONE + "zan_flowb.lua", lambda d: tickers(directions(subtitles(birthday(d))), rb"txt\[i0\]", 1, "zan_flowb.lua")),
                         (PHONE + "zan_base.lua", lambda d: tickers(phone_subtitles(d), rb"helpObj|help2Obj", 2, "zan_base.lua")),
                         (MENU + "menu_outline.lua", lambda d: recap(d, names)),
                         (MENU + "menu_tipslist2.lua", lambda d: filters(d, folders)),

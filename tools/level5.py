@@ -256,21 +256,24 @@ def quantize(image, original):
 
 
 def encode(data, image):
-    """The IMGP texture with a new picture of the same size (8-bit indexed, 32-bit palette)."""
+    """The IMGP texture with a new picture of the same size (8-bit indexed, or 32-bit pixels without a palette)."""
     width, height, pal_info, pal_count, img_info, _ = struct.unpack_from("<6H", data, 0x10)
     (data_off,) = struct.unpack_from("<I", data, 0x1C)
     if image.size != (width, height):
         raise ValueError(f"size {image.size}, not {(width, height)}")
-    if data[0x0D] != 8 or not pal_count or struct.unpack_from("<H", data, pal_info + 8)[0] != 256:
-        raise ValueError("only 8-bit textures with 256 colours")
-    palette, pixels = quantize(image, imgp(data))
-    (_, pal_size) = struct.unpack_from("<II", data, pal_info)
-    (pal_at,) = struct.unpack_from("<I", data, pal_info)
-    old = decompress(data[data_off + pal_at:data_off + pal_at + pal_size])
-    if len(old) == 512:  # 16-bit 5551 palette
-        words = [(palette[i] >> 3) | (palette[i + 1] >> 3) << 5 | (palette[i + 2] >> 3) << 10 | (palette[i + 3] >> 7) << 15
-                 for i in range(0, 1024, 4)]
-        palette = struct.pack("<256H", *words)
+    if data[0x0D] == 32 and not pal_count:
+        palette, pixels, step = None, image.convert("RGBA").tobytes(), 4
+    elif data[0x0D] == 8 and pal_count and struct.unpack_from("<H", data, pal_info + 8)[0] == 256:
+        (palette, pixels), step = quantize(image, imgp(data)), 1
+        pal_at, pal_size = struct.unpack_from("<II", data, pal_info)
+        old = decompress(data[data_off + pal_at:data_off + pal_at + pal_size])
+        if len(old) == 512:  # 16-bit 5551 palette
+            words = [(palette[i] >> 3) | (palette[i + 1] >> 3) << 5 | (palette[i + 2] >> 3) << 10
+                     | (palette[i + 3] >> 7) << 15 for i in range(0, 1024, 4)]
+            palette = struct.pack("<256H", *words)
+    else:
+        raise ValueError("only 8-bit textures with 256 colours and 32-bit textures")
+    width *= step  # in bytes
     stride = -(-width // 16) * 16
     rows = -(-height // 8) * 8
     linear = bytearray(stride * rows)
@@ -282,20 +285,22 @@ def encode(data, image):
             for y in range(by, by + 8):
                 swizzled += linear[y * stride + bx:y * stride + bx + 16]
     seen, table, tiles = {}, [], bytearray()
-    for i in range(0, len(swizzled), 64):
-        tile = bytes(swizzled[i:i + 64])
+    for i in range(0, len(swizzled), 64 * step):
+        tile = bytes(swizzled[i:i + 64 * step])
         if tile not in seen:
             seen[tile] = len(seen)
             tiles += tile
         table.append(seen[tile])
     out = bytearray(data[:data_off])
-    blocks = [compress(palette), compress(struct.pack(f"<{len(table)}h", *table)), compress(bytes(tiles))]
-    at = []
-    for block in blocks:
-        at.append(len(out) - data_off)
-        out += block + bytes(-len(block) % 4)
-    struct.pack_into("<II", out, pal_info, at[0], len(blocks[0]))
-    struct.pack_into("<4I", out, img_info, at[1], len(blocks[1]), at[2], len(blocks[2]))
+    places = []
+    for part in (palette, struct.pack(f"<{len(table)}h", *table), bytes(tiles)):
+        if part is not None:
+            block = compress(part)
+            places.append((len(out) - data_off, len(block)))
+            out += block + bytes(-len(block) % 4)
+    if palette is not None:
+        struct.pack_into("<II", out, pal_info, *places[0])
+    struct.pack_into("<4I", out, img_info, *places[-2], *places[-1])
     return bytes(out)
 
 

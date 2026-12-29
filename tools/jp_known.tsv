@@ -195,7 +195,7 @@ mem/psp/script/lua/menu/menu_tipslist2.lua	line 251 string 1	"科学"	Print() lo
 mem/psp/script/lua/menu/menu_tipslist2.lua	line 268 string 1	"流行"	Print() log line, not drawn
 mem/psp/script/lua/menu/menu_tipslist2.lua	line 285 string 1	"豆知識"	Print() log line, not drawn
 mem/psp/script/lua/menu/menu_tipslist2.lua	line 303 string 1	"裏話"	Print() log line, not drawn
-mem/psp/script/lua/menu/menu_tipslist4.lua	line 288 string 1	"TIPの項目数"	Print() log line, not drawn
+mem/psp/script/lua/menu/menu_tipslist4.lua	line 290 string 1	"TIPの項目数"	Print() log line, not drawn
 mem/psp/script/lua/menu/menu_title.lua	line 73 string 1	"ＴＩＰＳを全部集めている"	Print() log line, not drawn
 mem/psp/script/lua/menu/menu_title.lua	line 75 string 1	"ＴＩＰＳをまだ全部集めていない"	Print() log line, not drawn
 mem/psp/script/lua/menu/menu_title.lua	line 80 string 1	"ＴＩＭＥＳＴＯＰを全部見た"	Print() log line, not drawn

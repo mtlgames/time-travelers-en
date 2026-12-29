@@ -58,3 +58,6 @@ sep/H02/psp/map/bg240a_0.xc	000	141,3,12,28	clear=from:158,28	-
 sep/H02/psp/map/bg240a_0.xc	000	129,31,12,28	clear=from:158,28	-
 sep/H02/psp/map/bg240a_0.xc	000	141,31,12,28	clear=from:158,28	-
 sep/H02/psp/map/bg240a_0.xc	000	128,2,26,58	@scratch size=12 min=8 rot=270	COME CLOSE\nAND YOU DIE
+# The sign over TV Five's newsroom, behind the crew in C05A_0040
+sep/C05/psp/map/bg360a_3.xc	000	128,113,131,30	clear=cols	-
+sep/C05/psp/map/bg360a_3.xc	000	137,115,115,24	font=sans-b size=19 min=14 spacing=2 fill=303030 clear=none	NEWSROOM

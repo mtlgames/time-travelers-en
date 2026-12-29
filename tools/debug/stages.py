@@ -48,7 +48,7 @@ STAGES = {
     # its debug menu (Start): R + left/right the kind of call, left/right the call, 3 down + right "pick up = true"
     "phone_menu": ("phone", "!lua textShow=true;6 start;30 -"),
     "call": ("phone_menu", "4*{6 rtrigger+right;14 rtrigger};3*{6 down;10 -};6 right;20 -;6 circle;30 -;"
-                           "!lua _TTP_DEBUG=false;916 -"),  # 4 frames before a subtitle of three rows
+                           "!lua _TTP_DEBUG=false;!before 3 3000"),  # the phone rings for a random time
     "call_choice": ("call", "1084 -"),  # up to 120 frames before two answers
     "mail_list": ("phone", "6 right;40 -;6 circle;200 -"),
     "mail": ("mail_list", "6 circle;200 -"),
@@ -101,6 +101,23 @@ def play(game, route):
             game.run.ws.call("input.analog.send", x=0, y=y, stick="left")
             game.play(f"{frames} -")
             game.run.ws.call("input.analog.send", x=0, y=0, stick="left")
+        elif step.startswith("!before "):  # "!before 3 3000": 4 frames before a text of 3 rows is set, at most 3000 frames on
+            rows, limit = map(int, step[8:].split())
+            mark = OUT / f"before_{id(game)}.ppst"
+            game.run.save_state(str(mark))
+            reload(game, mark)
+            tap = textlog.Tap(game)
+            start = 0
+            for width in (60, 1):  # the minute, then the frame
+                while not any(raw.count(b"\n") == rows - 1 for _, raw in tap.seen):
+                    if game.frame > limit:
+                        raise RuntimeError(f"no text of {rows} rows within {limit} frames")
+                    start = game.frame
+                    game.play(f"{width} -")
+                reload(game, mark)
+                game.play(f"{start if width > 1 else start - 4} -")
+                tap.seen.clear()
+            mark.unlink()
         elif step in SHOWN:
             at, size = SHOWN[step]
             game.write(game.play_data() + at, bytes([1]) * size)
