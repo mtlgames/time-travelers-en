@@ -19,8 +19,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **QA (phase 8):** `python -X utf8 tools/phase8.py` is the gate, its docstring has the steps. Films in `work/qa/`
   (not in git): every story line and every other string in its own box, 447 TIPS, the menus and phone, all events with
   redrawn pictures, the 67 debug scenes. Verdicts from codex in `work/qa/verdicts/`, own rulings with the reason in
-  `judged.tsv` there. They hold for the disc they were made on: after a change that alters the ISO run the tours and
-  `phase8.py sheets` again; sheets with the same pixels keep their verdict.
+  `judged.tsv` there. `tools/phase8.py sheets` (or `combine`) also merges the 5 per-part manifests into
+  `work/qa/manifest.tsv` (1,823 sheets) so `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` and release hooks
+  cover all visual QA sheets. They hold for the disc they were made on: after a change that alters the ISO run the tours
+  and `phase8.py sheets` again; sheets with the same pixels keep their verdict.
 - **Stress cases** are set in RAM, not from a save: full lists (447 of 447 TIPS, every Time Stop, every folder), the longest
   string of each box, the counters (`tools/debug/stages.py`, `menutour.py`). No user save is needed.
 - **Phase 7 gate, after a change:** it reads the program back from the disc (`tools/eboot_ranges.txt`: add a range with each
