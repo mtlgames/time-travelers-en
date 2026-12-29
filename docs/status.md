@@ -37,6 +37,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 ## Next
 
+- The disk was cleaned after the release (`clean.py`): `work/extract`, the movie cache and `tools/ppsspp` are gone. Before
+  new work: `fetch_emu.py ppsspp`, `tools/unpack.py`, `tools/build.py`. QA records are kept, and `build/time_travelers_en.iso`
+  was made again from the released patch (`qa_gate.py` reads it).
 - Bug reports from players (GitHub issues). Not tested on real PSP / PS Vita (Adrenaline) hardware.
 - The v1.0 zip's README lacks the two known issues of D31 (the repo README and release notes have them);
   `docs/release/README.md` has them for the next version.
