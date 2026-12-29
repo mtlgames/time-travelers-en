@@ -2,10 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started. Phases 0-8 done.
-- **Build:** `python -X utf8 tools/build.py` -> `build/time_travelers_en.iso` (script, font, code patches in
-  `tools/patches.py`, graphics, movies). The same sources give the same bytes. Gate: `python -X utf8 tools/phase7.py`.
-  Close the emulators before a build: a locked image keeps its old content and only the log says so. Keep 5 GB of disk free.
+- **Phase:** 9. Release done (v1.0 built and verified; not published). Phases 0-9 done.
+- **Build:** `python -X utf8 tools/build.py` -> `build/time_travelers_en.iso` (1,181,642,752 bytes, CRC32 `3B6BD52B`,
+  SHA-1 `b18d50a13b94c10a586b26178b7bbf2bbb95e997`; script, font, code patches in `tools/patches.py`, graphics, movies).
+  All ISO files (`TT1_PSP.CPK`, `TT1MEM.DNS`, `EBOOT.BIN`) and all 36 nested CPKs keep their original offsets. Gate:
+  `python -X utf8 tools/phase7.py`. Close the emulators before a build: a locked image keeps its old content and only
+  the log says so. Keep 5 GB of disk free.
+- **Release (phase 9):** `python -X utf8 tools/release.py --version 1.0 --force` exits 0 -> `release/Time_Travelers_EN_v1.0.zip`
+  (`Time_Travelers_EN_v1.0.xdelta` 76.5 MB + `README.md` with base/patched hashes). `patchaudit.py` passes (75.8 MB carried:
+  50.7 MB repainted `.pmf` movies per D15, 21.3 MB changed scripts/fonts/art + PGD MAC table in `TT1MEM.DNS`, 3.8 MB signed
+  `~PSP` `EBOOT.BIN`; 0 MB carried verbatim; D30). Patch re-applied cleanly to a clean dump with `-B 67108864` and compared
+  byte-for-byte equal. Four page screenshots committed in `docs/screenshots/`. Full-chapter agent playtests ran 278 steps
+  across 9 sessions (`work/playtest/01_cold_prologue` through `09_final_m07`, incl. cold boot, menus, Prologue `A01`, Hours
+  14:00-19:00 across all 5 leads, Final Chapter `M07`, and TT Phone); caught and fixed 2-4 frame Japanese fade leaks in
+  `TTP_Opening.pmf` (`gfx/movies.tsv`), re-checked in-game (`work/playtest/08_ttp_recheck`), all items resolved in `docs/bugs.md`.
 - **QA (phase 8):** `python -X utf8 tools/phase8.py` is the gate, its docstring has the steps. Films in `work/qa/`
   (not in git): every story line and every other string in its own box, 447 TIPS, the menus and phone, all events with
   redrawn pictures, the 67 debug scenes. Verdicts from codex in `work/qa/verdicts/`, own rulings with the reason in
@@ -23,13 +33,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/re/marker.md`; script `script/*/*.json` (19,370 entries, `en`), `tools/gametext.py` makes the game's string;
   graphics `gfx/*.tsv` + `tools/gfx.py`, survey in `docs/re/graphics.md`; movies `tools/movie.py`, cache `work/mov/cache`.
 
-## Next: phase 9
+## Next: owner review and publish (manual)
 
-- Copy `assets/release.py` of the skill to `tools/release.py` and fit it (it does not exist here yet); set the check of
-  phase 9 in `docs/status.json` to the real version.
-- Agent playtest of every chapter on the release candidate, 4 page screenshots in `docs/screenshots/`, README with the
-  base image's hashes, a patch that carries no original data (`patchaudit.py`; the EBOOT is rebuilt from the user's own).
-- Never publish: the run ends at a built and verified release zip.
+- `release/Time_Travelers_EN_v1.0.zip` and `build/time_travelers_en.iso` are built and verified locally.
+- Optionally test `build/time_travelers_en.iso` on real PSP / PS Vita (Adrenaline) hardware and publish `v1.0` when ready
+  (never published automatically).
 
 ## Not seen on screen
 
@@ -56,7 +64,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   whose build (last column of `work/qa/art.manifest.tsv`) is not the disc's SHA-1.
 - **codex reviews:** run `export PATH="$PWD/tools/codex:$PATH"` first: that wrapper starts no MCP server of the user's codex
   settings and ends a call that hangs (`CODEX_LIMIT`, 600 s). Several chunk files side by side, `--jobs 3` each.
-- **Waiting on the user:** nothing blocking. Rulings D10-D29 in `docs/decisions.md` are the agent's defaults: change any. Worth a
-  look: "Cast" for the TIPS category キャラ (D22), the last phone scene, whose Japanese was written down by speech recognition
-  (D25), and Japanese that stays as scenery (street and parking signs, the hero's emblem, the red warning
-  monitors in the prologue movie: `docs/re/graphics.md`, "Kept as is").
+- **Waiting on the user:** nothing blocking. Rulings D10-D30 in `docs/decisions.md` are the agent's defaults: change any
+  (including D30 raising `MAX_CARRY_MB` to 80 for the 13 repainted movies). Worth a look: "Cast" for the TIPS category
+  キャラ (D22), the last phone scene, whose Japanese was written down by speech recognition (D25), and Japanese that stays
+  as scenery (street and parking signs, the hero's emblem, the red warning monitors in the prologue movie:
+  `docs/re/graphics.md`, "Kept as is"). Real PSP/Vita hardware testing and publishing `v1.0` are left to the owner.

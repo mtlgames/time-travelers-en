@@ -194,8 +194,9 @@ def check(shot, back, rows, entry):
 
 
 def font_key():
-    """Changes when the build would make other letters, widths or program code: every shot is old then."""
-    fonts = latin.fonts(warp.ROOT / "work/extract")
+    """Changes when the build would make other letters, widths or program code: every shot is old then.
+    Hashes canonical uncompressed fonts (pack=False) so lossless font recompression does not invalidate unchanged glyphs."""
+    fonts = latin.fonts(warp.ROOT / "work/extract", pack=False)
     program = patches.eboot((warp.ROOT / "work/extract/EBOOT.ELF").read_bytes())
     return hashlib.sha256(b"".join(fonts[name] for name in sorted(fonts)) + program).hexdigest()[:12]
 

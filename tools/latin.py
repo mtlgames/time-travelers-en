@@ -31,6 +31,10 @@ def composed(glyphs):
     glyphs[ord(";")] = 0, top, 5, rows
 
 
+def raw(data):
+    return struct.pack("<I", len(data) << 3) + data + bytes(-len(data) % 4)
+
+
 def packed(data):
     """Smallest of raw, LZ10 and Huffman-8, padded to 4 bytes."""
     lz = compress(data)
@@ -81,7 +85,7 @@ def donor(root):
     return glyphs | {c: drawn(chr(c)) for c in ASCII if c not in glyphs}
 
 
-def extend_page(d, rows):
+def extend_page(d, rows, pack=True):
     lut, tiles = unpack_page(d)
     assert len(lut) // 16 + len(rows) <= 512
     for y in range(0, len(rows), 8):
@@ -89,14 +93,15 @@ def extend_page(d, rows):
             block = bytes(row[i] | row[i + 1] << 4 for row in rows[y:y + 8] for i in range(x, x + 32, 2))
             for k in range(0, 128, 32):
                 tile = block[k:k + 32]
-                if not any(tile):
+                if pack and not any(tile):
                     lut.extend(struct.pack("<h", -1))
                 else:
                     lut.extend(struct.pack("<h", len(tiles) // 32))
                     tiles.extend(tile)
     header = bytearray(d[:124])
     struct.pack_into("<H", header, 18, len(lut) // 16)
-    a, b = packed(bytes(lut)), packed(bytes(tiles))
+    enc = packed if pack else raw
+    a, b = enc(bytes(lut)), enc(bytes(tiles))
     struct.pack_into("<4I", header, 64, 36, len(a), 36 + len(a), len(b))
     return bytes(header + a + b)
 
@@ -114,7 +119,7 @@ def repack(data, parts):
     return bytes(out)
 
 
-def complete(data, glyphs, resize=False):
+def complete(data, glyphs, resize=False, pack=True):
     """resize: the few Latin glyphs the face has are made for its larger Japanese; take the normal size for all."""
     files = dict(xpck(data))
     font = files["FNT.bin"]
@@ -148,10 +153,11 @@ def complete(data, glyphs, resize=False):
         main[ord(c) + 0xfee0] = main[ord(c)]
     out = bytearray(font[:40])
     records = b"".join(struct.pack("<4H", c, *main[c]) for c in sorted(main))
+    enc = packed if pack else raw
     for i, (n, blob) in enumerate([(len(sizes), b"".join(sizes)), (len(main), records), (len(ruby)//8, ruby)]):
         struct.pack_into("<HH", out, 28 + 4*i, len(out)//4, n)
-        out.extend(packed(blob))
-    files[name] = extend_page(files[name], rows)
+        out.extend(enc(blob))
+    files[name] = extend_page(files[name], rows, pack=pack)
     check = unpack_page(files[name])
     for c in ASCII:
         a, pos, line = main[c]
@@ -164,7 +170,7 @@ def complete(data, glyphs, resize=False):
     return repack(data, list(files.values()))
 
 
-def fonts(root):
+def fonts(root, pack=True):
     glyphs = donor(root)
-    return {p.relative_to(root).as_posix(): complete(p.read_bytes(), glyphs, p.stem.startswith("telop"))
+    return {p.relative_to(root).as_posix(): complete(p.read_bytes(), glyphs, p.stem.startswith("telop"), pack=pack)
             for p in root.glob("*/psp/fnt/*.xf") if p.stem != "dbg"}

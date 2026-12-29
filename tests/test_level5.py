@@ -67,3 +67,16 @@ def test_move():
     wide = level5.move(data, {("000.pbi", 0): (40, None, 430, None, -200, None, 190, None)})
     assert level5.sprites(wide) == [("000.pbi", [(40, -4, 430, 40, -200, -36, 190, 8)])]
     assert level5.move(data, {}).count(b"XPVB") == 1
+
+
+@needs_disc
+def test_packed_fonts_decode_identically():
+    import latin
+    root = ROOT / "work/extract"
+    packed_fonts, raw_fonts = latin.fonts(root, pack=True), latin.fonts(root, pack=False)
+    assert packed_fonts.keys() == raw_fonts.keys()
+    for name in sorted(packed_fonts):
+        a, b = dict(level5.xpck(packed_fonts[name])), dict(level5.xpck(raw_fonts[name]))
+        assert latin.tables(a["FNT.bin"]) == latin.tables(b["FNT.bin"]), name
+        for part in sorted(k for k in a if k.endswith(".xi")):
+            assert level5.imgp(a[part]).tobytes() == level5.imgp(b[part]).tobytes(), f"{name}:{part}"
