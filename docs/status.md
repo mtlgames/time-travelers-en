@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (v1.0 built and verified; not published). Phases 0-9 done.
+- **Phase:** 9 done. v1.0 published 2026-12-30: https://github.com/mtlgames/time-travelers-en/releases/tag/v1.0
 - **Build:** `python -X utf8 tools/build.py` -> `build/time_travelers_en.iso` (1,181,642,752 bytes, CRC32 `3B6BD52B`,
   SHA-1 `b18d50a13b94c10a586b26178b7bbf2bbb95e997`; script, font, code patches in `tools/patches.py`, graphics, movies).
   All ISO files (`TT1_PSP.CPK`, `TT1MEM.DNS`, `EBOOT.BIN`) and all 36 nested CPKs keep their original offsets. Gate:
@@ -35,11 +35,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/re/marker.md`; script `script/*/*.json` (19,370 entries, `en`), `tools/gametext.py` makes the game's string;
   graphics `gfx/*.tsv` + `tools/gfx.py`, survey in `docs/re/graphics.md`; movies `tools/movie.py`, cache `work/mov/cache`.
 
-## Next: owner review and publish (manual)
+## Next
 
-- `release/Time_Travelers_EN_v1.0.zip` and `build/time_travelers_en.iso` are built and verified locally.
-- Optionally test `build/time_travelers_en.iso` on real PSP / PS Vita (Adrenaline) hardware and publish `v1.0` when ready
-  (never published automatically).
+- Bug reports from players (GitHub issues). Not tested on real PSP / PS Vita (Adrenaline) hardware.
+- The v1.0 zip's README lacks the two known issues of D31 (the repo README and release notes have them);
+  `docs/release/README.md` has them for the next version.
 
 ## Not seen on screen
 
@@ -70,4 +70,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (including D30 raising `MAX_CARRY_MB` to 80 for the 13 repainted movies). Worth a look: "Cast" for the TIPS category
   キャラ (D22), the last phone scene, whose Japanese was written down by speech recognition (D25), and Japanese that stays
   as scenery (street and parking signs, the hero's emblem, the red warning monitors in the prologue movie:
-  `docs/re/graphics.md`, "Kept as is"). Real PSP/Vita hardware testing and publishing `v1.0` are left to the owner.
+  `docs/re/graphics.md`, "Kept as is"; the monitors are ruled in D31). Real PSP/Vita hardware testing is left to the owner.

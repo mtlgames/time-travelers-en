@@ -42,6 +42,7 @@ Apply the patch only to an unmodified Japanese UMD ISO dump (`NPJH50597`, disc v
 - TIPS "By Name" sorts in the original Japanese reading order.
 - About 35 TIPS list titles and ~40 fixed-box lines are condensed to fit their original single-line or two-row boxes (`docs/polish.md`, D18); two picture-beside-text TIPS (`TIP011`, `TIP113`) end on a single orphan word.
 - The final TT Phone farewell scene (35 voice clips, unsubtitled in the Japanese game) was subtitled from speech-recognized Japanese transcripts checked for sense (D25); corrections from Japanese speakers are welcome.
+- The red warning monitors in the opening movie still show Japanese under their English headline, and the Text Log puts spoken lines in Japanese brackets (`「」`) (D31).
 - See [Issues](../../issues) for any newly reported bugs.
 
 ## What's here

@@ -46,6 +46,7 @@ GUI tools such as Delta Patcher also work; verify the patched ISO matches the si
 - TIPS "By Name" sorts in the original Japanese reading order.
 - About 35 TIPS list titles and ~40 fixed-box lines are condensed to fit fixed boxes; two picture-beside-text TIPS (`TIP011`, `TIP113`) end on a single orphan word.
 - The final TT Phone farewell scene (35 voice clips, unsubtitled in the original) was subtitled from speech-recognized Japanese transcripts checked for sense; corrections from Japanese speakers are welcome.
+- The red warning monitors in the opening movie still show Japanese under their English headline, and the Text Log puts spoken lines in Japanese brackets (`「」`).
 
 ## Credits & Licence
 

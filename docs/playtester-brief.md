@@ -14,7 +14,7 @@ as your final message. If the write is refused, don't retry: keep going and retu
 - `docs/bugs.md` if it exists: known bugs. Don't report an open one again; do report a ticked one that is back.
 
 ## The loop
-Run from the repo root (`C:\Users\nathan\Documents\translation\time-travelers-en`):
+Run from the repo root:
 ```
 python -X utf8 tools/skill.py play.py SESSION --rom build/time_travelers_en.iso --wait 2550   # cold boot past install notice
 python -X utf8 tools/skill.py play.py SESSION --rom build/time_travelers_en.iso --state PATH --wait 60  # start from savestate
